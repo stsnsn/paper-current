@@ -445851,5 +445851,306 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "毒素関連遺伝子の局所的なクラスター形成は、毒を持つ動物にとどまらない。",
     "abstract_ja": "形質に関連する遺伝子はしばしば局所的なクラスターを形成し、こうしたクラスターは一般に適応のゲノム的証拠として解釈される。形質を欠く系統においても同様のクラスター形成が見られるかについては、ほとんど検証されていない。本研究では、動物毒を試験系として用いた。既知の毒素との相同性によって定義され、毒腺の発現や毒ペプチドによって部分的に裏付けられている毒素関連遺伝子を、ムカデ Scolopendra mutilans の新たな染色体レベルゲノムおよび毒腺プロテオームを含む14の独立した毒源において解析した。同規模の非毒素遺伝子ファミリーと比較して、毒素関連遺伝子が100 kb以内に別の遺伝子を持つオッズは、平均して2.84倍高かった（95%信頼区間 1.85–4.36）。事後解析では、非毒動物8種においても相同遺伝子がクラスターを形成し（プールオッズ比 2.10; 1.33–3.32）、そのうち4種では個別にクラスターが認められた。平均して、毒素関連遺伝子は分泌系および防御系ファミリーと同程度にクラスターを形成しており、アレイ構造の4つの指標はいずれも、毒素アレイとサイズを一致させた対照アレイとの差異に関する規定の基準を満たさなかった。したがって、毒素関連遺伝子の局所的なクラスター形成は毒動物に限定されるものではなく、毒動物と非毒動物の間での過剰なクラスター形成の差異は依然として解明されていない。"
+  },
+  {
+    "id": "10.1093/femsmc/xtag065",
+    "title": "Larval Dysbiosis in Penaeus stylirostris: the crucial role of bacterial strains in Zoea survival",
+    "abstract": "AbstractIn New Caledonia, the Pacific blue shrimp, Penaeus stylirostris, is the main food processing exporter and a key contributor to the territory’s economy. However, since 2005, this sector has been facing high larval mortalities across all developmental stages in hatcheries, with the Zoea stage being particularly affected. Thus, determining microbial lineages involved in the Zoea health is of great importance. Exploring the microbiota of Zoea larvae sampled from various hatcheries, using Illumina HiSeq sequencing of the V4 region of the 16S rRNA gene, together with larval survival data, allowed us to compare microbial communities across larval substages and health status. We show that several lineages, related to Fabibacter, Thalassotalea, Alteromonas, Ruegeria and Pseudoaltermonas, known for their beneficial activities, were absent in the unhealthy Zoea. We highlight many lineages specific to unhealthy larvae with some known to have beneficial activities (Rhodovulum or Pseudoalteromonas), some able to prey on bacteria (Aureispira, P3OB-42) and others known for their putative pathogenicity (Tenacibaculum, Oceanospirillum). Also, we underline that the relative abundance of the lineages shaping the core microbiota may play a key role in the onset of the dysbiosis. We also show that Zoea substages appeared to be a key stage for microbiota interactions within the host and with the experimental conditions and may drive dysbiosis. Finally, our results provide new insights into the challenges faced by unhealthy Zoeae when coping with detrimental biotic and/or abiotic conditions.",
+    "journal": "FEMS Microbes",
+    "doi": "10.1093/femsmc/xtag065",
+    "date": "2026-12-24",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/femsmicrobes/advance-article/doi/10.1093/femsmc/xtag065/9285655?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [
+          "ocean"
+        ],
+        "genomics": [
+          "16S rRNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7372,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/femsmc/xtag065"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e6a69d65a093199896f46b83a80013911d66afe65020ed5aa489fd5efac4e0bc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:15:27.351266+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5a735786485ebe6b60f402f5a1ccfa40c09f5635c8c70449bf03107249a712df",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:15:27.351266+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Penaeus stylirostrisにおける幼生期のディスバイオーシス：Zoeaの生存における細菌株の重要な役割",
+    "abstract_ja": "要旨ニューカレドニアにおいて、太平洋アオエビ（Penaeus stylirostris）は主要な食品加工輸出品目であり、同地域の経済における重要な貢献源となっている。しかし、2005年以降、本セクターでは孵化場においてあらゆる発育段階にわたる高い幼生死亡率が発生しており、特にゾエア（Zoea）期がその影響を強く受けている。したがって、ゾエアの健康状態に関与する微生物系統を特定することは極めて重要である。様々な孵化場から採取したゾエア幼生の微生物叢を、16S rRNA遺伝子のV4領域のIllumina HiSeqシーケンシングと幼生の生存データを用いて解析した結果、幼生のサブステージおよび健康状態に応じた微生物群集の比較が可能となった。我々は、有益な活性を持つことで知られるFabibacter、Thalassotalea、Alteromonas、Ruegeria、およびPseudoaltermonasに関連する複数の系統が、不健康なゾエアには認められないことを示した。また、不健康な幼生に特異的な多くの系統を浮き彫りにし、その中には、有益な活性を持つことが知られているもの（RhodovulumまたはPseudoalteromonas）、細菌を捕食できるもの（Aureispira、P3OB-42）、および病原性が推定されるもの（Tenacibaculum、Oceanospirillum）があることを明らかにした。さらに、コア微生物叢を形成する系統の相対的な存在量が、ディスバイオーシスの発症において重要な役割を果たしている可能性を強調する。また、ゾエアのサブステージが、宿主内および実験条件下における微生物叢間の相互作用の鍵となるステージであり、ディスバイオーシスを誘発し得ることを示した。最後に、本研究の結果は、有害な生物的および／または非生物的条件に対処する際、不健康なゾエアが直面する課題について新たな知見を提供するものである。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag385",
+    "title": "The diverse virosphere and virus-host interactions of cloud water from the Cape Verde Islands",
+    "abstract": "AbstractCloud water harbors diverse microbial communities despite its extreme oligotrophic conditions. However, the ecological and evolutionary dynamics of viruses and their interactions with microbial hosts in these transient atmospheric habitats remain poorly understood. In this study, cloud water was sampled over a period of two weeks at Monte Verde, Cape Verde Islands (744 m a.s.l.). We performed metagenomic analyses of iron-flocculated cloud water alongside genome characterization of 24 bacterial isolates and 62 high-quality metagenome-assembled genomes (MAGs), including 14 novel species lineages. In silico replication rates (iRep) were consistent with active bacterial replication at the time of sampling. We identified 458 viral operational taxonomic units and 237 virus-host linkages, revealing virus-host predictions across diverse bacterial taxa, including the previously uncharacterized Deinococcus nubigenus MPC36. Viral populations exhibited microdiversity and shifts in strain composition between temporally proximate cloud events, consistent with short-term changes in viral population composition. Furthermore, viruses encoded auxiliary genes for host adaptation to environmental stressors, including cold-shock response, UV radiation resistance, and osmotic stress. This viral-mediated adaptation was experimentally validated in the novel cloud isolate Curtobacterium nubigenum MPC39, which revealed pronounced UV-B resistance and harbored an inducible prophage, Curtobacterium phage vB_CnuS_Cirrus1, representing a new viral family Nebulaviridae. Together, these findings indicate that clouds are not merely passive carriers of microorganisms but dynamic atmospheric ecosystems where virus-host interactions may influence microbial community composition, with potential implications for microbial turnover, atmospheric dispersal, and cloud water biogeochemistry.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag385",
+    "date": "2026-12-24",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag385/9285727?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenome",
+        "metagenomic",
+        "microbial",
+        "microorganism",
+        "microorganisms",
+        "phage",
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7370,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/ismeco/ycag385"
+    ],
+    "translation": {
+      "title": {
+        "hash": "74420d0baef81a53e38604921eea460f0d7d865d48f30a68947ec1fe75f3b3cd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:15:27.351266+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0b3dc181ab96ad113a1d8ea9e444828c178f0413b19277bb3a29982fa73b5958",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:15:27.351266+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "カーボベルデ諸島の雲水における多様なウイルス圏とウイルス・宿主相互作用",
+    "abstract_ja": "要旨 雲水は、極めて貧栄養な条件下にあるにもかかわらず、多様な微生物群集を宿している。しかし、こうした一時的な大気生息環境におけるウイルスの生態学的・進化的動態、および微生物宿主との相互作用については、依然として十分に解明されていない。本研究では、カーボベルデ諸島のモンテ・ヴェルデ（海抜744m）において、2週間にわたり雲水のサンプリングを行った。鉄凝集した雲水のメタゲノム解析に加え、24株の細菌分離株および、14の新規種系統を含む62件の高品質なメタゲノムアセンブルドゲノム（MAG）のゲノム特性解析を実施した。in silico複製率（iRep）は、サンプリング時点での活発な細菌複製と一致していた。我々は458のウイルス運用分類単位と237のウイルス・宿主連関を同定し、これまで特性解析されていなかったDeinococcus nubigenus MPC36を含む多様な細菌分類群にわたるウイルス・宿主予測を明らかにした。ウイルス集団は、時間的に近接した雲イベント間で微生物多様性と株組成の変化を示しており、これはウイルス集団組成の短期的な変化と一致していた。さらに、ウイルスは、低温ショック応答、紫外線耐性、浸透圧ストレスなど、環境ストレス要因に対する宿主適応のための補助遺伝子をコードしていた。このウイルス介在性の適応は、新規の雲水分離株であるCurtobacterium nubigenum MPC39において実験的に検証され、顕著なUV-B耐性と、新たなウイルス科Nebulaviridaeに属する誘導性プロファージCurtobacterium phage vB_CnuS_Cirrus1を保有していることが明らかになった。以上の知見を総合すると、雲は単なる微生物の受動的な運搬体ではなく、ウイルス・宿主相互作用が微生物群集組成に影響を及ぼし得る動的な大気生態系であり、微生物のターンオーバー、大気中散布、および雲水の生物地球化学に潜在的な示唆を与えるものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1364",
+    "title": "Structural snapshots reveal target recognition and activation mechanisms of a newly identified thermostable Cas9 homolog",
+    "abstract": "AbstractCas9 is an RNA-guided nuclease widely used for genome editing. Here, we report the biochemical and structural characterization of a thermophilic type II-C Cas9, termed Sh-Cas9, identified from hot spring metagenomes. Sh-Cas9 requires a guide length of at least 22 nucleotides for efficient DNA cleavage and exhibits low tolerance to protospacer adjacent motif (PAM)-distal mismatches. Cryo-electron microscopy structures spanning early R-loop formation to the post-cleavage state visualize the conformational transitions underlying Sh-Cas9 activation. During R-loop propagation, the HNH nuclease domain remains positioned far from the target strand in an inactive conformation. The completion of a 23-bp guide–target heteroduplex induces REC-II domain rearrangement and stabilizes a Mg²⁺-dependent bend in the RNA–DNA duplex, thereby enabling HNH-domain repositioning and activation. A structure containing PAM-distal mismatches further reveals how mismatches inhibit activation. These findings provide mechanistic insights into the R-loop-dependent activation of type II-C Cas9 nucleases.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1364",
+    "date": "2026-12-24",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1364/9283262?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7404,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/nar/gkag1364"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d65e51d0d90fb3016ce012bf9780b0c5dc22864bd41deed3b655d979c1c44acf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:15:27.351266+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8cc349343a5702b0de6f4e56d47d40e6ed0fd6dea61837814a26ab43711af821",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:15:27.351266+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "構造スナップショットにより、新たに同定された耐熱性Cas9ホモログの標的認識および活性化機構が明らかになった。",
+    "abstract_ja": "要旨Cas9は、ゲノム編集に広く用いられるRNA誘導型ヌクレアーゼである。本報では、温泉メタゲノムから同定された、Sh-Cas9と名付けられた好熱性タイプII-C Cas9の生化学的および構造的特性解析について報告する。Sh-Cas9が効率的なDNA切断を行うには、少なくとも22ヌクレオチドのガイド長が必要であり、プロトスペーサー隣接モチーフ（PAM）遠位ミスマッチに対する耐性が低い。初期Rループ形成から切断後状態にわたるクライオ電子顕微鏡構造により、Sh-Cas9活性化の基盤となるコンフォメーション遷移が可視化された。Rループ伝播中、HNHヌクレアーゼドメインは不活性なコンフォメーションで標的鎖から離れた位置に留まる。23 bpのガイド–標的ヘテロ二本鎖の完成によりREC-IIドメインの再編成が誘導され、RNA–DNA二本鎖のMg²⁺依存性ベンドが安定化することで、HNHドメインの再配置と活性化が可能になる。PAM遠位ミスマッチを含む構造により、ミスマッチが活性化をどのように阻害するかがさらに明らかになった。これらの知見は、タイプII-C Cas9ヌクレアーゼのRループ依存的活性化に関する機構的な洞察を与えるものである。"
+  },
+  {
+    "id": "10.1093/ismejo/wrag324",
+    "title": "Misconceptions about the r/K selection theory in microbial ecology: a practical guide for environmental remediation",
+    "abstract": "AbstractThe classical r/K selection theory has been gradually applied in microbial community to indicate the degree of pollution and environmental disturbance, predict the trend of community succession, and provide ecological basis for the rational construction of functional consortia for environmental remediation. Current methods for identifying microbial r/K-strategists and strategies exhibit numerous limitations. This study refuted the methods for identifying microbial r/K-strategists based on eutrophic/oligotrophic environments or stochastic/core roles in the community with theoretical explanation and data support. Based on the deep-going understanding of the difference between r/K-strategist and strategy, this work further explained the deficiency of r/K-strategy quantifying methods via laboratory growth rate, respiratory rate or substrate affinity. Finally, a protocol for strategist/strategy measurement was proposed with indicators directly linked with energy/substrate allocation towards reproduction. Moreover, reproductive indicators detected under specific “optimal conditions” were employed to indicate r- or K-strategists, while those detected under in-situ natural or simulated conditions were preferred to quantify r/K-strategy degree. This work clarified ambiguous conceptions and provided a foundational insight into the identification of r/K-strategists and the quantification of their strategic bias in microbial ecology.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag324",
+    "date": "2026-12-24",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag324/9285745?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7369,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/ismejo/wrag324"
+    ],
+    "translation": {
+      "title": {
+        "hash": "64b98daa5f516ce092129c8c7c82f27fe96c31d7591e165f8e1f67490f747b81",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:15:27.351266+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "12599e0a7da5ea160bd9f1ad8584c1c9851836665eda9eb4ec09c76530dc08ea",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:15:27.351266+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "微生物生態学におけるr/K選択説に関する誤解：環境修復のための実践的ガイド",
+    "abstract_ja": "要旨 古典的なr/K選択理論は、微生物群集における汚染や環境攪乱の程度の指標化、群集遷移の傾向予測、および環境修復のための機能的コンソーシアムの合理的構築に向けた生態学的基盤の提供として、これまで段階的に適用されてきた。微生物のr/K戦略家および戦略を同定する現行の手法には、数多くの限界が存在する。本研究では、富栄養/貧栄養環境、あるいは群集における確率的/中核的役割に基づく微生物r/K戦略家の同定手法に対し、理論的説明とデータによる裏付けをもって反論した。r/K戦略家と戦略の相違に関する深い理解に基づき、本研究では、実験室での増殖速度、呼吸速度、または基質親和性によるr/K戦略定量化手法の不備をさらに解明した。最後に、生殖に向けたエネルギー/基質配分に直接結びついた指標を用いた、戦略家/戦略測定プロトコルを提案した。さらに、特定の「最適条件」下で検出された生殖指標をr/K戦略家またはK戦略家の指標として採用し、一方で、in-situの自然条件または模擬条件下で検出された指標をr/K戦略度の定量化に優先的に用いた。本研究は、曖昧な概念を明確化し、微生物生態学におけるr/K戦略家の同定およびその戦略的バイアスの定量化に関する基礎的な知見を提供した。"
   }
 ]
