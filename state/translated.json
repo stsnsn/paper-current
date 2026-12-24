@@ -445944,5 +445944,294 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "大規模なシングルセルRNA-seq解析のベンチマーク調査により、アルゴリズムおよびインフラストラクチャ要因がパイプラインの性能を左右することが明らかになった。",
     "abstract_ja": "背景\n                     シングルセルRNAシーケンシング（scRNA-seq）データセットの規模拡大に伴い、計算上の重大な課題が生じている。スケーラビリティ、効率性、および精度がワークフロー選定の指針となる。広く用いられている5つの解析フレームワーク（Seurat、OSCA、scrapper、Scanpy、rapids_singlecell）は、アルゴリズムおよびインフラストラクチャの選択において異なり、これらが性能に決定的な影響を及ぼし得る。\n                  \n                     結果\n                     本研究では、スケーラビリティの観点から130万個および420万個の細胞データセットを用いてこれらのワークフローを体系的に比較し、さらにクラスタリング精度を評価するため、グラウンドトゥルースラベル付きの4つの小規模データセットを用いて比較を行った。主成分分析（PCA）をケーススタディとして、6種類の特異値分解（SVD）アルゴリズム（exact、ARPACK、IRLBA、randomized、Jacobi、incremental PCA）を、データ表現（dense、sparse、HDF5）およびハードウェア（CPU vs GPU）にわたって評価した。次いで、スケーラビリティおよび手法間の一致度の観点からフルフレームワークを評価し、個々のステップの役割を明らかにした。SVD手法は高い一致度を示し、切り捨て型アプローチにおける精度低下は無視できる程度であった。GPUベースの計算は、最良のCPU手法に対して$$15\\times$$の高速化を実現した。CPU環境では、疎行列に対してはARPACKとIRLBAが最も効率的であり、HDF5ベースのデータに対してはrandomized SVDが最高の性能を示した。フルパイプラインの中ではrapids_singlecellが最も高速であり、一方でOSCAとscrapperは、細胞アイデンティティが既知のデータセットにおいて最高のクラスタリング精度（ARI最大0.97）を達成した。\n                  \n                     結論\n                     scRNA-seq解析におけるスケーラビリティは、アルゴリズム的要因とインフラストラクチャ的要因の双方に決定的に依存する。GPUアクセラレーションと最適化されたBLAS/LAPACK構成は性能を向上させる一方、高変動遺伝子の選択といったアルゴリズムの選択は精度に強く影響する。本ベンチマークは、大規模なシングルセルデータセットの効率的かつ信頼性の高い解析のための実用的なガイドラインを提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag700",
+    "title": "Interpretable antimicrobial resistance prediction via cross-attention between antibiotic structures and genomic features.",
+    "abstract": "Antimicrobial-resistance prediction from microbial genomes is commonly developed for a specific pathogen or antibiotic. We developed FARM, a drug-conditioned deep-learning framework that encodes antibiotic molecular graphs and integrates isolate-level gene presence and mutation features through drug-gene cross-attention. The study includes 10 harmonized genotype-phenotype cohorts, 7216 isolates, 36 antibiotics and 63 870 isolate-drug observations. In the revised 10-cohort analysis, FARM achieved a mean pooled AUROC of 0.8839 and a macro within-drug AUROC of 0.8464, supporting discrimination beyond drug-level resistance prevalence. Complete leave-one-drug-out comparisons with concatenation, additive, and Morgan-fingerprint alternatives, together with class- and scaffold-group holdouts, further characterize predictive transfer. In an independent growth-inhibition screen of 144 antibiotics against 39 strains, FARM achieved an AUROC of 0.6871. Atom-level attention and drug-conditioned gene rankings provide complementary, descriptive views of model behavior; they do not constitute target-specific or causal mechanistic validation. FARM offers a unified framework for prediction and hypothesis generation from paired chemical and genomic inputs.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag700",
+    "date": "2026-11-01",
+    "authors": "Wang R, Wanyan T, Gan S, Kim J, Zarek CM, Koh AY, Liu F, Cong Q, Liu D, Greenberg DE, Xiao G, Xie Y, Zhan X.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43227146",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13895354",
+    "pmid": "43227146",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "genomic",
+        "microbial",
+        "prediction"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6749,
+    "collected_at": "2026-12-24T11:27:36.701879+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/bib/bbag700"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b3bbea392f01d376fd505d2caa1ee123e6fe3cbeb38f2814f3f71282b25dc448",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:00:54.766818+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3ef3abfc361e84bf28f768aeb5336e589c84ddeb5e50119361d9be57ef8fe225",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:00:54.766818+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "抗生物質構造とゲノム特徴量のクロスアテンションによる解釈可能な薬剤耐性予測。",
+    "abstract_ja": "微生物ゲノムからの薬剤耐性予測は、通常、特定の病原体や抗生物質を対象に開発される。我々は、抗生物質の分子グラフをエンコードし、薬剤-遺伝子クロスアテンションを通じて分離株レベルの遺伝子存在および変異特徴を統合する、薬剤条件付き深層学習フレームワークであるFARMを開発した。本研究には、調和済みの10の遺伝子型-表現型コホート、7,216株の分離株、36種類の抗生物質、および63,870件の分離株-薬剤観測データが含まれている。改訂版の10コホート解析において、FARMは平均プールAUROC 0.8839および薬剤内マクロAUROC 0.8464を達成し、薬剤レベルの耐性有病率を超えた識別を裏付けた。連結、加算、およびMorgan-フィンガープリントの各代替手法を用いた完全なleave-one-drug-out比較に加え、クラスおよびスキャフォールドグループのホールドアウトにより、予測転移の特性がさらに明らかになった。39株に対する144種類の抗生物質を用いた独立した増殖抑制スクリーニングにおいて、FARMはAUROC 0.6871を達成した。アトムレベルのアテンションと薬剤条件付き遺伝子ランキングは、モデルの挙動に関する補完的かつ記述的な視点を提供するが、これらは標的特異的または因果的なメカニズムの検証を構成するものではない。FARMは、化学的入力とゲノム入力のペアから予測および仮説生成を行うための統一的なフレームワークを提供する。"
+  },
+  {
+    "id": "10.1111/1462-2920.70526",
+    "title": "Pseudomonas Isolates From Ponds Populated With Duckweed Prevent Disease Caused by Pathogenic Pseudomonas Species",
+    "abstract": "In this study, we isolated bacteria from natural duckweed habitats and showed that they can enhance host resilience against plant pathogens under laboratory conditions. Two pond‐derived Pseudomonas isolates protected duckweed from pathogenic Pseudomonas infections and suppressed pathogen growth in vitro, suggesting that direct bacterial antagonism contributes to disease protection. These findings establish duckweed as a model for studying beneficial plant–microbe interactions and highlight the role of naturally associated bacteria in plant disease resistance.\n\nABSTRACT\nIn this study, we investigated the effect of bacteria from duckweeds' natural habitat on disease progression utilising the laboratory duckweed‐Pseudomonas pathosystem. We observed pathogenic protection when incubating sterilised laboratory duckweeds in filtered pond water. Two protective bacterial isolates recovered from the pond water, Pseudomonas nov. 5BF (5BF) and Pseudomonas kielensis (5BT), protected both Spirodela polyrhiza and Landoltia punctata from infection by Pseudomonas syringae pv. tomato DC3000 (Pst DC3000) and Pseudomonas syringae pv. syringae B728a (Pss B728a), respectively. We also demonstrated that P. nov 5BF and P. kielensis 5BT suppress Pst DC3000 in vitro, showing that protection might arise from bacterial–bacterial interactions. This work demonstrates that Pseudomonas species from duckweed's natural habitat can colonise duckweed under laboratory conditions with disease‐suppressing activities and successfully antagonise other plant pathogens outside of the host. Additionally, we provide genomes for the two Pseudomonads, providing resources for further investigations. Altogether, our work extends duckweed as a model system for multifaceted interactions, including antagonistic bacterial interactions that lead to host resilience.\n\nIn this study, we isolated bacteria from natural duckweed habitats and showed that they can enhance host resilience against plant pathogens under laboratory conditions. Two pond-derived Pseudomonas isolates protected duckweed from pathogenic Pseudomonas infections and suppressed pathogen growth in vitro, suggesting that direct bacterial antagonism contributes to disease protection. These findings establish duckweed as a model for studying beneficial plant–microbe interactions and highlight the role of naturally associated bacteria in plant disease resistance.\n\nABSTRACT\nIn this study, we investigated the effect of bacteria from duckweeds' natural habitat on disease progression utilising the laboratory duckweed-Pseudomonas pathosystem. We observed pathogenic protection when incubating sterilised laboratory duckweeds in filtered pond water. Two protective bacterial isolates recovered from the pond water, Pseudomonas nov. 5BF (5BF) and Pseudomonas kielensis (5BT), protected both Spirodela polyrhiza and Landoltia punctata from infection by Pseudomonas syringae pv. tomato DC3000 (Pst DC3000) and Pseudomonas syringae pv. syringae B728a (Pss B728a), respectively. We also demonstrated that P. nov 5BF and P.\nkielensis 5BT suppress Pst DC3000 in vitro, showing that protection might arise from bacterial–bacterial interactions. This work demonstrates that Pseudomonas species from duckweed's natural habitat can colonise duckweed under laboratory conditions with disease-suppressing activities and successfully antagonise other plant pathogens outside of the host. Additionally, we provide genomes for the two Pseudomonads, providing resources for further investigations. Altogether, our work extends duckweed as a model system for multifaceted interactions, including antagonistic bacterial interactions that lead to host resilience.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70526",
+    "date": "2026-12-24",
+    "authors": "E. L. Baggs, \nF. G. Stark, \nM. B. Tiersma, \nVianney Ahn, \nK. V. Krasileva",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70526?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "genome",
+        "microbe",
+        "resource"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7366,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1111/1462-2920.70526"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7e8fef6ca04d3258962a00b26900bf8aad3a0103b57ed48e3ff0aa7b4a9aa359",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:00:54.766818+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b56019a40d46b3fd8159b19a6b950f1be23eb752705a1546a7db169816484607",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:00:54.766818+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ウキクサが繁茂する池から分離されたシュードモナス属菌は、病原性シュードモナス属菌による疾患を予防する。",
+    "abstract_ja": "本研究では、天然のウキクサ生息地から細菌を単離し、実験室条件下においてそれらが植物病原体に対する宿主の耐性を高め得ることを示した。池由来の2種のPseudomonas分離株は、病原性Pseudomonas感染からウキクサを保護し、in vitroで病原体の増殖を抑制した。このことは、直接的な細菌間拮抗作用が病害防御に寄与していることを示唆している。これらの知見は、ウキクサを有益な植物－微生物相互作用を研究するためのモデルとして確立するものであり、植物の病害抵抗性における天然共生細菌の役割を浮き彫りにしている。\n\n要旨\n本研究では、実験室用ウキクサ－Pseudomonas病原体システムを用いて、天然のウキクサ生息地由来の細菌が病害進行に及ぼす影響を調査した。滅菌した実験室用ウキクサをろ過した池水でインキュベートしたところ、病原体に対する防御効果が認められた。池水から回収した2種の保護細菌分離株、Pseudomonas nov. 5BF (5BF) および Pseudomonas kielensis (5BT) は、それぞれ Spirodela polyrhiza および Landoltia punctata を Pseudomonas syringae pv. tomato DC3000 (Pst DC3000) および Pseudomonas syringae pv. syringae B728a (Pss B728a) による感染から保護した。また、P. nov 5BF および P. kielensis 5BT が in vitro で Pst DC3000 を抑制することを実証し、防御作用が細菌間相互作用に起因する可能性を示した。本研究は、天然のウキクサ生息地由来の Pseudomonas 属細菌が、実験室条件下で病害抑制活性を有してウキクサに定着し、宿主外で他の植物病原体を効果的に拮抗させ得ることを実証した。さらに、これら2種の Pseudomonads のゲノムを提供し、さらなる研究のためのリソースとした。総じて、本研究は、宿主の耐性につながる細菌間拮抗作用を含む多面的な相互作用のモデルシステムとして、ウキクサの適用範囲を広げるものである。\n\n本研究では、天然のウキクサ生息地から細菌を単離し、実験室条件下においてそれらが植物病原体に対する宿主の耐性を高め得ることを示した。池由来の2種のPseudomonas分離株は、病原性Pseudomonas感染からウキクサを保護し、in vitroで病原体の増殖を抑制した。このことは、直接的な細菌間拮抗作用が病害防御に寄与していることを示唆している。これらの知見は、有益な植物－微生物相互作用を研究するためのモデルとしてウキクサを確立するものであり、植物の病害抵抗性における天然共生細菌の役割を浮き彫りにしている。\n\n要旨\n本研究では、実験室用ウキクサ－Pseudomonas病原体システムを用いて、天然のウキクサ生息地由来の細菌が病害進行に及ぼす影響を調査した。滅菌した実験室用ウキクサをろ過した池水でインキュベートしたところ、病原体に対する防御効果が認められた。池水から回収した2種の保護細菌分離株、Pseudomonas nov. 5BF (5BF) および Pseudomonas kielensis (5BT) は、それぞれ Spirodela polyrhiza および Landoltia punctata を Pseudomonas syringae pv. tomato DC3000 (Pst DC3000) および Pseudomonas syringae pv. syringae B728a (Pss B728a) による感染から保護した。また、P. nov 5BF および P.\nkielensis 5BT が in vitro で Pst DC3000 を抑制することを実証し、防御作用が細菌間相互作用に起因する可能性を示した。本研究は、天然のウキクサ生息地由来の Pseudomonas 属細菌が、実験室条件下で病害抑制活性を有してウキクサに定着し、宿主外で他の植物病原体を効果的に拮抗させ得ることを実証した。さらに、これら2種の Pseudomonads のゲノムを提供し、さらなる研究のためのリソースとした。総じて、本研究は、宿主の耐性につながる細菌間拮抗作用を含む多面的な相互作用のモデルシステムとして、ウキクサの適用範囲を広げるものである。"
+  },
+  {
+    "id": "10.3389/fmars.2026.2023543",
+    "title": "Exploring overlooked foraminiferal diversity on the Romanian Black Sea shelf through sedimentary eDNA and insights from integrative taxonomy",
+    "abstract": "IntroductionSoft-walled monothalamous foraminifera are insufficiently documented by conventional sediment surveys, and environmental barcodes often lack reliable taxonomic assignments.MethodsWe examined sedimentary environmental DNA (eDNA) metabarcodes targeting the 18S ribosomal RNA (18S rRNA) gene from six stations (37.3-155 m) on the Romanian Black Sea shelf. Ten libraries were successfully sequenced from a twelve-replicate field design, as samples C1 and F2 failed polymerase chain reaction (PCR) amplification. Raw reads were processed using Divisive Amplicon Denoising Algorithm 2 (DADA2), yielding 2,181 amplicon sequence variants (ASVs), of which 146 were retained after reference screening and taxonomic curation. Trimming Illumina overhangs and collapsing identical amplified 37f-region sequences, with primer-binding sites retained, yielded 62 non-redundant sequence types. Molecular affiliations were reassessed using the curated Benthic Foraminiferal Ribosomal Reference Dataset (BFR2).ResultsThe BFR2 comparison altered several initial GenBank affiliations. A prominent sequence type originally labelled Lorneia sphaerica matched both Lorneia and Hippocrepinella references equally well (98.8%), whereas a Pelosina-affiliated type showed 99.4% identity to a curated Pelosina sp. reference. Initial Vanhoeffenella-labelled hits were curated in BFR2 as other monothalamid lineages, and matches to Nummulites and Amphisorus did not support the occurrence of these larger benthic foraminifera. The 62 sequence types comprised 535,137 curated reads across ten libraries, with per-library richness of 2-18 types and marked within-station variation except for similar read profiles at SG03.DiscussionTargeted database searches did not retrieve previously deposited Black Sea molecular references assigned to Pelosina, Lorneia or Hippocrepinella. The recovered sequence types therefore represent potentially undocumented regional molecular affinities rather than confirmed species records or geographical range extensions. The documented workflow and reference-based cross-check establish a reproducible, explicitly qualified molecular inventory to guide specimen-linked taxonomy and Black Sea foraminiferal reference development.",
+    "journal": "Frontiers in Marine Science",
+    "doi": "10.3389/fmars.2026.2023543",
+    "date": "2026-12-24",
+    "authors": "Tatiana Begun",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2023543",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "18S rRNA",
+        "18s ribosomal",
+        "18s rrna"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/marine-science/rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7365,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://www.frontiersin.org/journals/marine-science/rss"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.3389/fmars.2026.2023543"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b33918d8105b747ac33286ccf1fe52de42920a634b6cb1eb218587dbfe292855",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:00:54.766818+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9b8c835ed95eb3e932dd30ec3dba37339a3d9a545ce153c68e6c3222e0e1b40e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:00:54.766818+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "堆積物eDNAと統合分類学の知見を用いた、ルーマニア黒海棚における見落とされてきた有孔虫の多様性の探究",
+    "abstract_ja": "はじめに軟殻性単殻類有孔虫は、従来の堆積物調査による記録が不十分であり、環境バーコードにおいても信頼性の高い分類学的割り当てがなされていないことが多い。方法ルーマニアの黒海棚にある6つの定点（37.3-155 m）において、18SリボソームRNA（18S rRNA）遺伝子を標的とした堆積環境DNA（eDNA）メタバーコードを検討した。サンプルC1およびF2がポリメラーゼ連鎖反応（PCR）増幅に失敗したため、12レプリカのフィールド設計により10個のライブラリのシーケンシングに成功した。生リードをDivisive Amplicon Denoising Algorithm 2（DADA2）を用いて処理した結果、2,181個のアンプリコン配列バリアント（ASVs）が得られ、そのうち146個がリファレンススクリーニングおよび分類学的キュレーションを経て保持された。Illuminaのオーバーハングおよび折りたたみ構造を持つ同一の増幅37f領域配列を、プライマー結合部位を保持したままトリミングした結果、62種類の非冗長な配列タイプが得られた。分子系統関係は、キュレーション済みのBenthic Foraminiferal Ribosomal Reference Dataset（BFR2）を用いて再評価した。結果BFR2との比較により、当初のGenBankにおけるいくつかの系統関係が変更された。当初Lorneia sphaericaとラベル付けされていた顕著な配列タイプは、LorneiaおよびHippocrepinellaの両方のリファレンスと同程度に良好に一致した（98.8%）一方、Pelosina系統に属するタイプは、キュレーション済みのPelosina sp.リファレンスに対して99.4%の同一性を示した。当初Vanhoeffenellaとラベル付けされていたヒット配列は、BFR2において他の単殻類系統としてキュレーションされ、NummulitesおよびAmphisorusとの一致からは、これらの大型底生有孔虫の出現は支持されなかった。62種類の配列タイプは、10個のライブラリにわたる535,137個のキュレーション済みリードで構成されており、ライブラリあたりの豊富度は2～18種類で、SG03における類似したリードプロファイルを除き、定点内で顕著な変動が認められた。考察標的を絞ったデータベース検索では、Pelosina、Lorneia、またはHippocrepinellaに割り当てられた、以前に登録された黒海の分子リファレンスは検出されなかった。したがって、得られた配列タイプは、確定した種の記録や地理的分布域の拡大ではなく、潜在的に未記録の地域的な分子親和性を表していると考えられる。文書化されたワークフローとリファレンスに基づくクロスチェックにより、標本紐付け分類学および黒海有孔虫リファレンス開発の指針となる、再現性があり明示的に限定された分子インベントリが確立された。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2080305",
+    "title": "Regulation of arsenic toxicity and translocation in different rice cultivars by the arsenite-oxidizing bacterium Achromobacter xylosoxidans YYS001 under arsenic-contaminated paddy soil conditions",
+    "abstract": "Arsenite [As(III)]-oxidizing bacteria (AOB) can mitigate arsenic (As) phytotoxicity in rice, yet how rice cultivars and soil As jointly regulate AOB-driven remediation efficacy remains unclear. In this study, we inoculated Achromobacter xylosoxidans YYS001 into background (1.23 mg/kg, BKs), medium (51.23 mg/kg, MAs), and high (101.23 mg/kg, HAs) As-contaminated paddy soils, and cultivated indica YLY911, japonica NJ5055, and hybrid rice YY1540 to explore tripartite AOB–cultivar–As regulatory interactions. The results showed that higher soil As increased rhizosphere As(III) concentration and AOB abundance. The most fundamental difference among rice cultivars lay in the colonization of YYS001. At maturity under HAs, the colonization efficiency of YYS001 was highest in japonica (3.40 × 107 cells/g), followed by indica YLY911 (2.85 × 107 cells/g) and hybrid rice (2.21 × 107 cells/g). However, the functionality of AOB was determined not only by their colonization efficacy but also by the rhizosphere As(III) concentration. Under HAs, although indica exhibited lower YYS001 colonization, its rhizosphere provided the largest As(III) substrate. This substrate supply enabled the greatest decrease in rhizosphere As(III) concentration (up to 84.30%) following YYS001 inoculation and restored grain setting; however, grain inorganic As (iAs) still reached 0.36 mg/kg. Under HAs, japonica, with the highest YYS001 colonization but lower As(III) supply in the rhizosphere, exhibited the greatest grain iAs reduction (26.37%) and the most significant root growth promotion (67.78%). Hybrid rice displayed the most substantial increase in plant height (9.27%) and a 20.78% reduction in grain iAs. Collectively, these results demonstrated that all rice cultivars benefited from AOB inoculation. AOB colonization and the rhizosphere environment jointly determined remediation efficacy across different cultivars. Because AOB alone could not guarantee safe grain iAs levels under high As stress, combining AOB with suitable cultivars offers a promising strategy to balance grain As mitigation and yield stability.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2080305",
+    "date": "2026-12-24",
+    "authors": "Guidi Yang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2080305",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterium"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7357,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.3389/fmicb.2026.2080305"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0a50537b1340ccdfda894058bd1a9dfa38fe60272686dfd4d65212050bc620b4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:00:54.766818+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "648b54caf18fc210e2de112368cde4b9f790973d7a72cb7dd1c43febd5628334",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:00:54.766818+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヒ素汚染水田土壌条件下におけるヒ酸酸化細菌Achromobacter xylosoxidans YYS001によるイネ各種のヒ素毒性および転流の制御",
+    "abstract_ja": "ヒ素［As(III)］酸化細菌（AOB）は、イネにおけるヒ素（As）の植物毒性を軽減できるが、イネ品種と土壌Asが共同してAOBによる浄化効果をどのように調節しているかは不明である。本研究では、Achromobacter xylosoxidans YYS001を背景（1.23 mg/kg, BKs）、培地（51.23 mg/kg, MAs）、および高（101.23 mg/kg, HAs）As汚染水田土壌に接種し、インディカYLY911、ジャポニカNJ5055、およびハイブリッドイネYY1540を栽培して、AOB–品種–Asの三者間調節相互作用を検討した。その結果、土壌As濃度が高いほど、根圏As(III)濃度とAOB存在量が増加することが示された。イネ品種間の最も根本的な違いは、YYS001の定着にあった。HAs条件下での成熟期において、YYS001の定着効率はジャポニカ（3.40 × 10⁷細胞/g）で最も高く、次いでインディカYLY911（2.85 × 10⁷細胞/g）、ハイブリッドイネ（2.21 × 10⁷細胞/g）の順であった。しかし、AOBの機能性は、定着効率だけでなく根圏As(III)濃度によっても決定された。HAs条件下では、インディカはYYS001の定着率こそ低かったものの、その根圏が最大のAs(III)基質を供給した。この基質供給により、YYS001接種後の根圏As(III)濃度の最大の低下（最大84.30%）が実現し、結実が回復したが、粒内無機As（iAs）は依然として0.36 mg/kgに達した。HAs条件下では、YYS001の定着率が最も高く、かつ根圏へのAs(III)供給量が少なかったジャポニカにおいて、最大の粒内iAs低減（26.37%）と最も顕著な根成長促進（67.78%）が認められた。ハイブリッドイネは、最も大幅な草丈増加（9.27%）と20.78%の粒内iAs低減を示した。総じて、これらの結果は、すべてのイネ品種がAOB接種の恩恵を受けることを示した。AOBの定着と根圏環境が共同して、異なる品種間における浄化効果を決定していた。高Asストレス下では、AOB単独では安全な粒内iAsレベルを保証できなかったため、AOBを適切な品種と組み合わせることは、粒内Asの軽減と収量安定性を両立させる有望な戦略となる。"
   }
 ]
