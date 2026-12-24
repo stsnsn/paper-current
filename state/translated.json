@@ -449418,5 +449418,149 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "系統ゲノミクスと時間軸的アプローチの統合によるPezizomycotina（子嚢菌門）の高次分類の統一",
     "abstract_ja": "分類階級のうち、種は生物学的定義に基づく唯一の階級であり、上位の階級は生物多様性を体系化するための概念的枠組みである。門などの上位分類階級においては、明確かつ頑健な形質が存在する一方で、水平遺伝子転移、遺伝子喪失、収斂進化といった進化過程により、下位分類階級では形質の境界が不明瞭になることがある。その結果、形態的・生態学的形質が進化関係を正確に反映できず、分類階級間で不整合が生じる可能性がある。こうした課題は、上位分類を定義する際に、補完的でより頑健な基準が必要であることを浮き彫りにしている。菌類の科および属については調和された手法が提案されているが、綱、亜綱、および目における同等のアプローチは依然として不足している。本研究では、現在認められている9つの綱、69の目、およびPezizomycotinaの142科を含む900以上の分類群の67個の単一コピー直列相同遺伝子から推定した、時間較正済みの最大尤度系統ゲノム樹に、分岐分割範囲と時間的バンディング手法を適用した。その結果、子嚢菌綱および亜綱は、それぞれ405～193.50 Myaおよび236.38～152.76 Myaの間で分岐していることが判明した。時間的バンディング手法を用いて、支持される時間帯を、綱については188.80～283.20 Mya、亜綱については139.20～208.80 Mya、目については70.75～212.25 Myaと特定した。得られた系統樹のトポロジーは、最近改訂された李菌綱を除き、既報の菌類系統樹と概ね一致していた。李菌綱では、以前の分類と整合する多様な支持クレードが形成され、系統樹の先端に緩やかな多分岐が見られた。これらの知見に基づき、本研究で特定された時間間隔は、子嚢菌門における上位分類を調和させ、専門家による分類学的改訂と併せて、進化的知見に基づいた統一的な分類体系を確立するための頑健な枠組みを提供するものであることを提案する。"
+  },
+  {
+    "id": "10.64898/2026.12.18.775314",
+    "title": "Assembling harmonised and read-verified cohorts across public sequencing archives",
+    "abstract": "Public sequence archives hold millions of samples from underpowered studies that could be reassembled into cohorts. However, fragmentation across repositories and inconsistent, incomplete, and inaccurate metadata hinder their reuse. Here we present Seqout, a computational framework for unifying fragmented repositories, enabling embedding search and standardising metadata against biological ontologies using large language models. Seqout's 'pentimento' layer fills the metadata gap by deriving sample attributes from deposited reads, recovering information missing or misannotated in repository records. For steatohepatitis, we use Seqout's embedding search to assemble human and mouse cohorts, derive a human fibrosis signature and rank models against human disease. We characterise age-associated, cell-type-specific mosaic loss of chromosome Y using a Seqout-assembled single-cell blood cohort. We use pentimento on adoptive cell-therapy datasets to identify undeclared viral reactivation and microbial contamination. Seqout's API and Model Context Protocol (MCP) server turn public archives into a queryable cohort-assembly resource for researchers and AI agents.",
+    "journal": "",
+    "doi": "10.64898/2026.12.18.775314",
+    "date": "2026-12-22",
+    "authors": "Mukherjee, A., Reddy, M., Choudhary, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775314v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7399,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.18.775314"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5cf3710a27daed503476b1867a232c480ec67f34bf6e49b7c8458d917ece3a0f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:46:46.472606+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "04387a12f866d921c7783b485ff0e2fc949d5a7ea16766b7934ef740c16278d0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:46:46.472606+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "公共シーケンシングアーカイブにわたる、調和およびリード検証済みコホートの構築",
+    "abstract_ja": "公開シーケンスアーカイブには、コホートへと再構成可能な、検出力不足の研究による数百万ものサンプルが収蔵されている。しかし、リポジトリ間の断片化や、一貫性を欠く不完全かつ不正確なメタデータが、それらの再利用を妨げている。本研究では、断片化したリポジトリを統合するための計算フレームワークであるSeqoutを提案する。Seqoutは、大規模言語モデルを用いて埋め込み検索を可能にし、生物学的オントロジーに準じたメタデータの標準化を実現する。Seqoutの「pentimento」レイヤーは、寄託されたリードからサンプル属性を導出することで、リポジトリレコードで欠落または誤アノテーションされた情報を復元し、メタデータのギャップを埋める。脂肪肝炎については、Seqoutの埋め込み検索を用いてヒトおよびマウスのコホートをアセンブルし、ヒト線維化シグネチャーを導出するとともに、ヒト疾患に対するモデルの順位付けを行った。さらに、Seqoutでアセンブルした単一細胞血液コホートを用いて、加齢に伴う細胞種特異的なY染色体モザイク喪失を特性評価した。また、養子細胞療法データセットにpentimentoを適用し、未申告のウイルス再活性化および微生物汚染を同定した。SeqoutのAPIおよびModel Context Protocol (MCP) サーバーは、公開アーカイブを、研究者やAIエージェントがクエリ可能なコホートアセンブルリソースへと変換する。"
+  },
+  {
+    "id": "10.64898/2026.12.19.774822",
+    "title": "Mobile elements and accessory regions drive diversification of the clonal fungal plant pathogen Colletotrichum lupini",
+    "abstract": "How clonal fungal lineages generate genetic diversity and adapt to changing environments remains poorly understood. The lack of sexual reproduction should largely prevent the emergence of fitter genotypes. Here, we investigated how a highly successful lineage of the clonal fungal plant pathogen Colletotrichum lupini, which causes lupin (Lupinus sp.) anthracnose, underwent genomic diversification and gained virulence. We generated high-quality long-read genome assemblies for 18 isolates of the globally distributed lineage II to investigate structural and epigenomic variation. Despite strictly clonal propagation, isolates exhibited distinct virulence profiles on two white lupin (L. albus) cultivars. Extensive structural variation was associated with transposable elements (TEs), including cargo variation among three large Starship elements and a 382-kbp TE-rich accessory region containing putative virulence genes. Additional accessory regions were likely created by horizontal transfer of a Starship-like element, alongside a mitochondrial multigene mobile element. Recent gains in TE activity may have facilitated this genomic plasticity. Our findings demonstrate that even highly homogeneous clonal lineages can harbour unexpectedly extensive genomic diversity. Recent TE-driven structural variation and horizontal genetic transfer may contribute to the emergence of adaptive diversity, challenging the conventional view that clonal fungal lineages have limited evolutionary potential.",
+    "journal": "",
+    "doi": "10.64898/2026.12.19.774822",
+    "date": "2026-12-22",
+    "authors": "Alkemade, J. A., Schneider, M., Simon-Kutscher, V., Skakov, I., Patyi, A., Crivelli, S., Horsfield, S. T., Ksiazkiewicz, M., Lazzaro, M., Croll, D.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.19.774822v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7400,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.19.774822"
+    ],
+    "translation": {
+      "title": {
+        "hash": "92ece3f60b8beb9c7148b072fcfed438daa84e388de106d158c2407333c77d81",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:46:46.472606+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bc45c276f3fbcfa47c00a54c997c84d86bb984c9505f5623ef4a0d5c62f2bf03",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:46:46.472606+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "可動要素と付属領域がクローン性真菌植物病原菌 Colletotrichum lupini の多様化を駆動する",
+    "abstract_ja": "クローン性真菌系統がいかにして遺伝的多様性を生み出し、変化する環境に適応するのかについては、依然として十分に解明されていない。有性生殖が行われないため、より適応度の高い遺伝子型の出現は概ね妨げられるはずである。本研究では、ルピナス（Lupinus sp.）炭疽病を引き起こすクローン性真菌植物病原体Colletotrichum lupiniの極めて成功した系統が、いかにしてゲノム多様化を遂げ、病原性を獲得したかを調査した。世界的に分布する系統IIの18株について、構造的およびエピゲノム的変異を調べるため、高品質なロングリードゲノムアセンブリを構築した。厳格なクローン増殖にもかかわらず、各株は2種類のシロルピナス（L. albus）栽培品種において異なる病原性プロファイルを示した。広範な構造的変異は、3つの大型Starshipエレメント間のカーゴ変異や、推定病原性遺伝子を含む382 kbpのTEリッチ補助領域など、転移因子（TE）に関連していた。さらに、ミトコンドリア多遺伝子可動性エレメントとともに、Starship様エレメントの水平伝播によって追加の補助領域が形成された可能性が高い。近年のTE活性の亢進が、このゲノム可塑性を促進した可能性がある。本研究の結果は、極めて均質なクローン系統であっても、予想外に広範なゲノム多様性を保持し得ることを示している。近年のTE駆動型構造的変異と水平遺伝伝達は、適応的多様性の出現に寄与している可能性があり、クローン性真菌系統の進化的潜在能力は限定的であるという従来の見解に疑問を投げかけるものである。"
   }
 ]
