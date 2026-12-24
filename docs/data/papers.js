@@ -6,15 +6,6 @@ window.PAPER_DATA = {
     "addition_tracking_since": "2026-11-08T16:41:37.586944+09:00",
     "addition_history": [
       {
-        "at": "2026-12-22T10:57:05.310519+09:00",
-        "papers": [
-          {
-            "id": "10.1038/s41467-026-79309-8",
-            "preprint": false
-          }
-        ]
-      },
-      {
         "at": "2026-12-22T18:40:20.072193+09:00",
         "papers": [
           {
@@ -392,23 +383,24 @@ window.PAPER_DATA = {
             "preprint": true
           }
         ]
+      },
+      {
+        "at": "2026-12-24T12:48:59.799042+09:00",
+        "papers": [
+          {
+            "id": "10.1186/s13059-026-04393-4",
+            "preprint": false
+          }
+        ]
       }
     ],
     "date": "2026-12-21",
     "publication_mode": "daily",
-    "updated_at": "2026-12-24T08:34:48.231494+09:00",
-    "daily_updated_at": "2026-12-24T08:34:48.231494+09:00",
+    "updated_at": "2026-12-24T12:48:59.799042+09:00",
+    "daily_updated_at": "2026-12-24T12:48:59.799042+09:00",
     "week_ends_at": "2026-12-28T00:00:00+09:00",
     "added_ids": [
-      "10.12688/wellcomeopenres.28234.1",
-      "10.12688/wellcomeopenres.28269.1",
-      "10.1093/bioinformatics/btag938",
-      "10.1186/s13059-026-04396-1",
-      "10.1093/bioinformatics/btag656",
-      "10.12688/wellcomeopenres.28233.1",
-      "10.12688/wellcomeopenres.28280.1",
-      "10.12688/wellcomeopenres.28276.1",
-      "10.12688/wellcomeopenres.28227.1"
+      "10.1186/s13059-026-04393-4"
     ],
     "added_date": "2026-12-24"
   },
@@ -11169,6 +11161,87 @@ window.PAPER_DATA = {
         "Emerging infectious diseases",
         "Brazilian journal of otorhinolaryngology",
         "Lupus science & medicine"
+      ]
+    },
+    {
+      "id": "10.1186/s13059-026-04393-4",
+      "title": "Benchmarking large-scale single-cell RNA-seq analysis finds that algorithmic and infrastructure factors drive pipeline performance",
+      "abstract": "Background\n                     The increasing size of single-cell RNA sequencing (scRNA-seq) datasets poses major computational challenges. Scalability, efficiency, and accuracy guide the choice of workflow. Five widely used analysis frameworks (Seurat, OSCA, scrapper, Scanpy, and rapids_singlecell) differ in algorithmic and infrastructural choices that may critically impact performance.\n                  \n                     Results\n                     We systematically compare these workflows on a 1.3 million and a 4.2 million cell dataset for scalability and on four smaller datasets with ground truth labels for clustering accuracy. Using principal component analysis (PCA) as a case study, we evaluate six singular value decomposition (SVD) algorithms (exact, ARPACK, IRLBA, randomized, Jacobi, and incremental PCA) across data representations (dense, sparse, HDF5) and hardware (CPU vs GPU). We then evaluate full frameworks in terms of scalability and agreement among methods, highlighting the role of individual steps. SVD methods show high concordance, with negligible loss of accuracy in truncated approaches. GPU-based computation provides a $$15\\times$$ speed-up over the best CPU methods. On CPU, ARPACK and IRLBA are the most efficient for sparse matrices, while randomized SVD performs best for HDF5-backed data. Among full pipelines, rapids_singlecell is the fastest, whereas OSCA and scrapper achieve the highest clustering accuracy (ARI up to 0.97) in datasets with known cell identities.\n                  \n                     Conclusions\n                     Scalability in scRNA-seq analysis depends critically on both algorithmic and infrastructural factors. GPU acceleration and optimized BLAS/LAPACK configurations enhance performance, while algorithmic choices, such as the selection of highly variable genes, strongly affect accuracy. Our benchmarks offer practical guidelines for efficient and reliable analysis of large-scale single-cell datasets.",
+      "journal": "Genome Biology",
+      "doi": "10.1186/s13059-026-04393-4",
+      "date": "2026-12-24",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://link.springer.com/article/10.1186/s13059-026-04393-4",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "RNA",
+          "algorithm",
+          "benchmark",
+          "pipeline"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "RNA",
+            "algorithm",
+            "benchmark",
+            "pipeline"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://link.springer.com/search.rss?facet-journal-id=13059",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7354,
+      "collected_at": "2026-12-24T03:24:58.762482+00:00",
+      "collected_date": "2026-12-24",
+      "sources": [
+        "https://link.springer.com/search.rss?facet-journal-id=13059"
+      ],
+      "first_seen": "2026-12-24",
+      "related_dois": [
+        "10.1186/s13059-026-04393-4"
+      ],
+      "translation": {
+        "title": {
+          "hash": "7ab3a87183e78408f1c6d25e19e54ddd4f15940e433a8069c8120c22def9c4ef",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-24T03:46:56.976743+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "36523758bf75089195e49a424d9a45024314c6a83fc093bb98dbea40542a0fd8",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-24T03:46:56.976743+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "大規模なシングルセルRNA-seq解析のベンチマーク調査により、アルゴリズムおよびインフラストラクチャ要因がパイプラインの性能を左右することが明らかになった。",
+      "abstract_ja": "背景\n                     シングルセルRNAシーケンシング（scRNA-seq）データセットの規模拡大に伴い、計算上の重大な課題が生じている。スケーラビリティ、効率性、および精度がワークフロー選定の指針となる。広く用いられている5つの解析フレームワーク（Seurat、OSCA、scrapper、Scanpy、rapids_singlecell）は、アルゴリズムおよびインフラストラクチャの選択において異なり、これらが性能に決定的な影響を及ぼし得る。\n                  \n                     結果\n                     本研究では、スケーラビリティの観点から130万個および420万個の細胞データセットを用いてこれらのワークフローを体系的に比較し、さらにクラスタリング精度を評価するため、グラウンドトゥルースラベル付きの4つの小規模データセットを用いて比較を行った。主成分分析（PCA）をケーススタディとして、6種類の特異値分解（SVD）アルゴリズム（exact、ARPACK、IRLBA、randomized、Jacobi、incremental PCA）を、データ表現（dense、sparse、HDF5）およびハードウェア（CPU vs GPU）にわたって評価した。次いで、スケーラビリティおよび手法間の一致度の観点からフルフレームワークを評価し、個々のステップの役割を明らかにした。SVD手法は高い一致度を示し、切り捨て型アプローチにおける精度低下は無視できる程度であった。GPUベースの計算は、最良のCPU手法に対して$$15\\times$$の高速化を実現した。CPU環境では、疎行列に対してはARPACKとIRLBAが最も効率的であり、HDF5ベースのデータに対してはrandomized SVDが最高の性能を示した。フルパイプラインの中ではrapids_singlecellが最も高速であり、一方でOSCAとscrapperは、細胞アイデンティティが既知のデータセットにおいて最高のクラスタリング精度（ARI最大0.97）を達成した。\n                  \n                     結論\n                     scRNA-seq解析におけるスケーラビリティは、アルゴリズム的要因とインフラストラクチャ的要因の双方に決定的に依存する。GPUアクセラレーションと最適化されたBLAS/LAPACK構成は性能を向上させる一方、高変動遺伝子の選択といったアルゴリズムの選択は精度に強く影響する。本ベンチマークは、大規模なシングルセルデータセットの効率的かつ信頼性の高い解析のための実用的なガイドラインを提供するものである。",
+      "answer_journal": "Genome Biology",
+      "question_type": "published",
+      "options": [
+        "Gene therapy",
+        "Genome Biology",
+        "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
+        "Biomaterials"
       ]
     }
   ],
