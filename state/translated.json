@@ -446704,5 +446704,270 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "S. cerevisiae Spo11コア複合体の一過性DNA依存的二量体化",
     "abstract_ja": "要旨Spo11は、プログラムされたDNA二本鎖切断を導入することで減数分裂組換えを開始する。DNA切断は、二量体界面に形成されるハイブリッド活性部位が関与するトポイソメラーゼ様機構を介して起こる。しかし、トポイソメラーゼの近縁種（Topo VI）とは対照的に、Spo11は安定した二量体を形成せず、これは制御不能なDNA切断を防ぐためと考えられる。本研究では、S. cerevisiae Spo11と、そのパートナーであるSki8、Rec102、およびRec104との複合体における二量体形成について検討した。我々は、Spo11複合体がDNA上で一過性に二量体化し、二本鎖および分岐DNA基質と不安定な二量体複合体を形成することを示す。AlphaFold誘導型変異導入法により、二量体形成がSpo11サブユニット間、およびRec102とSki8間の相互作用に依存することを明らかにした。これらの界面を個別に標的とした変異は切断レベルを低下させ、切断分布を変化させ、これらの変異を組み合わせると合成二本鎖切断欠損が誘発されることから、これらの界面の機能的重要性が示された。最後に、Rec102が触媒作用に不可欠な主要なDNA結合機能も担っていることを見出した。本研究は、Spo11の二量体形成機構と、減数分裂組換え開始におけるパートナーの役割に関する新たな知見を提供するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1395",
+    "title": "Cryo-EM of the PHD2–C16–Ku70/Ku80 complex reveals the structural basis of the hypoxic response induced by vaccinia virus",
+    "abstract": "AbstractProlyl-hydroxylase EGLN1/PHD2, a major oxygen sensor in the HIF pathway, catalyzes the oxygen-dependent hydroxylation of HIF-1α, thereby targeting it for proteasomal degradation in normoxic conditions. Vaccinia virus expresses C16, a protein that interacts with Ku70/Ku80, a component of the non-homologous end joining pathway that also functions as a cytosolic sensor for double-stranded DNA (dsDNA). Binding of C16 to Ku70/Ku80 interferes with dsDNA binding, disrupting signaling to the innate immunity system. Interestingly, C16 also binds PHD2 and triggers a hypoxic response, but the structural basis of how C16 disrupts PHD2 activity remains unknown. Here, the cryo-EM structure of the PHD2–C16–Ku70/Ku80 complex reveals how C16 inactivates PHD2. C16 uses separate domains to interact with PHD2 and Ku70/Ku80. The C-terminal domain of C16 binds Ku70/Ku80. Independently, the N-terminal domain of C16 binds PHD2, occluding the substrate-binding site, thereby preventing HIF-1α binding and subsequent hydroxylation. We find that differences at the C-terminus of the three PHD isoforms explain why C16 targets specifically PHD2 but not PHD1 and PHD3. Together, our results reveal the molecular mechanism by which C16 selectively inhibits PHD2 to induce a hypoxic response, by concurrently recognizing distinctive structural features in PHD2 and sterically blocking HIF-1α binding.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1395",
+    "date": "2026-12-23",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1395/9279660?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7412,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/nar/gkag1395"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ea14ffb21541ce83b50d045d35c6e3ada7faa1acad5bc962d41d1073804c3495",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:22:27.205323+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e92d4b5c0fb5c30e41e5cb10cfc8eedb2136599b0ba2200b27c8c9805e373f8d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:22:27.205323+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PHD2–C16–Ku70/Ku80複合体のクライオ電子顕微鏡解析により明らかになったワクシニアウイルス誘導性低酸素応答の構造基盤",
+    "abstract_ja": "要旨HIF経路における主要な酸素センサーであるプロリル水酸化酵素EGLN1/PHD2は、HIF-1αの酸素依存的水酸化を触媒し、これにより常酸素条件下で同タンパク質をプロテアソーム分解の標的とする。ワクシニアウイルスは、非相同末端結合経路の構成要素であり、二本鎖DNA（dsDNA）の細胞質センサーとしても機能するKu70/Ku80と相互作用するタンパク質C16を発現する。C16のKu70/Ku80への結合はdsDNA結合を妨げ、自然免疫系へのシグナル伝達を阻害する。興味深いことに、C16はPHD2にも結合して低酸素応答を誘発するが、C16がPHD2活性を阻害する構造的基盤は不明である。本研究では、PHD2–C16–Ku70/Ku80複合体のクライオ電子顕微鏡構造解析により、C16がいかにしてPHD2を不活化するかが明らかになった。C16は、別々のドメインを用いてPHD2およびKu70/Ku80と相互作用する。C16のC末端ドメインはKu70/Ku80に結合する。これとは別に、C16のN末端ドメインはPHD2に結合して基質結合部位を占有し、これによりHIF-1αの結合とそれに続く水酸化を阻止する。我々は、3つのPHDアイソフォームのC末端における相違が、C16がPHD1およびPHD3ではなく特異的にPHD2を標的とする理由であることを突き止めた。以上の結果を総合すると、我々の研究は、C16がPHD2の特徴的な構造的特徴を同時に認識し、かつHIF-1αの結合を立体的に遮断することで、選択的にPHD2を阻害して低酸素応答を誘導するという分子機構を明らかにするものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1402",
+    "title": "Dissociation of RNase H1 from heterochromatin promotes NuRD complex recruitment and DNA damage repair",
+    "abstract": "AbstractRNase H1 is a key enzyme that resolves aberrantly accumulated R-loops induced by genotoxic stress, thereby safeguarding genome integrity. However, whether RNase H1 functions beyond R-loop resolution remains poorly understood. Here, we uncover a previously unrecognized, R-loop-independent role of RNase H1 in regulating heterochromatin relaxation during the DNA damage response. We find that RNase H1 depletion increases MNase accessibility and disrupts heterochromatin organization in cancer cells. Upon DNA damage, RNase H1 dissociates from condensed chromatin and exhibits reduced interaction with the heterochromatin-enriched histone variant macroH2A1.2 (mH2A1.2). In contrast, the chromatin remodeling complex NuRD interacts with mH2A1.2, and this association is enhanced following DNA damage. Interestingly, RNase H1 directly inhibits the interaction between mH2A1.2 and NuRD components MTA1/MTA2 in vitro, and its knockdown markedly increases the association of NuRD components with mH2A1.2 in cancer cells. We further demonstrate that RNase H1 depletion promotes the recruitment of CHD4 and DNA repair factors to damaged heterochromatin and enhances cell survival. Collectively, these findings uncover a noncanonical function of RNase H1 in chromatin structure regulation and provide new insights into heterochromatic DNA damage repair, with potential implications for cancer therapy.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1402",
+    "date": "2026-12-23",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1402/9279659?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7413,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/nar/gkag1402"
+    ],
+    "translation": {
+      "title": {
+        "hash": "dd5daedba07cdd7a692517d381e8d15485bb252fa590869d6a63ffe0a6e71154",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:22:27.205323+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b0e7621233c7f71e9e6a9fd33ea7931ca2adbd0a07ac2c6fdecee3603920d659",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:22:27.205323+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヘテロクロマチンからのRNase H1の解離は、NuRD複合体の動員とDNA損傷修復を促進する。",
+    "abstract_ja": "要旨RNase H1は、遺伝毒性ストレスによって異常に蓄積したRループを解消し、ゲノムの完全性を守る重要な酵素である。しかし、RNase H1がRループの解消以外にも機能するかどうかについては、ほとんど解明されていない。本研究では、DNA損傷応答時のヘテロクロマチン緩和の調節において、これまで認識されていなかったRNase H1のRループ非依存的な役割を明らかにする。我々は、RNase H1の枯渇ががん細胞においてMNaseのアクセシビリティを高め、ヘテロクロマチンの組織化を乱すことを見出した。DNA損傷時に、RNase H1は凝縮クロマチンから解離し、ヘテロクロマチンに濃縮されたヒストンバリアントmacroH2A1.2（mH2A1.2）との相互作用が低下する。対照的に、クロマチンリモデリング複合体NuRDはmH2A1.2と相互作用し、この結合はDNA損傷後に増強される。興味深いことに、RNase H1はin vitroでmH2A1.2とNuRD構成因子MTA1/MTA2との相互作用を直接阻害し、そのノックダウンはがん細胞においてNuRD構成因子とmH2A1.2との結合を著しく増加させる。さらに、RNase H1の枯渇が損傷したヘテロクロマチンへのCHD4およびDNA修復因子の動員を促進し、細胞生存を高めることを示す。総じて、これらの知見は、クロマチン構造調節におけるRNase H1の非典型的な機能を明らかにするものであり、ヘテロクロマチンDNA損傷修復に関する新たな知見を提供し、がん治療への潜在的な示唆を与えるものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1383",
+    "title": "H3.3 and ATRX mutations disrupt rDNA chromatin and create RNA polymerase I dependency in gliomas",
+    "abstract": "AbstractHistone H3.3 mutations, notably K27M and G34R, are prominent drivers of paediatric and young–adult high-grade gliomas, but their effects on ribosomal DNA (rDNA) chromatin and nucleolar function remain poorly defined. Here, we demonstrate that these mutations disrupt rDNA chromatin by altering repressive histone marks and impairing upstream binding factor (UBF1/2) recruitment, leading to defective nucleolar architecture and reduced ribosomal RNA synthesis. Using mutant mouse embryonic stem cells and patient-derived glioma lines, we show that H3.3 mutations induce nucleolar disorganisation and create a selective dependency on RNA polymerase I (Pol I) activity. Consequently, H3.3-mutant and ATRX-deficient glioma cells exhibit heightened sensitivity to the Pol I inhibitor CX-5461, which triggers nucleolar collapse and cell death. Altered UBF1/2 distribution emerges as a potential biomarker predicting Pol I inhibitor responsiveness. These findings reveal rDNA transcriptional stress as a vulnerability in H3.3/ATRX-mutated gliomas and support Pol I inhibition as a promising therapeutic strategy.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1383",
+    "date": "2026-12-23",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1383/9279658?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7414,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/nar/gkag1383"
+    ],
+    "translation": {
+      "title": {
+        "hash": "842c11dc84f38156e94ebda7a2d61f21e3eab02bd5464b66aa26bbd7a0fb69d9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:22:27.205323+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2c277b4feafafa2bed1481703adb23ddde8bff4cae85e2433cc7dfe536a2a63f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:22:27.205323+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "H3.3およびATRX変異はrDNAクロマチンを破壊し、グリオーマにおいてRNAポリメラーゼI依存性を惹起する。",
+    "abstract_ja": "要旨ヒストンH3.3変異、特にK27MおよびG34Rは、小児および若年成人の高悪性度グリオーマの主要な駆動因子であるが、リボソームDNA（rDNA）クロマチンおよび核小体機能に及ぼす影響については依然として十分に解明されていない。本研究では、これらの変異が抑制性ヒストン標識を変化させ、上流結合因子（UBF1/2）の動員を阻害することでrDNAクロマチンを乱し、その結果、核小体構造の異常とリボソームRNA合成の低下を招くことを実証する。変異マウス胚性幹細胞および患者由来グリオーマ細胞株を用いて、H3.3変異が核小体の組織化不全を誘導し、RNAポリメラーゼI（Pol I）活性への選択的依存性を生み出すことを示す。その結果、H3.3変異型およびATRX欠損グリオーマ細胞は、Pol I阻害剤CX-5461に対して感受性が亢進し、これが核小体の崩壊と細胞死を誘発する。UBF1/2の分布変化は、Pol I阻害剤への応答性を予測する潜在的なバイオマーカーとして浮上する。これらの知見は、H3.3/ATRX変異型グリオーマにおける脆弱性としてrDNA転写ストレスを明らかにするとともに、Pol I阻害を有望な治療戦略として支持するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1391",
+    "title": "Dysregulation of FMR1 splicing in human fragile X syndrome",
+    "abstract": "AbstractFragile X syndrome (FXS) is a neuro-developmental disorder caused by a CGG expansion in FMR1, leading to transcriptional silencing and loss of the encoded protein FMRP. Surprisingly, ∼70% of FXS individuals express FMR1, but the RNA is mis-spliced to isoform FMR1-217, which is composed of exon 1 spliced to a pseudo-exon in intron 1 and cannot produce FMRP. Splice-switching ASOs rescue proper FMR1 splicing and restore FMRP. FMR1-217 mis-splicing increases with CGG repeat length and is negatively correlated with patient IQ. FMR1-217 is associated with ribosome footprints, indicating it is translated into a polypeptide that may impair cognition. R-loops form at the FMR1 locus and extend into the pseudo-exon, but splice-switching ASOs reduce FMR1-217 and elevate FMRP independently of R-loop formation. DRB-based transcription analysis identified impaired Pol II elongation at the 5′ region of FMR1 in FXS cells, indicated by accumulation of hypophosphorylated Pol II at the transcription start site. Consistent with this, camptothecin-induced Pol II stalling increased FMR1-217 pseudo-exon inclusion. The splicing factors PTBP1 and PTBP2 regulate FMR1-217 splicing in a differentiation stage-dependent manner. Together, these findings indicate that FMR1-217 mis-splicing in FXS is associated with CGG repeat expansion, R-loop formation, impaired co-transcriptional Pol II elongation and context-dependent regulation by PTBP1/PTBP2.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1391",
+    "date": "2026-12-23",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1391/9279657?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7415,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/nar/gkag1391"
+    ],
+    "translation": {
+      "title": {
+        "hash": "000ba4a80b4e5bd123564f06d270dc29803795410945663fb7801a8e7f5931c9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:22:27.205323+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ed9074400f14392b9b0096855a71772347895eb3664fd60b58c97ba1b40cb4cf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:22:27.205323+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヒト脆弱X症候群におけるFMR1スプライシングの調節異常",
+    "abstract_ja": "要旨脆弱X症候群（FXS）は、FMR1におけるCGGリピート伸長により転写サイレンシングが生じ、コードタンパク質であるFMRPが喪失することで引き起こされる神経発達障害である。驚くべきことに、FXS患者の約70%がFMR1を発現しているが、そのRNAはイソフォームFMR1-217へとミススプライシングされており、これはエクソン1がイントロン1の擬似エクソンにスプライシングされた構造であり、FMRPを産生できない。スプライススイッチングASOは、正常なFMR1スプライシングを救済し、FMRPを回復させる。FMR1-217のミススプライシングはCGGリピート長の増加に伴い増加し、患者のIQと負の相関を示す。FMR1-217はリボソームフットプリントと関連しており、認知機能を損なう可能性のあるポリペプチドへと翻訳されていることが示唆される。FMR1遺伝子座ではRループが形成され、擬似エクソンへと伸長するが、スプライススイッチングASOはRループ形成とは独立してFMR1-217を減少させ、FMRPを増加させる。DRBに基づく転写解析により、FXS細胞のFMR1 5′領域においてPol II伸長の障害が同定され、これは転写開始部位における低リン酸化Pol IIの蓄積によって示された。これと一致して、カンプトテシン誘導性のPol II停滞により、FMR1-217擬似エクソンの取り込みが増加した。スプライシング因子PTBP1およびPTBP2は、分化段階依存的にFMR1-217のスプライシングを調節する。以上の知見を総合すると、FXSにおけるFMR1-217のミススプライシングは、CGGリピート伸長、Rループ形成、共転写性Pol II伸長の障害、およびPTBP1/PTBP2によるコンテキスト依存的な調節に関連していることが示される。"
   }
 ]
