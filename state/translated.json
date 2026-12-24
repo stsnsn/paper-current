@@ -449132,5 +449132,291 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "非共有結合型SARS-CoV-2メインプロテアーゼ（Mpro）阻害剤MWAC-4188の開発",
     "abstract_ja": "重症急性呼吸器症候群コロナウイルス2（SARS-CoV-2, SARS2）のメインプロテアーゼであるMproは、ウイルスポリタンパク質を病態形成に必要な機能的サブユニットへとプロセシングするために必須であるため、理想的な薬物標的である。しかし、現行のMpro治療薬には、排出（ニルマトレルビル）や耐性（エンシトレルビル）といった課題がある。DNAコードライブラリスクリーニングにより、サブマイクロモル濃度の効力でMproの酵素活性を阻害するMWAC-1871が同定された。X線共結晶構造解析および計算解析に基づくヒット・トゥ・リード最適化研究により、生化学的・細胞的効力（IC50 = 27 nM; EC50 = 23 nM）および抗ウイルス活性（EC50 = 120 nM、組換え弱毒化SARS-CoV-2 raSARS2-Mpro-H132において）が向上した最適化アナログMWAC-4188が得られた。リトナビルの併用投与により、抗ウイルス効力がさらに向上した（raSARS2-Mpro-H132においてEC50 = 23 nM）。薬物動態プロファイリングにより、経口バイオアベイラビリティ（58 %F）およびSARS-CoV-2感染マウスにおけるin vivo効力（25 mg/kg経口投与で肺ウイルス量の36倍減少）が明らかになった。総じて、MWAC-4188は強力な抗ウイルス活性を示し、次世代コロナウイルス治療薬としてさらなる開発が進められる候補化合物である。"
+  },
+  {
+    "id": "10.64898/2026.12.20.770038",
+    "title": "Systematic identification of cell-specific transcription factor activity and binding site mapping in 1644 human ENCODE chromatin accessibility datasets",
+    "abstract": "Although the activity of regulatory DNA can be predicted with machine learning, identifying functional transcription factor binding sites (TFBS) within specific elements remains a significant challenge. We present a novel algorithm, gkmPWM, to extract TFBS from machine learning models trained on regulatory DNA sequence. We train gkm-SVM models and deep neural networks (DNNs) on the full set of ENCODE 4 chromatin accessibility and TF ChIP-seq data and show that gkmPWM identifies TFBS features predictive of expression and disease impact. While the comparable accuracy of gkm-SVM and DNNs implies that most TF cooperativity depends weakly on spacing and orientation of TFBS, we also introduce a novel gkm-DNN hybrid model with superior performance. Finally, we generate nucleotide resolution genome-wide maps of predicted TFBS as a resource for future studies of regulatory elements. These features present a systematic combinatorial map of regulatory sequence features which predict cell/tissue-specific enhancer activity across all ENCODE samples.",
+    "journal": "",
+    "doi": "10.64898/2026.12.20.770038",
+    "date": "2026-12-22",
+    "authors": "Shigaki, D., Yang, Y., Eng, N. W. L., Beer, M. A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.20.770038v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "algorithm",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7395,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.20.770038"
+    ],
+    "translation": {
+      "title": {
+        "hash": "414ee15067a5b86d54f801110a08f19188f6f417869c0556e59b3b6709e812ca",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:44:10.176365+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bc56c05fed62bd68789b6f9b676f4a61f6666cc7657c418d90c4c38ce46feb17",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:44:10.176365+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "1644件のヒトENCODEクロマチンアクセシビリティデータセットにおける細胞特異的転写因子活性の系統的同定および結合部位マッピング",
+    "abstract_ja": "調節DNAの活性は機械学習によって予測可能であるものの、特定のエレメント内における機能的な転写因子結合部位（TFBS）の同定は依然として大きな課題である。本研究では、調節DNA配列を用いて学習させた機械学習モデルからTFBSを抽出するための新規アルゴリズムgkmPWMを提案する。ENCODE 4のクロマチンアクセシビリティおよびTF ChIP-seqデータの全セットを用いてgkm-SVMモデルおよび深層ニューラルネットワーク（DNN）を学習させ、gkmPWMが発現および疾患への影響を予測するTFBSの特徴を同定できることを示す。gkm-SVMとDNNの精度が同等であることは、ほとんどのTF協同性がTFBSの間隔や配向にほとんど依存しないことを示唆しているが、同時に、より優れた性能を有する新規のgkm-DNNハイブリッドモデルも導入する。最後に、調節エレメントに関する今後の研究のためのリソースとして、予測されたTFBSのヌクレオチド分解能を持つゲノムワイドマップを作成する。これらの特徴は、すべてのENCODEサンプルにおいて細胞・組織特異的なエンハンサー活性を予測する、調節配列特徴の系統的な組合せマップを提示するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.20.775659",
+    "title": "Deep mutational scanning of CYP2D6 characterizes single variants and supports multiplicative modeling of complex alleles",
+    "abstract": "The CYP2D6 pharmacogene, which encodes a cytochrome P450 enzyme, is responsible for metabolizing about 25% of common drugs, including SSRIs, beta-blockers, and opioids. Genetic variation in CYP2D6 can cause poor or ultrarapid drug metabolism, leading to treatment failure or severe adverse drug reactions such as opioid overdose. However, most CYP2D6 variants remain uncharacterized with unknown functional consequences, limiting clinical guidance. To address this gap, we performed a deep mutational scan (DMS) of CYP2D6 in Saccharomyces cerevisiae using click-seq, a multiplexed assay that uses an activity-based fluorophore-binding probe to measure relative CYP2D6 enzyme activity. We measured activity scores for 4,863 of the possible 9,940 missense variants of CYP2D6, along with 112 nonsense, 98 synonymous, and 489 frameshift variants. Click-seq activity scores were concordant with established PharmVar functional annotations for all 12 scored star alleles defined by a single protein-altering variant, and we assigned functional classifications to 18 previously unannotated star alleles. In addition, we analyzed 1,186 complex alleles containing two variants in cis and found that their functional effects are consistent with a simple multiplicative model of their constituent single variant scores. Finally, we individually engineered and assayed nine CYP2D6 star alleles carrying two amino acid substitutions in cis using the fluorogenic substrate EOMCC, characterizing six complex alleles lacking established clinical function assignments and revealing substrate-dependent increased activity for CYP2D6*53. Because most CYP2D6 alleles in human populations carry multiple variants in cis, demonstrating that complex allele function can be approximated from single variant measurements provides a valuable framework and experimental resource for pharmacogenomic interpretation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.20.775659",
+    "date": "2026-12-22",
+    "authors": "Ferra, G. M., Showman, S., Wong, L. H., Geck, R. C., Amorosi, C. J., Sitko, K. A., McDonald, M. G., Popp, N. A., Rettie, A. E., Fowler, D. M., Harris, K., Dunham, M. J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775659v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7396,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.20.775659"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a121ce29e1f08ef69c755b8edc908da06e3225f925dd8b2f462a61bcb53fbe92",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:44:10.176365+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d3738592b7e4347f2de36384ced447fd49a39490f472400ad6208688f262b90d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:44:10.176365+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "CYP2D6の深層変異スキャニングにより、単一変異の特性解析および複雑なアレルの乗法的モデリングが可能となる。",
+    "abstract_ja": "シトクロムP450酵素をコードする薬理遺伝子CYP2D6は、SSRI、β遮断薬、オピオイドを含む一般的な薬剤の約25%の代謝を担っている。CYP2D6の遺伝的変異は、薬物代謝の低下や極めて迅速な代謝を引き起こし、治療の失敗やオピオイド過量投与などの重篤な薬物有害反応を招く可能性がある。しかし、ほとんどのCYP2D6変異は未解析のままであり、機能的な影響が不明であるため、臨床指針の策定が制限されている。このギャップを埋めるため、我々は、活性ベースの蛍光色素結合プローブを用いて相対的なCYP2D6酵素活性を測定するマルチプレックスアッセイであるclick-seqを用い、Saccharomyces cerevisiaeにおけるCYP2D6のディープ変異スキャン（DMS）を実施した。CYP2D6の起こり得る9,940個のミスセンス変異のうち4,863個に加え、112個のナンセンス変異、98個の同義変異、および489個のフレームシフト変異の活性スコアを測定した。click-seqの活性スコアは、単一のタンパク質改変変異によって定義されるスコア付きスターアレル12個すべてについて、確立されたPharmVarの機能的アノテーションと一致しており、これまでアノテーションされていなかった18個のスターアレルに機能的分類を割り当てた。さらに、シス位に2つの変異を有する1,186個の複合アレルを解析したところ、それらの機能的影響は、構成する単一変異のスコアの単純な乗算モデルと一致することがわかった。最後に、蛍光発色性基質EOMCCを用いて、シス位に2つのアミノ酸置換を有する9個のCYP2D6スターアレルを個別に設計しアッセイを行い、確立された臨床的機能割り当てのない6個の複合アレルを特性評価するとともに、CYP2D6*53の基質依存的な活性上昇を明らかにした。ヒト集団におけるCYP2D6アレルの大部分はシス位に複数の変異を有しているため、複合アレルの機能を単一変異の測定値から近似的に推定できることを示すことは、薬理ゲノム学的解釈のための貴重な枠組みおよび実験リソースとなる。"
+  },
+  {
+    "id": "10.64898/2026.12.21.775890",
+    "title": "TRNseq Reveals 5'UTR Structure as a Major Determinant of Translational Control During ER Stress",
+    "abstract": "The 5' untranslated regions (5'UTRs) of eukaryotic mRNAs contain regulatory elements essential for controlling translation. While individual mechanisms have been described, the broader contribution of 5'UTR cis-regulatory elements to translational control, particularly during stress, is still largely a mystery. Here, we developed TRNSeq, a novel high-throughput targeted RNA sequencing methodology that enables systematic functional screening of thousands of regulatory sequences, and used it to investigate the role of human 5'UTRs in translation regulation during ER stress. TRNSeq recapitulated and refined established principles of translational regulation, identifying upstream open reading frames (uORFs) as major regulators of translation under non-stressed conditions, with their effects fine-tuned by Kozak context and distance from the 5' cap. Our results further provide a generalized model of ATF4-like uORF architectures in translational regulation during ER stress. Unexpectedly, during ER stress, the inhibitory effect of uORFs became substantially less pronounced. Instead, 5'UTR RNA secondary structure emerged as a dominant determinant of translational repression. Highly structured 5'UTRs mediated preferential repression, while those with more open structures were more efficiently translated. This structure-dependent regulation extended beyond ER stress to a range of proteotoxic stresses. Mechanistically, we found that this regulatory feature was dependent on PERK and eIF2 phosphorylation, but independent of eIF4A helicase or mTOR signaling. Together, our findings reveal a fundamental shift in the regulatory landscape of 5'UTRs during stress, establishing RNA secondary structure as a key determinant of ISR-mediated translational reprogramming.",
+    "journal": "",
+    "doi": "10.64898/2026.12.21.775890",
+    "date": "2026-12-22",
+    "authors": "Saida, N., Kadah, T., Levy-Adam, F., Shalgi, R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775890v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "method",
+        "sequence",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "RNA",
+          "method",
+          "sequence",
+          "sequencing"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7397,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.21.775890"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ecedca7f78308a5826b16ad06805386c8dc5833a54f3bba10e7eeba731a482fc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:44:10.176365+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "194be88befcbe3d4667027392eee3c8f436d1a67e180ce0fef07fb2aa43b3fac",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:44:10.176365+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "TRNseqが明かす、ERストレス下における翻訳制御の主要決定因子としての5'UTR構造",
+    "abstract_ja": "真核生物mRNAの5'非翻訳領域（5'UTR）には、翻訳制御に不可欠な調節エレメントが含まれている。個々のメカニズムについては報告されているが、特にストレス下における翻訳制御に対する5'UTRシス調節エレメントのより広範な寄与については、依然として大部分が謎のままである。本研究では、数千の調節配列の系統的な機能スクリーニングを可能にする新規のハイスループット標的RNAシーケンシング手法であるTRNSeqを開発し、これを用いて小胞体ストレス下における翻訳調節におけるヒト5'UTRの役割を調査した。TRNSeqは、翻訳調節の確立された原理を再現・精緻化し、非ストレス条件下において上流オープンリーディングフレーム（uORF）が翻訳の主要な調節因子であることを同定した。また、これらの因子の効果は、Kozakコンテキストおよび5'キャップからの距離によって微調整される。我々の結果は、小胞体ストレス下における翻訳調節におけるATF4様uORF構造の一般化されたモデルをさらに提示するものである。予想外なことに、小胞体ストレス下ではuORFの抑制効果が著しく減弱した。代わりに、5'UTR RNA二次構造が翻訳抑制の支配的な決定因子として浮上した。高度に構造化された5'UTRは優先的な抑制を媒介した一方、より開放的な構造を持つものはより効率的に翻訳された。この構造依存的な調節は、小胞体ストレスにとどまらず、広範なタンパク質毒性ストレスにまで及んでいた。メカニズム面では、この調節機能がPERKおよびeIF2のリン酸化に依存する一方で、eIF4AヘリカーゼやmTORシグナル伝達には依存しないことが判明した。以上の知見を総合すると、ストレス下における5'UTRの調節ランドスケープに根本的な変化が生じており、RNA二次構造がISR介在性の翻訳リプログラミングの主要な決定因子であることが明らかになった。"
+  },
+  {
+    "id": "10.64898/2026.12.21.775721",
+    "title": "Integrating phylogenomics and temporal approaches to harmonize higher level classification in Pezizomycotina (Ascomycota)",
+    "abstract": "Among taxonomic ranks, species is the only one based on a biological definition, whereas higher ranks are conceptual frameworks for organizing biodiversity. While there are clear and robust traits that work for higher taxonomic ranks such as phyla, evolutionary processes such as horizontal gene transfer, gene loss, and convergent evolution can obscure trait boundaries at lower taxonomic ranks. Consequently, morphological and ecological traits may fail to accurately reflect evolutionary relationships, leading to incongruence among taxonomic ranks. These challenges underscore the need for complementary, more robust criteria when defining higher-level classifications. While a harmonized method has been proposed for fungal families and genera, an equivalent approach for classes, subclasses, and orders remains lacking. Here, we implement divergence split ranges and a temporal banding approach on a time-calibrated Maximum Likelihood phylogenomic tree inferred from 67 single-copy orthologous genes of over 900 taxa, encompassing the nine currently accepted classes, 69 orders, and 142 families of Pezizomycotina. We found that Ascomycota classes and subclasses diverged between 405 - 193.50 Mya and 236.38 - 152.76 Mya, respectively. Using a temporal banding approach, we identified supported time bands: 188.80 - 283.20 Mya for classes, 139.20 - 208.80 Mya for subclasses, and 70.75 - 212.25 Mya for orders. The resulting tree topology was largely congruent with previously published fungal phylogenies, except for the recently revised class Lichinomycetes, which formed diverse supported clades consistent with earlier classifications and a soft polytomy at the tip of the tree. Based on these findings, we propose that the temporal intervals identified here provide a robust framework for harmonizing higher-level taxonomy in Ascomycota and, along with expert taxonomic revision, establishing a unified, evolutionarily informed classification system.",
+    "journal": "",
+    "doi": "10.64898/2026.12.21.775721",
+    "date": "2026-12-22",
+    "authors": "Calzoni, D., Divakar, P. K., Dal Grande, F., Lumbsch, T., Singh, G.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775721v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "phylogen",
+          "phylogenomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7398,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.21.775721"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2159b8357fc91d9375ce3e261327d7184de714307b5bec2b8cea20e359458317",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:44:10.176365+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "22a6ceaa5399b62fc00845e08e82f285281c7deebb4ad8b5768d5cdbf455e644",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:44:10.176365+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "系統ゲノミクスと時間軸的アプローチの統合によるPezizomycotina（子嚢菌門）の高次分類の統一",
+    "abstract_ja": "分類階級のうち、種は生物学的定義に基づく唯一の階級であり、上位の階級は生物多様性を体系化するための概念的枠組みである。門などの上位分類階級においては、明確かつ頑健な形質が存在する一方で、水平遺伝子転移、遺伝子喪失、収斂進化といった進化過程により、下位分類階級では形質の境界が不明瞭になることがある。その結果、形態的・生態学的形質が進化関係を正確に反映できず、分類階級間で不整合が生じる可能性がある。こうした課題は、上位分類を定義する際に、補完的でより頑健な基準が必要であることを浮き彫りにしている。菌類の科および属については調和された手法が提案されているが、綱、亜綱、および目における同等のアプローチは依然として不足している。本研究では、現在認められている9つの綱、69の目、およびPezizomycotinaの142科を含む900以上の分類群の67個の単一コピー直列相同遺伝子から推定した、時間較正済みの最大尤度系統ゲノム樹に、分岐分割範囲と時間的バンディング手法を適用した。その結果、子嚢菌綱および亜綱は、それぞれ405～193.50 Myaおよび236.38～152.76 Myaの間で分岐していることが判明した。時間的バンディング手法を用いて、支持される時間帯を、綱については188.80～283.20 Mya、亜綱については139.20～208.80 Mya、目については70.75～212.25 Myaと特定した。得られた系統樹のトポロジーは、最近改訂された李菌綱を除き、既報の菌類系統樹と概ね一致していた。李菌綱では、以前の分類と整合する多様な支持クレードが形成され、系統樹の先端に緩やかな多分岐が見られた。これらの知見に基づき、本研究で特定された時間間隔は、子嚢菌門における上位分類を調和させ、専門家による分類学的改訂と併せて、進化的知見に基づいた統一的な分類体系を確立するための頑健な枠組みを提供するものであることを提案する。"
   }
 ]
