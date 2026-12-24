@@ -447959,5 +447959,306 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "高解像度のファージ・細菌二系統追跡により明らかになった共進化ダイナミクス",
     "abstract_ja": "共進化は、ダーウィンの「もつれた岸辺」における生命の多様性を絶えず形作っているが、相互選択という複雑なプロセスを直接観察することは困難である。こうした動態を解明するため、我々はデュアルバーコーディング技術を開発し、17回の共進化再現実験にわたって、13万株のバクテリオファージλ系統と400株の大腸菌系統を追跡した。激しい相互選択が生態学的多様性を急速に創出し、ウイルス感受性が異なる細菌系統が多くの世代にわたって共存した。特筆すべきことに、ウイルス量の変動は細菌系統とわずか0.001%という低い頻度で関連しており、生態学的重要性と相対的存在量の顕著な脱結合が明らかになった。ウイルスが新たな受容体を利用すべく進化すると、細菌の感受性の差は消失し、宿主系統間の選択が突如として再編成された。本研究の知見は、共進化によって生み出される潜在的な生態学的複雑性を明らかにするとともに、進化上の革新が、個体群間の相互作用と選択を再編成する生態学的レジームチェンジ事象であることを示唆している。"
+  },
+  {
+    "id": "10.64898/2026.12.21.775579",
+    "title": "A microbial oasis in karstic caves: a metagenomic view of moonmilk microbiomes",
+    "abstract": "Moonmilk is an encrusted feature of cave walls found across Earth's karstic caves made up of a porous calcium carbonate matrix permeated by water. Little is known of the diversity and function of microbial communities inhabiting moonmilk, namely their biogeochemical roles and ecology. Here, we present metagenomes generated for moonmilk across three caves in the Swabian Alps, Germany. Diverse MAGs (n=913) were found, spanning 39 bacterial and 5 archaeal phyla, and encoding functional potential to fix CO2 via the reductive tricarboxylic acid (rTCA), Wood-Ljungdahl (WL) and reductive glycine (rGly) cycles as well as oxidise CH4 via soluble and particulate methane monooxygenases (mmo). Potential for nitrite reduction to ammonia and oxidation of the latter was found, as well as for nitrate reduction. Genes for sulfur oxidation and reduction, and thiosulfate oxidation were prevalently encoded in MAGs, suggestive of a steep redox gradient from this formation's surface towards the host rock, and of prokaryotic metabolisms flexibly using varied electron acceptors. 58.4% of the most prevalent and abundant MAGs were predicted as hosts of viral genomes. Auxiliary metabolic genes (AMGs) found in viral genomes with hosts suggest horizontal gene transfer (HGT) of toxin-encoding genes targeting prokaryotic translational machinery. The identification of multiple antiviral defense systems from MAGs and diverse, largely unknown biosynthetic gene clusters (BGCs) with antimicrobial activity, indicates that moonmilk microbial communities should engage in microbial warfare to overcome nutrient limitation. Moonmilk microbiomes are expected to propel biogeochemical cycling while faced with microbial warfare at the interface of the subsurface and atmosphere.",
+    "journal": "",
+    "doi": "10.64898/2026.12.21.775579",
+    "date": "2026-12-22",
+    "authors": "Soares, A., Esser, S., Moraru, C., Griesdorn, L., Banas, I., Kaur, K., Starke, J., Straub, R., Jantschke, H., Sugrue, I., Hourigan, D., Probst, A. J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775579v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "archaeal",
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomes",
+        "metagenomic",
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "prokaryotic",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7378,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.21.775579"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bf62300a4ff3cd7f1bd14e076ae193e4420c3f097953915bccc3de61281ca51e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:34:06.108143+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0bc0878e1fa4eaf4f5e801f70be045ea8a9378b7c40093d67ac3152ebbb77c24",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:34:06.108143+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "カルスト洞窟における微生物のオアシス：ムーンミルク微生物叢のメタゲノム的視点",
+    "abstract_ja": "ムーンミルクは、水が浸透した多孔質の炭酸カルシウムマトリックスからなる、地球上のカルスト洞窟全域に見られる洞窟壁の被覆物である。ムーンミルクに生息する微生物群集の多様性と機能、すなわちその生物地球化学的役割や生態については、ほとんど解明されていない。本研究では、ドイツのシュヴァーベンアルプスにある3つの洞窟で得られたムーンミルクのメタゲノムを提示する。細菌の39門および古細菌の5門にわたる多様なMAG（n=913）が検出され、これらは還元的トリカルボン酸（rTCA）サイクル、ウッド・リュングダール（WL）サイクル、および還元的グリシン（rGly）サイクルを介してCO2を固定する機能や、可溶性および粒子状メタンモノオキシゲナーゼ（mmo）を介してCH4を酸化する機能を有していた。亜硝酸塩からアンモニアへの還元および後者の酸化、ならびに硝酸塩の還元能も認められた。硫黄の酸化・還元およびチオ硫酸の酸化に関する遺伝子がMAGに多く含まれており、これは本形成物の表面から母岩にかけての急峻な酸化還元勾配と、多様な電子受容体を柔軟に利用する原核生物の代謝を示唆している。最も頻度が高く豊富に存在するMAGの58.4%が、ウイルスゲノムの宿主であると予測された。宿主を持つウイルスゲノムに見出された補助代謝遺伝子（AMG）は、原核生物の翻訳機構を標的とした毒素符号化遺伝子の水平遺伝子伝達（HGT）を示唆している。MAGから複数の抗ウイルス防御システムが同定されたことや、抗菌活性を持つ多様で大部分が未知の生合成遺伝子クラスター（BGC）が認められたことは、ムーンミルクの微生物群集が栄養制限を克服するために微生物間戦を展開していることを示している。ムーンミルクの微生物叢は、地下と大気の界面における微生物間戦に直面しながら、生物地球化学的循環を促進すると予想される。"
+  },
+  {
+    "id": "10.64898/2026.12.21.775824",
+    "title": "Markerless deletion of restriction endonuclease genes in the chain-elongating bacterium Clostridium kluyveri",
+    "abstract": "Carbon chain elongation offers great potential for sustainable production of high-value chemicals from synthesis gas. Clostridium kluyveri, which performs reverse {beta}-oxidation, is a promising microorganism for this purpose, but its product yields must be improved by metabolic engineering to compete with petrochemical processes. However, no genetic tools for markerless genome-editing are available for this microorganism. In this study, we established a set of genetic tools for efficient markerless genome-editing of C. kluyveri. We identified a dominant type II restriction-modification system and established in vivo methylation by expression of its associated methylase CKL_2671 to achieve reliable triparental conjugation of C. kluyveri. Suitable origins of replication for C. kluyveri were identified and promoters of different strength were characterized using promoter-fusions with the fluorescence-activating and absorption-shifting tag (FAST). Following the characterization, suitable regulatory elements were used for two markerless genome-editing systems, one based on 5-fluorocytosine counterselection and the other based on an inducible Cas9 system. These editing methods allowed the construction of markerless knockouts of ckl_2596, ckl_2670, and ckl_3240, encoding endonucleases of type I, type II and type III restriction-modification systems, respectively. Notably, deletion of ckl_2670 resulted in a conjugation efficiency of 2.66 % transconjugants per viable recipient. This genetically accessible strain together with the established genome-editing provides a robust platform for genome engineering of C. kluyveri.",
+    "journal": "",
+    "doi": "10.64898/2026.12.21.775824",
+    "date": "2026-12-22",
+    "authors": "Abstreiter, A., Schneider, M., Burgmaier, V., Burzin, S., Schöllkopf, A., Weuster-Botz, D., Liebl, W., Ehrenreich, A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775824v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacterium",
+        "microorganism"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7379,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.21.775824"
+    ],
+    "translation": {
+      "title": {
+        "hash": "de4f7b0dbc9b8e3ed8db436743aa53a4f101b29cdd1928cfb6c297616e61c7cc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:34:06.108143+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9d26dec03d0f8734a89a281ae903c51840e07113cdddb97c45507288535688c3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:34:06.108143+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "連鎖伸長細菌Clostridium kluyveriにおける制限エンドヌクレアーゼ遺伝子のマーカーレス欠失",
+    "abstract_ja": "炭素鎖の伸長は、合成ガスからの高付加価値化学品の持続可能な生産に大きな可能性を秘めている。逆{β}酸化を行うClostridium kluyveriはこの目的において有望な微生物であるが、石油化学プロセスに対抗するためには、代謝工学によってその産物収率を向上させる必要がある。しかしながら、この微生物にはマーカーレスゲノム編集のための遺伝学的ツールが存在しない。本研究では、C. kluyveriの効率的なマーカーレスゲノム編集のための一連の遺伝学的ツールを確立した。我々は、優性のII型制限修飾系を同定し、それに付随するメチラーゼCKL_2671の発現によるin vivoメチル化を確立することで、C. kluyveriの信頼性の高い三親接合を実現した。C. kluyveriに適した複製起点を同定し、蛍光活性化・吸収シフトタグ（FAST）を用いたプロモーター融合により、異なる強度のプロモーターを特性評価した。特性評価後、5-フルオロシトシン逆選択に基づくものと、誘導性Cas9系に基づくものの2つのマーカーレスゲノム編集系に、適切な調節エレメントを用いた。これらの編集手法により、それぞれI型、II型、およびIII型制限修飾系のエンドヌクレアーゼをコードするckl_2596、ckl_2670、およびckl_3240のマーカーレスノックアウト株を作製することができた。特筆すべきことに、ckl_2670の欠失により、生存受容体あたり2.66%の接合効率が得られた。この遺伝的に利用可能な株と確立したゲノム編集法は、C. kluyveriのゲノム工学のための堅牢なプラットフォームを提供する。"
+  },
+  {
+    "id": "10.64898/2026.12.21.775865",
+    "title": "Physiological Conditions Evolve Fitter Nitrofurantoin Resistance",
+    "abstract": "Antibiotic resistance is an urgent, global health threat, yet our understanding of how resistance evolves is largely based on studies performed in standardized, nutrient-rich laboratory media that do not accurately represent the environments encountered by bacterial pathogens. To determine how physiologically-relevant genotype-environment interactions influence bacterial adaptation we investigated the evolution of nitrofurantoin resistance in both cation-adjusted Mueller-Hinton broth (CA-MHB) and artificial urine media (AUM). Over the course of 80 evolution experiments we found that the collateral sensitivity profile of nitrofurantoin-resistant strains varied markedly by evolution environment (n=16), with AUM leading to higher levels of cross-resistance to levofloxacin and trimethoprim and reduced fitness penalties. Representative populations (CA-MHB, n = 4; AUM, n = 7) underwent whole-genome sequencing, revealing recurrent mutations in the nitroreductase genes nfsA and nfsB across both media, consistent with reduced nitrofurantoin activation as a shared resistance mechanism, while mutations affecting the multidrug efflux regulator emrR were enriched in AUM-evolved populations. Together, these findings demonstrate that physiologically relevant environments fundamentally alter the phenotypic and genetic pathways of antibiotic resistance evolution. Incorporating host-relevant growth conditions into experimental evolution studies may improve predictions of clinically relevant resistance emergence and inform more effective antimicrobial treatment strategies.",
+    "journal": "",
+    "doi": "10.64898/2026.12.21.775865",
+    "date": "2026-12-22",
+    "authors": "Singh, P., Findlay, B.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775865v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7380,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.21.775865"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a768a9bdefce70bfeec7b69af8646d1a5b8dce3b6e8cbd51cd39f8acf5c046dc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:34:06.108143+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8f1858f0368f913a650739b463992ed5f84ee001732fe57e3d709cbba8330c33",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:34:06.108143+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "生理的条件が窒素フラントイン耐性をより適合的に進化させる",
+    "abstract_ja": "抗生物質耐性は喫緊の地球規模の健康脅威であるが、耐性がどのように進化するかに関する我々の理解は、細菌病原体が直面する環境を正確に反映していない、標準化された栄養豊富な実験室培地を用いた研究に大きく依拠している。生理学的に関連のある遺伝子型－環境相互作用が細菌の適応にどのような影響を及ぼすかを明らかにするため、我々は陽イオン調整Mueller-Hintonブロス（CA-MHB）および人工尿培地（AUM）の双方において、ニトロフラントイン耐性の進化を調査した。80回の進化実験を通じて、ニトロフラントイン耐性株の副次的感受性プロファイルは進化環境によって著しく異なること（n=16）、またAUMではレボフロキサシンおよびトリメトプリムに対する交差耐性レベルが高まり、適応度の低下が抑制されることが判明した。代表的な集団（CA-MHB, n = 4; AUM, n = 7）に対して全ゲノムシーケンシングを行った結果、両培地においてニトロ還元酵素遺伝子nfsAおよびnfsBに反復的な変異が認められ、これは共通の耐性機構としてニトロフラントインの活性化低下と一致していた。一方、多剤排出調節因子emrRに影響を与える変異は、AUMで進化した集団において濃縮されていた。これらの知見を総合すると、生理学的に関連のある環境が、抗生物質耐性進化の表現型および遺伝的経路を根本的に変化させることが示される。実験進化研究に宿主に関連する増殖条件を組み込むことで、臨床的に意義のある耐性の出現予測精度が向上し、より効果的な抗菌薬治療戦略の策定に寄与する可能性がある。"
+  },
+  {
+    "id": "10.64898/2026.12.22.775817",
+    "title": "Independent targeted quantification allows identification of intestinal core bacteria and improves microbiome interpretation across studies",
+    "abstract": "Background Next-generation sequencing is currently the primary approach for profiling the gut microbiome. However, methodological variation between laboratories and compositionality of sequencing data (percentages) limit comparisons across studies. Furthermore, established core taxa are inconsistently reported, complicating the definition of a core microbiome. Independent validation of results using targeted assays is rarely performed in microbiome studies. Quantitative PCR (qPCR) offers a complementary approach by independently quantifying selected bacteria. The study aim was to compare detection rates for core bacteria by qPCR, 16S rRNA gene sequencing, and shallow and deep shotgun metagenomics across canine and feline cohorts from five countries. The cohorts included research colonies of healthy cats and dogs undergoing nutrition interventions under controlled conditions and healthy pet dogs and pet dogs with spontaneous acute and chronic enteropathies. We further evaluated the potential for targeted taxa to predict shifts in the total metagenome and changes in important microbial metabolites. Results Overall, taxa abundances correlated between methods (Spearman, p-adj 0) was associated with altered abundance or prevalence in 86% of species detected by metagenomics, and associated with lower Shannon diversity, fecal short-chain fatty acids, and secondary bile acids. Conclusions Sequencing inconsistently detected core bacteria, while qPCR detected all targets, except some pathobionts. qPCR allows independent quantification of core bacteria that can be compared against laboratory-specific reference intervals. A panel of core bacteria, assessed through the DI, was associated with clear sequencing-based microbiome shifts and altered functional metabolites. Use of qPCR improves cross-study comparability and allows for clinically interpretable measurements.",
+    "journal": "",
+    "doi": "10.64898/2026.12.22.775817",
+    "date": "2026-12-22",
+    "authors": "Turck, J. L., Chen, C.-C., Toresson, L., Carciofi, A. C., de Ramos, E. C., Theodoro, S. S., Scarpim, L. B., Unterer, S., Busch, K., Blake, A. B., Hong, M., Correa Lopes, B., Ivanov, I., Vecchiato, C. G., Giaretta, P. R., Pilla, R., Suchodolski, J. S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775817v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "bacteria",
+        "metagenom",
+        "metagenome",
+        "metagenomics",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7381,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.22.775817"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9774304371f4f6769c13d1450b77143aaac6950a1d3e0e2f4e205bed69e984f7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:34:06.108143+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1846291664284b6f69b232e7051e08b074e3ee5871520a839553713ff183b5a5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:34:06.108143+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "独立した標的定量により、腸内コア細菌の同定が可能となり、研究間におけるマイクロバイオームの解釈が向上する。",
+    "abstract_ja": "背景 次世代シーケンシングは、現在、腸内マイクロバイオームのプロファイリングにおける主要な手法である。しかし、研究室間の手法のばらつきやシーケンシングデータの組成（割合）により、研究間の比較が制限されている。さらに、確立されたコア分類群の報告に一貫性がなく、コアマイクロバイオームの定義を複雑にしている。マイクロバイオーム研究において、標的アッセイを用いた結果の独立した検証が行われることは稀である。定量PCR（qPCR）は、選択した細菌を独立して定量することで、補完的なアプローチを提供する。本研究の目的は、5カ国のイヌおよびネコのコホートを対象に、qPCR、16S rRNA遺伝子シーケンシング、およびシャローおよびディープショットガンメタゲノミクスによるコア細菌の検出率を比較することであった。コホートには、管理条件下で栄養介入を受けている健康なネコおよびイヌの研究コロニーと、健康なペットイヌ、および自然発症の急性・慢性腸疾患を有するペットイヌが含まれていた。さらに、標的分類群が全メタゲノムの変動および重要な微生物代謝物の変化を予測できる可能性を評価した。結果 全体として、手法間で分類群の存在量に相関（Spearman, p-adj 0）が認められたことは、メタゲノミクスで検出された種の86%において存在量または頻度の変化に関連しており、またシャノン多様性、糞便短鎖脂肪酸、および二次胆汁酸の低下と関連していた。結論 シーケンシングではコア細菌の検出に一貫性がなかったが、qPCRでは一部の病原バイオントを除き、すべての標的が検出された。qPCRにより、研究室固有の参照区間と比較可能なコア細菌の独立した定量が可能となる。DIを通じて評価されたコア細菌パネルは、シーケンシングに基づく明確なマイクロバイオームの変動および機能性代謝物の変化と関連していた。qPCRの使用は研究間の比較可能性を向上させ、臨床的に解釈可能な測定を可能にする。"
   }
 ]
