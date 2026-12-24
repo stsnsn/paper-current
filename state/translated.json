@@ -446832,5 +446832,299 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "PEhubは、ヒトの脳における多経路エンハンサーハブの階層的構造を明らかにする。",
     "abstract_ja": "クロマチン相互作用アッセイは、ゲノムの三次元的な構成を確率的なペアワイズ接触として捉えるため、複数のエンハンサーが共通のプロモーターにどのように関与しているかを解明する能力に限界がある。本研究では、クロマチン相互作用データから多方向エンハンサーハブを再構築するために設計された、プロモーター中心の定量的フレームワークであるPEhubを提案する。PEhubは、確率的なペアワイズエンハンサー-プロモーター接触をプロモーターを中心としたエンハンサー共メンバーシップネットワークへと変換し、密に相互接続されたエンハンサーハブの同定を可能にする。このプロセスでは、統計的に妥当なヌルモデルを用いて、距離依存的な相互作用の減衰を考慮している。GM12878細胞におけるH3K27ac HiChIPデータを活用し、プロモーターアンカー型エンハンサーハブを同定するとともに、単分子Pore-Cを用いてそれらの物理的な共起を検証し、推定されたハブが真の多方向クロマチンアセンブリに対応していることを実証した。このフレームワークをヒト脳の6つの領域に適用することで、エンハンサーハブの階層的構成を系統的に特性評価し、特殊な生物学的プロセスに関連する、多領域共有型、ペア特異型、および領域特異型のハブクラスを明らかにした。この階層的構造は、遺伝的リスクと転写因子の配置を階層化し、それによって三次元的なゲノム構成を転写制御および疾患関連変異へと結びつける。これらの知見を総合すると、多方向エンハンサーハブはゲノム調節における独立した定量可能な層として確立され、複雑な組織における高次クロマチン構成を解析するための広範に適用可能なフレームワークを提供する。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2034566",
+    "title": "Treatment-driven fixation of a non-catalogue ndh adaptive mutation during longitudinal Mycobacterium tuberculosis evolution in a patient with XDR-TB",
+    "abstract": "Drug-resistant tuberculosis (DR-TB) remains a global health challenge, yet within-patient resistance evolution is often interpreted as a static endpoint rather than a dynamic process. We performed longitudinal whole-genome sequencing (WGS) with low-frequency variant detection on 13 serial Mycobacterium tuberculosis isolates from a single XDR-TB patient treated at Masan National Tuberculosis Hospital, Republic of Korea (2011–2022). We confirmed clonal identity by 24-locus MIRU-VNTR genotyping (lineage 2.2.2 Beijing), excluding reinfection. A baseline pre-XDR/XDR resistance architecture—encompassing katG p. Ser315Thr (INH), rpoB p. Leu452Pro (RIF), gyrA p. Asp94Asn (FQ), pncA p. Val139Ala (PZA), and ethA c.4326800ins2a (ETH)—was established from the first isolate and maintained throughout. The central finding is treatment-driven fixation of ndh p. Pro180Thr (Rv1854c), a NADH dehydrogenase II mutation implicated in isoniazid and ethionamide tolerance. This variant was undetected in the first three isolates (2011–2015) and fixed at 100% allele frequency from October 2019 onwards, following a treatment period that included high-dose isoniazid and bedaquiline. Notably, ndh p. Pro180Thr is absent from the 2023 WHO Catalogue of Mutations in Mycobacterium tuberculosis Complex, highlighting a gap in catalogue-based WGS resistance prediction. A bedaquiline/clofazimine resistance-associated variant, Rv0678 p. Leu136Gln, was present at 11.46% allele frequency in the first isolate (40 of 349 reads, August 2011)—nearly 4 years before bed aquiline was introduced—and became fixed at the same isolate transition as ndh p. Pro180Thr, with phenotypic bed aquiline resistance confirmed from that point onwards. Low-frequency substitutions were also observed at fabG1 codon 41 and embA codon 318, but their allele frequencies were closely correlated within each codon, and they were not detected in libraries sequenced on a second platform at comparable depth (p = 0.60); we therefore do not interpret them as established evidence of parallel sub clonal evolution. These findings indicate that within-host MTBC evolution includes stable resistance propagation and adaptive fixation of mutations lying outside current catalogues, and that longitudinal WGS in refractory TB requires platform-aware verification of low-frequency calls.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2034566",
+    "date": "2026-12-24",
+    "authors": "Sungweon Ryoo",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2034566",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7360,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.3389/fmicb.2026.2034566"
+    ],
+    "translation": {
+      "title": {
+        "hash": "dc469845b7e71c362486016fcaa9774e32059671524ed04d7270fb2609c01385",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:16:03.612008+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8e530f1ade56faed5ddce31e866f58851119e3b2bb76a15c96f002ad165b20f1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:16:03.612008+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "XDR-TB患者における結核菌の経時的進化に伴う非カタログ型ndh適応変異の治療的固定",
+    "abstract_ja": "薬剤耐性結核（DR-TB）は依然として世界的な保健上の課題であるが、患者内での耐性進化は、動的なプロセスではなく静的なエンドポイントとして解釈されることが多い。我々は、大韓民国の馬山国立結核病院で治療を受けた単一のXDR-TB患者（2011–2022年）から得られた13株の連続的な結核菌分離株を対象に、低頻度変異検出を伴う縦断的全ゲノムシーケンシング（WGS）を実施した。再感染を除外し、24遺伝子座のMIRU-VNTRジェノタイピング（系統2.2.2 Beijing）によりクローン同一性を確認した。最初の分離株から、katG p. Ser315Thr (INH)、rpoB p. Leu452Pro (RIF)、gyrA p. Asp94Asn (FQ)、pncA p. Val139Ala (PZA)、およびethA c.4326800ins2a (ETH)を含む、XDR/XDR耐性獲得前のベースライン構造が確立され、それが一貫して維持されていた。中心的な知見は、イソニアジドおよびエチオナミド耐性に関与するNADH脱水素酵素II変異であるndh p. Pro180Thr (Rv1854c)の治療による固定である。この変異は、最初の3株（2011–2015年）では検出されなかったが、高用量イソニアジドおよびベダキリンを含む治療期間を経て、2019年10月以降、アレル頻度100%で固定された。特筆すべきは、ndh p. Pro180Thrが2023年のWHO結核菌複合体変異カタログに含まれていないことであり、これはカタログに基づくWGS耐性予測におけるギャップを浮き彫りにしている。ベダキリン/クロファジミン耐性関連変異であるRv0678 p. Leu136Glnは、最初の分離株（2011年8月、349リード中40リード）においてアレル頻度11.46%で認められ（ベダキリン導入のほぼ4年前）、ndh p. Pro180Thrと同じ分離株の移行時に固定され、それ以降、表現型としてのベダキリン耐性が確認された。fabG1コドン41およびembAコドン318においても低頻度置換が観察されたが、それらのアレル頻度は各コドン内で密接に相関しており、同等の深度で第2のプラットフォームを用いてシーケンシングされたライブラリでは検出されなかった（p = 0.60）。したがって、これらを並行的なサブクローン進化の確立された証拠とは解釈しない。これらの知見は、宿主内でのMTBC進化に、安定した耐性伝播および現行のカタログ外にある変異の適応的固定が含まれること、および難治性結核における縦断的WGSには、低頻度コールに対するプラットフォーム認識型の検証が必要であることを示している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/nar/gkag1341",
+    "title": "Structural basis of unidirectional DNA recombination by the ϕC31 serine integrase.",
+    "abstract": "Large serine integrases catalyse the integration and excision of bacteriophage DNA genomes into and from the genomes of their bacterial hosts by site-specific recombination. These reactions are notable for their unidirectionality: integrase recognizes and recombines short sequences in the phage and bacterial genomes, but is inactive on the product sites flanking the inserted prophage, ensuring stable integration. The reverse reaction only occurs in the presence of a second phage-encoded protein, the recombination directionality factor. Their strict recombination directionality has made serine integrases versatile tools in emerging genome-editing technologies; however, the structural basis of directionality remains unclear. Here, we report structures of ϕC31 integrase, the most-studied and most widely used member of the serine integrase family, in complexes with its DNA recombination sites, with and without its RDF. These structures correspond to four key mechanism steps: integration of the phage DNA genome; excision of the integrated prophage DNA, mediated by integrase and RDF; inhibition of integrase-catalysed excision in the absence of RDF; and inhibition of integrase-catalysed integration in the presence of RDF. Our data provide a mechanistic understanding of how the serine integrase recombination system establishes and regulates phage lysogeny, and lay the foundation for future development of integrase-based genome-editing technologies.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1341",
+    "date": "2026-11-01",
+    "authors": "Sun YE, Aspinall L, Joseph AP, Colloms SD, Stark WM, Spagnolo L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43226062",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13894108",
+    "pmid": "43226062",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "phage"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6751,
+    "collected_at": "2026-12-24T11:27:36.701879+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/nar/gkag1341"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cabe1e829c1b54ad3e305ec46de66b31895ca456d4876ed42a3577b6d9437cb1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:16:03.612008+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0088bd882790ad1a7d3bfb9393cc89ad956c07fc963fe799f444a43027fd7f90",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:16:03.612008+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ϕC31セリンインテグラーゼによる一方向性DNA組換えの構造的基盤",
+    "abstract_ja": "大型セリンインテグラーゼは、部位特異的な組換えにより、バクテリオファージDNAゲノムの宿主細菌ゲノムへの組み込みおよびそこからの切除を触媒する。これらの反応は一方向性である点が特筆される。すなわち、インテグラーゼはファージおよび細菌ゲノム内の短鎖配列を認識して組換えを行うが、挿入されたプロファージの両側に位置する産物部位に対しては不活性であり、これにより安定した組み込みが確保される。逆反応は、第2のファージコードタンパク質である組換え方向性因子の存在下でのみ起こる。この厳格な組換え方向性により、セリンインテグラーゼは新興のゲノム編集技術において汎用性の高いツールとなっているが、方向性の構造的基盤は依然として不明である。本報では、セリンインテグラーゼファミリーの中で最も研究され、最も広く利用されているϕC31インテグラーゼの、DNA組換え部位との複合体における構造を、RDFの有無にかかわらず報告する。これらの構造は、ファージDNAゲノムの組み込み、インテグラーゼとRDFを介した組み込み済みプロファージDNAの切除、RDF不在下でのインテグラーゼ触媒による切除の阻害、およびRDF存在下でのインテグラーゼ触媒による組み込みの阻害という、4つの主要な機構ステップに対応している。我々のデータは、セリンインテグラーゼ組換え系がいかにしてファージの溶原性を確立・調節しているかという機序的な理解を提供し、インテグラーゼベースのゲノム編集技術の今後の開発に向けた基盤を築くものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2022331",
+    "title": "First detection and genomic characterization of three stx2k-positive Escherichia coli isolated in Europe between 2015 and 2022",
+    "abstract": "IntroductionShiga toxinproducing Escherichia coli (STEC) are important zoonotic foodborne pathogens capable of causing a wide range of human diseases, from mild diarrhea to hemolytic uremic syndrome. Among the recently described Shiga toxin subtypes, stx2k subtype has so far been reported mainly in China and, more recently, in South Africa. To the best of our knowledge, this study represents the first report and characterization of three stx2k-positive Escherichia coil isolates in Europe, comprising two two food isolates and a human isolate.MethodsThe strains characterized included two isolates recovered from dairy products and one from a pediatric patient with diarrhea, recovered in Italy between 2015 and 2022. Genomic analyses were applied to perform strains’ characterization, stx prophages analysis and phylogenomics investigation. Vero cells assay was performed to confirm the production of Stx2k.ResultsGenomic analyses revealed that the food isolates belonged to serotype O100:H19 and sequence type ST1611, while the clinical isolate was assigned to ST155 with an untypeable O antigen and H21 flagellar antigen. Notably, all three strains also carried the elt genes encoding the heat-labile enterotoxin, supporting the classification as putative STEC/ETEC hybrids based on genomic evidence. Core genome multilocus sequence typing revealed genomic relatedness to previously described Chinese isolates, with the clinical isolate differing from STEC309 by seven alleles. All strains carried the stx2k gene within lambdoid prophages but displayed distinct phage architectures and chromosomal insertion sites. In the food isolates, the stx2k-converting prophage was integrated at dusA locus and belonged to the G1 prophage group, showing high synteny with some Chinese strains. In contrast, the human isolate harbored a G3 stx2k-converting prophage inserted at yecE locus, characterized by a mosaic structure combining stx2k-associated regions with a backbone highly similar to a nonstx-carrying prophage, suggesting recombination events between distinct phage elements. The presence of a disrupted integrase gene in the prophage of the human isolate may reflect a non-inducible state, which mighy contribute to genomic rearrangements.DiscussionOverall, these findings provide novel insights into the emergence of stx2k-producing E. coli in Europe, displaying close relationship with Asian lineages, and underscore the evolutionary plasticity of stx-converting prophages. Despite no direct epidemiological link with the clinical case was established, the detection of stx2k-positive isolates in dairy products highlights a potential route of human exposure, emphasizing the value of integrated One Health genomic and functional surveillance of emerging STEC variants.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2022331",
+    "date": "2026-12-24",
+    "authors": "Valeria Michelacci",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2022331",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "phage"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7361,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.3389/fmicb.2026.2022331"
+    ],
+    "translation": {
+      "title": {
+        "hash": "54f4c271d79648ae291fb56fc4f278dc3c4ddc46223b79aad92eac2fb391e672",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:16:03.612008+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e25ae85fc84082dd14d6a21637c19167d7b40e4a48c8b316248a4fb495f9faad",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:16:03.612008+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "2015年から2022年にかけて欧州で分離されたstx2k陽性大腸菌3株の初検出およびゲノム特性解析",
+    "abstract_ja": "はじめに志賀毒素産生大腸菌（STEC）は、軽度の下痢から溶血性尿毒症症候群に至るまで、幅広いヒト疾患を引き起こし得る重要な人獣共通感染症の食品由来病原体である。近年報告された志賀毒素サブタイプのうち、stx2kサブタイプはこれまで主に中国で、また最近では南アフリカで報告されている。我々の知る限り、本研究は欧州における3株のstx2k陽性大腸菌分離株（食品由来分離株2株およびヒト分離株1株）の初の報告および特性解析である。方法特性解析に用いた株は、2015年から2022年にかけてイタリアで回収された乳製品由来の分離株2株と、下痢を呈した小児患者由来の分離株1株である。株の特性解析、stxプロファージ解析、および系統ゲノム解析を行うため、ゲノム解析を実施した。Stx2kの産生を確認するため、Vero細胞アッセイを行った。結果ゲノム解析の結果、食品由来分離株は血清型O100:H19および配列型ST1611に属し、一方、臨床分離株は型判定不能なO抗原およびH21鞭毛抗原を有するST155に分類された。特筆すべきは、3株すべてが熱不安定性腸管毒素をコードするelt遺伝子を保有していたことであり、これはゲノム学的根拠に基づく推定STEC/ETECハイブリッドとしての分類を支持するものである。コアゲノム多遺伝子座シーケンスタイピングにより、既報の中国分離株とのゲノム関連性が明らかになり、臨床分離株はSTEC309と7つのアレルで異なっていた。すべての株がラムダイドプロファージ内にstx2k遺伝子を保有していたが、プロファージの構造および染色体挿入部位はそれぞれ異なっていた。食品由来分離株では、stx2k変換プロファージがdusA遺伝子座に組み込まれており、G1プロファージ群に属し、一部の中国株と高いシンテニーを示した。対照的に、ヒト分離株はyecE遺伝子座に挿入されたG3 stx2k変換プロファージを保有しており、stx2k関連領域と、stx非保有プロファージに極めて類似したバックボーンを組み合わせたモザイク構造を特徴としていた。これは、異なるプロファージ要素間の組換え事象を示唆している。ヒト分離株のプロファージに破壊されたインテグラーゼ遺伝子が存在することは、非誘導状態を反映している可能性があり、これがゲノム再編成に寄与していると考えられる。考察総じて、これらの知見は、欧州におけるstx2k産生大腸菌の出現に関する新たな知見を提供するものであり、アジア系統との密接な関係を示すとともに、stx変換プロファージの進化的可塑性を強調するものである。臨床症例との直接的な疫学的関連性は確立されなかったものの、乳製品からstx2k陽性分離株が検出されたことは、ヒトへの曝露経路となる可能性を浮き彫りにしており、新興STEC変異株に対する統合的なワンヘルス（One Health）ゲノムおよび機能サーベイランスの価値を強調するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2026833",
+    "title": "Integrated plasma multi-omics profiling identifies candidate biomarkers for discriminating active tuberculosis from non-TB diseases in emergency department patients: an exploratory diagnostic biomarker study",
+    "abstract": "IntroductionTuberculosis (TB) remains a leading infectious cause of death globally. In the emergency department (ED), patients with active TB (ATB) often present with non-specific symptoms overlapping community-acquired pneumonia, sepsis, and other acute illnesses, making rapid distinction from non-TB diseases challenging. Conventional microbiological tests have limited sensitivity and long turnaround times. Host-response biomarkers offer a potential adjunctive strategy, but existing studies have used healthy controls rather than clinically relevant comparators.MethodsIn this single-center exploratory study at the ED of West China Hospital, non-targeted proteomics, metabolomics, and lipidomics were performed on pre-treatment EDTA plasma from 96 patients with suspected TB, comprising 47 patients with clinically diagnosed ATB and 49 non-TB controls in whom ATB was ultimately ruled out. Molecules were screened per omics layer (nominal p  1.2), and a stratified random forest strategy selected the top features. Logistic regression models were constructed for individual and combined layers, with performance assessed by area under the curve (AUC), nested bootstrap validation (B = 1,000), calibration, and decision curve analysisResultsA total of 2,731 proteins, 1,049 metabolites, and 2,164 lipids were profiled, yielding 84 nominally differential proteins, 25 metabolites, and 96 lipids; no molecule reached Q < 0.05 after Benjamini-Hochberg correction. Six candidate biomarkers were selected: VDAC1 and PTX3 (proteins), Valylglutamine and Octanoylcarnitine (metabolites), and FA 15:0;(2OH) and SM 46:5;2O (lipids). The combined model achieved an apparent AUC of 0.8867 (95% CI: 0.819-0.954), with a sensitivity of 72.3% and specificity of 91.8%; the corresponding apparent AUCs were 0.7846, 0.7703, and 0.7269 for the proteomics, metabolomics, and lipidomics models. After nested bootstrap validation repeating feature selection in each resample, the optimism-corrected AUC was 0.7779 (0.7432 when screening was also repeated). Permutation testing showed a cross-validated AUC above that expected under permuted labels (0.668 vs. 0.566; p = 0.044)DiscussionIntegrated plasma multi-omics profiling identifies candidate host-response biomarkers that may help discriminate ATB from clinically similar non-TB diseases in the ED. However, the signal is modest and external validation is required before clinical application.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2026833",
+    "date": "2026-12-24",
+    "authors": "Shu Zhang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2026833",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiological"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7362,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.3389/fmicb.2026.2026833"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a90bfbc3b917aad2b8604943d9bb47a7278d0e608d714e03f425365f63055cf4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:16:03.612008+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "eb5b622142b263d327a22e209dc6b545f58d3c9aa3d8c3982545bdcecf7274ad",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:16:03.612008+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "統合型プラズママルチオミクスプロファイリングによる救急外来患者の活動性結核と非結核疾患を鑑別するためのバイオマーカー候補の同定：探索的診断バイオマーカー研究",
+    "abstract_ja": "はじめに結核（TB）は、世界的に依然として主要な感染症による死因となっている。救急外来（ED）において、活動性結核（ATB）患者は、市中肺炎や敗血症、その他の急性疾患と重複する非特異的な症状を呈することが多く、非結核性疾患との迅速な鑑別が困難である。従来の微生物学的検査は感度が限られており、結果が出るまでに長い時間を要する。宿主応答バイオマーカーは補助的な戦略となり得るが、既存の研究では臨床的に意義のある比較対象ではなく、健常対照群が用いられてきた。方法西中国病院のEDにおける単一施設探索的研究として、結核が疑われる患者96例（臨床的にATBと診断された47例と、最終的にATBが否定された非結核対照群49例）の治療前EDTA血漿を対象に、非標的型プロテオミクス、メタボロミクス、およびリピドミクスを実施した。分子はオミクスレイヤーごとにスクリーニングされ（名目p < 1.2）、層化ランダムフォレスト戦略を用いて上位特徴量を選択した。個別および統合レイヤーに対してロジスティック回帰モデルを構築し、曲線下面積（AUC）、ネスト型ブートストラップ検証（B = 1,000）、キャリブレーション、および決定曲線解析により性能を評価した。結果計2,731種類のタンパク質、1,049種類の代謝物、および2,164種類の脂質をプロファイリングし、名目上異なるタンパク質84種類、代謝物25種類、脂質96種類が得られた。Benjamini-Hochberg補正後、どの分子もQ < 0.05に達しなかった。候補バイオマーカーとして、VDAC1およびPTX3（タンパク質）、ValylglutamineおよびOctanoylcarnitine（代謝物）、FA 15:0;(2OH)およびSM 46:5;2O（脂質）の6種類を選定した。統合モデルの見かけのAUCは0.8867（95% CI: 0.819-0.954）であり、感度72.3%、特異度91.8%であった。対応する見かけのAUCは、プロテオミクス、メタボロミクス、およびリピドミクスモデルでそれぞれ0.7846、0.7703、0.7269であった。各リサンプルで特徴量選択を繰り返したネスト型ブートストラップ検証後の楽観主義補正AUCは0.7779であった（スクリーニングを繰り返した場合は0.7432）。置換検定の結果、クロスバリデーションAUCは置換ラベル下で期待される値を上回った（0.668 vs. 0.566; p = 0.044）。考察統合的な血漿マルチオミクスプロファイリングにより、EDにおいてATBと臨床的に類似した非結核性疾患を鑑別するのに役立つ可能性のある宿主応答バイオマーカー候補が同定された。しかし、シグナルは限定的であり、臨床応用の前に外部検証が必要である。"
   }
 ]
