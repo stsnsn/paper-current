@@ -447126,5 +447126,230 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "統合型プラズママルチオミクスプロファイリングによる救急外来患者の活動性結核と非結核疾患を鑑別するためのバイオマーカー候補の同定：探索的診断バイオマーカー研究",
     "abstract_ja": "はじめに結核（TB）は、世界的に依然として主要な感染症による死因となっている。救急外来（ED）において、活動性結核（ATB）患者は、市中肺炎や敗血症、その他の急性疾患と重複する非特異的な症状を呈することが多く、非結核性疾患との迅速な鑑別が困難である。従来の微生物学的検査は感度が限られており、結果が出るまでに長い時間を要する。宿主応答バイオマーカーは補助的な戦略となり得るが、既存の研究では臨床的に意義のある比較対象ではなく、健常対照群が用いられてきた。方法西中国病院のEDにおける単一施設探索的研究として、結核が疑われる患者96例（臨床的にATBと診断された47例と、最終的にATBが否定された非結核対照群49例）の治療前EDTA血漿を対象に、非標的型プロテオミクス、メタボロミクス、およびリピドミクスを実施した。分子はオミクスレイヤーごとにスクリーニングされ（名目p < 1.2）、層化ランダムフォレスト戦略を用いて上位特徴量を選択した。個別および統合レイヤーに対してロジスティック回帰モデルを構築し、曲線下面積（AUC）、ネスト型ブートストラップ検証（B = 1,000）、キャリブレーション、および決定曲線解析により性能を評価した。結果計2,731種類のタンパク質、1,049種類の代謝物、および2,164種類の脂質をプロファイリングし、名目上異なるタンパク質84種類、代謝物25種類、脂質96種類が得られた。Benjamini-Hochberg補正後、どの分子もQ < 0.05に達しなかった。候補バイオマーカーとして、VDAC1およびPTX3（タンパク質）、ValylglutamineおよびOctanoylcarnitine（代謝物）、FA 15:0;(2OH)およびSM 46:5;2O（脂質）の6種類を選定した。統合モデルの見かけのAUCは0.8867（95% CI: 0.819-0.954）であり、感度72.3%、特異度91.8%であった。対応する見かけのAUCは、プロテオミクス、メタボロミクス、およびリピドミクスモデルでそれぞれ0.7846、0.7703、0.7269であった。各リサンプルで特徴量選択を繰り返したネスト型ブートストラップ検証後の楽観主義補正AUCは0.7779であった（スクリーニングを繰り返した場合は0.7432）。置換検定の結果、クロスバリデーションAUCは置換ラベル下で期待される値を上回った（0.668 vs. 0.566; p = 0.044）。考察統合的な血漿マルチオミクスプロファイリングにより、EDにおいてATBと臨床的に類似した非結核性疾患を鑑別するのに役立つ可能性のある宿主応答バイオマーカー候補が同定された。しかし、シグナルは限定的であり、臨床応用の前に外部検証が必要である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2009178",
+    "title": "Oxford Nanopore Technologies long-read metagenomic analysis improves resistome and mobilome characterization in pig slaughterhouse environments",
+    "abstract": "Antimicrobial resistance is a major public health concern, and the food chain may play an important role in the dissemination of antimicrobial resistance genes (ARGs). This study characterized the microbiome, resistome, and mobilome of meat-processing environments by using both short- and long-read whole metagenome sequencing approaches with Illumina and Oxford Nanopore Technologies (ONT) sequencing platforms. A total of 32 surfaces and drain samples were collected from two pig slaughterhouses, located in Spain and Italy, respectively. Microbial composition was mainly influenced by the slaughterhouse from which the samples were taken and surface type, while the sequencing technology used had a significant influence on the resistome characterization results. Tetracycline, aminoglycoside and folate pathway antagonist resistance genes were the most abundant ARGs. Illumina sequencing recovered higher ARG richness and diversity, while ONT sequencing recovered more ARG-carrying contigs/long reads. Long-read sequencing also enabled the reconstruction of longer regions carrying multiple ARGs and mobility-associated elements, mainly in plasmids. A substantial proportion of ARGs were recovered by both sequencing technologies, indicating a high degree of overlap in resistome composition. Furthermore, clinically relevant ARGs, including tet(M), erm(B) and dfrA1 were detected in several samples. Overall, these findings demonstrate that short- and long-read metagenomics provide complementary information, with Illumina uncovering greater resistome richness and diversity and ONT improving the characterization of ARG-associated genomic regions and mobile-elements.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2009178",
+    "date": "2026-12-24",
+    "authors": "José F. Cobo-Díaz",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2009178",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenome",
+        "metagenomic",
+        "metagenomics",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic",
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7363,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.3389/fmicb.2026.2009178"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2a91d669d4202ed29234db8b58764d662c80890324d50033086890fdcb7d86fa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:21:15.632271+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "da6c5447a21813c601390ae53e3aa13c7330cdf40ae401160459ad17601c4549",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:21:15.632271+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Oxford Nanopore Technologies社のロングリードメタゲノム解析により、豚屠畜場環境におけるレジストームおよびモジュロームの特性解析が向上する。",
+    "abstract_ja": "薬剤耐性は公衆衛生上の重大な懸念事項であり、食物連鎖は薬剤耐性遺伝子（ARG）の拡散において重要な役割を果たす可能性がある。本研究では、Illumina社およびOxford Nanopore Technologies（ONT）社のシーケンシングプラットフォームを用いたショートリードおよびロングリードの全メタゲノムシーケンシング手法の双方により、食肉処理環境のマイクロバイオーム、レジストーム、およびモビリロームの特性解析を行った。スペインとイタリアにそれぞれ所在する2か所の豚屠畜場から、計32点の表面および排水サンプルを採取した。微生物組成は主に、サンプル採取元の屠畜場および表面の種類によって影響を受けた一方、使用したシーケンシング技術はレジストームの特性解析結果に有意な影響を及ぼした。テトラサイクリン、アミノグリコシド、および葉酸経路拮抗薬耐性遺伝子が最も豊富に存在するARGであった。Illuminaシーケンシングではより高いARGの豊富さと多様性が検出され、一方でONTシーケンシングではより多くのARG担持コンティグ／ロングリードが検出された。また、ロングリードシーケンシングにより、主にプラスミドにおいて、複数のARGや可動性関連エレメントを保持するより長い領域の再構築が可能となった。両シーケンシング技術によって相当量のARGが検出され、レジストーム組成において高い重複があることが示された。さらに、tet(M)、erm(B)、およびdfrA1を含む臨床的に意義のあるARGが複数のサンプルで検出された。総じて、これらの知見は、ショートリードおよびロングリードのメタゲノミクスが相補的な情報を提供することを実証しており、Illuminaはレジストームのより豊かな豊富さと多様性を明らかにし、ONTはARG関連ゲノム領域および可動性エレメントの特性解析を向上させることが示された。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1973889",
+    "title": "Dust and particulate matter as potential reservoirs and dissemination pathways for potentially pathogenic microorganisms and antimicrobial resistance: a systematic review and meta-analysis",
+    "abstract": "BackgroundEnvironmental dust is increasingly recognized as a potential environmental reservoir of microorganisms, antimicrobial resistance (AMR) and antibiotic resistance genes (ARGs). We synthesized worldwide evidence on potentially pathogenic microorganisms, AMR and ARGs detected in dust and particulate matter (PM), and explored how often airborne culturable counts exceed a conventional benchmark.MethodsThis systematic review (PROSPERO CRD420251038874) followed PRISMA 2020. PubMed, Scopus, Embase and Cochrane CENTRAL were searched on 7 June 2025. Observational and environmental studies reporting microorganisms, AMR or ARGs in dust or PM were included. Risk of bias was assessed with the OHAT tool. An exploratory random-effects meta-analysis (generalized linear mixed model) of 10 studies reporting airborne culturable counts (CFU/m3) estimated the proportion of samples ≥ 1000 CFU/m3; certainty of evidence was rated with GRADE.ResultsSeventy-five studies were included from 15,215 records; most were urban, indoor, residential or commercial surveys. Passive (settled-dust) sampling alone was used in 45 studies (60.0%), active air/PM sampling alone in 26 (34.7%) and both in 3 (4.0%). Bacteria of potential public health concern, such as Staphylococcus, Pseudomonas, Acinetobacter and Mycobacterium, and fungi such as Aspergillus and Penicillium were reported by culture or DNA-based methods; viability was rarely tested. Phenotypic resistance was reported in 5 studies and ARGs (β-lactam, macrolide, tetracycline, aminoglycoside, sulfonamide and other classes) in 6. Across 10 studies (1,037 air samples), the pooled proportion of samples ≥ 1000 CFU/m3 was 62% (95% CI 40%–80%; I2 = 97.4%; 95% prediction interval 6%–98%). This synthesis concerns airborne counts, not settled dust. No study measured transmission, and none involved animals or dust-control interventions. Certainty of evidence was very low for all outcomes.ConclusionDust and PM are potential environmental reservoirs of microorganisms and resistance determinants, but the evidence is descriptive, heterogeneous and of very low certainty, and does not demonstrate transmission or health impact. Standardized sampling matrices and units, viability testing and longitudinal designs are needed before dust monitoring can be recommended for AMR surveillance.Systematic review registrationhttps://www.crd.york.ac.uk/PROSPERO/view/CRD420251038874, identifier CRD420251038874.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1973889",
+    "date": "2026-12-24",
+    "authors": "Santasabuj Das",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1973889",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Aspergillus",
+        "Pseudomonas",
+        "bacteria",
+        "fungi",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7364,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.3389/fmicb.2026.1973889"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2fbf9a43d6c3813e3550e51bbdff3b9250f402f4048bf573b4997c9bbd84341a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:21:15.632271+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6e1dfbdba796089a3f9cb7c03acaa2351a3b43a0a21a0d198d88563e3c5284e7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:21:15.632271+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "病原性を有する可能性のある微生物および薬剤耐性の潜在的なリザーバーおよび伝播経路としての塵埃・粒子状物質：システマティックレビューおよびメタ解析",
+    "abstract_ja": "背景環境中の塵埃は、微生物、薬剤耐性（AMR）および抗生物質耐性遺伝子（ARG）の潜在的な環境リザーバーとして認識されつつある。本研究では、塵埃および粒子状物質（PM）から検出された病原性の可能性がある微生物、AMRおよびARGに関する世界的なエビデンスを集約し、空気中の培養可能菌数が従来の基準値をどの程度の頻度で上回るかを検討した。方法本システマティックレビュー（PROSPERO CRD420251038874）はPRISMA 2020に準拠した。2025年6月7日にPubMed、Scopus、EmbaseおよびCochrane CENTRALを検索した。塵埃またはPM中の微生物、AMRまたはARGを報告した観察研究および環境研究を対象とした。バイアスのリスクはOHATツールを用いて評価した。空気中の培養可能菌数（CFU/m3）を報告した10件の研究を対象に探索的ランダム効果メタ解析（一般化線形混合モデル）を行い、1,000 CFU/m3以上のサンプルの割合を推定した。エビデンスの確実性はGRADEを用いて評価した。結果15,215件の記録から75件の研究が組み入れられ、その多くは都市部、屋内、住宅または商業施設での調査であった。受動的（沈着塵）サンプリングのみを用いた研究は45件（60.0%）、能動的な空気/PMサンプリングのみを用いた研究は26件（34.7%）、両方を用いた研究は3件（4.0%）であった。Staphylococcus、Pseudomonas、AcinetobacterおよびMycobacteriumなどの公衆衛生上の懸念がある可能性のある細菌や、AspergillusおよびPenicilliumなどの真菌が、培養法またはDNAベースの手法で報告されていたが、生菌性試験が行われた例は稀であった。表現型耐性は5件の研究で、ARG（β-ラクタム系、マクロライド系、テトラサイクリン系、アミノグリコシド系、スルホンアミド系およびその他のクラス）は6件の研究で報告されていた。10件の研究（1,037件の空気サンプル）において、1,000 CFU/m3以上のサンプルのプールされた割合は62%（95% CI 40%–80%; I2 = 97.4%; 95%予測区間 6%–98%）であった。本集約は空気中の菌数に関するものであり、沈着塵に関するものではない。伝播を測定した研究はなく、動物や塵埃制御介入を対象とした研究もなかった。すべてのアウトカムにおいて、エビデンスの確実性は非常に低かった。結論塵埃およびPMは、微生物および耐性決定因子の潜在的な環境リザーバーであるが、エビデンスは記述的かつ不均一で確実性が非常に低く、伝播や健康への影響は実証されていない。AMRサーベイランスのために塵埃モニタリングを推奨するには、標準化されたサンプリングマトリクスおよび単位、生菌性試験、および縦断的デザインが必要である。システマティックレビュー登録https://www.crd.york.ac.uk/PROSPERO/view/CRD420251038874, 識別子 CRD420251038874."
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.64898/2026.10.26.761191",
+    "title": "Local clustering of toxin-related genes extends beyond venomous animals",
+    "abstract": "Genes linked to a trait are often found in local clusters, and such clusters are commonly read as genomic evidence of adaptation. Whether the same clustering occurs in lineages that lack the trait is rarely tested. We used animal venom as a test system. Toxin-related genes, defined by homology to known toxins and supported in part by venom-gland expression or venom peptides, were analysed in 14 independent venom origins, including a new chromosome-level genome and venom-gland proteome of the centipede  Scolopendra mutilans . Against non-toxin gene families of the same size, the odds of a toxin-related gene having another within 100 kb were on average 2.84 times higher (95% confidence interval 1.85–4.36). In a post hoc analysis, homologues in eight non-venomous animals were also clustered (pooled odds ratio 2.10; 1.33–3.32), and individually in four of the eight. On average, toxin-related genes were clustered to a similar degree as secretory and defence families, and four measures of array structure did not meet the registered criterion for a difference between toxin and size-matched control arrays. Local clustering of toxin-related genes is therefore not confined to venomous animals, and the difference in excess clustering between venomous and non-venomous animals remains unresolved.",
+    "journal": "",
+    "doi": "10.64898/2026.10.26.761191",
+    "date": "2026-10-30",
+    "authors": "Zhao J, Zhao F, Zhao F.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1354506",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "clustering",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6837,
+    "collected_at": "2026-12-24T11:27:36.701879+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.10.26.761191"
+    ],
+    "translation": {
+      "title": {
+        "hash": "116e3908840068b7530ac1e839ffd093e8c8813ff6c68542fd0ae2975e0cd058",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:21:15.632271+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8947564d537c89dc9168ec31d3dbd96d6616e7823f8ec1f05c23369e625c91e7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:21:15.632271+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "毒素関連遺伝子の局所的なクラスター形成は、毒を持つ動物にとどまらない。",
+    "abstract_ja": "形質に関連する遺伝子はしばしば局所的なクラスターを形成し、こうしたクラスターは一般に適応のゲノム的証拠として解釈される。形質を欠く系統においても同様のクラスター形成が見られるかについては、ほとんど検証されていない。本研究では、動物毒を試験系として用いた。既知の毒素との相同性によって定義され、毒腺の発現や毒ペプチドによって部分的に裏付けられている毒素関連遺伝子を、ムカデ Scolopendra mutilans の新たな染色体レベルゲノムおよび毒腺プロテオームを含む14の独立した毒源において解析した。同規模の非毒素遺伝子ファミリーと比較して、毒素関連遺伝子が100 kb以内に別の遺伝子を持つオッズは、平均して2.84倍高かった（95%信頼区間 1.85–4.36）。事後解析では、非毒動物8種においても相同遺伝子がクラスターを形成し（プールオッズ比 2.10; 1.33–3.32）、そのうち4種では個別にクラスターが認められた。平均して、毒素関連遺伝子は分泌系および防御系ファミリーと同程度にクラスターを形成しており、アレイ構造の4つの指標はいずれも、毒素アレイとサイズを一致させた対照アレイとの差異に関する規定の基準を満たさなかった。したがって、毒素関連遺伝子の局所的なクラスター形成は毒動物に限定されるものではなく、毒動物と非毒動物の間での過剰なクラスター形成の差異は依然として解明されていない。"
   }
 ]
