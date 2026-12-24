@@ -447111,5 +447111,265 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "「Beclin-1/Vps34複合体が産生する核内PI3PがDNAミスマッチ修復を制御する」の訂正",
     "abstract_ja": "本論文は、Xinyi Li, Mariella Vicinanza, Ana Lopez, Beatrice Paola Festa, Lars Schlotawa, Antonio Daniel Barbosa, Michael Takla, Gabriel Balmus, Angeleen Fleming, David C Rubinsztein, Nuclear PI3P produced by the Beclin-1/Vps34 complex regulates DNA mismatch repair, Nucleic Acids Research, Volume 54, Issue 13, 22 July 2026, gkag696, https://doi.org/10.1093/nar/gkag696 の訂正である。"
+  },
+  {
+    "id": "10.1093/nar/gkag1380",
+    "title": "7SK loss perturbs the transcriptome in axons but not cell bodies of motoneurons and is accompanied by compensatory protein changes",
+    "abstract": "AbstractThe abundant noncoding RNA 7SK regulates gene expression by sequestering the P-TEFb complex that facilitates release of paused RNA polymerase II. 7SK is protected from degradation by MEPCE and LARP7, mutations in which cause 7SK deficiency and neurological disorders such as Alazami syndrome. However, the consequences of 7SK loss in postmitotic neurons are not well understood. Here, we show that the transcriptome in cell bodies of iPSC-derived motoneurons is unaffected by 7SK depletion, accompanied by adaptive changes of proteins, including CDK9, Cyclin T1, LARP7, and MEPCE. In contrast, a large number of transcripts are altered in axons of 7SK-deficient motoneurons. To investigate the functional consequences, we knocked out 7SK in mice, and found that these mice develop to term and show axonal abnormalities. Beyond adaptive protein alterations in response to disruption of the 7SK complex, we observed downregulation of proteins previously implicated in neurological disorders such as Man2c1 in brain and spinal cord of 7SK knockout mice. Together, our results show that gene expression is largely preserved in 7SK-deficient motoneurons and accompanied by adaptive proteome alterations, which, however, are insufficient to avoid neurodevelopmental defects, pointing to essential roles of 7SK in axonal RNA metabolism.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1380",
+    "date": "2026-12-22",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1380/9269586?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7418,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/nar/gkag1380"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5b229c968c8f3d3c411c92ebb3d911670eb7a2ba83aa1ace77aab3670713c15d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:26:31.423951+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7078b091139bd0aa75943874d8ca00280c84c365048c9ca3bd8490e556149f65",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:26:31.423951+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "7SKの喪失は、運動ニューロンの細胞体ではなく軸索のトランスクリプトームを撹乱し、代償的なタンパク質変化を伴う。",
+    "abstract_ja": "要旨：豊富な非コードRNAである7SKは、一時停止したRNAポリメラーゼIIの遊離を促進するP-TEFb複合体を隔離することで、遺伝子発現を調節している。7SKはMEPCEおよびLARP7によって分解から保護されており、これらの変異は7SK欠損症やアラザミ症候群などの神経疾患を引き起こす。しかし、分裂後ニューロンにおける7SK喪失の影響については十分に解明されていない。本研究では、iPSC由来運動ニューロンの細胞体におけるトランスクリプトームが7SK枯渇の影響を受けず、CDK9、Cyclin T1、LARP7、およびMEPCEを含むタンパク質の適応的変化を伴うことを示す。対照的に、7SK欠損運動ニューロンの軸索では、多数の転写産物が変化している。機能的な影響を調べるため、マウスにおいて7SKをノックアウトしたところ、これらのマウスは正期産まで発育し、軸索異常を示すことが判明した。7SK複合体の破綻に応じた適応的なタンパク質変化に加え、7SKノックアウトマウスの脳および脊髄において、Man2c1などの神経疾患に関与することがこれまで指摘されていたタンパク質の発現低下が観察された。以上の結果を総合すると、7SK欠損運動ニューロンにおいても遺伝子発現は概ね維持されており、適応的なプロテオーム変化を伴うものの、それらは神経発達異常を回避するには不十分であることが示され、軸索RNA代謝における7SKの必須的な役割が示唆される。"
+  },
+  {
+    "id": "10.1093/nar/gkag1346",
+    "title": "Naked antisense oligonucleotides access the cytosol during early endocytic trafficking",
+    "abstract": "AbstractPhosphorothioate-modified antisense oligonucleotides (ASOs) enter cells, but their site of productive escape remains uncertain. We combined live-cell imaging and ratiometric pH measurements to follow a MALAT1-targeting ASO internalized without a delivery vehicle. In U2OS cells, 90%. Most ASO accumulated in late endosomes, endolysosomes, and lysosomes as foci and broadly distributed luminal signal. These compartments underwent neutralization without detectable membrane rupture or galectin-3 recruitment. ASO foci showed constrained motion, consistent with association with endolysosomal constituents. L-leucyl-L-leucine methyl ester-induced membrane damage or Ca²⁺-dependent lysosome exocytosis released dextran while retaining luminal ASO. Loss of the stress-granule scaffolding proteins G3BP1/2 modestly enhanced ASO activity without detectable endolysosomal damage. Tantalosin, a small molecule that perturbs endosomal recycling, redistributed the ESCRT-III protein IST1 to endosomes. It enhanced early escape of SYTOX Green and ASOs, detected by nuclear accumulation, and increased MALAT1 knockdown, with cell-type-dependent responses. Tantalosin did not detectably increase nuclear ASO accumulation after sequestration in late compartments. These findings place productive ASO escape early in endocytic trafficking, most likely in early or recycling endosomes, before sequestration in largely nonproductive late compartments.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1346",
+    "date": "2026-12-22",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1346/9269584?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7419,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/nar/gkag1346"
+    ],
+    "translation": {
+      "title": {
+        "hash": "72f6422b3481cdb6008019fdc6c6b92586983899a1b942016bc6a83edd33fe02",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:26:31.423951+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9508b1dba6aed0b1064dfeba00516f8abc59923b32619812233f2bcb4ebfc2ae",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:26:31.423951+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "裸のアンチセンスオリゴヌクレオチドは、初期エンドサイトーシス輸送中に細胞質へ移行する。",
+    "abstract_ja": "要旨：ホスホロチオエート修飾アンチセンスオリゴヌクレオチド（ASO）は細胞内に取り込まれるが、その生産的な脱出部位は依然として不明である。我々は、生細胞イメージングと比定量pH測定を組み合わせ、デリバリーベクターなしで内在化したMALAT1標的ASOを追跡した。U2OS細胞において、90%のASOが後期エンドソーム、エンドリソソーム、およびリソソームに焦点として蓄積し、広範に分布する内腔シグナルを形成した。これらのコンパートメントでは、検出可能な膜破裂やガレクチン-3の動員を伴わずに中和が進行した。ASO焦点は限定的な運動を示し、これはエンドリソソーム構成成分との結合と一致していた。L-ロイシル-L-ロイシンメチルエステル誘発性の膜損傷、あるいはCa²⁺依存性のリソソームエキソサイトーシスにより、内腔ASOを保持したままデキストランが放出された。ストレス顆粒足場タンパク質G3BP1/2の喪失は、検出可能なエンドリソソーム損傷を伴わずにASO活性をわずかに亢進させた。エンドソームリサイクリングを撹乱する低分子化合物であるタンタロシンは、ESCRT-IIIタンパク質IST1をエンドソームへ再分配した。これは、核内蓄積によって検出されるSYTOX GreenおよびASOの早期脱出を促進し、細胞種依存的な応答を伴ってMALAT1のノックダウンを増強した。タンタロシンは、後期コンパートメントへの隔離後においても、核内ASO蓄積を検出可能なレベルで増加させなかった。これらの知見は、生産的なASOの脱出がエンドサイトーシス輸送の初期段階、おそらくは初期またはリサイクリングエンドソームにおいて起こり、その後、大部分が非生産的な後期コンパートメントへ隔離されることを示唆している。"
+  },
+  {
+    "id": "10.1093/nar/gkag1349",
+    "title": "Antibody–lipid–oligonucleotide conjugates enhance siRNA exposure and durability in muscle, enable high-DAR, multigene targeting, and support subcutaneous dosing",
+    "abstract": "AbstractAntibody–oligonucleotide conjugates (AOCs) enable targeted delivery of small interfering RNAs (siRNAs) to extrahepatic tissues, while lipid-oligonucleotide conjugates (LOCs) enhance tissue delivery through lipid-mediated interactions. These two strategies were integrated to create antibody–lipid–oligonucleotide conjugates (ALOCs), a hybrid modality that couples transferrin receptor 1 (TfR1)-targeting antibodies to lipid-siRNAs. ALOCs markedly increased siRNA exposure to skeletal muscle, reduced tissue clearance, and prolonged target gene knockdown relative to AOCs. Lipid conjugation further improved the activity of subcutaneously administered conjugates, supported higher siRNA-to-antibody ratios, and enabled simultaneous delivery of dual-targeting siRNA payloads on a single antibody scaffold, while reducing off-target organ exposure. This work provides the first demonstration that combining LOC chemistry with antibody-mediated targeting yields advantages in siRNA exposure, pharmacological durability, and multitargeting capacity. ALOCs therefore represent a versatile and potent extension of the AOC platform for extrahepatic siRNA delivery and support their development for the treatment of muscle-related diseases.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1349",
+    "date": "2026-12-22",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1349/9269582?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7420,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/nar/gkag1349"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e7f79a4ffbb03554cde185e1dedbc531a741a8bf08ad844b66be72e4ed4386f9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:26:31.423951+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "02abf8ab3b247a186dbd56cd4421a24afe046cc4e19d90b0ebc2f68fc08f9713",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:26:31.423951+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "抗体－脂質－オリゴヌクレオチド複合体は、筋肉におけるsiRNAの露出と持続性を高め、高DAR・多遺伝子標的化を可能にし、皮下投与を支える。",
+    "abstract_ja": "要旨抗体－オリゴヌクレオチド共役体（AOC）は、小干渉RNA（siRNA）の肝外組織への標的送達を可能にする一方、脂質－オリゴヌクレオチド共役体（LOC）は、脂質介在性相互作用を通じて組織送達を向上させる。これら2つの戦略を統合することで、トランスフェリン受容体1（TfR1）標的抗体と脂質－siRNAを結合させたハイブリッドモダリティである抗体－脂質－オリゴヌクレオチド共役体（ALOC）が創出された。ALOCは、AOCと比較して、骨格筋へのsiRNA曝露量を著しく増加させ、組織クリアランスを低下させ、標的遺伝子のノックダウンを持続させた。脂質共役により、皮下投与された共役体の活性がさらに向上し、siRNA対抗体比の上昇が促進されたほか、単一の抗体スキャフォールド上でデュアル標的siRNAペイロードの同時送達が可能となり、同時にオフターゲット臓器への曝露が低減された。本研究は、LOC化学と抗体介在性標的化を組み合わせることで、siRNA曝露量、薬理学的持続性、およびマルチターゲティング能において優位性が得られることを初めて実証した。したがって、ALOCは肝外siRNA送達のためのAOCプラットフォームの汎用性が高く強力な拡張形態であり、筋関連疾患の治療に向けた開発を後押しするものである。"
+  },
+  {
+    "id": "10.64898/2026.12.19.775424",
+    "title": "Relish-dependent defence against Rickettsiales with diverse cell wall architectures is largely independent of canonical peptidoglycan recognition in Drosophila melanogaster",
+    "abstract": "Obligate intracellular bacteria replicate exclusively within eukaryotic cells, where they must balance maintaining the cellular structures required for growth with avoiding detection by host innate immune systems. Members of the order Rickettsiales are important arthropod-borne pathogens that include the agents of scrub typhus, spotted fever typhus, ehrlichiosis and anaplasmosis. Although these pathogens share a common intracellular lifestyle, they exhibit substantial differences in cell envelope architecture. Rickettsia species (spotted fever typhus, murine typhus) encode the machinery required to synthesise a classical Gram-negative peptidoglycan cell wall, Orientia (scrub typhus) builds a highly reduced peptidoglycan-like structure, and Ehrlichia (Ehrlichiosis) completely lacks the genes required for peptidoglycan synthesis. How these differences influence innate immune recognition has remained largely unknown. Activation of the Drosophila melanogaster immune system is largely based on peptidoglycan recognition, so we sought to test how differences in peptidoglycan content between representatives of these three major groups influence host detection and immune control. We found that D. melanogaster mutants lacking the NF-{kappa}B transcription factor Relish were more susceptible to infection by all three bacterial species, demonstrating an important role for Relish-dependent immunity in controlling these infections. Loss of functional Relish increased bacterial growth, reduced anti-microbial peptide expression and decreased fly survival. However, loss-of-function mutations in the extracellular and intracellular peptidoglycan receptors PGRP-LC and PGRP-LE, which are canonically expected to initiate IMD signalling, produced only modest phenotypes and failed to account fully for immune control, even during infection with a peptidoglycan-containing Rickettsia species. These findings suggest that canonical peptidoglycan sensing is not the primary driver of Relish-dependent immunity in this system and indicate that additional mechanisms may contribute to Relish activation during infection with obligate intracellular bacteria.",
+    "journal": "",
+    "doi": "10.64898/2026.12.19.775424",
+    "date": "2026-12-23",
+    "authors": "Rogowska Van Der Molen, M., Burgos, F., Gao, B., Martinez- Valdebenito, C., Gallo, F., Chaichana, P., Cancade-Veyre, L., Jose, B., Lazzaro, B., Van Den Ameele, J., Salje, J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775424v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7373,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.19.775424"
+    ],
+    "translation": {
+      "title": {
+        "hash": "16e39d36087bc288f1dec52e16a91f1663949845a0f67504c19bedf6e6b232bd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:26:31.423951+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a0094dd10ec6ec780c0bb9c1b06648989f83861d4bb1a99c39a83d90adf7650c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:26:31.423951+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Drosophila melanogasterにおいて、多様な細胞壁構造を有するリケッチア目に対するレリッシュ依存的な防御機構は、古典的なペプチドグリカン認識とはほぼ独立している。",
+    "abstract_ja": "絶対細胞内寄生細菌は、真核細胞内でのみ増殖し、そこでは増殖に必要な細胞構造の維持と、宿主の自然免疫系による検知の回避とのバランスを取らなければならない。リケッチア目の細菌は、ツツガムシ病、発疹熱型チフス、エールリキア症、およびアナプラズマ症の原因菌を含む、節足動物媒介性の重要な病原体である。これらの病原体は共通の細胞内生活様式を持つが、細胞包膜の構造には顕著な差異が見られる。リケッチア属（発疹熱型チフス、マウスチフス）は古典的なグラム陰性ペプチドグリカン細胞壁を合成するために必要な機構をコードしており、オリエンティア（ツツガムシ病）は高度に還元されたペプチドグリカン様構造を構築し、エールリキア（エールリキア症）はペプチドグリカン合成に必要な遺伝子を完全に欠いている。これらの差異が自然免疫認識にどのような影響を及ぼすかは、これまでほとんど解明されていなかった。キイロショウジョウバエ（Drosophila melanogaster）の免疫系の活性化は主にペプチドグリカン認識に基づいているため、我々は、これら3つの主要グループの代表種間におけるペプチドグリカン含有量の差異が、宿主による検知および免疫制御にどのような影響を与えるかを検証することを目的とした。その結果、NF-{kappa}B転写因子Relishを欠くD. melanogaster変異体は、これら3種すべての細菌による感染に対してより感受性が高く、これらの感染制御においてRelish依存性免疫が重要な役割を果たしていることが示された。機能的なRelishの喪失は、細菌の増殖を増加させ、抗菌ペプチドの発現を減少させ、ハエの生存率を低下させた。しかし、本来であればIMDシグナル伝達を開始させると想定される細胞外および細胞内ペプチドグリカン受容体PGRP-LCおよびPGRP-LEの機能喪失変異は、わずかな表現型しか示さず、ペプチドグリカン含有リケッチア属による感染時であっても免疫制御を完全には説明できなかった。これらの知見は、本系において古典的なペプチドグリカン感知がRelish依存性免疫の主要な駆動因子ではないことを示唆しており、絶対細胞内寄生細菌への感染時にRelishの活性化に寄与する追加的な機構が存在する可能性を示している。"
   }
 ]
