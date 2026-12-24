@@ -657444,5 +657444,310 @@
     "related_dois": [
       "10.1186/s13059-026-04396-1"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1021/acs.analchem.6c04173",
+    "title": "An Integrating Sphere Based Method for Quantifying RNA Encapsulation Efficiency in Lipid Nanoparticles without Lysis.",
+    "abstract": "Encapsulation efficiency (EE) is a critical quality attribute of lipid nanoparticle (LNP)-RNA formulations, determining the fraction of active RNA payload available for delivery and influencing therapeutic potency, dose accuracy, and product consistency. Conventional fluorescence-based EE assays, such as RiboGreen (RG), require detergent-mediated LNP lysis, which can introduce systematic bias arising from incomplete particle disruption and additional sample handling steps. Here, we report a lysis-free method for direct EE determination using Scatter-Free Absorption Spectroscopy (SFAS) within an integrating sphere. In this approach, RG fluorescence appears as a quantitative negative absorbance feature in the SFAS spectrum, enabling direct quantification of free RNA from intact LNP suspensions in a single measurement. Applied to SM-102 LNPs loaded with polyA or mRNA in PBS or Tris/sucrose buffers, the method yielded EE in close agreement with conventional plate-reader measurements. This approach provides a practical, formulation-independent, and potentially more robust strategy for standardized routine EE analysis and LNP quality-control workflows.",
+    "journal": "Analytical chemistry",
+    "doi": "10.1021/acs.analchem.6c04173",
+    "date": "2026-11-01",
+    "authors": "López Espinar A, Le Ru EC, Smith K, Darby BL.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43046379",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43046379",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "RNA",
+          "method"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6666,
+    "collected_at": "2026-12-24T03:14:16.576198+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1021/acs.analchem.6c04173"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "video-audio media",
+      "journal article"
+    ],
+    "id": "10.3791/73594",
+    "title": "Intravital Microscopy-Guided Live-Cell Isolation for Spatially Resolved Transcriptional Analysis of Leukemia-Immune Interactions​.",
+    "abstract": "Acute myeloid leukemia (AML) progresses within a spatially heterogeneous bone marrow microenvironment, where local leukemic burden may influence interactions between AML cells and surrounding hematopoietic and immune cells. Conventional dissociation-based single-cell approaches provide transcriptome-wide molecular depth but pool cells across anatomically distinct locations. Conversely, imaging-based approaches preserve spatial information but are often limited in molecular breadth and do not typically recover viable cells for downstream analysis. Here, we present the first implementation of Image-seq - a spatially resolved single-cell transcriptomic workflow - on a commercial two-photon microscope, along with a detailed protocol for executing this workflow and applying it to the bone marrow of murine AML models. We also present a new analysis of a previously published Image-seq dataset, showing that high-AML burden locations are associated with localized neutrophil depletion and attenuation of immune-active myeloid transcriptional programs. Together, this protocol provides a framework for identifying location-dependent AML-microenvironment interactions that may be missed by dissociation-based approaches or by spatial profiling methods that do not preserve cell viability.",
+    "journal": "Journal of visualized experiments : JoVE",
+    "doi": "10.3791/73594",
+    "date": "2026-11-10",
+    "authors": "Zhang Y, He Z, Haase C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43042870",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43042870",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "transcriptomic",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6675,
+    "collected_at": "2026-12-24T03:14:16.576198+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.3791/73594"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "comparative study",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3390/bios16110640",
+    "title": "Comparative Evaluation of Filtering Methods for Wearable sEMG Sensing in Sign Language Recognition: Classification Performance and Generalization Robustness.",
+    "abstract": "Wearable surface electromyography (sEMG) biosensors enable non-invasive monitoring of hand and forearm activity and are promising for sign language recognition (SLR) in digital health applications. However, signals acquired with wearable sEMG devices are affected by noise and motion artifacts, and the preprocessing filter strongly shapes the extracted features, yet filtering methods are rarely compared under identical conditions. Here, eight preprocessing methods (Bessel, Butterworth, Chebyshev Type I and II, Elliptic, Equiripple FIR, Discrete Wavelet Transform (DWT), and Modified Wiener) were compared under controlled laboratory conditions using four-channel sEMG recorded with a wireless wearable acquisition system from 20 participants performing 10 sign classes. All methods shared the same segmentation, feature extraction, and classification pipeline with KNN, LDA, LR, RF, and SVM classifiers, evaluated under random split, cross-session, and subject-independent protocols. Butterworth filtering with KNN achieved the highest random split performance (Accuracy 96.66%, F1-score 96.12%) and the highest subject-independent accuracy (88.81%). Filter effectiveness depended on the classifier and validation scenario, and a higher SNR did not guarantee higher accuracy. LR and LDA required approximately 0.1 ms per sample for prediction in the evaluated computational environment. However, these measurements do not establish real-time performance on wearable hardware. The findings provide comparative evidence for selecting sEMG preprocessing methods under controlled offline conditions, while their applicability to real-time wearable systems requires further validation.",
+    "journal": "Biosensors",
+    "doi": "10.3390/bios16110640",
+    "date": "2026-11-08",
+    "authors": "Zohirov K, Temirov M, Zohirov A, Abduvaliyev A, Qodirov F, Kurbanov J, Temirov Z, Nasimov R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43082535",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13800965",
+    "pmid": "43082535",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "classification",
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "classification",
+          "gene",
+          "method"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6691,
+    "collected_at": "2026-12-24T03:14:16.576198+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.3390/bios16110640"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.3390/microorganisms14112531",
+    "title": "Development of an On-Site Rapid Detection Method for Porcine Pseudorabies Virus Using gD Protein-Based Monoclonal Antibody and Red Latex Microsphere Immunochromatographic Strip.",
+    "abstract": "Pseudorabies, an acute multi-host zoonotic infectious disease, is etiologically caused by the pseudorabies virus (PRV). As a naturally occurring infection in swine, pseudorabies imposes substantial economic losses on the global swine industry. Furthermore, the emergence of cross-species human infections caused by PRV since 2017 highlights its previously underestimated zoonotic threat and public health significance. The objective of the present study was to establish an innovative double-antibody sandwich lateral flow immunoassay (DAS-LFIA) for the rapid detection of PRV gD protein. Initially, recombinant PRV gD protein was generated for murine immunization, followed by the screening and isolation of PRV-specific monoclonal antibodies (mAbs). For DAS-LFIA establishment, paired mAbs were selected and optimized. The mAb-9B11 conjugated with red latex microspheres acts as the detection probe. Simultaneously, PRV-gD-targeting mAb-2F6A11 and Staphylococcal protein A (SPA) were separately immobilized onto the nitrocellulose membrane to serve as the test (T) line and control (C) line, respectively. The as-developed DAS-LFIA demonstrated a high degree of specificity, with no detectable cross-reactivity against common swine pathogens or other PRV-encoded glycoproteins, namely gB, gC, and gE. Furthermore, the DAS-LFIA exhibited high analytical sensitivity, achieving a visual limit of detection (vLOD) of 0.31 ng/μL for gD protein, with visual readout obtainable within 5 min. Owing to its operational simplicity, rapid turnaround, and analytical sensitivity, the DAS-LFIA constitutes a practical and robust tool for point-of-need PRV surveillance, particularly in resource-constrained environments, with substantial value for curating PRV transmission within the swine industry and mitigating associated public health risks.",
+    "journal": "Microorganisms",
+    "doi": "10.3390/microorganisms14112531",
+    "date": "2026-11-04",
+    "authors": "Gao J, Chen Y, Liu Y, Zhou J, Liang C, Liu H, Zhu X, Liu E, Wu S, Wang A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43092395",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13806709",
+    "pmid": "43092395",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "method",
+        "protein",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "method",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6713,
+    "collected_at": "2026-12-24T03:14:16.576198+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.3390/microorganisms14112531"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.3390/v18111219",
+    "title": "Mechanism-Guided Bioinformatic Analysis of Non-LTR Retrotransposon Insertions: From Molecular Archaeology to De Novo Experimental Systems.",
+    "abstract": "Non-long-terminal-repeat (non-LTR) retrotransposons insert into the genome by priming cDNA synthesis directly from the target site in a process termed target-primed reverse transcription, but the subsequent steps that complete insertion remain poorly understood. In contrast to the relatively uniform products of integrase-mediated LTR retrotransposon integration, non-LTR retrotransposon insertions are structurally heterogeneous, complicating their analysis. Yet this heterogeneity can reveal variation in the underlying insertion reaction when interpreted in an appropriate mechanistic context. Here, we present a framework for mechanism-guided bioinformatic analysis of non-LTR retrotransposon insertions, based on the premise that distinct features of insertion architecture and genomic context report on different biochemical steps of the insertion process. Drawing on historical and recent studies, we identify best practices for sequencing and bioinformatic analysis and consider how extant genomic insertions and experimentally generated de novo insertions provide complementary mechanistic information while imposing different inferential biases. We envision that standardized principles for mechanism-guided analysis will help resolve poorly understood steps of insertion completion, enable comparative investigation across retrotransposons and hosts, and improve evaluation of emerging retrotransposon-based genome-engineering systems.",
+    "journal": "Viruses",
+    "doi": "10.3390/v18111219",
+    "date": "2026-11-03",
+    "authors": "Horton CA, Collins K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43093837",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13808252",
+    "pmid": "43093837",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "genomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6731,
+    "collected_at": "2026-12-24T03:14:16.576198+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.3390/v18111219"
+    ]
   }
 ]
