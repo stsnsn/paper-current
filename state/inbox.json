@@ -659147,5 +659147,766 @@
     "related_dois": [
       "10.64898/2026.10.26.761191"
     ]
+  },
+  {
+    "id": "10.1093/nargab/lqag155",
+    "title": "Mutual information identifies metabolic genes as recurrent features associated with lineage memory",
+    "abstract": "AbstractCells must transmit molecular programs across divisions; however, the extent to which gene expression and chromatin accessibility are associated with lineage identity remains unclear. Here, we quantify lineage dependence in lineage-traced single-cell datasets using mutual information between lineage labels and gene expression, as well as complementary neural network models. Across human brain organoids, mouse hematopoietic progenitors, and zebrafish larvae, mitochondrial, metabolic, and ribosomal genes show elevated lineage dependence in multiple datasets. Gene-set analyses show that enrichment is partly driven by gene expression entropy and dimensionality, but comparisons of expression distributions reveal increased within-lineage coherence for metabolic and autophagy-related programs. As a complementary approach, neural-network classifiers can predict lineage from single-cell transcriptomic data. Explainable AI-based feature scores were correlated with mutual-information rankings and highlighted additional dataset-specific genes. In a lineage-barcoded single-cell ATAC-seq dataset, promoter-proximal regions showed measurable lineage association, although chromatin-level effects were weaker than transcript-level signals. Together, these results provide a quantitative framework for measuring lineage dependence of transcriptomic and epigenetic features and identify recurrent cellular programs associated with clonal identity.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag155",
+    "date": "2026-12-24",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag155/9283240?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7355,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/nargab/lqag155"
+    ]
+  },
+  {
+    "id": "10.1093/nargab/lqag153",
+    "title": "CellDiffusion: a generative model to annotate single-cell and spatial transcriptomics using bulk references",
+    "abstract": "AbstractDecades of bulk transcriptomic profiling have generated extensive cell-type reference resources. However, their use for annotating single-cell and cell-segmented spatial transcriptomic data remains limited by the representation gap between deeper, population-averaged bulk profiles and cell-level measurements with platform-dependent feature coverage and noise. Here, we present CellDiffusion, a generative machine learning framework that uses labelled bulk RNA-seq references to annotate single-cell and spatial transcriptomic data. CellDiffusion samples candidate virtual expression profiles from the distribution learned from observed query data and incorporates selected candidates through cell-centred neighbourhood aggregation to construct augmented profiles for classification against bulk references. Across human peripheral blood, white adipose tissue, and breast tumour datasets, CellDiffusion produced reliable reference-defined annotations, with complementary evaluation against antibody-derived, experimentally assigned, and expert-curated labels. These populations supported hypothesis-generating analyses of trajectory-associated transcriptional programmes in intermediate monocytes, tissue-associated expression programmes in adipose-resident myeloid cells, and the spatial distribution of reference-defined immune subtypes in the tumour microenvironment. Overall, CellDiffusion bridges bulk reference atlases and cell-level query data, making established bulk resources accessible for modern single-cell and spatial transcriptomic analyses.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag153",
+    "date": "2026-12-24",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag153/9283237?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "framework",
+        "gene",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7356,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/nargab/lqag153"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2080305",
+    "title": "Regulation of arsenic toxicity and translocation in different rice cultivars by the arsenite-oxidizing bacterium Achromobacter xylosoxidans YYS001 under arsenic-contaminated paddy soil conditions",
+    "abstract": "Arsenite [As(III)]-oxidizing bacteria (AOB) can mitigate arsenic (As) phytotoxicity in rice, yet how rice cultivars and soil As jointly regulate AOB-driven remediation efficacy remains unclear. In this study, we inoculated Achromobacter xylosoxidans YYS001 into background (1.23 mg/kg, BKs), medium (51.23 mg/kg, MAs), and high (101.23 mg/kg, HAs) As-contaminated paddy soils, and cultivated indica YLY911, japonica NJ5055, and hybrid rice YY1540 to explore tripartite AOB–cultivar–As regulatory interactions. The results showed that higher soil As increased rhizosphere As(III) concentration and AOB abundance. The most fundamental difference among rice cultivars lay in the colonization of YYS001. At maturity under HAs, the colonization efficiency of YYS001 was highest in japonica (3.40 × 107 cells/g), followed by indica YLY911 (2.85 × 107 cells/g) and hybrid rice (2.21 × 107 cells/g). However, the functionality of AOB was determined not only by their colonization efficacy but also by the rhizosphere As(III) concentration. Under HAs, although indica exhibited lower YYS001 colonization, its rhizosphere provided the largest As(III) substrate. This substrate supply enabled the greatest decrease in rhizosphere As(III) concentration (up to 84.30%) following YYS001 inoculation and restored grain setting; however, grain inorganic As (iAs) still reached 0.36 mg/kg. Under HAs, japonica, with the highest YYS001 colonization but lower As(III) supply in the rhizosphere, exhibited the greatest grain iAs reduction (26.37%) and the most significant root growth promotion (67.78%). Hybrid rice displayed the most substantial increase in plant height (9.27%) and a 20.78% reduction in grain iAs. Collectively, these results demonstrated that all rice cultivars benefited from AOB inoculation. AOB colonization and the rhizosphere environment jointly determined remediation efficacy across different cultivars. Because AOB alone could not guarantee safe grain iAs levels under high As stress, combining AOB with suitable cultivars offers a promising strategy to balance grain As mitigation and yield stability.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2080305",
+    "date": "2026-12-24",
+    "authors": "Guidi Yang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2080305",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterium"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7357,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.3389/fmicb.2026.2080305"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2024361",
+    "title": "Annotation choice, breakpoint choice, and lineage structure determine apparent porin associations with meropenem resistance in Klebsiella pneumoniae: a full-cohort, sequence-verified reanalysis of public genomes",
+    "abstract": "BackgroundPublic genome archives are widely reused to link resistance determinants to phenotypes. We asked whether Bacterial and Viral Bioinformatics Resource Center (BV-BRC) gene and porin annotations support mechanism-level inference for meropenem resistance in Klebsiella pneumoniae and re-estimated porin associations from assembly sequence across the whole cohort.MethodsA BV-BRC export (14 November 2026) held 9,618 laboratory meropenem records from 8,595 genomes; 8,243 had a classifiable submitted or minimum inhibitory concentration (MIC)-derived database category. Kleborate v3.2.4, called OmpK35 and OmpK36 alterations, acquired carbapenemase families and AmpC genes in assemblies, leaving 7,920 K. pneumoniae genomes after excluding three unavailable, 193 other-species, and 127 low-quality assemblies. The primary sequence-verified analysis used strict resistance (R versus S or I) after uniform Clinical and Laboratory Standards Institute (CLSI) M100-Ed36 reclassification of quantitative MICs (5,144 genomes); at the export level, uniform CLSI and European Committee on Antimicrobial Susceptibility Testing (EUCAST) reclassification yielded 5,355 and 5,330 genomes, respectively. EUCAST, known-standard and submitted-category outcomes were sensitivity analyses. Lineage odds ratios (ORs) were pooled (Mantel–Haenszel, DerSimonian–Laird, and Hartung–Knapp), and logistic models used BioProject cluster-robust (CR) intervals.ResultsOf the 5,144 sequence-verified genomes with a uniform CLSI outcome, 2,357 (45.8%) were resistant. Porin annotation agreed poorly with the sequence (ompK35 43.3%, κ = −0.138; ompK36 62.9%, κ = 0.233) compared with Klebsiella pneumoniae carbapenemase (KPC) or New Delhi metallo-β-lactamase (NDM) (99.6%, κ = 0.992). Of the 5,039 genomes without a KPC or NDM annotation, 817 (16.2%) carried a carbapenemase by sequence; among those with an outcome, carriers were resistant in 57.0% against 5.7% of genomes with none. Lineage estimates for OmpK36 loop 3 insertion were heterogeneous (nine lineages, OR 2.93 to 835.44; I2 = 87.2%; prediction interval 0.48–773.59). In 2,701 carbapenemase-gene-negative genomes (159 resistant), OmpK36 alterations other than loop 3 insertions had odds ratios above 1 in all four informative lineages (random-effects OR 17.13, 7.08–41.46; Hartung–Knapp 3.84–76.39; I2 = 35.6%, with little power at k = 4); the adjusted, cluster-robust OR was 20.08 (9.58–42.09). This persisted when each of the three BioProjects contributing the most resistant genomes was omitted (16.42–23.09) and with sequence type × BioProject stratification (13.85, 7.66–25.06), whereas the OmpK35, loop 3 insertion, and extended-spectrum β-lactamase (ESBL) estimates were sensitive to BioProject exclusion. Of the 159 resistant genomes, 127 carried an acquired ESBL, and 111 came from three BioProjects. For other OmpK36 alterations in carbapenemase-gene-negative genomes, EUCAST and submitted-category specifications yielded adjusted odds ratios of 6.42 and 18.18.ConclusionPresence or absence of a porin annotation is not a usable proxy for porin status, and cohort construction and breakpoint handling can reverse annotation-level estimates. Mechanism-level inference from public archives requires sequence-verified porin and carbapenemase calls, carbapenemase stratification, and lineage-aware pooling. Only 159 of the 2,357 resistant genomes (6.7%) lacked an acquired carbapenemase gene; this describes a non-representative archive cohort and is not a prevalence or a defined patient population.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2024361",
+    "date": "2026-12-24",
+    "authors": "Songtao Jiang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2024361",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "bacteria",
+        "bacterial",
+        "genome",
+        "sequence",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "assemblies",
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7358,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.3389/fmicb.2026.2024361"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1926269",
+    "title": "Triadic dynamics of gastric bacterial microbiome, phageome, and human host genotype, with implications for disease associations",
+    "abstract": "IntroductionThe microbiota plays a key role in human health, influencing both the development of disorders and the maintenance of well-being. Microbiomes include bacteria but also bacteriophages (phages, phageome) that engage in complex interactions. Moreover, they are affected by human body, the most probably depending on diversity of human genetic variants. These dynamics of the bacterial part of microbiome, phageome, and human host genotype remain poorly understood. Our study aims to explore this interdependent system.MethodsGastric biopsies were used to analyze bacteria and phages in stomach. Patient genotyping was performed on blood samples. Next generation sequencing was used for analysis, followed by multiway statistical comparisons of bacterial and phage taxa, human genetic variants, and medical data, including gastric disorder diagnoses.ResultsSpecific bacterial and phage taxa were associated with gastric disorder diagnoses, while species presence was associated with differences in microbiome diversity. The expected associations between bacteriophages and their specific hosts were not universally observed. While some strong correlations were found, such as between Staphylococcus and certain staphylococcal phages or enterobacteria and their phages, many phage groups showed no clear link to their bacterial hosts.DiscussionTogether, these findings identify associations linking gastric bacterial and viral-fraction profiles with host immune-related genetic variation and clinical diagnoses.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1926269",
+    "date": "2026-12-24",
+    "authors": "Krystyna Dąbrowska",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1926269",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "bacteriophages",
+        "microbiome",
+        "microbiomes",
+        "microbiota",
+        "phage",
+        "phages",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7359,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.3389/fmicb.2026.1926269"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2034566",
+    "title": "Treatment-driven fixation of a non-catalogue ndh adaptive mutation during longitudinal Mycobacterium tuberculosis evolution in a patient with XDR-TB",
+    "abstract": "Drug-resistant tuberculosis (DR-TB) remains a global health challenge, yet within-patient resistance evolution is often interpreted as a static endpoint rather than a dynamic process. We performed longitudinal whole-genome sequencing (WGS) with low-frequency variant detection on 13 serial Mycobacterium tuberculosis isolates from a single XDR-TB patient treated at Masan National Tuberculosis Hospital, Republic of Korea (2011–2022). We confirmed clonal identity by 24-locus MIRU-VNTR genotyping (lineage 2.2.2 Beijing), excluding reinfection. A baseline pre-XDR/XDR resistance architecture—encompassing katG p. Ser315Thr (INH), rpoB p. Leu452Pro (RIF), gyrA p. Asp94Asn (FQ), pncA p. Val139Ala (PZA), and ethA c.4326800ins2a (ETH)—was established from the first isolate and maintained throughout. The central finding is treatment-driven fixation of ndh p. Pro180Thr (Rv1854c), a NADH dehydrogenase II mutation implicated in isoniazid and ethionamide tolerance. This variant was undetected in the first three isolates (2011–2015) and fixed at 100% allele frequency from October 2019 onwards, following a treatment period that included high-dose isoniazid and bedaquiline. Notably, ndh p. Pro180Thr is absent from the 2023 WHO Catalogue of Mutations in Mycobacterium tuberculosis Complex, highlighting a gap in catalogue-based WGS resistance prediction. A bedaquiline/clofazimine resistance-associated variant, Rv0678 p. Leu136Gln, was present at 11.46% allele frequency in the first isolate (40 of 349 reads, August 2011)—nearly 4 years before bed aquiline was introduced—and became fixed at the same isolate transition as ndh p. Pro180Thr, with phenotypic bed aquiline resistance confirmed from that point onwards. Low-frequency substitutions were also observed at fabG1 codon 41 and embA codon 318, but their allele frequencies were closely correlated within each codon, and they were not detected in libraries sequenced on a second platform at comparable depth (p = 0.60); we therefore do not interpret them as established evidence of parallel sub clonal evolution. These findings indicate that within-host MTBC evolution includes stable resistance propagation and adaptive fixation of mutations lying outside current catalogues, and that longitudinal WGS in refractory TB requires platform-aware verification of low-frequency calls.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2034566",
+    "date": "2026-12-24",
+    "authors": "Sungweon Ryoo",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2034566",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7360,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.3389/fmicb.2026.2034566"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2022331",
+    "title": "First detection and genomic characterization of three stx2k-positive Escherichia coli isolated in Europe between 2015 and 2022",
+    "abstract": "IntroductionShiga toxinproducing Escherichia coli (STEC) are important zoonotic foodborne pathogens capable of causing a wide range of human diseases, from mild diarrhea to hemolytic uremic syndrome. Among the recently described Shiga toxin subtypes, stx2k subtype has so far been reported mainly in China and, more recently, in South Africa. To the best of our knowledge, this study represents the first report and characterization of three stx2k-positive Escherichia coil isolates in Europe, comprising two two food isolates and a human isolate.MethodsThe strains characterized included two isolates recovered from dairy products and one from a pediatric patient with diarrhea, recovered in Italy between 2015 and 2022. Genomic analyses were applied to perform strains’ characterization, stx prophages analysis and phylogenomics investigation. Vero cells assay was performed to confirm the production of Stx2k.ResultsGenomic analyses revealed that the food isolates belonged to serotype O100:H19 and sequence type ST1611, while the clinical isolate was assigned to ST155 with an untypeable O antigen and H21 flagellar antigen. Notably, all three strains also carried the elt genes encoding the heat-labile enterotoxin, supporting the classification as putative STEC/ETEC hybrids based on genomic evidence. Core genome multilocus sequence typing revealed genomic relatedness to previously described Chinese isolates, with the clinical isolate differing from STEC309 by seven alleles. All strains carried the stx2k gene within lambdoid prophages but displayed distinct phage architectures and chromosomal insertion sites. In the food isolates, the stx2k-converting prophage was integrated at dusA locus and belonged to the G1 prophage group, showing high synteny with some Chinese strains. In contrast, the human isolate harbored a G3 stx2k-converting prophage inserted at yecE locus, characterized by a mosaic structure combining stx2k-associated regions with a backbone highly similar to a nonstx-carrying prophage, suggesting recombination events between distinct phage elements. The presence of a disrupted integrase gene in the prophage of the human isolate may reflect a non-inducible state, which mighy contribute to genomic rearrangements.DiscussionOverall, these findings provide novel insights into the emergence of stx2k-producing E. coli in Europe, displaying close relationship with Asian lineages, and underscore the evolutionary plasticity of stx-converting prophages. Despite no direct epidemiological link with the clinical case was established, the detection of stx2k-positive isolates in dairy products highlights a potential route of human exposure, emphasizing the value of integrated One Health genomic and functional surveillance of emerging STEC variants.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2022331",
+    "date": "2026-12-24",
+    "authors": "Valeria Michelacci",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2022331",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "phage"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7361,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.3389/fmicb.2026.2022331"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2026833",
+    "title": "Integrated plasma multi-omics profiling identifies candidate biomarkers for discriminating active tuberculosis from non-TB diseases in emergency department patients: an exploratory diagnostic biomarker study",
+    "abstract": "IntroductionTuberculosis (TB) remains a leading infectious cause of death globally. In the emergency department (ED), patients with active TB (ATB) often present with non-specific symptoms overlapping community-acquired pneumonia, sepsis, and other acute illnesses, making rapid distinction from non-TB diseases challenging. Conventional microbiological tests have limited sensitivity and long turnaround times. Host-response biomarkers offer a potential adjunctive strategy, but existing studies have used healthy controls rather than clinically relevant comparators.MethodsIn this single-center exploratory study at the ED of West China Hospital, non-targeted proteomics, metabolomics, and lipidomics were performed on pre-treatment EDTA plasma from 96 patients with suspected TB, comprising 47 patients with clinically diagnosed ATB and 49 non-TB controls in whom ATB was ultimately ruled out. Molecules were screened per omics layer (nominal p  1.2), and a stratified random forest strategy selected the top features. Logistic regression models were constructed for individual and combined layers, with performance assessed by area under the curve (AUC), nested bootstrap validation (B = 1,000), calibration, and decision curve analysisResultsA total of 2,731 proteins, 1,049 metabolites, and 2,164 lipids were profiled, yielding 84 nominally differential proteins, 25 metabolites, and 96 lipids; no molecule reached Q < 0.05 after Benjamini-Hochberg correction. Six candidate biomarkers were selected: VDAC1 and PTX3 (proteins), Valylglutamine and Octanoylcarnitine (metabolites), and FA 15:0;(2OH) and SM 46:5;2O (lipids). The combined model achieved an apparent AUC of 0.8867 (95% CI: 0.819-0.954), with a sensitivity of 72.3% and specificity of 91.8%; the corresponding apparent AUCs were 0.7846, 0.7703, and 0.7269 for the proteomics, metabolomics, and lipidomics models. After nested bootstrap validation repeating feature selection in each resample, the optimism-corrected AUC was 0.7779 (0.7432 when screening was also repeated). Permutation testing showed a cross-validated AUC above that expected under permuted labels (0.668 vs. 0.566; p = 0.044)DiscussionIntegrated plasma multi-omics profiling identifies candidate host-response biomarkers that may help discriminate ATB from clinically similar non-TB diseases in the ED. However, the signal is modest and external validation is required before clinical application.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2026833",
+    "date": "2026-12-24",
+    "authors": "Shu Zhang",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2026833",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiological"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7362,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.3389/fmicb.2026.2026833"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2009178",
+    "title": "Oxford Nanopore Technologies long-read metagenomic analysis improves resistome and mobilome characterization in pig slaughterhouse environments",
+    "abstract": "Antimicrobial resistance is a major public health concern, and the food chain may play an important role in the dissemination of antimicrobial resistance genes (ARGs). This study characterized the microbiome, resistome, and mobilome of meat-processing environments by using both short- and long-read whole metagenome sequencing approaches with Illumina and Oxford Nanopore Technologies (ONT) sequencing platforms. A total of 32 surfaces and drain samples were collected from two pig slaughterhouses, located in Spain and Italy, respectively. Microbial composition was mainly influenced by the slaughterhouse from which the samples were taken and surface type, while the sequencing technology used had a significant influence on the resistome characterization results. Tetracycline, aminoglycoside and folate pathway antagonist resistance genes were the most abundant ARGs. Illumina sequencing recovered higher ARG richness and diversity, while ONT sequencing recovered more ARG-carrying contigs/long reads. Long-read sequencing also enabled the reconstruction of longer regions carrying multiple ARGs and mobility-associated elements, mainly in plasmids. A substantial proportion of ARGs were recovered by both sequencing technologies, indicating a high degree of overlap in resistome composition. Furthermore, clinically relevant ARGs, including tet(M), erm(B) and dfrA1 were detected in several samples. Overall, these findings demonstrate that short- and long-read metagenomics provide complementary information, with Illumina uncovering greater resistome richness and diversity and ONT improving the characterization of ARG-associated genomic regions and mobile-elements.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2009178",
+    "date": "2026-12-24",
+    "authors": "José F. Cobo-Díaz",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2009178",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenome",
+        "metagenomic",
+        "metagenomics",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic",
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7363,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.3389/fmicb.2026.2009178"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1973889",
+    "title": "Dust and particulate matter as potential reservoirs and dissemination pathways for potentially pathogenic microorganisms and antimicrobial resistance: a systematic review and meta-analysis",
+    "abstract": "BackgroundEnvironmental dust is increasingly recognized as a potential environmental reservoir of microorganisms, antimicrobial resistance (AMR) and antibiotic resistance genes (ARGs). We synthesized worldwide evidence on potentially pathogenic microorganisms, AMR and ARGs detected in dust and particulate matter (PM), and explored how often airborne culturable counts exceed a conventional benchmark.MethodsThis systematic review (PROSPERO CRD420251038874) followed PRISMA 2020. PubMed, Scopus, Embase and Cochrane CENTRAL were searched on 7 June 2025. Observational and environmental studies reporting microorganisms, AMR or ARGs in dust or PM were included. Risk of bias was assessed with the OHAT tool. An exploratory random-effects meta-analysis (generalized linear mixed model) of 10 studies reporting airborne culturable counts (CFU/m3) estimated the proportion of samples ≥ 1000 CFU/m3; certainty of evidence was rated with GRADE.ResultsSeventy-five studies were included from 15,215 records; most were urban, indoor, residential or commercial surveys. Passive (settled-dust) sampling alone was used in 45 studies (60.0%), active air/PM sampling alone in 26 (34.7%) and both in 3 (4.0%). Bacteria of potential public health concern, such as Staphylococcus, Pseudomonas, Acinetobacter and Mycobacterium, and fungi such as Aspergillus and Penicillium were reported by culture or DNA-based methods; viability was rarely tested. Phenotypic resistance was reported in 5 studies and ARGs (β-lactam, macrolide, tetracycline, aminoglycoside, sulfonamide and other classes) in 6. Across 10 studies (1,037 air samples), the pooled proportion of samples ≥ 1000 CFU/m3 was 62% (95% CI 40%–80%; I2 = 97.4%; 95% prediction interval 6%–98%). This synthesis concerns airborne counts, not settled dust. No study measured transmission, and none involved animals or dust-control interventions. Certainty of evidence was very low for all outcomes.ConclusionDust and PM are potential environmental reservoirs of microorganisms and resistance determinants, but the evidence is descriptive, heterogeneous and of very low certainty, and does not demonstrate transmission or health impact. Standardized sampling matrices and units, viability testing and longitudinal designs are needed before dust monitoring can be recommended for AMR surveillance.Systematic review registrationhttps://www.crd.york.ac.uk/PROSPERO/view/CRD420251038874, identifier CRD420251038874.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1973889",
+    "date": "2026-12-24",
+    "authors": "Santasabuj Das",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1973889",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Aspergillus",
+        "Pseudomonas",
+        "bacteria",
+        "fungi",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7364,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.3389/fmicb.2026.1973889"
+    ]
+  },
+  {
+    "id": "10.3389/fmars.2026.2023543",
+    "title": "Exploring overlooked foraminiferal diversity on the Romanian Black Sea shelf through sedimentary eDNA and insights from integrative taxonomy",
+    "abstract": "IntroductionSoft-walled monothalamous foraminifera are insufficiently documented by conventional sediment surveys, and environmental barcodes often lack reliable taxonomic assignments.MethodsWe examined sedimentary environmental DNA (eDNA) metabarcodes targeting the 18S ribosomal RNA (18S rRNA) gene from six stations (37.3-155 m) on the Romanian Black Sea shelf. Ten libraries were successfully sequenced from a twelve-replicate field design, as samples C1 and F2 failed polymerase chain reaction (PCR) amplification. Raw reads were processed using Divisive Amplicon Denoising Algorithm 2 (DADA2), yielding 2,181 amplicon sequence variants (ASVs), of which 146 were retained after reference screening and taxonomic curation. Trimming Illumina overhangs and collapsing identical amplified 37f-region sequences, with primer-binding sites retained, yielded 62 non-redundant sequence types. Molecular affiliations were reassessed using the curated Benthic Foraminiferal Ribosomal Reference Dataset (BFR2).ResultsThe BFR2 comparison altered several initial GenBank affiliations. A prominent sequence type originally labelled Lorneia sphaerica matched both Lorneia and Hippocrepinella references equally well (98.8%), whereas a Pelosina-affiliated type showed 99.4% identity to a curated Pelosina sp. reference. Initial Vanhoeffenella-labelled hits were curated in BFR2 as other monothalamid lineages, and matches to Nummulites and Amphisorus did not support the occurrence of these larger benthic foraminifera. The 62 sequence types comprised 535,137 curated reads across ten libraries, with per-library richness of 2-18 types and marked within-station variation except for similar read profiles at SG03.DiscussionTargeted database searches did not retrieve previously deposited Black Sea molecular references assigned to Pelosina, Lorneia or Hippocrepinella. The recovered sequence types therefore represent potentially undocumented regional molecular affinities rather than confirmed species records or geographical range extensions. The documented workflow and reference-based cross-check establish a reproducible, explicitly qualified molecular inventory to guide specimen-linked taxonomy and Black Sea foraminiferal reference development.",
+    "journal": "Frontiers in Marine Science",
+    "doi": "10.3389/fmars.2026.2023543",
+    "date": "2026-12-24",
+    "authors": "Tatiana Begun",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2023543",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "18S rRNA",
+        "18s ribosomal",
+        "18s rrna"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/marine-science/rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7365,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://www.frontiersin.org/journals/marine-science/rss"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.3389/fmars.2026.2023543"
+    ]
+  },
+  {
+    "id": "10.1111/1462-2920.70526",
+    "title": "Pseudomonas Isolates From Ponds Populated With Duckweed Prevent Disease Caused by Pathogenic Pseudomonas Species",
+    "abstract": "In this study, we isolated bacteria from natural duckweed habitats and showed that they can enhance host resilience against plant pathogens under laboratory conditions. Two pond‐derived Pseudomonas isolates protected duckweed from pathogenic Pseudomonas infections and suppressed pathogen growth in vitro, suggesting that direct bacterial antagonism contributes to disease protection. These findings establish duckweed as a model for studying beneficial plant–microbe interactions and highlight the role of naturally associated bacteria in plant disease resistance.\n\nABSTRACT\nIn this study, we investigated the effect of bacteria from duckweeds' natural habitat on disease progression utilising the laboratory duckweed‐Pseudomonas pathosystem. We observed pathogenic protection when incubating sterilised laboratory duckweeds in filtered pond water. Two protective bacterial isolates recovered from the pond water, Pseudomonas nov. 5BF (5BF) and Pseudomonas kielensis (5BT), protected both Spirodela polyrhiza and Landoltia punctata from infection by Pseudomonas syringae pv. tomato DC3000 (Pst DC3000) and Pseudomonas syringae pv. syringae B728a (Pss B728a), respectively. We also demonstrated that P. nov 5BF and P. kielensis 5BT suppress Pst DC3000 in vitro, showing that protection might arise from bacterial–bacterial interactions. This work demonstrates that Pseudomonas species from duckweed's natural habitat can colonise duckweed under laboratory conditions with disease‐suppressing activities and successfully antagonise other plant pathogens outside of the host. Additionally, we provide genomes for the two Pseudomonads, providing resources for further investigations. Altogether, our work extends duckweed as a model system for multifaceted interactions, including antagonistic bacterial interactions that lead to host resilience.\n\nIn this study, we isolated bacteria from natural duckweed habitats and showed that they can enhance host resilience against plant pathogens under laboratory conditions. Two pond-derived Pseudomonas isolates protected duckweed from pathogenic Pseudomonas infections and suppressed pathogen growth in vitro, suggesting that direct bacterial antagonism contributes to disease protection. These findings establish duckweed as a model for studying beneficial plant–microbe interactions and highlight the role of naturally associated bacteria in plant disease resistance.\n\nABSTRACT\nIn this study, we investigated the effect of bacteria from duckweeds' natural habitat on disease progression utilising the laboratory duckweed-Pseudomonas pathosystem. We observed pathogenic protection when incubating sterilised laboratory duckweeds in filtered pond water. Two protective bacterial isolates recovered from the pond water, Pseudomonas nov. 5BF (5BF) and Pseudomonas kielensis (5BT), protected both Spirodela polyrhiza and Landoltia punctata from infection by Pseudomonas syringae pv. tomato DC3000 (Pst DC3000) and Pseudomonas syringae pv. syringae B728a (Pss B728a), respectively. We also demonstrated that P. nov 5BF and P.\nkielensis 5BT suppress Pst DC3000 in vitro, showing that protection might arise from bacterial–bacterial interactions. This work demonstrates that Pseudomonas species from duckweed's natural habitat can colonise duckweed under laboratory conditions with disease-suppressing activities and successfully antagonise other plant pathogens outside of the host. Additionally, we provide genomes for the two Pseudomonads, providing resources for further investigations. Altogether, our work extends duckweed as a model system for multifaceted interactions, including antagonistic bacterial interactions that lead to host resilience.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70526",
+    "date": "2026-12-24",
+    "authors": "E. L. Baggs, \nF. G. Stark, \nM. B. Tiersma, \nVianney Ahn, \nK. V. Krasileva",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70526?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "genome",
+        "microbe",
+        "resource"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7366,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1111/1462-2920.70526"
+    ]
+  },
+  {
+    "id": "10.1111/1462-2920.70513",
+    "title": "Host‐Associated Genomic Signatures in Kelp‐Isolated Vibrio coralliirubri Strains Reveal Divergent Nutrient Acquisition Gene Repertoires",
+    "abstract": "Kelp‐isolated Vibrio coralliirubri strains show a consistent absence of pvu and phn genes, related to iron and phosphorus acquisition respectively, whereas non‐kelp‐isolated V. coralliirubri isolates retain these genes.\n\nABSTRACT\nHost‐associated genome evolution in bacteria is a common process which has mainly been studied in pathogens, where such adaptation is often more rapid and pronounced than in commensal bacteria. We aimed to assess whether broad niche Vibrio coralliirubri strains isolated from kelp showed distinct genetic signatures associated with their host. Thereto, Vibrio spp. were isolated from the kelp Laminaria ochroleuca, and their whole genomes were sequenced and compared with publicly available whole genomes of V. coralliirubri strains isolated from other marine hosts. Based on a gene cluster frequency dendrogram, V. coralliirubri strains isolated from kelps were more similar to other Vibrio spp. isolated from kelps as opposed to V. coralliirubri strains isolated from other marine niches. Contrary to non‐kelp‐isolated V. coralliirubri strains, all kelp‐isolated Vibrio spp. lacked a functional phn operon, which encodes a C–P lyase. In addition, the complete pvu operon, encoding the vibrioferrin receptor and Fe3+ ABC transporter, was absent from all kelp‐isolated V. coralliirubri strains, although this difference was not significant after correction for multiple testing. Together, these findings align with the idea that host identity is associated with shifts in accessory genome content even within a single generalist bacterial species.\n\nKelp-isolated Vibrio coralliirubri strains show a consistent absence of pvu and phn genes, related to iron and phosphorus acquisition respectively, whereas non-kelp-isolated V. coralliirubri isolates retain these genes.\n\nABSTRACT\nHost-associated genome evolution in bacteria is a common process which has mainly been studied in pathogens, where such adaptation is often more rapid and pronounced than in commensal bacteria. We aimed to assess whether broad niche Vibrio coralliirubri strains isolated from kelp showed distinct genetic signatures associated with their host. Thereto, Vibrio spp. were isolated from the kelp Laminaria ochroleuca, and their whole genomes were sequenced and compared with publicly available whole genomes of V. coralliirubri strains isolated from other marine hosts. Based on a gene cluster frequency dendrogram, V. coralliirubri strains isolated from kelps were more similar to other Vibrio spp. isolated from kelps as opposed to V. coralliirubri strains isolated from other marine niches. Contrary to non-kelp-isolated V. coralliirubri strains, all kelp-isolated Vibrio spp. lacked a functional phn operon, which encodes a C–P lyase. In addition, the complete pvu operon, encoding the vibrioferrin receptor and Fe3+ ABC transporter, was absent from all kelp-isolated V. coralliirubri strains, although this difference was not significant after correction for multiple testing. Together, these findings align with the idea that host identity is associated with shifts in accessory genome content even within a single generalist bacterial species.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70513",
+    "date": "2026-12-23",
+    "authors": "Sofie Peeters, \nWillem Stock, \nJoana De Lemos Filipe, \nSofie D'Hondt, \nAschwin H. Engelen, \nOlivier De Clerck",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70513?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Vibrio",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7367,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1111/1462-2920.70513"
+    ]
+  },
+  {
+    "id": "10.1111/1462-2920.70483",
+    "title": "Issue Information",
+    "abstract": "",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70483",
+    "date": "2026-12-23",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70483?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7368,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1111/1462-2920.70483"
+    ]
   }
 ]
