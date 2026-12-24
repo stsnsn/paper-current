@@ -447667,5 +447667,297 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "パンゲノムリファレンスグラフ用インタラクティブブラウザ",
     "abstract_ja": "Human Pangenome Reference Consortium (HPRC) による初のヒトパンゲノムリファレンスの公開は、ヒトの遺伝的多様性をより体系的に表現することを可能にし、従来の線形リファレンスゲノムに依存する解析に固有のバイアスを低減することで、ゲノミクス解析に変革をもたらす可能性を秘めている。パンゲノムグラフの規模と範囲が拡大し続ける中、アノテーショントラックと共にパンゲノムグラフを可視化するツールは、後続の解析への導入において極めて重要である。本稿では、UCSD Pangenome Browser (https://pangenome.ucsd.edu) を紹介する。これは、指定した遺伝子やゲノム領域のパンゲノムグラフを、他のゲノムアノテーションと共に様々な解像度で高速に表示できるインタラクティブなパンゲノム可視化プラットフォームである。本ブラウザは、HPRCリリース2に含まれる主要なデータソースをサポートし、新規の線形レイアウトアルゴリズムを用いたものを含む様々な解像度でグラフ構造を可視化するほか、アセンブリ固有の遺伝子アノテーション、点群局所祖先推論 (PCLAI)、および集団メタデータを含むメタデータをレンダリングする。パンゲノムブラウザのインタラクティブな設計は、個々のアセンブリに基づくグラフとアノテーション間の容易なナビゲーションとアライメントを容易にし、GRCh38およびT2T-CHM13リファレンスとの後方互換性を実現している。本稿では、ゲノムの医学的に関連のある領域について、HPRCリリース2のデータを用いた可視化例を示す。総じて、UCSD Pangenome BrowserはHPRCのパンゲノムリソースの有用性を高め、より広範な研究コミュニティにとってパンゲノム可視化のアクセシビリティを大幅に向上させるものである。"
+  },
+  {
+    "id": "10.64898/2026.12.19.775443",
+    "title": "An integrated type VI secretion / type I fimbriae system coordinates attachment and secretion as part of a two-component-system-controlled bacterial lifestyle switch",
+    "abstract": "Type VI secretion systems (T6SS) allow bacteria to inject effector proteins into neighboring cells, but require direct contact with their targets. Attachment is therefore essential for effector injection, yet how bacteria coordinate secretion and attachment remains poorly understood. The single T6SS of Yersinia enterocolitica is encoded across two neighboring operons, both of which harbor type I fimbriae (T1F) genes. The system is inactive under standard laboratory conditions, but a spontaneous mutation in the histidine kinase of a two-component system leads to its constitutive expression and assembly. Beyond the integrated T6SS/T1F locus, this mutation strongly upregulates further attachment systems and drastically downregulates flagella and chemotaxis, indicating a switch from a motile, planktonic lifestyle to an adherent, secretion-active state. Electron and fluorescence microscopy revealed abundant extracellular fimbriae and a dense arrangement of T6SS structures. Proteomics analyses delineated the involved regulons and identified a secreted RNase-fold effector. As this genetic arrangement is conserved across diverse bacteria, the integration of secretion and attachment systems described here may represent a common strategy for adapting to changing conditions.",
+    "journal": "",
+    "doi": "10.64898/2026.12.19.775443",
+    "date": "2026-12-22",
+    "authors": "Götz, K., Roh, N., Pintor, K., Gonzalez Sierra, S., Schindler, D., Treuner-Lange, A., Glatter, T., Diepold, A.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775443v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [
+          "plankton"
+        ],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7374,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.19.775443"
+    ],
+    "translation": {
+      "title": {
+        "hash": "97034409442503b21b4924005f5f7ae6c4c2471a525767e905154801eedfc266",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:31:52.968429+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3bf62898ecd94ad371ea485e387a456621f00f46df5809085c7522518313f273",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:31:52.968429+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "統合型タイプVI分泌／タイプI線毛系は、2成分系によって制御される細菌の生活様式スイッチの一環として、付着と分泌を協調させている。",
+    "abstract_ja": "タイプVI分泌システム（T6SS）は、細菌が隣接する細胞にエフェクタータンパク質を注入することを可能にするが、標的との直接的な接触を必要とする。したがって、エフェクターの注入には付着が不可欠であるが、細菌がいかにして分泌と付着を協調させているのかについては、依然として十分に解明されていない。Yersinia enterocoliticaの単一のT6SSは、隣接する2つのオペロンにわたってコードされており、その両方にタイプI線毛（T1F）遺伝子が存在する。このシステムは標準的な実験室条件下では不活性であるが、2成分系のヒスチジンキナーゼに自発的な変異が生じると、構成的発現と組み立てが誘導される。統合されたT6SS/T1F遺伝子座の外側では、この変異がさらに多くの付着システムを強力に亢進させる一方で、鞭毛と走化性を劇的に低下させており、運動性のプランクトン生活から付着性の分泌活性状態への転換を示している。電子顕微鏡および蛍光顕微鏡観察により、豊富な細胞外線毛とT6SS構造の高密度な配置が明らかになった。プロテオミクス解析により、関与するレギュロンが画定され、分泌型RNaseフォールドエフェクターが同定された。この遺伝的配置は多様な細菌間で保存されているため、ここで述べた分泌システムと付着システムの統合は、変化する環境に適応するための共通の戦略である可能性がある。"
+  },
+  {
+    "id": "10.64898/2026.12.20.775633",
+    "title": "Molecular Surveillance of Peridomestic Argasid Ticks Reveals Borrelia puertoricensis Infected Alectorobius kelleyi Bat Ticks in Nebraska, USA",
+    "abstract": "We investigated argasid ticks collected from human dwellings in Nebraska, Pennsylvania, and Wisconsin from 2021-2026. Morphologic and molecular analyses identified all specimens as the bat tick, Alectorobius kelleyi. Pathogen screening detected the A. kelleyi rickettsial endosymbiont and Borrelia puertoricensis. A metagenomic analysis identified B. puertoricensis that was more closely related to a human-derived isolate from Wisconsin than to isolates from Mexico and Panama. Vertebrate 12S rDNA sequencing identified big brown bat (Eptesicus fuscus), house mouse (Mus musculus), and dog (Canis lupus familiaris) DNA in B. puertoricensis-positive ticks. These findings provide further evidence of an enzootic cycle involving a distinct B. puertoricensis genotype in the United States, complementing previous reports of B. puertoricensis-positive Mexican free-tailed bats in Oklahoma and a human case in Wisconsin. Our findings underscore the importance of improving recognition of A. kelleyi and its public health risk among extension educators, clinicians, public health entomologists, and pest control professionals.",
+    "journal": "",
+    "doi": "10.64898/2026.12.20.775633",
+    "date": "2026-12-22",
+    "authors": "Kneubehl, A. R., Shellman, M., Lee, X., Green, J. M., Bottazzi, M. E., Hotez, P. J., Lopez, J. E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775633v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7375,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.20.775633"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e258244917a193b43be74220642d1b16258e314863b5fa673bfbec39d699402b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:31:52.968429+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a87af511885fd7ba77ba451ed723acb0d8795fe0169256ff80a36630b53a47b8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:31:52.968429+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "家庭周辺のマダニ類の分子サーベイランスにより、米国ネブラスカ州におけるBorrelia puertoricensis感染アレクトロビウス・ケレイコウモリマダニが明らかになった",
+    "abstract_ja": "2021年から2026年にかけて、ネブラスカ州、ペンシルベニア州、およびウィスコンシン州の住宅から採集されたツツガムシ類を調査した。形態学的および分子生物学的解析により、すべての検体がコウモリツツガムシ（Alectorobius kelleyi）と同定された。病原体スクリーニングでは、A. kelleyiのリケッチア内共生体およびBorrelia puertoricensisが検出された。メタゲノム解析により、B. puertoricensisが同定され、これはメキシコやパナマの分離株よりも、ウィスコンシン州由来の分離株により近縁であることが示された。脊椎動物12S rDNAシーケンシングにより、B. puertoricensis陽性のツツガムシから、オオブラウンコウモリ（Eptesicus fuscus）、ハツカネズミ（Mus musculus）、およびイヌ（Canis lupus familiaris）のDNAが同定された。これらの知見は、米国において固有のB. puertoricensis遺伝子型が関与する風土病サイクルが存在するさらなる証拠となるものであり、オクラホマ州におけるB. puertoricensis陽性のメキシコオヒキコウモリおよびウィスコンシン州におけるヒト症例に関する既報を補完するものである。本研究の結果は、普及教育者、臨床医、公衆衛生昆虫学者、および害虫駆除専門家の間で、A. kelleyiおよびその公衆衛生上のリスクに対する認識を高めることの重要性を強調するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.20.775624",
+    "title": "Conductive materials prime partners for electric syntrophy",
+    "abstract": "Conductive materials accelerate methane production in anaerobic digesters and other methanogenic environments, and the gains are attributed to stimulation of direct interspecies electron transfer (DIET). No study has separated the effect of the material from that of the syntrophic partner. Here we compared the transcriptomes of Geobacter metallireducens and Methanosarcina barkeri grown in cocultures and monocultures with and without magnetite or granular activated carbon (GAC). Both materials accelerated syntrophic but not acetoclastic methanogenesis. In G. metallireducens, the materials alone induced periplasmic and porin-cytochrome conduits and repressed the pilin genes. Cocultivation raised the same conduits further, while engaging few additional cytochromes, indicating that the materials prime the electron-donating partner for electric syntrophy. This preconditioning could contribute to the shorter lag phase of particle-amended cocultures. M. barkeri required few transcriptional changes for syntrophy, with its core methanogenesis genes unchanged. Cocultivation and GAC induced Co, Ni, and Cu acquisition systems, consistent with a greater metal demand during electron uptake. Cocultivation also induced cell surface and extracellular proteins, suggesting cell surface rearrangements during syntrophic growth. Conductive materials therefore prime the bacterium for extracellular electron transfer and reshape the archaeon in a material-specific manner, challenging the assumption that they simply accelerate an existing DIET physiology.",
+    "journal": "",
+    "doi": "10.64898/2026.12.20.775624",
+    "date": "2026-12-22",
+    "authors": "Anestis, K., Di Mattia, C., Rotaru, A.-E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775624v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaeon",
+        "bacterium",
+        "methanogen",
+        "methanogenesis",
+        "methanogenic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7376,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.20.775624"
+    ],
+    "translation": {
+      "title": {
+        "hash": "05c5929beab969d677aea59847972e264d4a659ad2ece87cf2f684c7bc031ef0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:31:52.968429+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e32cbc44779feb96ad02de687e752b472b775a3b2a6aff3c25d679300c9ea4bb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:31:52.968429+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "導電性材料は電気的共振の主要なパートナーである",
+    "abstract_ja": "導電性材料は、嫌気性消化槽やその他のメタン生成環境においてメタン生成を促進し、その効果は直接的な種間電子伝達（DIET）の刺激に起因すると考えられている。これまで、材料の効果と共生パートナーの効果を分離して検討した研究はない。本研究では、磁鉄鉱または粒状活性炭（GAC）の有無による共培養および単培養で増殖させたGeobacter metallireducensおよびMethanosarcina barkeriのトランスクリプトームを比較した。両材料ともに、酢酸分解型メタン生成ではなく共生型メタン生成を促進した。G. metallireducensにおいては、材料単独でペリプラズムおよびポリン-シトクロム導管を誘導し、ピリン遺伝子を抑制した。共培養では、追加のシトクロムをほとんど関与させることなく、同様の導管をさらに増加させた。これは、材料が電子供与パートナーを電気的共生に向けてプライミングすることを示している。この前処理は、粒子添加共培養におけるラグ期の短縮に寄与している可能性がある。M. barkeriでは、中核となるメタン生成遺伝子に変化はなく、共生のための転写変化はほとんど認められなかった。共培養およびGACはCo、Ni、およびCuの獲得系を誘導し、これは電子取り込み時の金属需要の増大と一致していた。また、共培養は細胞表面および細胞外タンパク質を誘導し、共生増殖過程における細胞表面の再編成が示唆された。したがって、導電性材料は細菌を細胞外電子伝達に向けてプライミングし、材料固有の様式で古細菌をリシェイプしており、単に既存のDIET生理を加速させているという仮定に疑問を投げかけるものである。"
+  },
+  {
+    "id": "10.64898/2026.12.20.775652",
+    "title": "High-resolution dual phage-bacteria lineage tracking reveals coevolutionary dynamics",
+    "abstract": "Coevolution continually shapes the diversity of life in Darwin s entangled bank, but the complex process of reciprocal selection is difficult to directly observe. To resolve these dynamics, we developed dual-barcoding technology and tracked 130,000 bacteriophage lambda and 400 Escherichia coli lineages across 17 replicate coevolution experiments. Intense reciprocal selection rapidly generated ecological diversity, with bacterial lineages that differed in viral susceptibility coexisting for many generations. Remarkably, fluctuations in viral abundance were associated with bacterial lineages at frequencies as low as 0.001%, revealing a striking decoupling of ecological importance and relative abundance. When viruses evolved to exploit a new receptor, differences in bacterial susceptibility collapsed and selection among host lineages was abruptly reorganized. Our findings reveal the hidden ecological complexity generated by coevolution and suggest that evolutionary innovations are ecological regime-changing events that reorganize interactions and selection across populations.",
+    "journal": "",
+    "doi": "10.64898/2026.12.20.775652",
+    "date": "2026-12-22",
+    "authors": "Koderi Valappil, S., Johnson, M., Murray, I., Selvakumar, H., Piya, D., Alayouni, M., Maucourt, F., Orihuela, B., Deutschbauer, A., Roux, S., Arkin, A. P., Meyer, J. R., Koskella, B., Mutalik, V. K.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775652v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "phage",
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7377,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.20.775652"
+    ],
+    "translation": {
+      "title": {
+        "hash": "55825130df2ab39eade41e8ce0fb7c4cdcbeda1f81074426e40c6f8ed6dc1029",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:31:52.968429+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1c2251254044722f55eec306f018de5f0bc7f99f5580049ba7cf3420bd4555e9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:31:52.968429+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "高解像度のファージ・細菌二系統追跡により明らかになった共進化ダイナミクス",
+    "abstract_ja": "共進化は、ダーウィンの「もつれた岸辺」における生命の多様性を絶えず形作っているが、相互選択という複雑なプロセスを直接観察することは困難である。こうした動態を解明するため、我々はデュアルバーコーディング技術を開発し、17回の共進化再現実験にわたって、13万株のバクテリオファージλ系統と400株の大腸菌系統を追跡した。激しい相互選択が生態学的多様性を急速に創出し、ウイルス感受性が異なる細菌系統が多くの世代にわたって共存した。特筆すべきことに、ウイルス量の変動は細菌系統とわずか0.001%という低い頻度で関連しており、生態学的重要性と相対的存在量の顕著な脱結合が明らかになった。ウイルスが新たな受容体を利用すべく進化すると、細菌の感受性の差は消失し、宿主系統間の選択が突如として再編成された。本研究の知見は、共進化によって生み出される潜在的な生態学的複雑性を明らかにするとともに、進化上の革新が、個体群間の相互作用と選択を再編成する生態学的レジームチェンジ事象であることを示唆している。"
   }
 ]
