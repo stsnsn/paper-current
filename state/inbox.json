@@ -657749,5 +657749,61 @@
     "related_dois": [
       "10.3390/v18111219"
     ]
+  },
+  {
+    "id": "10.1186/s13059-026-04393-4",
+    "title": "Benchmarking large-scale single-cell RNA-seq analysis finds that algorithmic and infrastructure factors drive pipeline performance",
+    "abstract": "Background\n                     The increasing size of single-cell RNA sequencing (scRNA-seq) datasets poses major computational challenges. Scalability, efficiency, and accuracy guide the choice of workflow. Five widely used analysis frameworks (Seurat, OSCA, scrapper, Scanpy, and rapids_singlecell) differ in algorithmic and infrastructural choices that may critically impact performance.\n                  \n                     Results\n                     We systematically compare these workflows on a 1.3 million and a 4.2 million cell dataset for scalability and on four smaller datasets with ground truth labels for clustering accuracy. Using principal component analysis (PCA) as a case study, we evaluate six singular value decomposition (SVD) algorithms (exact, ARPACK, IRLBA, randomized, Jacobi, and incremental PCA) across data representations (dense, sparse, HDF5) and hardware (CPU vs GPU). We then evaluate full frameworks in terms of scalability and agreement among methods, highlighting the role of individual steps. SVD methods show high concordance, with negligible loss of accuracy in truncated approaches. GPU-based computation provides a $$15\\times$$ speed-up over the best CPU methods. On CPU, ARPACK and IRLBA are the most efficient for sparse matrices, while randomized SVD performs best for HDF5-backed data. Among full pipelines, rapids_singlecell is the fastest, whereas OSCA and scrapper achieve the highest clustering accuracy (ARI up to 0.97) in datasets with known cell identities.\n                  \n                     Conclusions\n                     Scalability in scRNA-seq analysis depends critically on both algorithmic and infrastructural factors. GPU acceleration and optimized BLAS/LAPACK configurations enhance performance, while algorithmic choices, such as the selection of highly variable genes, strongly affect accuracy. Our benchmarks offer practical guidelines for efficient and reliable analysis of large-scale single-cell datasets.",
+    "journal": "Genome Biology",
+    "doi": "10.1186/s13059-026-04393-4",
+    "date": "2026-12-24",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://link.springer.com/article/10.1186/s13059-026-04393-4",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "algorithm",
+        "benchmark",
+        "pipeline"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "RNA",
+          "algorithm",
+          "benchmark",
+          "pipeline"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://link.springer.com/search.rss?facet-journal-id=13059",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7354,
+    "collected_at": "2026-12-24T03:24:58.762482+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://link.springer.com/search.rss?facet-journal-id=13059"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1186/s13059-026-04393-4"
+    ]
   }
 ]
