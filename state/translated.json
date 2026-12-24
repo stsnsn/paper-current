@@ -446152,5 +446152,283 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "微生物生態学におけるr/K選択説に関する誤解：環境修復のための実践的ガイド",
     "abstract_ja": "要旨 古典的なr/K選択理論は、微生物群集における汚染や環境攪乱の程度の指標化、群集遷移の傾向予測、および環境修復のための機能的コンソーシアムの合理的構築に向けた生態学的基盤の提供として、これまで段階的に適用されてきた。微生物のr/K戦略家および戦略を同定する現行の手法には、数多くの限界が存在する。本研究では、富栄養/貧栄養環境、あるいは群集における確率的/中核的役割に基づく微生物r/K戦略家の同定手法に対し、理論的説明とデータによる裏付けをもって反論した。r/K戦略家と戦略の相違に関する深い理解に基づき、本研究では、実験室での増殖速度、呼吸速度、または基質親和性によるr/K戦略定量化手法の不備をさらに解明した。最後に、生殖に向けたエネルギー/基質配分に直接結びついた指標を用いた、戦略家/戦略測定プロトコルを提案した。さらに、特定の「最適条件」下で検出された生殖指標をr/K戦略家またはK戦略家の指標として採用し、一方で、in-situの自然条件または模擬条件下で検出された指標をr/K戦略度の定量化に優先的に用いた。本研究は、曖昧な概念を明確化し、微生物生態学におけるr/K戦略家の同定およびその戦略的バイアスの定量化に関する基礎的な知見を提供した。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag381",
+    "title": "Dietary shift caused dramatic decline in gut microbiota diversity and temporal stability with outbreaks of opportunistic species in a small herbivore",
+    "abstract": "AbstractEnvironmental perturbations are known to cause biodiversity loss and instability in ecological systems, but the underlying mechanisms remain unclear. Here, we used gut microbiota as a model system to study how dietary shift-induced environmental perturbations drive community dynamics of the gut microbiota of Brandt's vole (Lasiopodomys brandtii) for 60 consecutive days. A large dataset with 960 metagenomes from 16 individuals was generated and analyzed. We find shifts to less-favorable and favorable foods induced abrupt reductions in gut microbial temporal stability and diversity, accompanied by outbreaks of several opportunistic pathogens within an approximately 10-day transition period. In contrast, gut microbiota composition during pre- and post-perturbation stable stages was mainly determined by diet type. During the transition, diet shifts were associated with declines in diet-specific microbes, accompanied by rapid increases in opportunistic species and depletion of non-diet-specific species. The host IgA immune response increased significantly following pathogen outbreaks. Our findings indicate that biodiversity loss under perturbation can promote opportunistic species outbreaks, while elevated host IgA immune response following pathogen outbreaks may contribute to the subsequent restoration of microbial diversity and stability. This study reveals novel mechanisms of gut microbial community dynamics, with implications for animal and human health management via microbiota modulation under rapid dietary changes.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag381",
+    "date": "2026-12-24",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag381/9285726?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomes",
+        "microbe",
+        "microbes",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7371,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/ismeco/ycag381"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9c02bfaa3a8d353050856824bd1b1fff079a68439ec66404d6b6785f0f176feb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:17:46.349726+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d18573998aff0f96836996545bd7a0cae3b8b7c9cb20f93c3529e17cc05a3d75",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:17:46.349726+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "食性の変化により、小型草食動物において腸内細菌叢の多様性と時間的安定性が著しく低下し、日和見種の大発生が認められた。",
+    "abstract_ja": "要旨環境摂動は生態系における生物多様性の喪失と不安定化を引き起こすことが知られているが、その根底にあるメカニズムは依然として不明である。本研究では、腸内微生物叢をモデル系として用い、食餌の変化によって誘発された環境摂動が、Brandt's vole（Lasiopodomys brandtii）の腸内微生物叢の群集動態を60日間連続してどのように駆動するかを検討した。16個体から得られた960個のメタゲノムを含む大規模なデータセットを作成し、解析を行った。その結果、より好ましくない食物および好ましい食物への切り替えにより、腸内微生物の時間的安定性と多様性が急激に低下し、約10日間の移行期間中に複数の日和見病原体のアウトブレイクが伴うことがわかった。対照的に、摂動前後の安定段階における腸内微生物叢の組成は、主に食餌の種類によって決定されていた。移行期間中、食餌の変化は食餌特異的微生物の減少と関連しており、それに伴い日和見種が急速に増加し、非食餌特異的種が減少した。病原体のアウトブレイク後、宿主のIgA免疫応答が有意に亢進した。本研究の知見は、摂動下での生物多様性の喪失が日和見種のアウトブレイクを促進し得る一方で、病原体のアウトブレイク後の宿主IgA免疫応答の亢進が、その後の微生物多様性と安定性の回復に寄与し得ることを示している。本研究は、腸内微生物群集動態の新たなメカニズムを明らかにしたものであり、急速な食餌変化下における微生物叢の調節を介した動物およびヒトの健康管理への示唆を与えるものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1379",
+    "title": "An integrated genome-wide resource reveals distinct replication environments of DNA breakage in human cancer cell lines",
+    "abstract": "AbstractReplication stress drives cancer genome instability, yet conclusions linking replication dynamics to DNA breakage often rely on datasets generated in different cell types. We established an integrated, lineage-controlled resource of DNA breaks and replication features in U2-OS and HeLa cells under steady-state conditions and prolonged low-dose DNA polymerase inhibition. Nascent transcription was measured in untreated cells of both lines, and R-loops were mapped in U2-OS cells. We found that prolonged mild replication stress induced cell-type-specific shifts in replication features. Endogenous DNA breaks accumulated at origin-rich, R-loop-enriched initiation zones, whereas prolonged polymerase inhibition redirected breakage toward origin-poor, late-replicating domains, forming recurrent DNA break clusters (RDCs), some of which were cell-type-specific. RDCs occurred within long, weakly transcribed gene bodies, partially overlapped with common fragile sites, and were depleted of R-loops. Mapping DNA breaks in MUS81- and GEN1-knockout cells revealed altered breakage at RDCs. Notably, MUS81 deficiency significantly altered replication features in U2-OS cells. MUS81 re-expression induced S-phase arrest independently of its catalytic activity, while its endonuclease activity suppressed DNA breakage at RDCs. This resource highlights cell-type and context-specificity as a critical factor in replication-associated genome fragility and provides a framework for understanding how cellular context shapes DNA breakage.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1379",
+    "date": "2026-12-24",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1379/9283242?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "genome",
+        "resource"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7405,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/nar/gkag1379"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7ff517266ffa1c77c803f7ccdc750bd6d6e8c4d7a11168b4103a6c74879254ff",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:17:46.349726+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "09c5b086a70ebea19ccf1086acab319c65a323fc511e00073950beffeed1c38f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:17:46.349726+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "統合的なゲノムワイドリソースにより、ヒトがん細胞株におけるDNA切断の特異的な複製環境が明らかになった。",
+    "abstract_ja": "要旨：複製ストレスはがんゲノムの不安定性を誘発するが、複製動態とDNA切断を結びつける結論は、多くの場合、異なる細胞種で生成されたデータセットに基づいている。我々は、定常状態および長期の低用量DNAポリメラーゼ阻害条件下におけるU2-OS細胞およびHeLa細胞のDNA切断および複製特徴に関する、統合的かつ系統制御されたリソースを構築した。両系統の未処理細胞において初期転写を測定し、U2-OS細胞ではRループをマッピングした。その結果、長期の軽度な複製ストレスが、細胞種特異的な複製特徴の変化を誘発することが明らかになった。内因性DNA切断は、起点に富みRループが濃縮された開始領域に蓄積した一方、長期のポリメラーゼ阻害は切断を起点に乏しく複製後期のドメインへと誘導し、反復的なDNA切断クラスター（RDCs）を形成した。これらのRDCsの一部は細胞種特異的であった。RDCsは、長く転写活性の低い遺伝子体内に存在し、共通の脆弱部位と部分的に重複しており、Rループを欠いていた。MUS81およびGEN1ノックアウト細胞におけるDNA切断のマッピングにより、RDCsにおける切断の変化が明らかになった。特筆すべきは、MUS81欠損がU2-OS細胞の複製特徴を有意に変化させた点である。MUS81の再発現は、触媒活性とは独立してS期停止を誘導した一方、そのエンドヌクレアーゼ活性はRDCsにおけるDNA切断を抑制した。本リソースは、細胞種およびコンテキスト特異性が複製関連のゲノム脆弱性における重要な要因であることを浮き彫りにし、細胞コンテキストがDNA切断をどのように形作るかを理解するための枠組みを提供するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1376",
+    "title": "CARM1-catalyzed H3R17me2a orchestrates DNA repair with CHD7",
+    "abstract": "AbstractDNA double-strand break (DSB) repair requires dynamic chromatin remodeling, but how histone modifications direct this process remains unclear. Here, we identify coactivator-associated arginine methyltransferase 1 (CARM1) as a damage-responsive chromatin regulator that catalyzes asymmetric dimethylation of histone H3 at arginine 17 (H3R17me2a) and recruits chromodomain helicase DNA-binding protein 7 (CHD7) to promote chromatin relaxation and homologous recombination (HR). Following irradiation, CARM1 accumulated on damaged chromatin and induced local H3R17me2a enrichment at DSBs. Mechanistically, ChIP-qPCR, peptide pull-down, and domain-mapping analyses showed that CHD7 preferentially recognizes H3R17me2a through its CHRO1 and HELICc regions, thereby promoting chromatin relaxation and BRCA1/RAD51 recruitment. Disruption of CARM1 catalytic activity, H3R17 methylation, or CHD7 function impaired HR, compromised genome stability, and increased radiosensitivity. Moreover, pharmacological CARM1 inhibition enhanced sensitivity to PARP inhibition across multiple cancer cell lines. These findings establish a CARM1–H3R17me2a–CHD7 writer–mark–remodeler axis that couples damage-induced arginine methylation to chromatin remodeling and HR, and identify CARM1 as a potential therapeutic target for sensitizing DNA repair-proficient tumors to PARP inhibition.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1376",
+    "date": "2026-12-24",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1376/9283241?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7406,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/nar/gkag1376"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e69027f4765a419b0b49e3892c01b6d3ab927a888cbc5dd2aa462a35e05c85b2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:17:46.349726+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f58f246a9ccbe7cf29e70c3cdd84ae78aade8b4246455bb586a5312f7eab7581",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:17:46.349726+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "CARM1触媒型H3R17me2aはCHD7とともにDNA修復を制御する",
+    "abstract_ja": "抄録DNA二本鎖切断（DSB）修復には動的なクロマチンリモデリングが必要であるが、ヒストン修飾がこの過程をどのように制御しているかは不明である。本研究では、共活性化因子関連アルギニンメチルトランスフェラーゼ1（CARM1）を、ヒストンH3のアルギニン17部位における非対称ジメチル化（H3R17me2a）を触媒し、クロマドメインヘリカーゼDNA結合タンパク質7（CHD7）を動員してクロマチン緩和と相同組換え（HR）を促進する損傷応答性クロマチン調節因子として同定した。照射後、CARM1は損傷クロマチンに蓄積し、DSB部位における局所的なH3R17me2aの濃縮を誘導した。機序的には、ChIP-qPCR、ペプチドプルダウン、およびドメインマッピング解析により、CHD7がCHRO1およびHELICc領域を介してH3R17me2aを優先的に認識し、それによってクロマチン緩和とBRCA1/RAD51の動員を促進することが示された。CARM1の触媒活性、H3R17メチル化、またはCHD7機能の阻害は、HRを障害し、ゲノム安定性を損ない、放射線感受性を亢進させた。さらに、薬理学的CARM1阻害は、複数のがん細胞株においてPARP阻害に対する感受性を高めた。これらの知見は、損傷誘導性アルギニンメチル化をクロマチンリモデリングおよびHRに連動させるCARM1–H3R17me2a–CHD7ライター–マーク–リモデラー軸を確立するものであり、DNA修復能の高い腫瘍のPARP阻害に対する感受性を高めるための潜在的な治療標的としてCARM1を同定するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1403",
+    "title": "Stabilizing nucleolar heterochromatin by Dicer suppresses Dux-dependent 2C-like reprogramming in mouse embryonic stem cells",
+    "abstract": "AbstractDicer is widely known for cytoplasmic microRNA/small interfering RNA (siRNA) processing via its RNase Ⅲ activity, yet its nuclear non-canonical functions remain poorly understood. Here, we uncover a non-canonical role of Dicer in safeguarding nucleolar integrity and stabilizing perinucleolar heterochromatin silencing of the Dux cluster to suppress 2C-like totipotent reprogramming in mouse embryonic stem cells (mESCs), largely independent of its endoribonuclease-dependent de novo small-RNA biogenesis activity. Dicer depletion disrupts nucleolar architecture integrity and relocates the Dux cluster to transcriptionally permissive nucleoplasm, alleviating nucleolar-based Dux repression and triggering Dux-dependent activation of the 2C-like transcriptome. Mechanistically, Dicer physically interacts with and stabilizes the H3K9 methylation supercomplex, and sustains DNA methylation and H3K9me3 repressive marks at the Dux cluster to enforce its silencing. Destabilization of this epigenetic machinery upon Dicer loss drives Dux derepression, while targeted restoration of either DNA methylation or H3K9me3 at the Dux promoter reverses the upregulation of Dux and the 2C-like transcriptome in Dicer-KO mESCs. Together, our study expands the non-canonical functions of Dicer beyond RNA processing and establishes a Dicer–perinucleolar heterochromatin axis governing Dux expression and the totipotency transition.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1403",
+    "date": "2026-12-24",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1403/9283239?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7407,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/nar/gkag1403"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b3ea826426e88841abdbec8b701ea7f983fa19efa3c3fd94094496303572bfc8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:17:46.349726+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c7315636785aa3ea4797f8a31931ee629f6b332bcb37f51a30e2d0b4fef1c379",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:17:46.349726+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Dicerによる核小体ヘテロクロマチンの安定化は、マウス胚性幹細胞におけるDux依存的な2C様リプログラミングを抑制する。",
+    "abstract_ja": "要旨Dicerは、そのRNase III活性による細胞質内マイクロRNA/小干渉RNA（siRNA）プロセシングで広く知られているが、核内における非正準的な機能については依然として十分に解明されていない。本研究では、マウス胚性幹細胞（mESCs）において、Dicerがエンドリボヌクレアーゼ依存的なde novo小分子RNA生合成活性とはほぼ独立して、核小体の完全性を維持し、Duxクラスターの核小体周囲ヘテロクロマチンサイレンシングを安定化させることで、2C様全能性リプログラミングを抑制するという非正準的な役割を明らかにした。Dicerの枯渇は核小体構造の完全性を損ない、Duxクラスターを転写許容的な核質へと再配置することで、核小体ベースのDux抑制を緩和し、Dux依存的な2C様トランスクリプトームの活性化を誘発する。機構的には、DicerはH3K9メチル化スーパーコンプレックスと物理的に相互作用してこれを安定化させ、DuxクラスターにおけるDNAメチル化およびH3K9me3抑制標識を維持することで、そのサイレンシングを強制する。Dicerの喪失に伴うこのエピジェネティック機構の不安定化はDuxの脱抑制をもたらす一方、DuxプロモーターにおけるDNAメチル化またはH3K9me3のいずれかを標的として回復させると、Dicer-KO mESCsにおけるDuxおよび2C様トランスクリプトームの発現上昇が逆転する。以上の知見を総合すると、本研究はDicerの非正準的な機能をRNAプロセシングの枠を超えて拡張し、Dux発現および全能性移行を制御するDicer–核小体周囲ヘテロクロマチン軸を確立するものである。"
   }
 ]
