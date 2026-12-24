@@ -446233,5 +446233,303 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ヒ素汚染水田土壌条件下におけるヒ酸酸化細菌Achromobacter xylosoxidans YYS001によるイネ各種のヒ素毒性および転流の制御",
     "abstract_ja": "ヒ素［As(III)］酸化細菌（AOB）は、イネにおけるヒ素（As）の植物毒性を軽減できるが、イネ品種と土壌Asが共同してAOBによる浄化効果をどのように調節しているかは不明である。本研究では、Achromobacter xylosoxidans YYS001を背景（1.23 mg/kg, BKs）、培地（51.23 mg/kg, MAs）、および高（101.23 mg/kg, HAs）As汚染水田土壌に接種し、インディカYLY911、ジャポニカNJ5055、およびハイブリッドイネYY1540を栽培して、AOB–品種–Asの三者間調節相互作用を検討した。その結果、土壌As濃度が高いほど、根圏As(III)濃度とAOB存在量が増加することが示された。イネ品種間の最も根本的な違いは、YYS001の定着にあった。HAs条件下での成熟期において、YYS001の定着効率はジャポニカ（3.40 × 10⁷細胞/g）で最も高く、次いでインディカYLY911（2.85 × 10⁷細胞/g）、ハイブリッドイネ（2.21 × 10⁷細胞/g）の順であった。しかし、AOBの機能性は、定着効率だけでなく根圏As(III)濃度によっても決定された。HAs条件下では、インディカはYYS001の定着率こそ低かったものの、その根圏が最大のAs(III)基質を供給した。この基質供給により、YYS001接種後の根圏As(III)濃度の最大の低下（最大84.30%）が実現し、結実が回復したが、粒内無機As（iAs）は依然として0.36 mg/kgに達した。HAs条件下では、YYS001の定着率が最も高く、かつ根圏へのAs(III)供給量が少なかったジャポニカにおいて、最大の粒内iAs低減（26.37%）と最も顕著な根成長促進（67.78%）が認められた。ハイブリッドイネは、最も大幅な草丈増加（9.27%）と20.78%の粒内iAs低減を示した。総じて、これらの結果は、すべてのイネ品種がAOB接種の恩恵を受けることを示した。AOBの定着と根圏環境が共同して、異なる品種間における浄化効果を決定していた。高Asストレス下では、AOB単独では安全な粒内iAsレベルを保証できなかったため、AOBを適切な品種と組み合わせることは、粒内Asの軽減と収量安定性を両立させる有望な戦略となる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag685",
+    "title": "LyraMHC: a unified state-space framework for peptide-MHC binding and TCR recognition.",
+    "abstract": "Peptide-major histocompatibility complex (MHC) binding and T cell receptors (TCRs) recognition serve as the gateway to distinguish self from nonself antigens; these key components include the peptide-MHC-I (pMHC-I) complex and the TCR. Thus, accurate prediction of pMHC-I complex and TCR recognition is fundamental to tumor immunity and vaccine development. However, identifying neoantigens is a needle-in-a-haystack problem in traditional wet laboratory methods; the alternative way is computational simulation of this process, especially deep learning, which can finesse the time-consuming problem. Current computational methods have struggled with the extensive human leukocyte antigen polymorphism and the long-tail distribution of TCR-pMHC-I binding pairs. Here, we introduce LyraMHC, a unified sequence modeling framework that integrates state-space models (SSMs) with a bidirectional gated cross-attention mechanism. The experimental results demonstrate that LyraMHC consistently outperforms existing state-of-the-art methods on both pMHC and pMHC-TCR tasks. Notably, LyraMHC exhibits exceptional robustness across diverse encoding schemes and even after ablation. In the pMHC-TCR task, the SSMs enable direct fine-tuning from the encoder of the pMHC task, maintaining robust performance. Furthermore, LyraMHC offers high scalability, providing an efficient computational platform for large-scale neoantigen screening and personalized immunotherapy design.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag685",
+    "date": "2026-11-01",
+    "authors": "Li Y, Lin Y, Chen D, Zou Q, Zhou X.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43197957",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13876973",
+    "pmid": "43197957",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "sequence"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6752,
+    "collected_at": "2026-12-24T11:27:36.701879+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/bib/bbag685"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a5cbbc40f1d3e1417f0f8fe4e47aed14d4af1733fe75591a2bb7223312e17035",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:06:30.781166+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2e1e19cb55b26b1a1aa02e938226a67cb768bd85f7d7c38a694128107b1b6033",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:06:30.781166+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "LyraMHC：ペプチド-MHC結合およびTCR認識のための統一的な状態空間フレームワーク。",
+    "abstract_ja": "ペプチド-主要組織適合性複合体（MHC）結合およびT細胞受容体（TCR）認識は、自己抗原と非自己抗原を区別するためのゲートウェイとして機能しており、これらの主要構成要素にはペプチド-MHC-I（pMHC-I）複合体とTCRが含まれる。したがって、pMHC-I複合体およびTCR認識の正確な予測は、腫瘍免疫およびワクチン開発の基盤となる。しかし、従来のウェットラボ手法においてネオ抗原の同定は干し草の山から針を探し出すような困難な課題であり、代替手段としては、このプロセスの計算機シミュレーション、特に深層学習を用いることで、時間を要するこの問題を精緻化することが可能である。現在の計算手法は、広範なヒト白血球抗原多型やTCR-pMHC-I結合ペアのロングテール分布への対応に苦慮してきた。本研究では、状態空間モデル（SSM）と双方向ゲート付きクロスアテンション機構を統合した統一的な配列モデリングフレームワークであるLyraMHCを提案する。実験結果により、LyraMHCがpMHCおよびpMHC-TCRの両タスクにおいて、既存の最先端手法を一貫して上回ることが実証された。特筆すべきは、LyraMHCが多様なエンコーディング方式やアブレーション後においても極めて高い頑健性を示す点である。pMHC-TCRタスクにおいては、SSMによりpMHCタスクのエンコーダからの直接的なファインチューニングが可能となり、堅牢な性能が維持される。さらに、LyraMHCは高いスケーラビリティを備えており、大規模なネオ抗原スクリーニングや個別化免疫療法の設計のための効率的な計算プラットフォームを提供する。"
+  },
+  {
+    "id": "10.1111/1462-2920.70513",
+    "title": "Host‐Associated Genomic Signatures in Kelp‐Isolated Vibrio coralliirubri Strains Reveal Divergent Nutrient Acquisition Gene Repertoires",
+    "abstract": "Kelp‐isolated Vibrio coralliirubri strains show a consistent absence of pvu and phn genes, related to iron and phosphorus acquisition respectively, whereas non‐kelp‐isolated V. coralliirubri isolates retain these genes.\n\nABSTRACT\nHost‐associated genome evolution in bacteria is a common process which has mainly been studied in pathogens, where such adaptation is often more rapid and pronounced than in commensal bacteria. We aimed to assess whether broad niche Vibrio coralliirubri strains isolated from kelp showed distinct genetic signatures associated with their host. Thereto, Vibrio spp. were isolated from the kelp Laminaria ochroleuca, and their whole genomes were sequenced and compared with publicly available whole genomes of V. coralliirubri strains isolated from other marine hosts. Based on a gene cluster frequency dendrogram, V. coralliirubri strains isolated from kelps were more similar to other Vibrio spp. isolated from kelps as opposed to V. coralliirubri strains isolated from other marine niches. Contrary to non‐kelp‐isolated V. coralliirubri strains, all kelp‐isolated Vibrio spp. lacked a functional phn operon, which encodes a C–P lyase. In addition, the complete pvu operon, encoding the vibrioferrin receptor and Fe3+ ABC transporter, was absent from all kelp‐isolated V. coralliirubri strains, although this difference was not significant after correction for multiple testing. Together, these findings align with the idea that host identity is associated with shifts in accessory genome content even within a single generalist bacterial species.\n\nKelp-isolated Vibrio coralliirubri strains show a consistent absence of pvu and phn genes, related to iron and phosphorus acquisition respectively, whereas non-kelp-isolated V. coralliirubri isolates retain these genes.\n\nABSTRACT\nHost-associated genome evolution in bacteria is a common process which has mainly been studied in pathogens, where such adaptation is often more rapid and pronounced than in commensal bacteria. We aimed to assess whether broad niche Vibrio coralliirubri strains isolated from kelp showed distinct genetic signatures associated with their host. Thereto, Vibrio spp. were isolated from the kelp Laminaria ochroleuca, and their whole genomes were sequenced and compared with publicly available whole genomes of V. coralliirubri strains isolated from other marine hosts. Based on a gene cluster frequency dendrogram, V. coralliirubri strains isolated from kelps were more similar to other Vibrio spp. isolated from kelps as opposed to V. coralliirubri strains isolated from other marine niches. Contrary to non-kelp-isolated V. coralliirubri strains, all kelp-isolated Vibrio spp. lacked a functional phn operon, which encodes a C–P lyase. In addition, the complete pvu operon, encoding the vibrioferrin receptor and Fe3+ ABC transporter, was absent from all kelp-isolated V. coralliirubri strains, although this difference was not significant after correction for multiple testing. Together, these findings align with the idea that host identity is associated with shifts in accessory genome content even within a single generalist bacterial species.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70513",
+    "date": "2026-12-23",
+    "authors": "Sofie Peeters, \nWillem Stock, \nJoana De Lemos Filipe, \nSofie D'Hondt, \nAschwin H. Engelen, \nOlivier De Clerck",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70513?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Vibrio",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7367,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1111/1462-2920.70513"
+    ],
+    "translation": {
+      "title": {
+        "hash": "276aa2d459a4b2d31ce551938940fe14d266277ba7c5a7c78ba8a29437f56559",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:06:30.781166+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "99a4c216f7237f053e8cbd2cfa5b7bf18d7d82ae8e4bdb7016e213b4121f8b51",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:06:30.781166+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ケルプ分離株Vibrio coralliirubriにおける宿主関連ゲノムシグネチャーが示す、分岐した栄養獲得遺伝子レパートリー",
+    "abstract_ja": "コンブから単離されたV. coralliirubri株では、鉄およびリンの獲得にそれぞれ関連するpvuおよびphn遺伝子が一貫して欠損しているのに対し、コンブ以外から単離されたV. coralliirubri株ではこれらの遺伝子が保持されている。\n\n要旨\n細菌における宿主関連ゲノム進化は一般的なプロセスであり、主に病原菌において研究されてきた。そこでの適応は、常在菌よりも迅速かつ顕著であることが多い。本研究では、コンブから単離された広ニッチなV. coralliirubri株が、宿主に関連した特有の遺伝的シグネチャーを示すかどうかを評価することを目的とした。そのために、コンブのLaminaria ochroleucaからV. spp.を単離し、その全ゲノムを配列決定した上で、他の海洋宿主から単離されたV. coralliirubri株の公開済み全ゲノムと比較した。遺伝子クラスター頻度デンドログラムに基づくと、コンブから単離されたV. coralliirubri株は、他の海洋ニッチから単離されたV. coralliirubri株と比較して、コンブから単離された他のV. spp.により類似していた。コンブ以外から単離されたV. coralliirubri株とは対照的に、コンブから単離されたすべてのV. spp.は、C–Pリアーゼをコードする機能的なphnオペロンを欠いていた。さらに、ビブリオフェリン受容体およびFe3+ ABCトランスポーターをコードする完全なpvuオペロンも、コンブから単離されたすべてのV. coralliirubri株において欠損していたが、この差異は多重検定による補正後では有意ではなかった。以上の知見は、単一のジェネラリスト細菌種内においても、宿主の同一性が補助ゲノム内容の変化に関連しているという考えと整合する。\n\nコンブから単離されたV. coralliirubri株では、鉄およびリンの獲得にそれぞれ関連するpvuおよびphn遺伝子が一貫して欠損しているのに対し、コンブ以外から単離されたV. coralliirubri株ではこれらの遺伝子が保持されている。\n\n要旨\n細菌における宿主関連ゲノム進化は一般的なプロセスであり、主に病原菌において研究されてきた。そこでの適応は、常在菌よりも迅速かつ顕著であることが多い。本研究では、コンブから単離された広ニッチなV. coralliirubri株が、宿主に関連した特有の遺伝的シグネチャーを示すかどうかを評価することを目的とした。そのために、コンブのLaminaria ochroleucaからV. spp.を単離し、その全ゲノムを配列決定した上で、他の海洋宿主から単離されたV. coralliirubri株の公開済み全ゲノムと比較した。遺伝子クラスター頻度デンドログラムに基づくと、コンブから単離されたV. coralliirubri株は、他の海洋ニッチから単離されたV. coralliirubri株と比較して、コンブから単離された他のV. spp.により類似していた。コンブ以外から単離されたV. coralliirubri株とは対照的に、コンブから単離されたすべてのV. spp.は、C–Pリアーゼをコードする機能的なphnオペロンを欠いていた。さらに、ビブリオフェリン受容体およびFe3+ ABCトランスポーターをコードする完全なpvuオペロンも、コンブから単離されたすべてのV. coralliirubri株において欠損していたが、この差異は多重検定による補正後では有意ではなかった。以上の知見は、単一のジェネラリスト細菌種内においても、宿主の同一性が補助ゲノム内容の変化に関連しているという考えと整合する。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2024361",
+    "title": "Annotation choice, breakpoint choice, and lineage structure determine apparent porin associations with meropenem resistance in Klebsiella pneumoniae: a full-cohort, sequence-verified reanalysis of public genomes",
+    "abstract": "BackgroundPublic genome archives are widely reused to link resistance determinants to phenotypes. We asked whether Bacterial and Viral Bioinformatics Resource Center (BV-BRC) gene and porin annotations support mechanism-level inference for meropenem resistance in Klebsiella pneumoniae and re-estimated porin associations from assembly sequence across the whole cohort.MethodsA BV-BRC export (14 November 2026) held 9,618 laboratory meropenem records from 8,595 genomes; 8,243 had a classifiable submitted or minimum inhibitory concentration (MIC)-derived database category. Kleborate v3.2.4, called OmpK35 and OmpK36 alterations, acquired carbapenemase families and AmpC genes in assemblies, leaving 7,920 K. pneumoniae genomes after excluding three unavailable, 193 other-species, and 127 low-quality assemblies. The primary sequence-verified analysis used strict resistance (R versus S or I) after uniform Clinical and Laboratory Standards Institute (CLSI) M100-Ed36 reclassification of quantitative MICs (5,144 genomes); at the export level, uniform CLSI and European Committee on Antimicrobial Susceptibility Testing (EUCAST) reclassification yielded 5,355 and 5,330 genomes, respectively. EUCAST, known-standard and submitted-category outcomes were sensitivity analyses. Lineage odds ratios (ORs) were pooled (Mantel–Haenszel, DerSimonian–Laird, and Hartung–Knapp), and logistic models used BioProject cluster-robust (CR) intervals.ResultsOf the 5,144 sequence-verified genomes with a uniform CLSI outcome, 2,357 (45.8%) were resistant. Porin annotation agreed poorly with the sequence (ompK35 43.3%, κ = −0.138; ompK36 62.9%, κ = 0.233) compared with Klebsiella pneumoniae carbapenemase (KPC) or New Delhi metallo-β-lactamase (NDM) (99.6%, κ = 0.992). Of the 5,039 genomes without a KPC or NDM annotation, 817 (16.2%) carried a carbapenemase by sequence; among those with an outcome, carriers were resistant in 57.0% against 5.7% of genomes with none. Lineage estimates for OmpK36 loop 3 insertion were heterogeneous (nine lineages, OR 2.93 to 835.44; I2 = 87.2%; prediction interval 0.48–773.59). In 2,701 carbapenemase-gene-negative genomes (159 resistant), OmpK36 alterations other than loop 3 insertions had odds ratios above 1 in all four informative lineages (random-effects OR 17.13, 7.08–41.46; Hartung–Knapp 3.84–76.39; I2 = 35.6%, with little power at k = 4); the adjusted, cluster-robust OR was 20.08 (9.58–42.09). This persisted when each of the three BioProjects contributing the most resistant genomes was omitted (16.42–23.09) and with sequence type × BioProject stratification (13.85, 7.66–25.06), whereas the OmpK35, loop 3 insertion, and extended-spectrum β-lactamase (ESBL) estimates were sensitive to BioProject exclusion. Of the 159 resistant genomes, 127 carried an acquired ESBL, and 111 came from three BioProjects. For other OmpK36 alterations in carbapenemase-gene-negative genomes, EUCAST and submitted-category specifications yielded adjusted odds ratios of 6.42 and 18.18.ConclusionPresence or absence of a porin annotation is not a usable proxy for porin status, and cohort construction and breakpoint handling can reverse annotation-level estimates. Mechanism-level inference from public archives requires sequence-verified porin and carbapenemase calls, carbapenemase stratification, and lineage-aware pooling. Only 159 of the 2,357 resistant genomes (6.7%) lacked an acquired carbapenemase gene; this describes a non-representative archive cohort and is not a prevalence or a defined patient population.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2024361",
+    "date": "2026-12-24",
+    "authors": "Songtao Jiang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2024361",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "bacteria",
+        "bacterial",
+        "genome",
+        "sequence",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "assemblies",
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7358,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.3389/fmicb.2026.2024361"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6cd31d77c673366771edcb3f04372b20b0d4e0c5ed991acefccddb87a2543925",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:06:30.781166+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a2264b8b13f03799cd9bb19aba896c4e06fffbd5415bfb60396df1720c44b4d5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:06:30.781166+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アノテーションの選択、ブレイクポイントの選択、および系統構造が、肺炎桿菌におけるメロペネム耐性との見かけ上のポリン関連を決定づける：公開ゲノムの全コホートにわたる配列検証済み再解析",
+    "abstract_ja": "背景：公開ゲノムアーカイブは、薬剤耐性決定因子と表現型を関連付けるために広く再利用されている。我々は、細菌・ウイルスバイオインフォマティクスリソースセンター（BV-BRC）の遺伝子およびポリンアノテーションが、肺炎桿菌（Klebsiella pneumoniae）におけるメロペネム耐性のメカニズムレベルの推論を支持するか検討し、コホート全体にわたるアセンブリ配列からのポリン関連性を再推定した。方法：BV-BRCのエクスポートデータ（2026年11月14日）には、8,595個のゲノムから9,618件の研究室用メロペネム記録が含まれており、そのうち8,243件には分類可能な提出済みまたは最小発育阻止濃度（MIC）由来のデータベースカテゴリーが付与されていた。OmpK35およびOmpK36変異と呼ばれるKleborate v3.2.4は、アセンブリからカルバペネマーゼファミリーおよびAmpC遺伝子を取得した。利用不能な3件、他種由来の193件、および低品質な127件のアセンブリを除外した結果、肺炎桿菌ゲノムは7,920件となった。一次配列検証解析では、定量的MICの統一的な臨床検査標準協会（CLSI）M100-Ed36再分類（5,144ゲノム）に基づき、厳格な耐性（R対SまたはI）を用いた。エクスポートレベルでは、CLSIおよび欧州薬剤感受性試験委員会（EUCAST）の統一的な再分類により、それぞれ5,355個および5,330個のゲノムが得られた。EUCAST、既知標準、および提出済みカテゴリーの結果を感度分析に用いた。系統オッズ比（OR）はプールされ（Mantel–Haenszel, DerSimonian–Laird, および Hartung–Knapp）、ロジスティックモデルにはBioProjectのクラスターロバスト（CR）区間を用いた。結果：統一的なCLSI結果を持つ配列検証済みゲノム5,144件のうち、2,357件（45.8%）が耐性であった。ポリンアノテーションは配列と十分に一致しなかった（ompK35 43.3%, κ=−0.138; ompK36 62.9%, κ=0.233）。これに対し、肺炎桿菌カルバペネマーゼ（KPC）またはニューデリー・メタロβ-ラクタマーゼ（NDM）（99.6%, κ=0.992）では一致していた。KPCまたはNDMアノテーションのない5,039ゲノムのうち、817件（16.2%）が配列によりカルバペネマーゼを保有していた。結果が得られたゲノムのうち、保有株は57.0%が耐性であり、非保有株では5.7%であった。OmpK36ループ3挿入の系統推定値は不均一であった（9系統、OR 2.93～835.44; I²=87.2%; 予測区間 0.48–773.59）。カルバペネマーゼ遺伝子陰性の2,701ゲノム（うち159件が耐性）において、ループ3挿入以外のOmpK36変異のオッズ比は、4つの情報価値のある系統すべてで1を超えていた（ランダム効果OR 17.13, 7.08–41.46; Hartung–Knapp 3.84–76.39; I²=35.6%、k=4では検出力が低かった）。調整済みクラスターロバストORは20.08（9.58–42.09）であった。この結果は、最も耐性ゲノムを多く寄与した3つのBioProjectをそれぞれ除外した場合（16.42–23.09）や、配列タイプ×BioProjectの層別化（13.85, 7.66–25.06）においても維持されたが、OmpK35、ループ3挿入、および拡張スペクトルβ-ラクタマーゼ（ESBL）の推定値はBioProjectの除外に対して敏感であった。耐性ゲノム159件のうち、127件が獲得ESBLを保有しており、111件が3つのBioProjectに由来していた。カルバペネマーゼ遺伝子陰性ゲノムにおけるその他のOmpK36変異については、EUCASTおよび提出済みカテゴリーの仕様による調整済みオッズ比はそれぞれ6.42および18.18であった。結論：ポリンアノテーションの有無はポリンステータスの有用な代理指標とはならず、コホート構築やブレイクポイントの処理によってアノテーションレベルの推定値が逆転することがある。公開アーカイブからのメカニズムレベルの推論には、配列検証済みのポリンおよびカルバペネマーゼコール、カルバペネマーゼの層別化、および系統を考慮したプール化が必要である。耐性ゲノム2,357件のうち、獲得カルバペネマーゼ遺伝子を欠いていたのはわずか159件（6.7%）であった。これは非代表的なアーカイブコホートであり、有病率や定義された患者集団を示すものではない。"
+  },
+  {
+    "id": "10.1093/nargab/lqag155",
+    "title": "Mutual information identifies metabolic genes as recurrent features associated with lineage memory",
+    "abstract": "AbstractCells must transmit molecular programs across divisions; however, the extent to which gene expression and chromatin accessibility are associated with lineage identity remains unclear. Here, we quantify lineage dependence in lineage-traced single-cell datasets using mutual information between lineage labels and gene expression, as well as complementary neural network models. Across human brain organoids, mouse hematopoietic progenitors, and zebrafish larvae, mitochondrial, metabolic, and ribosomal genes show elevated lineage dependence in multiple datasets. Gene-set analyses show that enrichment is partly driven by gene expression entropy and dimensionality, but comparisons of expression distributions reveal increased within-lineage coherence for metabolic and autophagy-related programs. As a complementary approach, neural-network classifiers can predict lineage from single-cell transcriptomic data. Explainable AI-based feature scores were correlated with mutual-information rankings and highlighted additional dataset-specific genes. In a lineage-barcoded single-cell ATAC-seq dataset, promoter-proximal regions showed measurable lineage association, although chromatin-level effects were weaker than transcript-level signals. Together, these results provide a quantitative framework for measuring lineage dependence of transcriptomic and epigenetic features and identify recurrent cellular programs associated with clonal identity.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag155",
+    "date": "2026-12-24",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag155/9283240?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7355,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/nargab/lqag155"
+    ],
+    "translation": {
+      "title": {
+        "hash": "327a351e0b8539362a4af5e6180f24c041935400f47ed265fdfbd8cd711f951a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:06:30.781166+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "421ebbcb07dfd3c06b48540eaef54cb5758d2d76cacccc006541fdc2f4291c07",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:06:30.781166+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "相互情報量は、代謝遺伝子を系統記憶に関連する反復的特徴として同定する。",
+    "abstract_ja": "要旨細胞は分裂を跨いで分子プログラムを伝達しなければならないが、遺伝子発現とクロマチンアクセシビリティが系統アイデンティティとどの程度関連しているかは不明である。本研究では、系統ラベルと遺伝子発現の相互情報量、および相補的なニューラルネットワークモデルを用いて、系統追跡済みの単一細胞データセットにおける系統依存性を定量化する。ヒト脳オルガノイド、マウス造血前駆細胞、およびゼブラフィッシュ幼生において、ミトコンドリア、代謝、およびリボソーム遺伝子が複数のデータセットで系統依存性の亢進を示す。遺伝子セット解析により、濃縮は部分的に遺伝子発現エントロピーと次元数によって駆動されることが示されたが、発現分布の比較からは、代謝およびオートファジー関連プログラムにおいて系統内コヒーレンスの増大が明らかになった。相補的なアプローチとして、ニューラルネットワーク分類器は単一細胞トランスクリプトームデータから系統を予測できる。説明可能なAIに基づく特徴量スコアは、相互情報量ランキングと相関し、データセット固有の追加遺伝子を浮き彫りにした。系統バーコーディングを施した単一細胞ATAC-seqデータセットでは、プロモーター近傍領域に測定可能な系統関連が認められたが、クロマチンレベルの効果はトランスクリプトレベルのシグナルよりも弱かった。以上の結果を総合すると、トランスクリプトームおよびエピジェネティック特徴の系統依存性を測定するための定量的枠組みが提供され、クローンアイデンティティに関連する反復的な細胞プログラムが同定される。"
   }
 ]
