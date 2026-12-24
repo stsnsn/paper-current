@@ -445260,6 +445260,11 @@
         "source": "Europe PMC bioinformatics",
         "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
         "scope": "candidate"
+      },
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
       }
     ],
     "publication_types": [
@@ -445267,16 +445272,16 @@
       "journal article"
     ],
     "id": "10.1093/nar/gkag1385",
-    "title": "PEhub reveals the hierarchical organization of multi-way enhancer hubs in the human brain.",
+    "title": "PEhub reveals the hierarchical organization of multi-way enhancer hubs in the human brain",
     "abstract": "Chromatin-interaction assays capture the three-dimensional organization of the genome as stochastic pairwise contacts, limiting the ability to resolve how multiple enhancers engage with a shared promoter. In this study, we present PEhub, a promoter-centric quantitative framework designed to reconstruct multi-way enhancer hubs from chromatin-interaction data. PEhub transforms stochastic pairwise enhancer-promoter contacts into enhancer co-membership networks centered around promoters, enabling the identification of densely interconnected enhancer hubs. This process accounts for distance-dependent interaction decay through a statistically principled null model. Utilizing H3K27ac HiChIP data in GM12878 cells, we identified promoter-anchored enhancer hubs and validated their physical co-occurrence using single-molecule Pore-C, demonstrating that the inferred hubs correspond to genuine multi-way chromatin assemblies. The application of this framework to six human brain regions systematically characterized the hierarchical organization of enhancer hubs, uncovering multi-region-shared, pair-specific, and region-specific hub classes associated with specialized biological processes. This hierarchical architecture stratifies genetic risk and transcription factor deployment, thereby linking three-dimensional genome organization to transcriptional control and disease-associated variation. Together, these findings establish multi-way enhancer hubs as a distinct, quantifiable layer of genome regulation and provide a broadly applicable framework for dissecting high-order chromatin organization in complex tissues.",
     "journal": "Nucleic Acids Research",
     "doi": "10.1093/nar/gkag1385",
-    "date": "2026-11-01",
+    "date": "2026-12-22",
     "authors": "Tan J, Sun Y.",
     "tags": [
       "微生物ゲノミクス"
     ],
-    "source_url": "https://europepmc.org/article/MED/43226058",
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1385/9269581?rss=1",
     "preprint": false,
     "review": false,
     "pmcid": "PMC13894109",
@@ -445309,29 +445314,30 @@
     "collected_at": "2026-12-24T11:27:36.701879+00:00",
     "collected_date": "2026-12-24",
     "sources": [
-      "Europe PMC bioinformatics"
+      "Europe PMC bioinformatics",
+      "https://academic.oup.com/rss/site_5127/3091.xml"
     ],
     "first_seen": "2026-12-24",
     "related_dois": [
       "10.1093/nar/gkag1385"
     ],
     "translation": {
-      "title": {
-        "hash": "419cd7545d71f785008ad28a8913a0eff49aa7a9b4048b11acec60c864e5ead9",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-24T12:12:14.540196+00:00",
-        "format": "pfml3-ja-v1"
-      },
       "abstract": {
         "hash": "d91cd26bacaa142a91d0a081a4432d16e6673c1cf7e4eeeccfa44a3853a89dff",
         "model": "plamo-3-translate-2b",
         "date": "2026-12-24T12:12:14.540196+00:00",
         "format": "pfml3-ja-v1"
+      },
+      "title": {
+        "hash": "3597d2ef442d1ea83e643d145ceed5e24d504c34f1c14869caf1db230d6a051c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:24:52.108576+00:00",
+        "format": "pfml3-ja-v1"
       }
     },
+    "abstract_ja": "クロマチン相互作用アッセイは、ゲノムの三次元的な構成を確率的なペアワイズ接触として捉えるため、複数のエンハンサーが共通のプロモーターにどのように関与しているかを解明する能力に限界がある。本研究では、クロマチン相互作用データから多方向エンハンサーハブを再構築するために設計された、プロモーター中心の定量的フレームワークであるPEhubを提案する。PEhubは、確率的なペアワイズエンハンサー-プロモーター接触をプロモーターを中心としたエンハンサー共メンバーシップネットワークへと変換し、密に相互接続されたエンハンサーハブの同定を可能にする。このプロセスでは、統計的に妥当なヌルモデルを用いて、距離依存的な相互作用の減衰を考慮している。GM12878細胞におけるH3K27ac HiChIPデータを活用し、プロモーターアンカー型エンハンサーハブを同定するとともに、単分子Pore-Cを用いてそれらの物理的な共起を検証し、推定されたハブが真の多方向クロマチンアセンブリに対応していることを実証した。このフレームワークをヒト脳の6つの領域に適用することで、エンハンサーハブの階層的構成を系統的に特性評価し、特殊な生物学的プロセスに関連する、多領域共有型、ペア特異型、および領域特異型のハブクラスを明らかにした。この階層的構造は、遺伝的リスクと転写因子の配置を階層化し、それによって三次元的なゲノム構成を転写制御および疾患関連変異へと結びつける。これらの知見を総合すると、多方向エンハンサーハブはゲノム調節における独立した定量可能な層として確立され、複雑な組織における高次クロマチン構成を解析するための広範に適用可能なフレームワークを提供する。",
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "PEhubは、ヒトの脳における多経路エンハンサーハブの階層的構造を明らかにする。",
-    "abstract_ja": "クロマチン相互作用アッセイは、ゲノムの三次元的な構成を確率的なペアワイズ接触として捉えるため、複数のエンハンサーが共通のプロモーターにどのように関与しているかを解明する能力に限界がある。本研究では、クロマチン相互作用データから多方向エンハンサーハブを再構築するために設計された、プロモーター中心の定量的フレームワークであるPEhubを提案する。PEhubは、確率的なペアワイズエンハンサー-プロモーター接触をプロモーターを中心としたエンハンサー共メンバーシップネットワークへと変換し、密に相互接続されたエンハンサーハブの同定を可能にする。このプロセスでは、統計的に妥当なヌルモデルを用いて、距離依存的な相互作用の減衰を考慮している。GM12878細胞におけるH3K27ac HiChIPデータを活用し、プロモーターアンカー型エンハンサーハブを同定するとともに、単分子Pore-Cを用いてそれらの物理的な共起を検証し、推定されたハブが真の多方向クロマチンアセンブリに対応していることを実証した。このフレームワークをヒト脳の6つの領域に適用することで、エンハンサーハブの階層的構成を系統的に特性評価し、特殊な生物学的プロセスに関連する、多領域共有型、ペア特異型、および領域特異型のハブクラスを明らかにした。この階層的構造は、遺伝的リスクと転写因子の配置を階層化し、それによって三次元的なゲノム構成を転写制御および疾患関連変異へと結びつける。これらの知見を総合すると、多方向エンハンサーハブはゲノム調節における独立した定量可能な層として確立され、複雑な組織における高次クロマチン構成を解析するための広範に適用可能なフレームワークを提供する。"
+    "title_ja": "PEhubがヒト脳における多経路エンハンサーハブの階層的構造を明らかにする"
   },
   {
     "id": "10.3389/fmicb.2026.2034566",
@@ -445410,6 +445416,11 @@
         "source": "Europe PMC bioinformatics",
         "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
         "scope": "candidate"
+      },
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
       }
     ],
     "publication_types": [
@@ -445417,16 +445428,16 @@
       "journal article"
     ],
     "id": "10.1093/nar/gkag1341",
-    "title": "Structural basis of unidirectional DNA recombination by the ϕC31 serine integrase.",
+    "title": "Structural basis of unidirectional DNA recombination by the ϕC31 serine integrase",
     "abstract": "Large serine integrases catalyse the integration and excision of bacteriophage DNA genomes into and from the genomes of their bacterial hosts by site-specific recombination. These reactions are notable for their unidirectionality: integrase recognizes and recombines short sequences in the phage and bacterial genomes, but is inactive on the product sites flanking the inserted prophage, ensuring stable integration. The reverse reaction only occurs in the presence of a second phage-encoded protein, the recombination directionality factor. Their strict recombination directionality has made serine integrases versatile tools in emerging genome-editing technologies; however, the structural basis of directionality remains unclear. Here, we report structures of ϕC31 integrase, the most-studied and most widely used member of the serine integrase family, in complexes with its DNA recombination sites, with and without its RDF. These structures correspond to four key mechanism steps: integration of the phage DNA genome; excision of the integrated prophage DNA, mediated by integrase and RDF; inhibition of integrase-catalysed excision in the absence of RDF; and inhibition of integrase-catalysed integration in the presence of RDF. Our data provide a mechanistic understanding of how the serine integrase recombination system establishes and regulates phage lysogeny, and lay the foundation for future development of integrase-based genome-editing technologies.",
     "journal": "Nucleic Acids Research",
     "doi": "10.1093/nar/gkag1341",
-    "date": "2026-11-01",
+    "date": "2026-12-22",
     "authors": "Sun YE, Aspinall L, Joseph AP, Colloms SD, Stark WM, Spagnolo L.",
     "tags": [
       "微生物ゲノミクス"
     ],
-    "source_url": "https://europepmc.org/article/MED/43226062",
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1341/9269588?rss=1",
     "preprint": false,
     "review": false,
     "pmcid": "PMC13894108",
@@ -445460,29 +445471,30 @@
     "collected_at": "2026-12-24T11:27:36.701879+00:00",
     "collected_date": "2026-12-24",
     "sources": [
-      "Europe PMC bioinformatics"
+      "Europe PMC bioinformatics",
+      "https://academic.oup.com/rss/site_5127/3091.xml"
     ],
     "first_seen": "2026-12-24",
     "related_dois": [
       "10.1093/nar/gkag1341"
     ],
     "translation": {
-      "title": {
-        "hash": "cabe1e829c1b54ad3e305ec46de66b31895ca456d4876ed42a3577b6d9437cb1",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-24T12:16:03.612008+00:00",
-        "format": "pfml3-ja-v1"
-      },
       "abstract": {
         "hash": "0088bd882790ad1a7d3bfb9393cc89ad956c07fc963fe799f444a43027fd7f90",
         "model": "plamo-3-translate-2b",
         "date": "2026-12-24T12:16:03.612008+00:00",
         "format": "pfml3-ja-v1"
+      },
+      "title": {
+        "hash": "5966a6e8f96e69f7379813b071708103020a107ee241df94d1dd169f7397acf5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:24:52.108576+00:00",
+        "format": "pfml3-ja-v1"
       }
     },
+    "abstract_ja": "大型セリンインテグラーゼは、部位特異的な組換えにより、バクテリオファージDNAゲノムの宿主細菌ゲノムへの組み込みおよびそこからの切除を触媒する。これらの反応は一方向性である点が特筆される。すなわち、インテグラーゼはファージおよび細菌ゲノム内の短鎖配列を認識して組換えを行うが、挿入されたプロファージの両側に位置する産物部位に対しては不活性であり、これにより安定した組み込みが確保される。逆反応は、第2のファージコードタンパク質である組換え方向性因子の存在下でのみ起こる。この厳格な組換え方向性により、セリンインテグラーゼは新興のゲノム編集技術において汎用性の高いツールとなっているが、方向性の構造的基盤は依然として不明である。本報では、セリンインテグラーゼファミリーの中で最も研究され、最も広く利用されているϕC31インテグラーゼの、DNA組換え部位との複合体における構造を、RDFの有無にかかわらず報告する。これらの構造は、ファージDNAゲノムの組み込み、インテグラーゼとRDFを介した組み込み済みプロファージDNAの切除、RDF不在下でのインテグラーゼ触媒による切除の阻害、およびRDF存在下でのインテグラーゼ触媒による組み込みの阻害という、4つの主要な機構ステップに対応している。我々のデータは、セリンインテグラーゼ組換え系がいかにしてファージの溶原性を確立・調節しているかという機序的な理解を提供し、インテグラーゼベースのゲノム編集技術の今後の開発に向けた基盤を築くものである。",
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "ϕC31セリンインテグラーゼによる一方向性DNA組換えの構造的基盤",
-    "abstract_ja": "大型セリンインテグラーゼは、部位特異的な組換えにより、バクテリオファージDNAゲノムの宿主細菌ゲノムへの組み込みおよびそこからの切除を触媒する。これらの反応は一方向性である点が特筆される。すなわち、インテグラーゼはファージおよび細菌ゲノム内の短鎖配列を認識して組換えを行うが、挿入されたプロファージの両側に位置する産物部位に対しては不活性であり、これにより安定した組み込みが確保される。逆反応は、第2のファージコードタンパク質である組換え方向性因子の存在下でのみ起こる。この厳格な組換え方向性により、セリンインテグラーゼは新興のゲノム編集技術において汎用性の高いツールとなっているが、方向性の構造的基盤は依然として不明である。本報では、セリンインテグラーゼファミリーの中で最も研究され、最も広く利用されているϕC31インテグラーゼの、DNA組換え部位との複合体における構造を、RDFの有無にかかわらず報告する。これらの構造は、ファージDNAゲノムの組み込み、インテグラーゼとRDFを介した組み込み済みプロファージDNAの切除、RDF不在下でのインテグラーゼ触媒による切除の阻害、およびRDF存在下でのインテグラーゼ触媒による組み込みの阻害という、4つの主要な機構ステップに対応している。我々のデータは、セリンインテグラーゼ組換え系がいかにしてファージの溶原性を確立・調節しているかという機序的な理解を提供し、インテグラーゼベースのゲノム編集技術の今後の開発に向けた基盤を築くものである。"
+    "title_ja": "ϕC31セリンインテグラーゼによる一方向性DNA組換えの構造的基盤"
   },
   {
     "id": "10.3389/fmicb.2026.2022331",
@@ -446969,5 +446981,135 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ヒト脆弱X症候群におけるFMR1スプライシングの調節異常",
     "abstract_ja": "要旨脆弱X症候群（FXS）は、FMR1におけるCGGリピート伸長により転写サイレンシングが生じ、コードタンパク質であるFMRPが喪失することで引き起こされる神経発達障害である。驚くべきことに、FXS患者の約70%がFMR1を発現しているが、そのRNAはイソフォームFMR1-217へとミススプライシングされており、これはエクソン1がイントロン1の擬似エクソンにスプライシングされた構造であり、FMRPを産生できない。スプライススイッチングASOは、正常なFMR1スプライシングを救済し、FMRPを回復させる。FMR1-217のミススプライシングはCGGリピート長の増加に伴い増加し、患者のIQと負の相関を示す。FMR1-217はリボソームフットプリントと関連しており、認知機能を損なう可能性のあるポリペプチドへと翻訳されていることが示唆される。FMR1遺伝子座ではRループが形成され、擬似エクソンへと伸長するが、スプライススイッチングASOはRループ形成とは独立してFMR1-217を減少させ、FMRPを増加させる。DRBに基づく転写解析により、FXS細胞のFMR1 5′領域においてPol II伸長の障害が同定され、これは転写開始部位における低リン酸化Pol IIの蓄積によって示された。これと一致して、カンプトテシン誘導性のPol II停滞により、FMR1-217擬似エクソンの取り込みが増加した。スプライシング因子PTBP1およびPTBP2は、分化段階依存的にFMR1-217のスプライシングを調節する。以上の知見を総合すると、FXSにおけるFMR1-217のミススプライシングは、CGGリピート伸長、Rループ形成、共転写性Pol II伸長の障害、およびPTBP1/PTBP2によるコンテキスト依存的な調節に関連していることが示される。"
+  },
+  {
+    "id": "10.1093/nar/gkag1409",
+    "title": "Artificial tracrRNA-crRNA duplex endows CRISPR–Cas13d with low-toxicity RNA regulation and programmable single-molecule imaging capability",
+    "abstract": "AbstractThe guide tracrRNA-crRNA duplex in DNA-targeting CRISPR exhibits robust orthogonality, modularity, and programmability in gene regulation and editing. Engineering a modular guide-RNA (gRNA) architecture for Cas13d could facilitate the coupling of RNA recognition to regulatory and signal-amplification modules. Here, we discovered that the gRNA of type VI Cas13d can be divided into a non-canonical tracrRNA-crRNA duplex. This duplex structure retained target-cleavage activity and showed reduced cytotoxicity compared to the native single-guide RNA system. Building on this architecture, we constructed orthogonal RNA-dependent logic switches and circuits capable of responding to short-trigger RNA, chemical molecules, and even natural long mRNA. These switches exhibit low background expression, a high dynamic range (up to 1000-fold), and sequence-selective activation, which are important for genetic circuits and synthetic biology. Moreover, leveraging the modularity of duplex structures, we developed a multiplexed, high-specificity, and single-molecule imaging technique for visualizing low-abundance mRNA, snRNA, and circular RNA in situ. Collectively, these findings indicate that incorporating a gRNA duplex in RNA-targeting CRISPR systems unlocks substantial potential for advanced applications.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1409",
+    "date": "2026-12-23",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1409/9279656?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7416,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/nar/gkag1409"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9570e67278cb1ef6961eae2b1b497d092798933015a281669c0935c8b54573dd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:24:52.108576+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e383e94ccd618f281a2e5a49b9abe73618136bf9194db833c52439c157aa7e93",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:24:52.108576+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "人工tracrRNA-crRNA二本鎖は、CRISPR–Cas13dに低毒性のRNA制御機能とプログラム可能な単分子イメージング機能を付与する。",
+    "abstract_ja": "要旨 DNA標的型CRISPRにおけるガイドtracrRNA-crRNA二本鎖は、遺伝子調節および編集において強固な直交性、モジュール性、およびプログラム可能性を示す。Cas13d向けにモジュール式ガイドRNA（gRNA）アーキテクチャを設計することで、RNA認識と調節およびシグナル増幅モジュールとの結合を容易にできる可能性がある。本研究において、我々はタイプVI Cas13dのgRNAが非正準的なtracrRNA-crRNA二本鎖に分割可能であることを見出した。この二本鎖構造は、標的切断活性を保持しており、天然のシングルガイドRNAシステムと比較して細胞毒性が低減していた。このアーキテクチャに基づき、我々は短トリガーRNA、化学分子、さらには天然の長鎖mRNAに応答可能な、直交型RNA依存性ロジックスイッチおよび回路を構築した。これらのスイッチは、低バックグラウンド発現、高いダイナミックレンジ（最大1000倍）、および配列選択的な活性化を示し、これらは遺伝子回路や合成生物学において重要である。さらに、二本鎖構造のモジュール性を活用し、低存在量のmRNA、snRNA、および環状RNAをin situで可視化するための、多重化・高特異性・単分子イメージング技術を開発した。総じて、これらの知見は、RNA標的型CRISPRシステムにgRNA二本鎖を組み込むことが、高度な応用に向けた多大な可能性を切り拓くことを示している。"
+  },
+  {
+    "id": "10.1093/nar/gkag1405",
+    "title": "Correction to ‘Nuclear PI3P produced by the Beclin-1/Vps34 complex regulates DNA mismatch repair’",
+    "abstract": "This is a correction to: Xinyi Li, Mariella Vicinanza, Ana Lopez, Beatrice Paola Festa, Lars Schlotawa, Antonio Daniel Barbosa, Michael Takla, Gabriel Balmus, Angeleen Fleming, David C Rubinsztein, Nuclear PI3P produced by the Beclin-1/Vps34 complex regulates DNA mismatch repair, Nucleic Acids Research, Volume 54, Issue 13, 22 July 2026, gkag696, https://doi.org/10.1093/nar/gkag696",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1405",
+    "date": "2026-12-23",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1405/9279655?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7417,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/nar/gkag1405"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d5bac822823985a86b970c6f6e78b5052e1ca3b01b1aa1575d906ea0c989fc25",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:24:52.108576+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f3af2e9641c8b8acb2270796eddc7c31b010980e29f4a06aaff6f647701b6c52",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:24:52.108576+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "「Beclin-1/Vps34複合体が産生する核内PI3PがDNAミスマッチ修復を制御する」の訂正",
+    "abstract_ja": "本論文は、Xinyi Li, Mariella Vicinanza, Ana Lopez, Beatrice Paola Festa, Lars Schlotawa, Antonio Daniel Barbosa, Michael Takla, Gabriel Balmus, Angeleen Fleming, David C Rubinsztein, Nuclear PI3P produced by the Beclin-1/Vps34 complex regulates DNA mismatch repair, Nucleic Acids Research, Volume 54, Issue 13, 22 July 2026, gkag696, https://doi.org/10.1093/nar/gkag696 の訂正である。"
   }
 ]
