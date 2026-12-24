@@ -448842,5 +448842,295 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "-ヒドロゲナーゼは、嫌気性病原体Clostridium perfringensにおける酸化ストレス耐性をプライミングする。",
     "abstract_ja": "ヒドロゲナーゼは、多様な微生物がエネルギー需要を満たすためにH2を消費または産生することを可能にする。嫌気性細菌であるClostridium属のほとんどの種は、複数の[FeFe]-ヒドロゲナーゼをコードしている。しかし、これまでこれらの酵素について報告されている生理学的役割は、発酵の最終産物としてH2を産生することのみであり、なぜ一見類似した複数の酵素を必要とするのかは解明されていない。本研究では、ヒト、動物、および環境中に存在し、最も増殖速度の速い発酵生物である好気性耐性通性病原体Clostridium perfringensがコードする、一見冗長な4種類の[FeFe]-ヒドロゲナーゼの機能を調査した。その結果、4種類すべての[FeFe]-ヒドロゲナーゼが573株のC. perfringensゲノムにわたって広く分布し、高度に保存されており、コアゲノムの一部であることが示された。これらは、発酵によるH2産生に関与する典型的なグループA1ヒドロゲナーゼ、非定型的な[FeFe]-ヒドロゲナーゼ-ルブレリトリン融合タンパク質、および機能未知の2種類のグループBヒドロゲナーゼから構成されており、それぞれが組換え発現時に活性を示した。代表的なC. perfringens腸内共生菌分離株を用いたトランスクリプトミクスおよびショットガンプロテオミクス解析により、増殖段階やストレス条件に応じて各ヒドロゲナーゼの発現と産生に差異があることが示された。生化学的特性解析により、発酵増殖期においてHyd1が主要な活性型ヒドロゲナーゼであることが示され、これはH2産生における同酵素の役割と一致しており、また酸素曝露後も活性を保持する能力があることが実証された。[FeFe]-ヒドロゲナーゼ-ルブレリトリンキメラをコードする遺伝子を標的として欠損させたところ、C. perfringensの過酸化水素に対する感受性が著しく向上した。野生型、変異体、および相補体誘導体を用いた競合共培養アッセイにより、ヒドロゲナーゼドメインとルブレリトリンドメインの両方が酸化ストレス耐性に重要であることが確認され、この酵素がH2由来の電子を利用して活性酸素種の還元を駆動している可能性が高いことが示唆された。総じて、本研究の結果は、[FeFe]-ヒドロゲナーゼが冗長ではなく機能的に分化していることを明らかにするとともに、腸内細菌における水素代謝、酸素耐性、および酸化ストレス耐性の間に、これまで認識されていなかった関連性があることを浮き彫りにした。"
+  },
+  {
+    "id": "10.64898/2026.12.21.775872",
+    "title": "Evolution of transient RNA structures in the influenza A virus hemagglutinin gene",
+    "abstract": "Outbreaks of high pathogenic avian influenza A viruses (HPAIV) can have devastating impacts on wild and domesticated bird populations as well as mammals. HPAIV can emerge from low pathogenic influenza A viruses (LPAIV) through insertion of a furin-cleavable multi-basic cleavage site (MBCS) in the viral hemagglutinin (HA) protein. Recent molecular and structural analyses have shown that an MBCS can emerge when the IAV RNA polymerase gets trapped in a transient RNA structure, while copying an A-rich sequence. Here we studied the thermodynamic landscape of the RNA trapping structure across ~60 years of H5Nx HA evolution, totaling 42,688 sequences, to aid current and future surveillance. We find that prior to the emergence of the Gs/Gd lineage, the transient RNA structure landscape around the MBCS evolved little. However, after emergence of the Gs/Gd lineage, transient RNA structures were stabilized and reassorted with various other subtypes. This stabilization coincided with an increase in MBCS amino acid sequence variation, and it was followed by independent destabilization events in various clades without a loss of the MBCS, suggesting that destabilization of the transient RNA structure contributes to the fitness of recent H5 isolates. Overall, our analysis reveals continued evolution in the thermodynamic landscape of the HA gene and RNA structure-based mutations that may have contributed to the spread of H5Nx.",
+    "journal": "",
+    "doi": "10.64898/2026.12.21.775872",
+    "date": "2026-12-22",
+    "authors": "Sabsay, K. J. W., Yang, Q., Grimm, M., Larsen, B., Grenfell, B., Richard, M., te Velthuis, A. J. W.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775872v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7390,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.21.775872"
+    ],
+    "translation": {
+      "title": {
+        "hash": "49e7e8bfe90ba5f3c20e3293102d571a5e08fb0777e6b5eb8aa5174df0f1e207",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:41:50.200811+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f556f54d5df44773196f49cab144438b65c33774f1f657412b25b8b3b9025c6e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:41:50.200811+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "A型インフルエンザウイルスヘマグルチニン遺伝子における一過性RNA構造の進化",
+    "abstract_ja": "高病原性鳥インフルエンザA型ウイルス（HPAIV）のアウトブレイクは、野生および家畜の鳥類個体群ならびに哺乳類に壊滅的な影響を及ぼし得る。HPAIVは、ウイルスのヘマグルチニン（HA）タンパク質にフリン切断可能な多塩基切断部位（MBCS）が挿入されることで、低病原性鳥インフルエンザA型ウイルス（LPAIV）から出現し得る。近年の分子解析および構造解析により、IAV RNAポリメラーゼがAリッチ配列を複製する際に一過性のRNA構造に捕捉されることで、MBCSが出現し得ることが示されている。本研究では、現在および将来のサーベイランスに資するため、H5Nx HAの約60年間にわたる進化過程におけるRNA捕捉構造の熱力学的ランドスケープを、計42,688配列にわたって解析した。その結果、Gs/Gd系統の出現以前は、MBCS周辺の一過性RNA構造のランドスケープはほとんど進化していなかったことが明らかになった。しかし、Gs/Gd系統の出現後、一過性RNA構造は安定化し、他の様々なサブタイプと再組換えを起こした。この安定化はMBCSのアミノ酸配列変異の増加と時期を同じくしており、その後、MBCSを失うことなく様々なクレードで独立した不安定化事象が生じた。このことは、一過性RNA構造の不安定化が近年のH5分離株の適応度に寄与していることを示唆している。総じて、本解析は、HA遺伝子の熱力学的ランドスケープにおける継続的な進化と、H5Nxの拡散に寄与した可能性のあるRNA構造ベースの変異を明らかにした。"
+  },
+  {
+    "id": "10.64898/2026.12.21.775729",
+    "title": "A murine model for Usutu virus reveals infection of reproductive organs and potential sexual transmission",
+    "abstract": "Flaviviruses display remarkable evolutionary adaptability, enabling them to exploit diverse hosts and transmission routes beyond the classical arthropod vector. Here, we characterized a susceptible murine model for Usutu virus (USUV) infection and used it to investigate viral dissemination and tissue tropism. Using an immunodeficient mouse model, we show that USUV establishes productive infection in male reproductive tissues and can be sexually transmitted to naive females, revealing a previously unrecognized route for this expanding flavivirus. These findings suggest that the sexual route may broaden transmission capacity among arboviruses, reflecting their evolutionary plasticity. Overall, our work provides a versatile preclinical framework for dissecting the biological determinants that shape arbovirus transmission and adaptation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.21.775729",
+    "date": "2026-12-22",
+    "authors": "Carrau, L., Toro, A., Rezelj, V., Roesch, F., Fajardo, A., Moreno, P., Moratorio, G., Vignuzzi, M.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775729v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7391,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.21.775729"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b78535864ab3b64679cb42038fecaa3104bad1fbf71fd75d4579e2147abd9e18",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:41:50.200811+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "eb5e45edb97f59562bbd5fabccda3408499b3440a87a3710ec394bd2aeaebe93",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:41:50.200811+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ウスツウイルスのマウスモデルから生殖器への感染と性的伝播の可能性が明らかになった",
+    "abstract_ja": "フラビウイルスは顕著な進化的適応能を示し、古典的な節足動物媒介者以外の多様な宿主や伝播経路を利用することが可能である。本研究では、ウストゥウイルス（USUV）感染に対する感受性マウスモデルを特性評価し、それを用いてウイルスの拡散と組織指向性について検討した。免疫不全マウスモデルを用い、USUVが雄の生殖組織において病原性感染を確立し、未感染の雌に性的伝播し得ることを示すことで、この拡大しつつあるフラビウイルスのこれまで認識されていなかった伝播経路を明らかにした。これらの知見は、性的伝播経路がアルボウイルス間の伝播能を広げる可能性を示唆しており、その進化的可塑性を反映している。総じて、本研究は、アルボウイルスの伝播と適応を規定する生物学的決定要因を解析するための汎用性の高い前臨床的枠組みを提供するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.21.775922",
+    "title": "Long-Term Seaweed Supplementation Sustains Methane Mitigation in Cattle",
+    "abstract": "Methane inhibitors can substantially reduce enteric emissions, but whether early life exposure establishes lasting suppression, and how the rumen accommodates hydrogen no longer consumed by methanogens, remain unresolved. We followed 24 Holstein steers assigned to no supplementation, bromoform-containing additive supplementation during early life (through day 85), or sustained supplementation from day 66 until slaughter. Repeated measurements of gas emissions, feed intake, growth, and rumen fermentation were integrated with 117 metagenomes collected at five developmental stages. During finishing, sustained supplementation reduced methane production, yield, and intensity by 65.7%, 64%, and 65.8%, respectively, relative to the control group, while increasing hydrogen production by 469%. Although average daily gain did not differ among treatments, sustained supplementation improved feed conversion ratio by 5.7% compared with the control group (P = 0.034), primarily driven by numerically lower dry matter intake. Finishing-stage acetate concentration and the acetate:propionate ratio declined, but propionate concentration did not increase. Metagenomic analyses identified stage-dependent reductions in methanogenic archaea and methanogenesis genes, without detectable increases in the proportion of the community encoding alternative hydrogen sinks. Early life-only supplementation reduced finishing methane production by 18.7%, but not methane yield or intensity, and archaeal differences disappeared after withdrawal. Thus, sustained inhibition was associated with strong methane suppression and increased hydrogen release, whereas exposure during early life alone did not establish a persistent low-methane phenotype.",
+    "journal": "",
+    "doi": "10.64898/2026.12.21.775922",
+    "date": "2026-12-22",
+    "authors": "Meo-Filho, P., Yan, M., Ramirez-Agudelo, J. F., Wickramasinghe, S., Hess, M., Sachdeva, R., Kebreab, E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775922v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "archaeal",
+        "metagenom",
+        "metagenomes",
+        "metagenomic",
+        "methanogen",
+        "methanogenesis",
+        "methanogenic",
+        "methanogens"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7392,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.21.775922"
+    ],
+    "translation": {
+      "title": {
+        "hash": "121a45ad387648204701d3fd30c8a02e035fd9fadc0084e62994820db44fc1ec",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:41:50.200811+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8dad89160e3f5cf4d8a436bc00e3480b0f18f39953050642dac6562d7929a445",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:41:50.200811+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "長期的な海藻補給は牛のメタン緩和を維持する",
+    "abstract_ja": "メタン抑制剤は腸管排出量を大幅に減少させることができるが、幼若期の曝露が持続的な抑制をもたらすか、またルーメンがメタン生成菌によって消費されなくなった水素をどのように処理するかについては、依然として未解明である。本研究では、無給餌、幼若期（85日目まで）のブロモホルム含有添加飼料給餌、または66日目から屠殺までの持続給餌を割り当てたホルスタイン種去勢牛24頭を追跡した。ガス排出量、飼料摂取量、発育、およびルーメン発酵の反復測定値を、5つの発育段階で収集した117件のメタゲノムデータと統合した。肥育期において、持続給餌は対照群と比較してメタン産生量、収量、および強度をそれぞれ65.7%、64%、65.8%減少させた一方、水素産生量は469%増加した。1日平均増体量は処理間で差が認められなかったが、持続給餌は対照群と比較して飼料変換率を5.7%向上させ（P = 0.034）、これは主に乾物摂取量の数値的な減少によるものであった。肥育期の酢酸濃度および酢酸：プロピオン酸比は低下したが、プロピオン酸濃度は上昇しなかった。メタゲノム解析により、メタン生成古細菌およびメタン生成遺伝子の段階依存的な減少が認められたが、代替水素吸収源をコードする群集の割合に検出可能な増加は見られなかった。幼若期のみの給餌は、肥育期のメタン産生量を18.7%減少させたが、メタン収量や強度は減少させず、古細菌の差異は給餌中止後に消失した。したがって、持続的な抑制は強いメタン抑制および水素放出の増加に関連していたが、幼若期のみの曝露では持続的な低メタン表現型は形成されなかった。"
+  },
+  {
+    "id": "10.64898/2026.12.21.775933",
+    "title": "Development of the Non-covalent SARS-CoV-2 Main Protease (Mpro) Inhibitor MWAC-4188",
+    "abstract": "Severe Acute Respiratory Syndrome Coronavirus-2 (SARS-CoV-2, SARS2) main protease, Mpro, is an ideal drug target because it is required to process the viral polyprotein into functional subunits required for pathogenesis. However, current Mpro drugs have liabilities, including efflux (nirmatrelvir) and resistance (ensitrelvir). DNA-encoded library screening identified MWAC-1871 that inhibits Mpro enzymatic activity with sub-micromolar potency. Hit-to-lead optimization studies guided by X-ray co-crystal structures and computation afforded an optimized analogue, MWAC-4188, which possesses improved biochemical and cellular potency (IC50 = 27 nM; EC50 = 23 nM) and antiviral activity (EC50 = 120 nM, with recombinant-attenuated SARS-CoV-2, raSARS2-Mpro-H132). Ritonavir co-dosing further increases antiviral potency (EC50 = 23 nM with raSARS2-Mpro-H132). Pharmacokinetics profiling revealed oral bioavailability (58 %F) and in vivo potency in SARS-CoV-2-infected mice (36-fold reduction in lung viral load at 25 mg/kg p.o.). Altogether, MWAC-4188 exhibits strong antiviral activity and is a candidate for further development as a next-generation coronavirus drug.",
+    "journal": "",
+    "doi": "10.64898/2026.12.21.775933",
+    "date": "2026-12-22",
+    "authors": "Vishwakarma, J., Dabrowska, A., Delgado, R., Dosa, P., Moorthy, R., Deodato, D., Del Tito, A., Salome, C., Cuell, A., Moghadasi, S. A., Basu, R., Bisht, G., Biswas, R., Kardile, R., Toth, K., Cameron, M., Bannister, T., Shi, K., Esler, M., Hernandez, P., Wang, Y., Head-Gordon, T., Amaro, R. E., Gilbertsen, A., Langlois, R. A., Chamakuri, S., Saxena, D., Matzuk, M., Palzkill, T., Zheng, J., Olsen, S., Taylor, A., Zhou, S., Zhou, D., Aihara, H., Summa, V., Young, D., Harris, R., Harki, D. A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775933v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7393,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.21.775933"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8968861fcaa03666efab7a98a49f127bc49a1a9c593eca980d103e31b3489a43",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:41:50.200811+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1e78b036662463989594c33d53798b49fc613fc7b237171cc00c40adab36d0a0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:41:50.200811+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "非共有結合型SARS-CoV-2メインプロテアーゼ（Mpro）阻害剤MWAC-4188の開発",
+    "abstract_ja": "重症急性呼吸器症候群コロナウイルス2（SARS-CoV-2, SARS2）のメインプロテアーゼであるMproは、ウイルスポリタンパク質を病態形成に必要な機能的サブユニットへとプロセシングするために必須であるため、理想的な薬物標的である。しかし、現行のMpro治療薬には、排出（ニルマトレルビル）や耐性（エンシトレルビル）といった課題がある。DNAコードライブラリスクリーニングにより、サブマイクロモル濃度の効力でMproの酵素活性を阻害するMWAC-1871が同定された。X線共結晶構造解析および計算解析に基づくヒット・トゥ・リード最適化研究により、生化学的・細胞的効力（IC50 = 27 nM; EC50 = 23 nM）および抗ウイルス活性（EC50 = 120 nM、組換え弱毒化SARS-CoV-2 raSARS2-Mpro-H132において）が向上した最適化アナログMWAC-4188が得られた。リトナビルの併用投与により、抗ウイルス効力がさらに向上した（raSARS2-Mpro-H132においてEC50 = 23 nM）。薬物動態プロファイリングにより、経口バイオアベイラビリティ（58 %F）およびSARS-CoV-2感染マウスにおけるin vivo効力（25 mg/kg経口投与で肺ウイルス量の36倍減少）が明らかになった。総じて、MWAC-4188は強力な抗ウイルス活性を示し、次世代コロナウイルス治療薬としてさらなる開発が進められる候補化合物である。"
   }
 ]
