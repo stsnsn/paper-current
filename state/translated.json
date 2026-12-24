@@ -446430,5 +446430,279 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "Dicerによる核小体ヘテロクロマチンの安定化は、マウス胚性幹細胞におけるDux依存的な2C様リプログラミングを抑制する。",
     "abstract_ja": "要旨Dicerは、そのRNase III活性による細胞質内マイクロRNA/小干渉RNA（siRNA）プロセシングで広く知られているが、核内における非正準的な機能については依然として十分に解明されていない。本研究では、マウス胚性幹細胞（mESCs）において、Dicerがエンドリボヌクレアーゼ依存的なde novo小分子RNA生合成活性とはほぼ独立して、核小体の完全性を維持し、Duxクラスターの核小体周囲ヘテロクロマチンサイレンシングを安定化させることで、2C様全能性リプログラミングを抑制するという非正準的な役割を明らかにした。Dicerの枯渇は核小体構造の完全性を損ない、Duxクラスターを転写許容的な核質へと再配置することで、核小体ベースのDux抑制を緩和し、Dux依存的な2C様トランスクリプトームの活性化を誘発する。機構的には、DicerはH3K9メチル化スーパーコンプレックスと物理的に相互作用してこれを安定化させ、DuxクラスターにおけるDNAメチル化およびH3K9me3抑制標識を維持することで、そのサイレンシングを強制する。Dicerの喪失に伴うこのエピジェネティック機構の不安定化はDuxの脱抑制をもたらす一方、DuxプロモーターにおけるDNAメチル化またはH3K9me3のいずれかを標的として回復させると、Dicer-KO mESCsにおけるDuxおよび2C様トランスクリプトームの発現上昇が逆転する。以上の知見を総合すると、本研究はDicerの非正準的な機能をRNAプロセシングの枠を超えて拡張し、Dux発現および全能性移行を制御するDicer–核小体周囲ヘテロクロマチン軸を確立するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1396",
+    "title": "Chemical enhancement of microhomology-mediated genome insertion enables kilobase-scale knock-in in human pluripotent stem cells",
+    "abstract": "AbstractPrecise genome insertion in human pluripotent stem cells is constrained by low homology-directed repair (HDR) efficiency and competing error-prone pathways. Microhomology-mediated end joining (MMEJ) offers an alternative but remains limited by modest efficiency and indel formation. Here, we performed a genome-wide CRISPR knockout screen to identify regulators of microhomology-driven repair, revealing GSTO1, a glutathione S-transferase not previously implicated in DNA repair, as a key MMEJ suppressor. Chemical inhibition of GSTO1 enhances MMEJ efficiency (∼3-fold) while reducing indels (∼50%) across loci and cell types. Combinatorial pathway inhibition achieves ∼20% knock-in rates. Optimized MMEJ enables efficient targeted insertion in hiPSCs and hESCs without compromising pluripotency, supporting precise integration of therapeutic cassettes up to 5.4 kb with higher efficiency than HDR-based approaches. These results establish chemically enhanced MMEJ as a robust platform for large-payload genome engineering in hiPSCs.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1396",
+    "date": "2026-12-24",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1396/9283238?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7408,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/nar/gkag1396"
+    ],
+    "translation": {
+      "title": {
+        "hash": "873ee430959b5b30874e2f214f922eb85e87db36e1143e053a9319eb3b370029",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:20:14.045738+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ded1f56e02158c9f2ae32193a21e13857cce129497436840bb5efd05f3f842f1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:20:14.045738+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マイクロホモロジー介在性ゲノム挿入の化学的増強により、ヒト多能性幹細胞におけるキロベーススケールのノックインが可能となる",
+    "abstract_ja": "要旨ヒト多能性幹細胞における精密なゲノム挿入は、低い相同性指向修復（HDR）効率と競合するエラーproneな経路によって制約を受けている。マイクロホモロジー介在性末端結合（MMEJ）は代替手段となるが、効率の低さとインデル形成が依然として課題となっている。本研究では、マイクロホモロジー駆動型修復の調節因子を同定するためにゲノムワイドなCRISPRノックアウトスクリーニングを実施し、これまでDNA修復に関与するとされていなかったグルタチオンS-トランスフェラーゼであるGSTO1が、MMEJの主要な抑制因子であることを明らかにした。GSTO1の化学的阻害は、MMEJ効率を約3倍に向上させると同時に、遺伝子座および細胞種を問わずインデルを約50%減少させた。複合的な経路阻害により、約20%のノックイン率が得られた。最適化されたMMEJは、多能性を損なうことなくhiPSCおよびhESCにおいて効率的な標的挿入を可能にし、HDRベースの手法よりも高い効率で、最大5.4 kbまでの治療用カセットの精密な組み込みを実現する。これらの結果は、化学的に強化されたMMEJが、hiPSCにおける大型ペイロードのゲノムエンジニアリングのための堅牢なプラットフォームであることを実証するものである。"
+  },
+  {
+    "id": "10.1093/nar/gkag1345",
+    "title": "Systematic characterization of slippery sites reveals frameshift-promoting patterns and coding sequence adaptation",
+    "abstract": "AbstractRibosomal frameshifting, occurring during messenger RNA (mRNA) translation, is one of the most consequential recoding events, as it leads to large changes to the protein sequence. However, beyond a few functional, well-characterized “programmed” cases, the prevalence and consequences of non-programmed frameshifting across organisms remain poorly understood. To address this, we modeled and quantified non-programmed frameshifting in prokaryotes and characterized its evolutionary impact. Using a mass spectrometry- and fluorescence-based assay, we show that frameshifting occurs in vitro on a wide range of mRNA 10-mers, often with efficiency comparable to that of the 10-mers of known programmed frameshifting cases. Our results shed light on the sequence determinants of non-programmed ribosomal frameshifting. We developed SLIPPERRS, a mechanistic model that identifies “slippery” frameshifting sites with >70% accuracy. In Gammaproteobacteria genomes, predicted slippery sites are depleted. Hypothetical products of more efficient frameshifting sites tend to be shorter and less disordered than those of less efficient sites. This effect is stronger in GC-rich regions, where predicted frameshifting products are long and disordered, suggesting selection to mitigate the impact of non-programmed ribosomal frameshifting.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1345",
+    "date": "2026-12-24",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1345/9283236?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "prokaryote"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7409,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/nar/gkag1345"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9f6517331069f51da994621a9cb4f4d04e80055008e40a87e90fbca7219bc45c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:20:14.045738+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "939546f90cedd14df2b7691343e3241b262a0782412b76d204a4c097a00c4dcb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:20:14.045738+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "滑り部位の系統的な特性解析により、フレームシフト促進パターンとコーディング配列の適応が明らかとなった。",
+    "abstract_ja": "要旨メッセンジャーRNA（mRNA）翻訳時に起こるリボソームフレームシフトは、タンパク質配列に大幅な変化をもたらすため、最も重大なリコーディング事象の一つである。しかし、機能的に十分に特性解析された少数の「プログラム型」事例を除けば、生物種全般における非プログラム型フレームシフトの頻度や影響については、依然として十分に解明されていない。この課題に対処するため、我々は原核生物における非プログラム型フレームシフトをモデル化・定量化し、その進化的影響を特性解析した。質量分析および蛍光法に基づくアッセイを用いて、in vitroにおいて広範なmRNA 10-merでフレームシフトが起こり、その効率が既知のプログラム型フレームシフト事例の10-merと同等であることが多いことを示した。本研究の結果は、非プログラム型リボソームフレームシフトの配列決定因子を明らかにするものである。我々は、70%を超える精度で「スリッピー（slippery）」なフレームシフト部位を同定する機構モデルSLIPPERRSを開発した。ガンマプロテオバクテリアのゲノムでは、予測されたスリッピー部位が欠如している。より効率的なフレームシフト部位から生じる仮説上の産物は、効率の低い部位の産物よりも短く、構造の乱れが少ない傾向にある。この効果はGCリッチな領域でより顕著であり、そこでは予測されたフレームシフト産物が長く構造の乱れた状態であることから、非プログラム型リボソームフレームシフトの影響を軽減するための選択が働いたことが示唆される。"
+  },
+  {
+    "id": "10.1093/nar/gkag1399",
+    "title": "The CTCF paralog CTCFL/BORIS relaxes CTCF-mediated 3D genome organization and contributes to transcriptional reprogramming in ovarian cancer",
+    "abstract": "AbstractDisruption of three-dimensional genome architecture is a major driver of cancer initiation and progression, frequently arising from genetic and epigenetic alterations at CTCF- and cohesin-bound chromatin anchors. These same chromatin loop anchors can also be occupied by the germ cell-specific CTCF paralog CTCFL (BORIS), which is aberrantly activated in multiple malignancies. Here, we show that in ovarian cancer cells, BORIS activation establishes a distinct transcriptional program that collapses following loss of BORIS chromatin binding and is accompanied by widespread changes in CTCF and cohesin occupancy, histone modifications, and chromatin accessibility. These BORIS-dependent transcriptional alterations occur in long-range genomic clusters, resulting in the coordinated activation or repression of neighboring genes, including hormonally regulated gene families. BORIS loss also increases topologically associating domain insulation, strengthens A/B compartment segregation and chromatin loop interactions, and results in a more compact and constrained chromatin architecture. Together, our findings suggest that aberrant BORIS activation promotes transcriptional reprogramming by weakening CTCF-mediated chromatin insulation and relaxing three-dimensional genome organization in ovarian cancer.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1399",
+    "date": "2026-12-23",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1399/9279662?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7410,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/nar/gkag1399"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0e521a8cbe822c9181ce89a734ee8c98653abb852574028c36b7dceadcdfe73d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:20:14.045738+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7b05830204b5fe7d02a59858398c7da726da130eae97de4f7d0e5e06a6b4618f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:20:14.045738+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "CTCFパラログCTCFL/BORISはCTCF介在性の3次元ゲノム構築を緩和し、卵巣癌における転写リプログラミングに寄与する。",
+    "abstract_ja": "要旨三次元ゲノム構造の破綻は、がんの発生および進展の主要な駆動要因であり、多くの場合、CTCFおよびコヒーシン結合型クロマチンアンカーにおける遺伝的・エピジェネティックな変化に起因する。これらの同一のクロマチンループアンカーは、生殖細胞特異的なCTCFパラログであるCTCFL（BORIS）によっても占有され得、CTCFLは複数の悪性腫瘍において異常に活性化している。本研究では、卵巣がん細胞において、BORISの活性化が特有の転写プログラムを確立し、それがBORISのクロマチン結合喪失に伴い崩壊すること、ならびにCTCFおよびコヒーシンの占有、ヒストン修飾、およびクロマチンアクセシビリティの広範な変化を伴うことを示す。これらのBORIS依存的な転写変化は長距離のゲノムクラスターで生じ、その結果、ホルモン調節遺伝子ファミリーを含む隣接遺伝子の協調的な活性化または抑制が引き起こされる。また、BORISの喪失はトポロジカル関連ドメインの絶縁を増大させ、A/Bコンパートメント分離およびクロマチンループ相互作用を強化し、よりコンパクトで制約されたクロマチン構造をもたらす。以上の知見を総合すると、異常なBORIS活性化は、CTCF介在性のクロマチン絶縁を弱め、卵巣がんにおける三次元ゲノム組織化を緩和することで、転写リプログラミングを促進することが示唆される。"
+  },
+  {
+    "id": "10.1093/nar/gkag1371",
+    "title": "Transient DNA-dependent dimerization of the S. cerevisiae Spo11 core complex",
+    "abstract": "AbstractSpo11 initiates meiotic recombination by introducing programmed DNA double-strand breaks. DNA cleavage occurs via a topoisomerase-like mechanism involving hybrid active sites formed at the dimer interface. However, in contrast to its topoisomerase relative (Topo VI), Spo11 does not form a stable dimer, likely to prevent uncontrolled DNA cleavage. Here, we investigated the dimerization of S. cerevisiae Spo11 in complex with its partners Ski8, Rec102, and Rec104. We show that the Spo11 complex dimerizes transiently on DNA, forming unstable dimeric complexes with duplex and branched DNA substrates. Through AlphaFold-guided mutagenesis, we show that dimerization depends on interactions between Spo11 subunits and between Rec102 and Ski8. Mutations that target these interfaces individually reduced break levels and altered break distribution, and combining these mutations leads to a synthetic double-strand break defect, demonstrating the functional importance of these interfaces. Finally, we found that Rec102 also exerts a key DNA-binding function, essential for catalysis. Our work provides new insights into the mechanism of Spo11 dimerization and the role of its partners in initiating meiotic recombination.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1371",
+    "date": "2026-12-23",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nar/article/doi/10.1093/nar/gkag1371/9279661?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5127/3091.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7411,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_5127/3091.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/nar/gkag1371"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0dad11dfe7d04aa5082236b041b77480ce625491c718b489b61e5a6eff7db8c6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:20:14.045738+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ae42f9028ec9f3daecf1e6886fc24a6b3c1391de6d68be9668775f962723cf50",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:20:14.045738+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "S. cerevisiae Spo11コア複合体の一過性DNA依存的二量体化",
+    "abstract_ja": "要旨Spo11は、プログラムされたDNA二本鎖切断を導入することで減数分裂組換えを開始する。DNA切断は、二量体界面に形成されるハイブリッド活性部位が関与するトポイソメラーゼ様機構を介して起こる。しかし、トポイソメラーゼの近縁種（Topo VI）とは対照的に、Spo11は安定した二量体を形成せず、これは制御不能なDNA切断を防ぐためと考えられる。本研究では、S. cerevisiae Spo11と、そのパートナーであるSki8、Rec102、およびRec104との複合体における二量体形成について検討した。我々は、Spo11複合体がDNA上で一過性に二量体化し、二本鎖および分岐DNA基質と不安定な二量体複合体を形成することを示す。AlphaFold誘導型変異導入法により、二量体形成がSpo11サブユニット間、およびRec102とSki8間の相互作用に依存することを明らかにした。これらの界面を個別に標的とした変異は切断レベルを低下させ、切断分布を変化させ、これらの変異を組み合わせると合成二本鎖切断欠損が誘発されることから、これらの界面の機能的重要性が示された。最後に、Rec102が触媒作用に不可欠な主要なDNA結合機能も担っていることを見出した。本研究は、Spo11の二量体形成機構と、減数分裂組換え開始におけるパートナーの役割に関する新たな知見を提供するものである。"
   }
 ]
