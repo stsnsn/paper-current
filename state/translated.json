@@ -446531,5 +446531,306 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "相互情報量は、代謝遺伝子を系統記憶に関連する反復的特徴として同定する。",
     "abstract_ja": "要旨細胞は分裂を跨いで分子プログラムを伝達しなければならないが、遺伝子発現とクロマチンアクセシビリティが系統アイデンティティとどの程度関連しているかは不明である。本研究では、系統ラベルと遺伝子発現の相互情報量、および相補的なニューラルネットワークモデルを用いて、系統追跡済みの単一細胞データセットにおける系統依存性を定量化する。ヒト脳オルガノイド、マウス造血前駆細胞、およびゼブラフィッシュ幼生において、ミトコンドリア、代謝、およびリボソーム遺伝子が複数のデータセットで系統依存性の亢進を示す。遺伝子セット解析により、濃縮は部分的に遺伝子発現エントロピーと次元数によって駆動されることが示されたが、発現分布の比較からは、代謝およびオートファジー関連プログラムにおいて系統内コヒーレンスの増大が明らかになった。相補的なアプローチとして、ニューラルネットワーク分類器は単一細胞トランスクリプトームデータから系統を予測できる。説明可能なAIに基づく特徴量スコアは、相互情報量ランキングと相関し、データセット固有の追加遺伝子を浮き彫りにした。系統バーコーディングを施した単一細胞ATAC-seqデータセットでは、プロモーター近傍領域に測定可能な系統関連が認められたが、クロマチンレベルの効果はトランスクリプトレベルのシグナルよりも弱かった。以上の結果を総合すると、トランスクリプトームおよびエピジェネティック特徴の系統依存性を測定するための定量的枠組みが提供され、クローンアイデンティティに関連する反復的な細胞プログラムが同定される。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag682",
+    "title": "Benchmarking single cell transcriptome matching methods for incremental growth of cell atlases.",
+    "abstract": "The advancement of single cell technologies has driven significant progress in constructing a multiscale, pan-organ Human Reference Atlas for healthy human cells. Many multi-faceted cell atlases for different organs, species, and diseases now exist, though challenges remain in harmonizing cell types and unifying nomenclature among respective cell atlases. Multiple machine learning and artificial intelligence methods, including models pre-trained on large-scale cell atlas datasets, are publicly available for single cell community users to computationally map their cell clusters to the cell atlases. In this study, seven computational tools for cell type matching and label transfer-Azimuth, CellTypist, CellHint, FR-Match, scArches, scPred, and singleR-were benchmarked in 10 organ systems. Using the healthy human lung as an exemplar organ, when matching two well-annotated atlases-the Human Lung Cell Atlas (HLCA) and the LungMAP Single-Cell Reference (CellRef), large variations in the matching accuracy were observed, especially in rare cell types, underlining the need for a consensus strategy using a selective set of computational methods. In the subsequent meta-analysis, top benchmarked methods were used to incrementally integrate 61 cell types from HLCA and 48 from CellRef, resulting in a meta-atlas of 41 matched, 20 HLCA-, and seven CellRef-specific cell types. Similar approach revealed 25 matched cell types existed in two independent kidney atlases. The benchmarked methods were further tested on data from a variety of organ systems. In summary, this study reveals the complementing strengths of benchmarked methods and presents a framework for incremental growth of cell types in cell atlases.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag682",
+    "date": "2026-11-01",
+    "authors": "Hu J, Peng B, Pankajam AV, Xu B, Deshpande VA, Bueckle A, Herr BW, Dupont CL, Börner K, Scheuermann RH, Zhang Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43171171",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13858793",
+    "pmid": "43171171",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "method",
+        "transcriptome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6755,
+    "collected_at": "2026-12-24T11:27:36.701879+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/bib/bbag682"
+    ],
+    "translation": {
+      "title": {
+        "hash": "02527b39c3baa2505ab4563606fb921280ae69f6b38ab6b3509222c6196ad350",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:12:14.540196+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8682abc789e6aec2dd566541b30b43589d59de89eae0aeb4067800ad80c307c2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:12:14.540196+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "細胞アトラスの漸進的拡充に向けた単一細胞トランスクリプトームマッチング手法のベンチマーク評価",
+    "abstract_ja": "シングルセル技術の進展により、健康なヒト細胞を対象としたマルチスケールかつ汎臓器的なヒトリファレンスアトラスの構築が大きく進展した。現在、異なる臓器、種、疾患を対象とした多面的な細胞アトラスが数多く存在するが、細胞タイプの整合性確保や、各細胞アトラス間における命名法の統一という課題が依然として残っている。大規模な細胞アトラスデータセットで事前学習されたモデルを含む、複数の機械学習および人工知能手法が公開されており、シングルセルコミュニティのユーザーは自身の細胞クラスターを計算的に細胞アトラスへマッピングすることが可能である。本研究では、細胞タイプのマッチングおよびラベル転送のための7つの計算ツール（Azimuth、CellTypist、CellHint、FR-Match、scArches、scPred、singleR）を10の臓器系でベンチマーク評価した。健康なヒト肺を代表臓器として用い、アノテーションが十分になされた2つのアトラス（Human Lung Cell Atlas: HLCAおよびLungMAP Single-Cell Reference: CellRef）をマッチングさせたところ、特に希少な細胞タイプにおいてマッチング精度に大きなばらつきが認められ、選択的な計算手法セットを用いたコンセンサス戦略の必要性が浮き彫りとなった。その後のメタ解析では、ベンチマーク評価で上位となった手法を用いて、HLCAから61種類、CellRefから48種類の細胞タイプを段階的に統合し、その結果、マッチングされた41種類、HLCA固有の20種類、およびCellRef固有の7種類の細胞タイプからなるメタアトラスが構築された。同様のアプローチにより、2つの独立した腎アトラスにおいて25種類のマッチングされた細胞タイプが存在することが明らかになった。ベンチマーク評価に用いた手法は、さらに多様な臓器系のデータを用いて検証された。総括すると、本研究はベンチマーク評価手法の相補的な強みを明らかにするとともに、細胞アトラスにおける細胞タイプの段階的な拡充のためのフレームワークを提示するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1926269",
+    "title": "Triadic dynamics of gastric bacterial microbiome, phageome, and human host genotype, with implications for disease associations",
+    "abstract": "IntroductionThe microbiota plays a key role in human health, influencing both the development of disorders and the maintenance of well-being. Microbiomes include bacteria but also bacteriophages (phages, phageome) that engage in complex interactions. Moreover, they are affected by human body, the most probably depending on diversity of human genetic variants. These dynamics of the bacterial part of microbiome, phageome, and human host genotype remain poorly understood. Our study aims to explore this interdependent system.MethodsGastric biopsies were used to analyze bacteria and phages in stomach. Patient genotyping was performed on blood samples. Next generation sequencing was used for analysis, followed by multiway statistical comparisons of bacterial and phage taxa, human genetic variants, and medical data, including gastric disorder diagnoses.ResultsSpecific bacterial and phage taxa were associated with gastric disorder diagnoses, while species presence was associated with differences in microbiome diversity. The expected associations between bacteriophages and their specific hosts were not universally observed. While some strong correlations were found, such as between Staphylococcus and certain staphylococcal phages or enterobacteria and their phages, many phage groups showed no clear link to their bacterial hosts.DiscussionTogether, these findings identify associations linking gastric bacterial and viral-fraction profiles with host immune-related genetic variation and clinical diagnoses.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1926269",
+    "date": "2026-12-24",
+    "authors": "Krystyna Dąbrowska",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1926269",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "bacteriophages",
+        "microbiome",
+        "microbiomes",
+        "microbiota",
+        "phage",
+        "phages",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7359,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.3389/fmicb.2026.1926269"
+    ],
+    "translation": {
+      "title": {
+        "hash": "45e5f55bba75a0109e2b67d7f645b0e654db5286e0a5d90436172c7d1dce6aa1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:12:14.540196+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a6078b28ecbe03bef5e61ce145eceb00006c6a49d380575b311b9d160be69b8f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:12:14.540196+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "胃内細菌マイクロバイオーム、ファージーム、およびヒト宿主遺伝子型の三者間動態と疾患関連性への示唆",
+    "abstract_ja": "はじめに微生物叢はヒトの健康において重要な役割を果たしており、疾患の発症とウェルビーイングの維持の双方に影響を及ぼしている。マイクロバイオームには細菌だけでなく、複雑な相互作用を行うバクテリオファージ（ファージ、ファージーム）も含まれる。さらに、これらはヒトの生体の影響を受けており、その要因としてヒトの遺伝的変異の多様性が最も有力視されている。マイクロバイオームの細菌成分、ファージーム、およびヒト宿主の遺伝子型のこうした動態については、依然として十分に解明されていない。本研究では、この相互依存的なシステムを探索することを目的とする。方法胃生検を用いて、胃内の細菌およびファージを解析した。血液検体を用いて患者の遺伝子型解析を行った。解析には次世代シーケンシングを用い、続いて細菌およびファージの分類群、ヒトの遺伝的変異、および胃疾患の診断を含む医療データの多元的な統計的比較を行った。結果特定の細菌およびファージの分類群は胃疾患の診断と関連しており、種の存在はマイクロバイオームの多様性の差異と関連していた。バクテリオファージとその特定の宿主との間に期待される関連性は、普遍的に認められたわけではなかった。Staphylococcusと特定のブドウ球菌ファージ、あるいはエンテロバクテリアとそのファージとの間に強い相関が認められた一方で、多くのファージ群は細菌宿主との明確な関連性を示さなかった。考察以上の知見を総合すると、胃の細菌およびウイルス分画プロファイルと、宿主の免疫関連遺伝的変異および臨床診断とを結びつける関連性が明らかとなった。"
+  },
+  {
+    "id": "10.1093/nargab/lqag153",
+    "title": "CellDiffusion: a generative model to annotate single-cell and spatial transcriptomics using bulk references",
+    "abstract": "AbstractDecades of bulk transcriptomic profiling have generated extensive cell-type reference resources. However, their use for annotating single-cell and cell-segmented spatial transcriptomic data remains limited by the representation gap between deeper, population-averaged bulk profiles and cell-level measurements with platform-dependent feature coverage and noise. Here, we present CellDiffusion, a generative machine learning framework that uses labelled bulk RNA-seq references to annotate single-cell and spatial transcriptomic data. CellDiffusion samples candidate virtual expression profiles from the distribution learned from observed query data and incorporates selected candidates through cell-centred neighbourhood aggregation to construct augmented profiles for classification against bulk references. Across human peripheral blood, white adipose tissue, and breast tumour datasets, CellDiffusion produced reliable reference-defined annotations, with complementary evaluation against antibody-derived, experimentally assigned, and expert-curated labels. These populations supported hypothesis-generating analyses of trajectory-associated transcriptional programmes in intermediate monocytes, tissue-associated expression programmes in adipose-resident myeloid cells, and the spatial distribution of reference-defined immune subtypes in the tumour microenvironment. Overall, CellDiffusion bridges bulk reference atlases and cell-level query data, making established bulk resources accessible for modern single-cell and spatial transcriptomic analyses.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag153",
+    "date": "2026-12-24",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag153/9283237?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "framework",
+        "gene",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7356,
+    "collected_at": "2026-12-24T11:38:30.630498+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/nargab/lqag153"
+    ],
+    "translation": {
+      "title": {
+        "hash": "16f1987011076660530131ff5fd87dd33761140f43e55f4554838eceebb0f243",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:12:14.540196+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3224adc3356a607f3a5624299367efa7a3d888c9d123d21f35a282cc5aebdba1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:12:14.540196+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "CellDiffusion: バルクリファレンスを用いた単一細胞および空間トランスクリプトミクスのアノテーション用生成モデル",
+    "abstract_ja": "要旨数十年にわたるバルクトランスクリプトームプロファイリングにより、広範な細胞種リファレンスリソースが構築されてきた。しかし、シングルセルおよび細胞セグメント化された空間トランスクリプトームデータのアノテーションへのこれらのリソースの活用は、集団平均化されたより詳細なバルクプロファイルと、プラットフォーム依存的な特徴量カバレッジやノイズを伴う細胞レベルの測定値との間の表現ギャップによって、依然として制限されている。本研究では、ラベル付きバルクRNA-seqリファレンスを用いてシングルセルおよび空間トランスクリプトームデータをアノテーションする生成機械学習フレームワーク「CellDiffusion」を提案する。CellDiffusionは、観測されたクエリデータから学習した分布から候補となる仮想発現プロファイルをサンプリングし、選択した候補を細胞中心の近傍集約を通じて組み込むことで、バルクリファレンスに対する分類用の拡張プロファイルを構築する。ヒト末梢血、白色脂肪組織、および乳腺腫瘍の各データセットにおいて、CellDiffusionは信頼性の高いリファレンス定義アノテーションを生成し、抗体由来、実験的に割り当てられたラベル、および専門家がキュレートしたラベルとの相補的な評価を行った。これらの集団データは、中間単球におけるトラジェクトリ関連の転写プログラム、脂肪組織常在性骨髄系細胞における組織関連発現プログラム、および腫瘍微小環境におけるリファレンス定義免疫サブタイプの空間分布に関する仮説生成解析を支えた。総じて、CellDiffusionはバルクリファレンスアトラスと細胞レベルのクエリデータを橋渡しし、確立されたバルクリソースを現代のシングルセルおよび空間トランスクリプトーム解析で利用可能にする。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/nar/gkag1385",
+    "title": "PEhub reveals the hierarchical organization of multi-way enhancer hubs in the human brain.",
+    "abstract": "Chromatin-interaction assays capture the three-dimensional organization of the genome as stochastic pairwise contacts, limiting the ability to resolve how multiple enhancers engage with a shared promoter. In this study, we present PEhub, a promoter-centric quantitative framework designed to reconstruct multi-way enhancer hubs from chromatin-interaction data. PEhub transforms stochastic pairwise enhancer-promoter contacts into enhancer co-membership networks centered around promoters, enabling the identification of densely interconnected enhancer hubs. This process accounts for distance-dependent interaction decay through a statistically principled null model. Utilizing H3K27ac HiChIP data in GM12878 cells, we identified promoter-anchored enhancer hubs and validated their physical co-occurrence using single-molecule Pore-C, demonstrating that the inferred hubs correspond to genuine multi-way chromatin assemblies. The application of this framework to six human brain regions systematically characterized the hierarchical organization of enhancer hubs, uncovering multi-region-shared, pair-specific, and region-specific hub classes associated with specialized biological processes. This hierarchical architecture stratifies genetic risk and transcription factor deployment, thereby linking three-dimensional genome organization to transcriptional control and disease-associated variation. Together, these findings establish multi-way enhancer hubs as a distinct, quantifiable layer of genome regulation and provide a broadly applicable framework for dissecting high-order chromatin organization in complex tissues.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1385",
+    "date": "2026-11-01",
+    "authors": "Tan J, Sun Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43226058",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13894109",
+    "pmid": "43226058",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "chromatin",
+        "framework"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6750,
+    "collected_at": "2026-12-24T11:27:36.701879+00:00",
+    "collected_date": "2026-12-24",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/nar/gkag1385"
+    ],
+    "translation": {
+      "title": {
+        "hash": "419cd7545d71f785008ad28a8913a0eff49aa7a9b4048b11acec60c864e5ead9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:12:14.540196+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d91cd26bacaa142a91d0a081a4432d16e6673c1cf7e4eeeccfa44a3853a89dff",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T12:12:14.540196+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PEhubは、ヒトの脳における多経路エンハンサーハブの階層的構造を明らかにする。",
+    "abstract_ja": "クロマチン相互作用アッセイは、ゲノムの三次元的な構成を確率的なペアワイズ接触として捉えるため、複数のエンハンサーが共通のプロモーターにどのように関与しているかを解明する能力に限界がある。本研究では、クロマチン相互作用データから多方向エンハンサーハブを再構築するために設計された、プロモーター中心の定量的フレームワークであるPEhubを提案する。PEhubは、確率的なペアワイズエンハンサー-プロモーター接触をプロモーターを中心としたエンハンサー共メンバーシップネットワークへと変換し、密に相互接続されたエンハンサーハブの同定を可能にする。このプロセスでは、統計的に妥当なヌルモデルを用いて、距離依存的な相互作用の減衰を考慮している。GM12878細胞におけるH3K27ac HiChIPデータを活用し、プロモーターアンカー型エンハンサーハブを同定するとともに、単分子Pore-Cを用いてそれらの物理的な共起を検証し、推定されたハブが真の多方向クロマチンアセンブリに対応していることを実証した。このフレームワークをヒト脳の6つの領域に適用することで、エンハンサーハブの階層的構成を系統的に特性評価し、特殊な生物学的プロセスに関連する、多領域共有型、ペア特異型、および領域特異型のハブクラスを明らかにした。この階層的構造は、遺伝的リスクと転写因子の配置を階層化し、それによって三次元的なゲノム構成を転写制御および疾患関連変異へと結びつける。これらの知見を総合すると、多方向エンハンサーハブはゲノム調節における独立した定量可能な層として確立され、複雑な組織における高次クロマチン構成を解析するための広範に適用可能なフレームワークを提供する。"
   }
 ]
