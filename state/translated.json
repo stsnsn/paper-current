@@ -448260,5 +448260,300 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "独立した標的定量により、腸内コア細菌の同定が可能となり、研究間におけるマイクロバイオームの解釈が向上する。",
     "abstract_ja": "背景 次世代シーケンシングは、現在、腸内マイクロバイオームのプロファイリングにおける主要な手法である。しかし、研究室間の手法のばらつきやシーケンシングデータの組成（割合）により、研究間の比較が制限されている。さらに、確立されたコア分類群の報告に一貫性がなく、コアマイクロバイオームの定義を複雑にしている。マイクロバイオーム研究において、標的アッセイを用いた結果の独立した検証が行われることは稀である。定量PCR（qPCR）は、選択した細菌を独立して定量することで、補完的なアプローチを提供する。本研究の目的は、5カ国のイヌおよびネコのコホートを対象に、qPCR、16S rRNA遺伝子シーケンシング、およびシャローおよびディープショットガンメタゲノミクスによるコア細菌の検出率を比較することであった。コホートには、管理条件下で栄養介入を受けている健康なネコおよびイヌの研究コロニーと、健康なペットイヌ、および自然発症の急性・慢性腸疾患を有するペットイヌが含まれていた。さらに、標的分類群が全メタゲノムの変動および重要な微生物代謝物の変化を予測できる可能性を評価した。結果 全体として、手法間で分類群の存在量に相関（Spearman, p-adj 0）が認められたことは、メタゲノミクスで検出された種の86%において存在量または頻度の変化に関連しており、またシャノン多様性、糞便短鎖脂肪酸、および二次胆汁酸の低下と関連していた。結論 シーケンシングではコア細菌の検出に一貫性がなかったが、qPCRでは一部の病原バイオントを除き、すべての標的が検出された。qPCRにより、研究室固有の参照区間と比較可能なコア細菌の独立した定量が可能となる。DIを通じて評価されたコア細菌パネルは、シーケンシングに基づく明確なマイクロバイオームの変動および機能性代謝物の変化と関連していた。qPCRの使用は研究間の比較可能性を向上させ、臨床的に解釈可能な測定を可能にする。"
+  },
+  {
+    "id": "10.64898/2026.12.21.775888",
+    "title": "Identification of bacterial defenses against RNA phages via prevention of viral genome injection",
+    "abstract": "Bacteriophages are ubiquitous molecular parasites that infect bacteria. In recent years, hundreds of anti-phage defense systems have been identified, but most are specific to, or have only been tested against, double-stranded DNA phages, despite the prevalence of RNA phages1-3. To identify defenses against RNA phages, we first constructed a plasmid library of genomic DNA from 72 genetically diverse Escherichia coli strains in a strain harboring an F plasmid, which produces the conjugative pilus used as a receptor by many RNA phages. To prevent selection for known pilus repressors, we built an optimized strain background with a FinOP-insensitive TraJ transcriptional activator. We selected for genes that protect E. coli from the RNA phages MS2 and Q{beta}, leading to the identification of six, previously unknown single-protein systems, including a predicted ADP-ribosyltransferase and papain-like cysteine protease. Each of the six systems provides potent defense against a panel of ssRNA, ssDNA, and dsDNA pilus-dependent phages by inhibiting phage adsorption. The defense genes did not disturb expression of tra transcripts or proteins comprising the conjugative pilus, but extracellular, elongated pili were not elaborated suggesting that defense arises from post-translational inhibition of pilus assembly. Altogether, our work reveals previously unknown anti-phage defense systems and establishes a robust screening platform for further identifying defenses against RNA phages.",
+    "journal": "",
+    "doi": "10.64898/2026.12.21.775888",
+    "date": "2026-12-22",
+    "authors": "Mendoza, S. D., Mariangel, G. E., Laub, M. T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775888v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "bacteriophages",
+        "phage",
+        "phages",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "assembly",
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7382,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.21.775888"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0b760db468534533b9442f5cd2d8fa0383162dccd69055af45faa74dfb6e6f21",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:36:35.064121+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d63d2c1ce33fac6ba0aedad3295a6a4c36ca263d9c938c45dc465a8aa5656b06",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:36:35.064121+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ウイルスゲノム注入の阻止を介したRNAファージに対する細菌防御機構の同定",
+    "abstract_ja": "バクテリオファージは、細菌に感染する遍在的な分子寄生体である。近年、数百種類もの抗ファージ防御システムが同定されてきたが、RNAファージが広く存在するにもかかわらず1-3、その多くは二本鎖DNAファージに特異的であるか、あるいは二本鎖DNAファージに対してのみ検証されている。RNAファージに対する防御機構を同定するため、我々はまず、多くのRNAファージが受容体として利用する接合性線毛を産生するFプラスミドを保持する大腸菌株を用い、遺伝的に多様な72株の大腸菌株からゲノムDNAのプラスミドライブラリを構築した。既知の線毛抑制因子の選択を防ぐため、FinOP非感受性のTraJ転写活性化因子を用いた最適化株背景を構築した。大腸菌をRNAファージMS2およびQ{beta}から保護する遺伝子を選抜した結果、予測されていたADP-リボシルトランスフェラーゼやパパイン様システインプロテアーゼを含む、従来未知であった6つの単一タンパク質システムが同定された。これら6つのシステムはそれぞれ、ファージ吸着を阻害することで、ssRNA、ssDNA、およびdsDNAの線毛依存性ファージ群に対して強力な防御能を発揮する。これらの防御遺伝子は、tra転写産物や接合性線毛を構成するタンパク質の発現を乱さなかったが、細胞外の伸長した線毛は形成されなかったことから、この防御機構は線毛組み立ての翻訳後阻害に起因することが示唆された。総じて、本研究はこれまで未知であった抗ファージ防御システムを明らかにするとともに、RNAファージに対する防御機構をさらに同定するための堅牢なスクリーニングプラットフォームを確立したものである。"
+  },
+  {
+    "id": "10.64898/2026.12.21.775892",
+    "title": "Influenza virus H3N2 nucleoprotein evolution adapted RNA binding to increase viral RNA synthesis",
+    "abstract": "Since its emergence as a pandemic H3N2 influenza A virus (IAV) in 1968, mutational drift and adaptation have resulted in new strains that have caused seasonal epidemics. Previous studies of IAV associated specific adaptations with immune evasion, host receptor binding, and an increase in IAV replication complex activity. In the replication complex, mutations in the RNA polymerase PB1 subunit and the viral nucleoprotein (NP) have been identified as key drivers of improved RNA synthesis. While the IAV RNA polymerase has been relatively well studied, how adaptive mutations in NP alter the activity of the viral replication complex is still poorly understood. We therefore investigated the evolution of H3N2 NP using molecular dynamics, biochemical analyses, and IAV mini-genome assays. Our in silico and biochemical analyses reveal that between 1968 and 2016 the flexibility at the NP-NP interaction interface and the NP-RNA binding affinity decreased. We find that this change was driven by NP mutation P423S, and that this mutation was sufficient to confer an increase in RNA synthesis to the 1968 replication complex in cell culture. Overall, these findings reveal how adaptive mutations in IAV NP not only contribute to immune evasion but also stimulate viral RNA synthesis.",
+    "journal": "",
+    "doi": "10.64898/2026.12.21.775892",
+    "date": "2026-12-22",
+    "authors": "Sabsay, K. J. W., Lourens, C., Eggink, D., Lauring, A. S., te Velthuis, A. J. W.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775892v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7383,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.21.775892"
+    ],
+    "translation": {
+      "title": {
+        "hash": "861fb442268e54a9b183061dc9d60a5086d782b97a407b02b610f7a80e6fa1af",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:36:35.064121+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a0304156033be62e2f8a885a911908a8da53af448496a2069c3bbc41b3888c34",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:36:35.064121+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "インフルエンザウイルスH3N2の核タンパク質進化は、ウイルスRNA合成を増加させるためにRNA結合能を適応させた。",
+    "abstract_ja": "1968年にパンデミック型H3N2インフルエンザA型ウイルス（IAV）として出現して以来、変異ドリフトと適応により、季節性の流行を引き起こす新たな株が出現してきた。これまでのIAVに関する研究では、特定の適応が、免疫逃避、宿主受容体結合、およびIAV複製複合体活性の亢進に関連していることが示されてきた。複製複合体においては、RNAポリメラーゼPB1サブユニットおよびウイルス核タンパク質（NP）の変異が、RNA合成能向上の主要な要因として同定されている。IAVのRNAポリメラーゼは比較的十分に研究されてきたが、NPの適応変異がウイルス複製複合体の活性をどのように変化させるかについては、依然として十分に解明されていない。そこで我々は、分子動力学法、生化学的解析、およびIAVミニゲノムアッセイを用いて、H3N2 NPの進化を調査した。in silico解析および生化学的解析の結果、1968年から2016年にかけて、NP-NP相互作用界面における柔軟性とNP-RNA結合親和性が低下したことが明らかになった。この変化はNP変異P423Sによってもたらされ、この変異は細胞培養において1968年型の複製複合体のRNA合成能を亢進させるのに十分であったことが判明した。総じて、これらの知見は、IAV NPの適応変異が免疫逃避に寄与するだけでなく、ウイルスのRNA合成を促進することを明らかにしている。"
+  },
+  {
+    "id": "10.64898/2026.12.21.775825",
+    "title": "3D Correlative Light & X-Ray Tomography Reveals Fusion of Phase Separated Zones in Mimivirus Factories",
+    "abstract": "Giant viruses are unique model systems for virus research: their size facilitates imaging efforts, and unlike the closely related poxviruses with which they share conserved aspects of replication and morphogenesis, they do not infect humans. Viral factories (transient organelles that coordinate the mimivirus infection cycle) span several micrometres, placing them outside the range of most high-resolution imaging tools. Here, we captured whole mimiviral factories at different stages of infection and their immediate cytoplasmic environment without thin sectioning or focused ion beam (FIB) milling. This allowed us to determine how factories change over the course of infection and interact with host organelles in Acanthamoeba castellanii. To this end, we cryopreserved infected cells in a near-native state by plunge cryocooling. We combined cryo-structured illumination microscopy (cryoSIM) to capture fluorescence signal from viral factories and cryo-soft-X-ray tomography (cryoSXT) to visualize ultrastructural details at 30 nm resolution. By correlating these two imaging strategies together, we not only confirmed the observation that factories develop phase-separated inner and outer zones but also demonstrated for the first time that the density of the inner zone is time dependent, first displaying low dsDNA density that increased as the infection progressed. Moreover, we showed that viral factories changed over time, characterized by hitherto unobserved fusion of outer zones and fusion of inner zones at early stages of infection, followed by intermixing of both zone types by late stages. By imaging ultrastructure from the depth of the cell, we observed that viral factories interact with multiple organelles, including the endoplasmic reticulum, which has previously been suggested to contribute to the virus envelope; mitochondria; and lipid droplets. Finally, we observed a multitude of nascent virus particle intermediates, capturing capsid assembly, genome packaging, and the deposition of surface fibres. In conclusion, this correlative imaging approach enabled us to study how viral factories develop overtime, offering novel 3D insight into the early stages of mimivirus infection that complements previous imaging studies and could inform the rational design of antivirals that target features of morphogenesis shared between mimivirus and closely related pathogenic viruses.",
+    "journal": "",
+    "doi": "10.64898/2026.12.21.775825",
+    "date": "2026-12-22",
+    "authors": "Nahas, K. L., Moreno, A. B., Antolini, C., Nichols, S. L., Dobbie, I., Bisio, H., Loconte, V.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775825v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7384,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.21.775825"
+    ],
+    "translation": {
+      "title": {
+        "hash": "10863a68317deaee566173af3b04ce8198fd0555fef5b222fc2dd0362bdaa712",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:36:35.064121+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d3cd449d057fe7f62c0ed7fa094a196bc3d5952bc12ea0bf934787dc84c11604",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:36:35.064121+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "3D相関光・X線トモグラフィーによるミミウイルス工場における相分離領域の融合の解明",
+    "abstract_ja": "巨大ウイルスは、ウイルス研究における独自のモデル系である。そのサイズゆえにイメージングが容易であり、また、複製や形態形成において保存された側面を共有する近縁のポックスウイルスとは異なり、ヒトに感染しない。ウイルス工場（ミミウイルスの感染サイクルを調整する一過性のオルガネラ）は数マイクロメートルに及び、ほとんどの高解像度イメージングツールの測定範囲外にある。本研究では、薄切片作成や集束イオンビーム（FIB）ミリングを用いることなく、感染の異なる段階にあるミミウイルス工場全体と、その直後の細胞質環境を捉えた。これにより、感染の過程で工場がどのように変化し、Acanthamoeba castellaniiの宿主オルガネラとどのように相互作用するかを解明することができた。この目的のため、プランジクライオ冷却を用いて、感染細胞をほぼ天然の状態で凍結保存した。クライオ構造化照明顕微鏡法（cryoSIM）を組み合わせてウイルス工場からの蛍光信号を捉え、クライオ軟X線トモグラフィー（cryoSXT）を用いて30 nmの解像度で超微細構造の詳細を可視化した。これら2つのイメージング戦略を相関させることで、工場が相分離した内領域と外領域を形成するという観察結果を確認しただけでなく、内領域の密度が時間依存的であることを初めて実証し、まず低いdsDNA密度を示し、感染の進行に伴いそれが増加することを明らかにした。さらに、ウイルス工場が時間とともに変化することを示し、感染初期段階における外領域の融合と内領域の融合という、これまで観察されていなかった現象と、後期段階における両領域タイプの相互混合を特徴として挙げた。細胞深部から超微細構造をイメージングすることで、ウイルス工場が、従来ウイルスエンベロープに寄与することが示唆されていた小胞体を含む複数のオルガネラ、ミトコンドリア、および脂質滴と相互作用することを観察した。最後に、多数の新生ウイルス粒子中間体を観察し、カプシドの組み立て、ゲノムのパッケージング、および表面線維の沈着を捉えた。結論として、この相関イメージングアプローチにより、ウイルス工場が時間とともにどのように発達するかを研究することが可能となり、ミミウイルス感染の初期段階に関する新たな3次元的知見が得られた。これは先行するイメージング研究を補完するものであり、ミミウイルスと近縁の病原性ウイルスに共通する形態形成の特徴を標的とした抗ウイルス薬の合理的設計に資するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.21.775855",
+    "title": "Moisture and pH govern methane oxidation and nitrous oxide emission in compost biofiltration",
+    "abstract": "Methane biofilters provide a biological approach for reducing methane emissions from dilute sources, but operating conditions that improve methane oxidation may also alter nitrogen cycling and influence nitrous oxide production. This study evaluated how compost moisture and pH influence methane oxidation, nitrous oxide accumulation, methanotroph communities, and functional gene abundances. Compost was incubated at three moisture contents and three initial pH conditions plus an unbuffered control, and was given six sequential methane injections while gas concentrations were monitored and shotgun metagenomics characterized microbial responses. Methane oxidation was slower at 46% moisture than at 55% and 65%, with no further gain above 55%, whereas nitrous oxide accumulation increased sharply only at 65%. Expressed in CO2 equivalents, nitrous oxide offset 8% of the methane oxidized at 46% moisture, 6% at 55%, and 18% at 65%. Acidic conditions slowed methane oxidation and sustained the highest nitrous oxide accumulation, with pH 5.2 showing the clearest separation from the other pH treatments. Methanotroph relative abundance ranged from 2.1% to 3.9% across moisture treatments without significant differences, although whole-community composition differed significantly among them. In contrast, pH significantly influenced methanotroph community composition. Normalized abundances of the methane oxidation gene pmoA and the ammonia oxidation gene amoA increased with moisture, and Methylocaldum was the only methanotroph among the 15 most abundant genera in either experiment. These findings show that moisture and pH shape methane biofiltration through distinct gas-phase and microbial responses, and that intermediate moisture supported efficient methane oxidation while limiting the nitrous oxide penalty.",
+    "journal": "",
+    "doi": "10.64898/2026.12.21.775855",
+    "date": "2026-12-22",
+    "authors": "Ali, J., Gonzalez, C., Roman-Reyna, V., Vasco-Correa, J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775855v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomics",
+        "methanotroph",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7385,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.21.775855"
+    ],
+    "translation": {
+      "title": {
+        "hash": "89c7a3378e6dffe1969c1694bfc008b6816f2073287fee3c8a19fbc8b7cbcc87",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:36:35.064121+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "df702d73d3abf9671a2138af2d3c36c5bcd633f06d7babcfe202ff80d605ad59",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:36:35.064121+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "堆肥の生物ろ過における水分とpHがメタン酸化および亜酸化窒素排出を制御する",
+    "abstract_ja": "メタンバイオフィルターは、希薄な発生源からのメタン排出量を削減するための生物学的手法を提供するが、メタン酸化を促進する運転条件は、窒素循環を変化させ、亜酸化窒素の生成に影響を及ぼす可能性がある。本研究では、堆肥の含水率とpHが、メタン酸化、亜酸化窒素の蓄積、メタン酸化細菌群集、および機能性遺伝子の存在量にどのように影響するかを評価した。堆肥を3種類の含水率と3種類の初期pH条件、および非緩衝対照条件下でインキュベートし、ガス濃度をモニタリングしながら6回連続的にメタンを注入するとともに、ショットガンメタゲノミクスを用いて微生物応答を解析した。メタン酸化は、含水率55%、65%と比較して46%でより緩やかであり、55%を超えるとさらなる促進は見られなかったが、亜酸化窒素の蓄積は65%においてのみ急激に増加した。CO2換算で表した場合、亜酸化窒素はメタン酸化量の8%を相殺し、含水率46%では8%、55%では6%、65%では18%を相殺した。酸性条件下ではメタン酸化が抑制され、亜酸化窒素の蓄積が最大となったが、pH 5.2において他のpH処理群との明確な分離が認められた。メタン酸化細菌の相対存在量は、含水率処理間で2.1%から3.9%の範囲にあり、有意な差は認められなかったが、群集全体の組成は処理間で有意に異なっていた。対照的に、pHはメタン酸化細菌群集の組成に有意な影響を及ぼした。メタン酸化遺伝子pmoAおよびアンモニア酸化遺伝子amoAの正規化存在量は含水率の増加に伴い上昇し、いずれの実験においても最も存在量の多い15属の中でメティロカルダム（Methylocaldum）のみがメタン酸化細菌であった。これらの知見は、含水率とpHが、気相および微生物応答という異なる経路を通じてメタン生物ろ過を規定すること、また、中間的な含水率が効率的なメタン酸化を支える一方で、亜酸化窒素の増加を抑制することを示している。"
   }
 ]
