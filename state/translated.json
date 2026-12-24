@@ -447371,5 +447371,301 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "Drosophila melanogasterにおいて、多様な細胞壁構造を有するリケッチア目に対するレリッシュ依存的な防御機構は、古典的なペプチドグリカン認識とはほぼ独立している。",
     "abstract_ja": "絶対細胞内寄生細菌は、真核細胞内でのみ増殖し、そこでは増殖に必要な細胞構造の維持と、宿主の自然免疫系による検知の回避とのバランスを取らなければならない。リケッチア目の細菌は、ツツガムシ病、発疹熱型チフス、エールリキア症、およびアナプラズマ症の原因菌を含む、節足動物媒介性の重要な病原体である。これらの病原体は共通の細胞内生活様式を持つが、細胞包膜の構造には顕著な差異が見られる。リケッチア属（発疹熱型チフス、マウスチフス）は古典的なグラム陰性ペプチドグリカン細胞壁を合成するために必要な機構をコードしており、オリエンティア（ツツガムシ病）は高度に還元されたペプチドグリカン様構造を構築し、エールリキア（エールリキア症）はペプチドグリカン合成に必要な遺伝子を完全に欠いている。これらの差異が自然免疫認識にどのような影響を及ぼすかは、これまでほとんど解明されていなかった。キイロショウジョウバエ（Drosophila melanogaster）の免疫系の活性化は主にペプチドグリカン認識に基づいているため、我々は、これら3つの主要グループの代表種間におけるペプチドグリカン含有量の差異が、宿主による検知および免疫制御にどのような影響を与えるかを検証することを目的とした。その結果、NF-{kappa}B転写因子Relishを欠くD. melanogaster変異体は、これら3種すべての細菌による感染に対してより感受性が高く、これらの感染制御においてRelish依存性免疫が重要な役割を果たしていることが示された。機能的なRelishの喪失は、細菌の増殖を増加させ、抗菌ペプチドの発現を減少させ、ハエの生存率を低下させた。しかし、本来であればIMDシグナル伝達を開始させると想定される細胞外および細胞内ペプチドグリカン受容体PGRP-LCおよびPGRP-LEの機能喪失変異は、わずかな表現型しか示さず、ペプチドグリカン含有リケッチア属による感染時であっても免疫制御を完全には説明できなかった。これらの知見は、本系において古典的なペプチドグリカン感知がRelish依存性免疫の主要な駆動因子ではないことを示唆しており、絶対細胞内寄生細菌への感染時にRelishの活性化に寄与する追加的な機構が存在する可能性を示している。"
+  },
+  {
+    "id": "10.64898/2026.12.21.760623",
+    "title": "Does the 5-enolpyruvylshikimate-3-phosphate synthase class correlate with bacterial sensitivity to glyphosate formulation in vitro, or are other mechanisms involved?",
+    "abstract": "The 5-enolpyruvylshikimate-3-phosphate synthase (EPSPS) enzyme, the molecular target of glyphosate, is found in plants, bacteria, and fungi. Four EPSPS classes have been described, with class I enzymes showing high glyphosate affinity and sensitivity, while other classes display reduced affinity and varying resistance levels. Although microbial susceptibility to glyphosate has been explored through bioinformatic prediction and in vitro minimum inhibitory concentration (MIC) testing, no previous studies have integrated both approaches. Here, we combined genomic, bioinformatic, and in vitro analyses to evaluate bacterial susceptibility to isopropylamine salt (IPA) and a glyphosate-based herbicide (GBH). Forty-seven bacterial strains of human and environmental relevance from the DSMZ, CIP, ATCC, and CSUR collections were analysed. MICs were determined according to CLSI guidelines for aerobic and anaerobic bacteria and EPSPS enzymes were classified through whole-genome sequencing. The lowest MICs (0.003-0.03 g/L for GBH and 0.01-0.125 g/L for IPA) were observed in five Gram-positive strains. The highest MICs (4-8 g/L for GBH and 8-32 g/L for IPA) were found in 14 strains, mainly Enterobacterales and Pseudomonas species. All strains showed higher MICs for IPA than for GBH. Among the 47 genomes, 22 encoded class I and 21 class II EPSPS, yet no correlation was found between enzyme class and MIC values. These findings indicate that glyphosate susceptibility cannot be predicted solely from EPSPS classification. Other cellular mechanisms and formulation components influence bacterial responses, emphasising the need to assess both pure and formulated glyphosate and to refine the terminology used to describe microbial activity.",
+    "journal": "",
+    "doi": "10.64898/2026.12.21.760623",
+    "date": "2026-12-23",
+    "authors": "Zerrouki, H., Hamieh, A., Hadjadj, L., Morand, S., Rolain, J. M., Baron, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.760623v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "fungi",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7394,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.21.760623"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ef603af8fff11d99c72596d5a22df51c8d018de7f5f6afdabe01e0740d4fece1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:29:01.755808+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4d28d4a480a945118bdc472dbe37214ece8ca093eb3566144811223b295f18fa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:29:01.755808+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "5-エノールピルビン酸シキミ酸-3-リン酸合成酵素クラスは、in vitroにおけるグリホサート製剤に対する細菌の感受性と相関しているのだろうか。それとも、他の機序が関与しているのだろうか。",
+    "abstract_ja": "グリホサートの分子標的である5-エノールピルビン酸シキミ酸-3-リン酸合成酵素（EPSPS）は、植物、細菌、および真菌に存在する。これまでに4つのEPSPSクラスが報告されており、クラスI酵素は高いグリホサート親和性と感受性を示す一方、他のクラスでは親和性が低下し、耐性レベルも多様である。バイオインフォマティクスによる予測やin vitro最小発育阻止濃度（MIC）試験を通じて微生物のグリホサート感受性が検討されてきたが、これら両方のアプローチを統合した研究はこれまで行われていない。本研究では、ゲノム解析、バイオインフォマティクス解析、およびin vitro解析を組み合わせて、イソプロピルアミン塩（IPA）およびグリホサート系除草剤（GBH）に対する細菌の感受性を評価した。DSMZ、CIP、ATCC、およびCSURのコレクションから、ヒトおよび環境に関連する47株の細菌株を解析した。MICは好気性および嫌気性細菌に関するCLSIガイドラインに従って決定し、EPSPS酵素は全ゲノムシーケンシングによって分類した。最低MIC（GBH：0.003～0.03 g/L、IPA：0.01～0.125 g/L）は、5株のグラム陽性菌で認められた。最高MIC（GBH：4～8 g/L、IPA：8～32 g/L）は、主にEnterobacterales属およびPseudomonas属の14株で認められた。すべての菌株において、IPAのMICはGBHよりも高かった。47のゲノムのうち、22がクラスI、21がクラスIIのEPSPSをコードしていたが、酵素クラスとMIC値との間に相関は認められなかった。これらの知見は、グリホサート感受性がEPSPSの分類のみから予測できるわけではないことを示している。他の細胞内機構や製剤成分が細菌の応答に影響を与えるため、純粋なグリホサートと製剤化されたグリホサートの両方を評価し、微生物活性を記述する用語を精緻化する必要があることが強調される。"
+  },
+  {
+    "id": "10.64898/2026.12.21.775730",
+    "title": "Transcriptomic signatures of multiple insecticide resistance genes in a population of Aedes aegypti, arbovirus vector in Douala, Cameroon.",
+    "abstract": "Background: Insecticide resistance in Aedes aegypti, the primary vector of dengue, Zika, and chikungunya viruses, poses a growing threat to arbovirus control across Africa. Unfortunately, the underlying molecular mechanisms driving metabolic resistance remain poorly characterised in African populations. Methodology/principal findings: Here, we established the transcriptional signature of pyrethroid resistance in an Ae. aegypti population from the city of Douala in Cameroon in Central Africa revealing key role for cytochrome P450s. RNAseq-based transcriptomic profiling of revealed significant overexpression of multiple gene families [fold change (FC [≥] 2, for R-S and C-S, FC [≥] 1.5 for R-C, FDR-adjusted P-value < 0.05)] including P450 genes (CYP6BB2, FC 3.2), ABC transporters (AAEL008635, FC 4.9), carboxylesterases (AAEL004341, FC 3.7), glucosyltransferases (AAEL003076, FC 4.6), and serine hydroxymethyltransferases (AAEL002510, FC 2.5) in resistant populations. Additionally, the analysis showed the differential expression of genes linked to cuticle remodelling. Notably, the transcript abundance of AAEL013515 (FC 4.1 was exceptionally high in permethrin-resistant mosquitoes, with read counts exceeding 45,000. Gene Ontology enrichment analysis highlighted biological process, as the most abundant category with regulation of cellular respiration (fold enrichment = 7.084, FDR = 1.35x10-{superscript 1}3) and wing disc development (3.642, FDR = 2.47x10-6) as the most enriched terms. The second most enriched category was molecular function, with sterol esterase activity (fold enrichment = 3.764, P-value = 3.43x10-{superscript 2}) and carbohydrate binding (fold enrichment =1.843, P-value = 3.17x10-{superscript 2}) as dominant themes. Differential alternative splicing was detected in 22 genes, mostly in comparisons involving permethrin exposure. Significant SNPs in some key detoxification genes were detected as nearly fixed in resistant populations (87-100%) but rare in the susceptible strain (<25%). This study provides molecular evidence of complex resistance mechanisms in Ae. aegypti from Cameroon, driven by metabolic detoxification, transcriptional plasticity, alternative splicing, and potential structural adaptation. Conclusion/significance: These findings emphasise the importance of developing molecular surveillance tools to support vector control strategies against arbovirus vectors in Cameroon, and furthermore in central Africa.",
+    "journal": "",
+    "doi": "10.64898/2026.12.21.775730",
+    "date": "2026-12-23",
+    "authors": "Yougang, A. P., Tepa, A., Tedjou, A. N., Wilson-Bahun, T., Kamgang, B., Wondji, C. S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775730v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7401,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.21.775730"
+    ],
+    "translation": {
+      "title": {
+        "hash": "82c49211dd48381792be209b278cc037f23fedc5a7f1832e5a59f3e0c84dbba1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:29:01.755808+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c9ee534b78381451adcd4546af58e1b151a078381fc6e18bde2f97e5bcf1ef29",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:29:01.755808+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "カメルーン・ドゥアラにおけるアルボウイルス媒介蚊ネッタイシマカ集団における複数の殺虫剤耐性遺伝子のトランスクリプトームシグネチャー",
+    "abstract_ja": "背景：デング熱、ジカ熱、およびチクングニアウイルスの主要な媒介蚊であるネッタイシマカ（Aedes aegypti）における殺虫剤耐性は、アフリカ全域におけるアルボウイルス対策にとって増大する脅威となっている。残念ながら、代謝耐性を駆動する根本的な分子メカニズムは、アフリカの個体群において十分に解明されていない。手法／主要な知見：本研究では、中部アフリカ・カメルーンのドゥアラ市のネッタイシマカ個体群において、ピレスロイド耐性の転写シグネチャーを同定し、シトクロムP450sが重要な役割を果たすことを明らかにした。RNAseqに基づくトランスクリプトームプロファイリングにより、耐性個体群において、P450遺伝子（CYP6BB2, FC 3.2）、ABCトランスポーター（AAEL008635, FC 4.9）、カルボキシエステラーゼ（AAEL004341, FC 3.7）、グルコシルトランスフェラーゼ（AAEL003076, FC 4.6）、およびセリンヒドロキシメチルトランスフェラーゼ（AAEL002510, FC 2.5）を含む複数の遺伝子ファミリーの有意な過剰発現［フォールドチェンジ（FC [≥] 2：R-SおよびC-S、FC [≥] 1.5：R-C、FDR調整後P値 < 0.05）］が認められた。さらに、解析の結果、クチクラ再構築に関連する遺伝子の発現変動が示された。特筆すべきは、ペルメトリン耐性蚊においてAAEL013515（FC 4.1）の転写産物量が極めて高く、リードカウントが45,000を超えた点である。Gene Ontologyエンリッチメント解析では、生物学的プロセスが最も豊富なカテゴリーとして浮上し、細胞呼吸の調節（フォールドエンリッチメント = 7.084, FDR = 1.35x10-{superscript 1}3）および翅円盤の発達（3.642, FDR = 2.47x10-6）が最もエンリッチされたタームであった。2番目にエンリッチされたカテゴリーは分子機能であり、ステロールエステラーゼ活性（フォールドエンリッチメント = 3.764, P値 = 3.43x10-{superscript 2}）および炭水化物結合（フォールドエンリッチメント = 1.843, P値 = 3.17x10-{superscript 2}）が主要なテーマであった。22個の遺伝子で選択的スプライシングの差異が検出され、その多くはペルメトリン曝露を含む比較において認められた。一部の主要な解毒遺伝子における有意なSNPは、耐性個体群ではほぼ固定（87-100%）されていた一方、感受性株では稀（<25%）であった。本研究は、代謝解毒、転写可塑性、選択的スプライシング、および潜在的な構造適応によって駆動される、カメルーンのネッタイシマカにおける複雑な耐性メカニズムの分子的証拠を提供するものである。結論／意義：これらの知見は、カメルーン、ひいては中部アフリカにおけるアルボウイルス媒介蚊に対する媒介蚊対策戦略を支援するための、分子サーベイランスツールの開発の重要性を強調するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.22.776192",
+    "title": "Recurrence as a signal axis enables variant detection from low-pass single-cell genome sequencing",
+    "abstract": "Single-cell DNA sequencing can resolve tumor heterogeneity and clonal structure, but nucleotide-level analyses generally require substantial sequencing depth, limiting the number of cells that can be examined. Here, we introduce REVEAL (Recurrence-based Variant Evaluation Across Large populations), a framework for extracting high-quality genomic sequence data from ultra-low-pass single-cell DNA sequencing by leveraging recurrence across independently sampled cells. Rather than requiring comprehensive reconstruction of each cellular genome, REVEAL treats each cell as an independent measurement: stochastic sequencing and amplification errors become rapidly improbable with increasing cellular recurrence, whereas reproducible genomic sequence features persist. Systematic signals arising from sequence homology and alignment ambiguity are distinguished through orthogonal sequence-placement and genomic-context analysis. Applying REVEAL to independently generated data from 9,094 cells across eight primary breast tumors, sequenced predominantly with 36 50-bp single-end reads at approximately one million reads per cell, we recover and integrate copy-number variation, recurrence-supported SNVs and INDELs, focal amplification architecture, and mitochondrial lineage markers. Ambiguity-aware analyses distinguish recurrent mapping artifacts from biological structure and reveal an extreme ~899-kb focal MYC amplicon in TN8 with a mean copy number of 43.8 and recurrent breakpoint architecture. At a deliberately selected clustering resolution of 15 CNV-derived groups per tumor (120 analysis groups across eight tumors), integration of genomic layers demonstrates that nuclear and mitochondrial sequence variation provides additional resolution within CNV-defined populations. These results establish cellular recurrence as an orthogonal signal axis for low-pass single-cell genome analysis. REVEAL shifts genomic inference from comprehensive reconstruction of individual cells toward population-scale genomic reconstruction, providing a scalable framework for mapping tumor heterogeneity from sparse single-cell genomes.",
+    "journal": "",
+    "doi": "10.64898/2026.12.22.776192",
+    "date": "2026-12-23",
+    "authors": "West, J. A., Wallace, B. D., Hukari, K. W., Mone, Y., Ahmed, A., Ehrlich, G. D., Lonergan, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776192v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "framework",
+        "genomic",
+        "sequence",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7402,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.22.776192"
+    ],
+    "translation": {
+      "title": {
+        "hash": "265a4f94aabbb7b38cc3b4f69e52f336faf37be6a5fcc534491de93ff64f5b42",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:29:01.755808+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8b05e7da968412e47e8b4f9f167de3e4951cd112d3429d17afb3193d8d761701",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:29:01.755808+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "シグナル軸としての反復性は、ローパス単一細胞ゲノムシーケンシングからのバリアント検出を可能にする。",
+    "abstract_ja": "単一細胞DNAシーケンシングは、腫瘍の不均一性とクローン構造を解明できるが、ヌクレオチドレベルの解析には一般に相当なシーケンシング深度が必要であり、解析可能な細胞数が制限される。本研究では、独立してサンプリングされた細胞間の再発性を活用することで、超低パスシングルセルDNAシーケンシングから高品質なゲノム配列データを抽出するフレームワークREVEAL（Recurrence-based Variant Evaluation Across Large populations）を提案する。REVEALは、各細胞ゲノムの包括的な再構築を求めるのではなく、各細胞を独立した測定値として扱う。すなわち、確率的なシーケンシングおよび増幅エラーは、細胞の再発性が高まるにつれて急速に起こりにくくなる一方、再現性のあるゲノム配列特徴は維持される。配列の相同性とアライメントの曖昧性から生じる系統的なシグナルは、直交的な配列配置およびゲノムコンテキスト解析によって区別される。8種類の原発性乳癌細胞から独立して生成された9,094個の細胞データ（主に36本の50塩基シングルエンドリードを用い、細胞あたり約100万リードでシーケンシング）にREVEALを適用した結果、コピー数変異、再発性に裏付けられたSNVおよびINDEL、局所的な増幅構造、およびミトコンドリア系統マーカーを復元・統合した。曖昧性を考慮した解析により、再発性のマッピングアーティファクトを生物学的構造から区別し、TN8において平均コピー数43.8、再発性のブレイクポイント構造を持つ約899 kbの局所的なMYCアンプリコンを明らかにした。腫瘍あたり15のCNV由来グループ（8つの腫瘍全体で120の解析グループ）という意図的に選択したクラスタリング解像度において、ゲノムレイヤーの統合により、CNVで定義された集団内において核およびミトコンドリアの配列変異がさらなる解像度を提供することが示された。これらの結果は、細胞の再発性を低パスシングルセルゲノム解析における直交的なシグナル軸として確立するものである。REVEALは、ゲノム推論を個々の細胞の包括的な再構築から集団スケールのゲノム再構築へと転換し、疎なシングルセルゲノムから腫瘍の不均一性をマッピングするためのスケーラブルなフレームワークを提供する。"
+  },
+  {
+    "id": "10.64898/2026.12.21.775390",
+    "title": "An interactive browser for pangenome reference graphs",
+    "abstract": "The release of the first human pangenome reference by the Human Pangenome Reference Consortium (HPRC) has the potential to transform genomics analysis by enabling more systematic representation of human genetic diversity and reducing biases inherent to analyses that rely on a traditional linear reference genome. As pangenome graphs continue to grow in scale and scope, tools for visualizing the pangenome graph alongside annotation tracks are critical for its adoption in downstream analyses. Here we present the UCSD Pangenome Browser (https://pangenome.ucsd.edu), an interactive pangenome visualization platform that enables fast display of pangenome graphs for requested genes or genomic regions at various resolutions alongside other genomic annotations. The browser supports major data sources included in HPRC release 2, visualizes graph structures at various resolutions including using a novel linear layout algorithm, and renders metadata including assembly-specific gene annotations, point cloud local ancestry inferences (PCLAI), and population metadata. Interactive design of the pangenome browser helps with easy navigation and alignment between the graph and annotations based on individual assemblies and enables backwards compatibility with the GRCh38 and T2T-CHM13 references. We demonstrate example visualizations using HPRC release 2 data for medically relevant regions of the genome. Overall, the UCSD Pangenome Browser enhances the utility of HPRC pangenome resources and greatly increases the accessibility of pangenome visualization to the broader research community.",
+    "journal": "",
+    "doi": "10.64898/2026.12.21.775390",
+    "date": "2026-12-23",
+    "authors": "Bu, X., Turner, D., Massarat, A. R., Geleta, M., Ziv, J., Human Pangenome Reference Consortium,, Ioannidis, A. G., Gymrek, M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775390v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "algorithm",
+        "annotation",
+        "assembly",
+        "gene",
+        "genomic",
+        "inference",
+        "pangenome",
+        "visualization"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "assemblies",
+          "assembly",
+          "genom",
+          "genome",
+          "genomic",
+          "pangenom",
+          "pangenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7403,
+    "collected_at": "2026-12-24T18:53:51.996001+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.21.775390"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f1db6841f2dc5ca02750577c3815792018387d23226de06f2d3770e40749d67c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:29:01.755808+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9d64e1f7766df7d69151cbb67c5917ed42c6f4caede537dfc38e2191fc44a9f2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-24T19:29:01.755808+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "パンゲノムリファレンスグラフ用インタラクティブブラウザ",
+    "abstract_ja": "Human Pangenome Reference Consortium (HPRC) による初のヒトパンゲノムリファレンスの公開は、ヒトの遺伝的多様性をより体系的に表現することを可能にし、従来の線形リファレンスゲノムに依存する解析に固有のバイアスを低減することで、ゲノミクス解析に変革をもたらす可能性を秘めている。パンゲノムグラフの規模と範囲が拡大し続ける中、アノテーショントラックと共にパンゲノムグラフを可視化するツールは、後続の解析への導入において極めて重要である。本稿では、UCSD Pangenome Browser (https://pangenome.ucsd.edu) を紹介する。これは、指定した遺伝子やゲノム領域のパンゲノムグラフを、他のゲノムアノテーションと共に様々な解像度で高速に表示できるインタラクティブなパンゲノム可視化プラットフォームである。本ブラウザは、HPRCリリース2に含まれる主要なデータソースをサポートし、新規の線形レイアウトアルゴリズムを用いたものを含む様々な解像度でグラフ構造を可視化するほか、アセンブリ固有の遺伝子アノテーション、点群局所祖先推論 (PCLAI)、および集団メタデータを含むメタデータをレンダリングする。パンゲノムブラウザのインタラクティブな設計は、個々のアセンブリに基づくグラフとアノテーション間の容易なナビゲーションとアライメントを容易にし、GRCh38およびT2T-CHM13リファレンスとの後方互換性を実現している。本稿では、ゲノムの医学的に関連のある領域について、HPRCリリース2のデータを用いた可視化例を示す。総じて、UCSD Pangenome BrowserはHPRCのパンゲノムリソースの有用性を高め、より広範な研究コミュニティにとってパンゲノム可視化のアクセシビリティを大幅に向上させるものである。"
   }
 ]
