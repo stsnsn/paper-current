@@ -450864,5 +450864,313 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "未培養のアシディミクロビウム目細菌におけるスレオニンからアスパラギン酸へのACAコドンの再割り当て。",
     "abstract_ja": "代替遺伝子コードのリストは拡大し続けているが、センス・トゥ・センスのコドン再割り当ては極めて稀である。本研究では、細菌における新たなセンス・トゥ・センスのコドン再割り当てについて解析する。この例では、通常トレオニンを指定するACAコドンが、アスパラギン酸をコードすると予測されていた。これまで前例のないこの遺伝子コードの改変は、アシディミクロビウム目（放線菌門）のRAAP-2ファミリー内の一系統群に限定して認められる。高度に保存されたタンパク質の複数回アライメントによって検証されたこの再割り当ては、G1:C72トレオニル化アイデンティティエレメントを欠くtRNAUGUの存在によってさらに裏付けられており、このtRNAがトレオニンではなくアスパラギン酸を担っていることが示唆される。本研究の知見は、新たなタイプのセンス・トゥ・センス再割り当てによって、既知の正準遺伝子コードからの自然な逸脱の例を拡大させるだけでなく、これまでその意味において不変に保存されていると考えられてきたACAコドンの関与を明らかにするものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/wellcomeopenres.28281.1",
+    "title": "The genome sequence of the Tree Hollow Moth, Triaxomasia caprimulgella (Stainton, 1851) (Lepidoptera: Tineidae)",
+    "abstract": "We present a genome assembly from an individual male  Triaxomasia caprimulgella (Tree Hollow Moth; Arthropoda; Insecta; Lepidoptera; Tineidae). The assembly contains two haplotypes with total lengths of 316.76 megabases and 337.04 megabases. Most of the haplotype 1 assembly (99.98%) was scaffolded into 31 chromosomal pseudomolecules, including the Z sex chromosome. Haplotype 2 was assembled to scaffold level. The mitochondrial genome has also been assembled, with a length of 15.24 kilobases. This assembly was generated as part of the Darwin Tree of Life project, which produces genomes for eukaryotic species found in Britain and Ireland.",
+    "journal": "",
+    "doi": "10.12688/wellcomeopenres.28281.1",
+    "date": "2026-10-30",
+    "authors": "Boyes D, Natural History Museum Genome Acquisition Lab, University of Oxford and Wytham Woods Genome Acquisition Lab, Darwin Tree of Life Barcoding Collective, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Darwin Tree of Life Consortium.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1394733",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7106,
+    "collected_at": "2026-12-25T19:49:32.706372+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-25",
+    "related_dois": [
+      "10.12688/wellcomeopenres.28281.1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c42670aa4ad7e51726e0dac819d2ddefd5de0b175f883ed4e6c23771b2420c05",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T20:22:33.334072+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "84545fa0ace6df56ceaa7d6e35ecdb22e0ef96c2032f054ebe02bc2bed5cae81",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T20:22:33.334072+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Tree Hollow Moth, Triaxomasia caprimulgella (Stainton, 1851) (Lepidoptera: Tineidae) のゲノム配列",
+    "abstract_ja": "本研究では、雄のTriaxomasia caprimulgella（ツリーホロウガ；節足動物門；昆虫綱；鱗翅目；スカシバガ科）のゲノムアセンブリを提示する。このアセンブリには、総長316.76メガベースおよび337.04メガベースの2つのハプロタイプが含まれている。ハプロタイプ1のアセンブリの大部分（99.98%）は、Z性染色体を含む31本の染色体擬似分子へとスキャフォールディングされた。ハプロタイプ2はスキャフォールドレベルでアセンブルされた。ミトコンドリアゲノムもアセンブルされており、その長さは15.24キロベースである。このアセンブリは、英国およびアイルランドに生息する真核生物種のゲノムを作製するDarwin Tree of Lifeプロジェクトの一環として作成された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/wellcomeopenres.28279.1",
+    "title": "The genome sequence of a heleomyzid fly, Suillia affinis (Meigen, 1830) (Diptera: Heleomyzidae)",
+    "abstract": "We present a genome assembly from an individual female  Suillia affinis (heleomyzid fly; Arthropoda; Insecta; Diptera; Heleomyzidae). The assembly contains two haplotypes with total lengths of 380.73 megabases and 399.26 megabases. Most of the haplotype 1 assembly (99.88%) was scaffolded into six chromosomal pseudomolecules. Haplotype 2 was assembled to scaffold level. The mitochondrial genome has also been assembled, with a length of 16.1 kilobases. This assembly was generated as part of the Darwin Tree of Life project, which produces genomes for eukaryotic species found in Britain and Ireland.",
+    "journal": "",
+    "doi": "10.12688/wellcomeopenres.28279.1",
+    "date": "2026-10-30",
+    "authors": "Falk S, Crowley LM, University of Oxford and Wytham Woods Genome Acquisition Lab, Darwin Tree of Life Barcoding Collective, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Darwin Tree of Life Consortium.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1394731",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7107,
+    "collected_at": "2026-12-25T19:49:32.706372+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-25",
+    "related_dois": [
+      "10.12688/wellcomeopenres.28279.1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2f953e0bf9a4fb5dea37920dba571ef99d9a61b18f8d34a6ec66e549af7eaa13",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T20:22:33.334072+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f4ed238695c90393343fe27ca0aba8f2e3e49e6e94b2fc22060120ba5cb3d494",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T20:22:33.334072+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヘレオミズ科のハエ Suillia affinis (Meigen, 1830) (Diptera: Heleomyzidae) のゲノム配列",
+    "abstract_ja": "雌のSuillia affinis（ヘレオミジダバエ；節足動物門；昆虫綱；双翅目；ヘレオミジダエ科）のゲノムアセンブリを提示する。本アセンブリには、総長380.73メガベースおよび399.26メガベースの2つのハプロタイプが含まれている。ハプロタイプ1アセンブリの大部分（99.88%）は、6つの染色体擬似分子へとスキャフォールディングされた。ハプロタイプ2はスキャフォールドレベルでアセンブルされた。ミトコンドリアゲノムもアセンブルされており、その長さは16.1キロベースである。本アセンブリは、英国およびアイルランドに生息する真核生物種のゲノムを作製するDarwin Tree of Lifeプロジェクトの一環として作成された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/wellcomeopenres.28278.1",
+    "title": "The genome sequence of the Copper Ermel, Roeslerstammia erxlebella (Fabricius, 1787) (Lepidoptera: Roeslerstammiidae)",
+    "abstract": "We present a genome assembly from an individual male  Roeslerstammia erxlebella (Copper Ermel; Arthropoda; Insecta; Lepidoptera; Roeslerstammiidae). The assembly contains two haplotypes with total lengths of 750.74 megabases and 762.91 megabases. Most of the haplotype 1 assembly (99.99%) was scaffolded into 31 chromosomal pseudomolecules, including the Z sex chromosome. Haplotype 2 was assembled to scaffold level. The mitochondrial genome has also been assembled, with a length of 15.39 kilobases. This assembly was generated as part of the Darwin Tree of Life project, which produces genomes for eukaryotic species found in Britain and Ireland.",
+    "journal": "",
+    "doi": "10.12688/wellcomeopenres.28278.1",
+    "date": "2026-10-30",
+    "authors": "Sterling MJ, Natural History Museum Genome Acquisition Lab, Darwin Tree of Life Barcoding Collective, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Darwin Tree of Life Consortium.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1394730",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7108,
+    "collected_at": "2026-12-25T19:49:32.706372+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-25",
+    "related_dois": [
+      "10.12688/wellcomeopenres.28278.1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "09d04c01cbdb0e339424195441909b23275a4d41c9339617099da35ced59955c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T20:22:33.334072+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c16511d05075a20f18237333a0448913e0d759e8d40523b69bb1e00d146b8ffd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T20:22:33.334072+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Copper Ermel, Roeslerstammia erxlebella (Fabricius, 1787) (鱗翅目: Roeslerstammiidae) のゲノム配列",
+    "abstract_ja": "本研究では、Roeslerstammia erxlebella（Copper Ermel; Arthropoda; Insecta; Lepidoptera; Roeslerstammiidae）の雄個体から得られたゲノムアセンブリを提示する。このアセンブリには、総長750.74メガベースおよび762.91メガベースの2つのハプロタイプが含まれている。ハプロタイプ1のアセンブリの大部分（99.99%）は、Z性染色体を含む31本の染色体擬似分子へとスキャフォールディングされた。ハプロタイプ2はスキャフォールドレベルでアセンブルされた。ミトコンドリアゲノムもアセンブルされており、その長さは15.39キロベースである。このアセンブリは、英国およびアイルランドに生息する真核生物種のゲノムを作製する「Darwin Tree of Life」プロジェクトの一環として作成されたものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/wellcomeopenres.28271.1",
+    "title": "The genome sequence of the Large Ivy Tortrix, Lozotaenia forsterana (Fabricius, 1781) (Lepidoptera: Tortricidae)",
+    "abstract": "We present a genome assembly from an individual male  Lozotaenia forsterana (Large Ivy Tortrix; Arthropoda; Insecta; Lepidoptera; Tortricidae). The assembly contains two haplotypes with total lengths of 657.98 megabases and 673.95 megabases. Most of the haplotype 1 assembly (99.91%) was scaffolded into 30 chromosomal pseudomolecules, including the Z sex chromosome. Haplotype 2 was assembled to scaffold level. The mitochondrial genome has also been assembled, with a length of 16.11 kilobases. This assembly was generated as part of the Darwin Tree of Life project, which produces genomes for eukaryotic species found in Britain and Ireland.",
+    "journal": "",
+    "doi": "10.12688/wellcomeopenres.28271.1",
+    "date": "2026-10-30",
+    "authors": "Natural History Museum Genome Acquisition Lab, Darwin Tree of Life Barcoding Collective, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Darwin Tree of Life Consortium.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1394723",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7114,
+    "collected_at": "2026-12-25T19:49:32.706372+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-25",
+    "related_dois": [
+      "10.12688/wellcomeopenres.28271.1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9859ce82ab3f43e49c3c6a0bd3fe039e901825de34f77ce846efe49e85d44e1f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T20:22:33.334072+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0994cc247cbd3e4c3688a0fd3195de3de0d25377049a5600b82c90904c194888",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T20:22:33.334072+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "オオキヅタハマキ Lozotaenia forsterana (Fabricius, 1781) (鱗翅目:ハマキガ科) のゲノム配列",
+    "abstract_ja": "Lozotaenia forsterana（オオツヅラフジ；節足動物門；昆虫綱；鱗翅目；ハマキガ科）の雄個体のゲノムアセンブリを提示する。本アセンブリには、総長657.98メガベースおよび673.95メガベースの2つのハプロタイプが含まれている。ハプロタイプ1アセンブリの大部分（99.91%）は、Z性染色体を含む30本の染色体擬似分子へとスキャフォールディングされた。ハプロタイプ2はスキャフォールドレベルでアセンブルされた。ミトコンドリアゲノムもアセンブルされており、その長さは16.11キロベースである。本アセンブリは、英国およびアイルランドに生息する真核生物種のゲノムを作製するDarwin Tree of Lifeプロジェクトの一環として作成された。"
   }
 ]
