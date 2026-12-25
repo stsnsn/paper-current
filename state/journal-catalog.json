@@ -7446,6 +7446,13 @@
     ]
   },
   {
+    "name": "Molecular informatics",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Molecular medicine (Cambridge, Mass.)",
     "scope": [
       "genomics",
@@ -7871,6 +7878,13 @@
     ]
   },
   {
+    "name": "Nefrologia",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Neoplasia (New York, N.Y.)",
     "scope": [
       "genomics",
@@ -8005,6 +8019,13 @@
   },
   {
     "name": "The New phytologist",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Nicotine & tobacco research : official journal of the Society for Research on Nicotine and Tobacco",
     "scope": [
       "genomics",
       "microbiology"
@@ -8201,6 +8222,13 @@
   },
   {
     "name": "Open forum infectious diseases",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Open mind : discoveries in cognitive science",
     "scope": [
       "genomics",
       "microbiology"
