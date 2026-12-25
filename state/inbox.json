@@ -664682,5 +664682,603 @@
     "related_dois": [
       "10.3390/vetsci13111201"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1016/j.rbmo.2026.106070",
+    "title": "Gamete donor genetic screening: lessons from Brazil's TP53 p.R337H prevalence and international regulatory frameworks.",
+    "abstract": "The rapid integration of genomic technologies into assisted reproduction is transforming how genetic risk is identified and managed in donor conceptions. However, regulatory frameworks remain fragmented and poorly aligned with these developments. Drawing on a comparative analysis of 30 jurisdictions around the world and informed by our experience with the high prevalence of the germline TP53 c.1010G>A (p.Arg337His) variant in certain regions in Brazil, this Commentary identifies two broad approaches to the governance of genetic risk, revealing a substantial variation in how it is addressed. It proposes recommendations for the consideration of genetic carrier screening of gamete donors in certain specific populations with a higher prevalence of certain genetic variants. These differences are not merely technical but have direct consequences for individuals, families and health systems. A case involving the transmission of the TP53 c.1010G>A (p.Arg337His) variant to a newborn conceived using an anonymous sperm donor in São Paulo, Brazil illustrates how gaps in donor screening and disclosure can result in preventable harm, particularly in high-prevalence regions. This analysis highlights the need for clearer, more proportionate and targeted approaches to the management of genetic risk that better reflect contemporary genetic knowledge, support informed reproductive decision making and respect individual autonomy.",
+    "journal": "Reproductive biomedicine online",
+    "doi": "10.1016/j.rbmo.2026.106070",
+    "date": "2026-11-05",
+    "authors": "Sallum BT, Ruthes MO, Haddad BR, Cavalli LR, de Figueiredo BC.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43110786",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43110786",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "genetic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6973,
+    "collected_at": "2026-12-25T13:42:53.405846+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-25",
+    "related_dois": [
+      "10.1016/j.rbmo.2026.106070"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.3390/biomedicines14112548",
+    "title": "Beyond Disease Susceptibility: Genetics, Prediction, and the Limits of Inferring Human Potential.",
+    "abstract": "This narrative review examines the expansion of human genetics beyond disease susceptibility to variation in human function, development, and phenotypic outcomes. In this regard, we define human potential as genetically influenced variation in what individuals may develop or achieve under different biological and environmental conditions. Its genetic architecture is highly polygenic and shaped by pleiotropy, genetic background, developmental and regulatory context, gene-environment interplay, and genetic influences on response and adaptation. Similar observed phenotypes can arise through different genetic routes, while individuals with similar baseline function may differ in their responses to environmental conditions or interventions. Genetic prediction of these traits remains incomplete and strongly dependent on population and context. Polygenic scores developed in European-ancestry populations may show systematically different score distributions in populations underrepresented in genomic discovery datasets. Between-population differences in polygenic-score means cannot be interpreted as differences in intrinsic human capacity. Such differences can produce scientifically invalid comparisons and discriminatory use of genetic prediction. Genetic information concerning human potential should be used conscientiously, particularly in education, employment, insurance, reproduction, or decisions affecting children before the relevant phenotype has developed.",
+    "journal": "Biomedicines",
+    "doi": "10.3390/biomedicines14112548",
+    "date": "2026-11-05",
+    "authors": "Qu HQ, Hakonarson H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43087804",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13799645",
+    "pmid": "43087804",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "genetic",
+        "prediction"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6974,
+    "collected_at": "2026-12-25T13:42:53.405846+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-25",
+    "related_dois": [
+      "10.3390/biomedicines14112548"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1021/acsomega.6c10403",
+    "title": "Integrated Whole-Cell Phage Display and Machine Learning Identify Candidate Targeting Ligands in KRAS-Defined Lung Cancer Contexts.",
+    "abstract": "Phage display can identify ligands that target distinctive cell surface phenotypes, but selection outputs are often complex and difficult to interpret. Here, we developed an integrated workflow combining phage display biopanning, next-generation sequencing (NGS), machine learning (ML), and flow cytometry to discover short peptide binders associated with genotype-defined cancer contexts. Phage display was performed on lung cancer cell lines representing KRAS wild-type (WT), G12C, G12D, and G12V backgrounds, and experimental outputs were used to train a multimodal probabilistic model. From the resulting model-generated candidates, 98 nonredundant heptapeptides were selected for synthesis, and 88 were successfully solubilized and tested experimentally. Flow cytometry validation revealed heterogeneous binding behaviors, including broad pan-cellular binders and candidates with mutant-vs-WT binding preference. Extended dose-response profiling and normal-cell counter-screening enabled prioritization based on binding magnitude, curve behavior, normal-cell reactivity, and sequence developability. Overall, this study shows how whole-cell selection data sets can be analyzed computationally and experimentally to identify and prioritize peptide candidates for targeting strategies.",
+    "journal": "ACS omega",
+    "doi": "10.1021/acsomega.6c10403",
+    "date": "2026-11-04",
+    "authors": "Uguzzoni G, Belisario DC, Pagnani A, Marchiò S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43066020",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13787001",
+    "pmid": "43066020",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "phage",
+        "sequencing",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "sequencing",
+          "workflow"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6989,
+    "collected_at": "2026-12-25T13:42:53.405846+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-25",
+    "related_dois": [
+      "10.1021/acsomega.6c10403"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.4103/jmss.jmss_10_25",
+    "title": "A Novel Automated Approach for the Evaluation and Correction of Geometric Distortion in Magnetic Resonance Imaging.",
+    "abstract": "BackgroundThe geometric distortion of magnetic resonance (MR) images, mainly due to the inhomogeneity of the magnetic field, is a limiting factor for MR-only radiotherapy.AimsThis study presents a new automated method to identify and correct MR imaging (MRI) image distortion.MethodsA large 3D home-made phantom with cylindrical water pipes has been used for the geometric distortion measurements of three MR protocols: turbo inversion recovery magnitude (TIRM), turbo spin-echo (TSE), and fast low angle shot (FLASH) sequences. The vascular modeling toolkit, 3D Slicer, and MATLAB software have been used to determine the correction matrix of MR geometric distortion.ResultsThe maximum mean absolute error (MAE) of geometric distortion has been achieved 8.17, 4.25, and 7.12 in TIRM, TSE, and FLASH MR sequences, respectively, that has been reduced to 2.10, 0.57, and 0.38 after the automated correction of geometric distortion. In TIRM and TSE protocols, the phase-encoding direction showed more distortion than the frequency-encoding direction. The maximum and minimum MAE values of 8.17 and 1.72 mm has been seen in the phase- and frequency-encoding direction of TIRM and TSE sequences, respectively.ConclusionThe observed distortion of MR images depends on the image protocol and the slice position, resulting in a unique conversion matrix for each MR image sequence. The automated method proposed in this research can effectively assess and rectify geometric distortions in MR images for large field of views of MRI-only radiotherapy purposes.",
+    "journal": "Journal of medical signals and sensors",
+    "doi": "10.4103/jmss.jmss_10_25",
+    "date": "2026-11-02",
+    "authors": "Mazaheri H, Naseri S, Momennezhad M, Eskandari A, Saatchian E, Rostami A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43178773",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43178773",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "method",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "method",
+          "sequence"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7013,
+    "collected_at": "2026-12-25T13:42:53.405846+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-25",
+    "related_dois": [
+      "10.4103/jmss.jmss_10_25"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "review-article",
+      "review",
+      "journal article"
+    ],
+    "id": "10.7759/cureus.119026",
+    "title": "Reconstructing General Medicine: Integrative Frameworks for Precision and Population Health.",
+    "abstract": "The convergence of precision medicine, population health, digital technologies, multi-omics, artificial intelligence (AI), and data-driven healthcare increasingly shapes general medicine. This review examines integrative frameworks that connect individualized clinical care with population-level prevention, surveillance, and health-system planning. The reviewed evidence highlights the expanding role of genomics, phenomics, multi-omics, predictive analytics, digital health, and AI in disease characterization, risk stratification, clinical decision-making, and personalized treatment. Population-health approaches complement these advances by incorporating environmental exposures, behavioral factors, social determinants, occupational health, community resilience, and public health preparedness. Big data and computational modeling further support the integration of heterogeneous clinical, molecular, environmental, and population datasets for predictive and preventive applications. The review also identifies challenges related to data interoperability, algorithmic bias, privacy, unequal digital infrastructure, limited external validation, and inconsistent implementation across healthcare settings. Emerging strategies such as explainable AI, digital twins, standardized data architectures, and multidisciplinary implementation models may improve clinical translation. This review reports that integrating precision-oriented approaches with population-health frameworks can support a more preventive, personalized, equitable, and resilient model of general medicine capable of addressing both individual biological variability and broader determinants of health.",
+    "journal": "Cureus",
+    "doi": "10.7759/cureus.119026",
+    "date": "2026-11-02",
+    "authors": "Bhatia M, Putla SSK, Pandya H, Kiran S, Raj K, Mohapatra CK.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43135829",
+    "preprint": false,
+    "review": true,
+    "pmcid": "PMC13832918",
+    "pmid": "43135829",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7014,
+    "collected_at": "2026-12-25T13:42:53.405846+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-25",
+    "related_dois": [
+      "10.7759/cureus.119026"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.26599/1671-5411.2026.11.002",
+    "title": "Serum high sensitivity C-reactive protein enhances risk prediction in left ventricular excessive trabeculation: a prospective multicenter study.",
+    "abstract": "BackgroundSerum concentrations of high sensitivity C-reactive protein (hs-CRP) are often raised in left ventricular excessive trabeculation (LVET), and might indicate inflammatory processes that could be a therapeutic target. This study aimed to investigate the prognostic value of hs-CRP in LVET.MethodsIn this multicenter prospective cohort, LVET patients meeting rigorous diagnostic criteria were enrolled. Primary end point was a composite of all-cause mortality, heart transplantation, sustained ventricular tachycardia/fibrillation, stroke, and appropriate implanted cardioverter defibrillator discharge. Secondary end point was death or heart transplantation. To ensure the robustness of the findings, a series of sensitivity analyses were performed.ResultsAltogether, 489 patients were divided into high-level (≥ 3.40 mg/L) and low-level (P P P = 0.001) and secondary outcome (HR = 1.90, 95% CI: 1.06 to 3.38, P = 0.030). This association remained robust across sensitivity analyses.ConclusionSerum hs-CRP may serve as a novel independent prognostic marker for adverse outcomes in patients with LVET, providing incremental prognostic information beyond established risk factors.",
+    "journal": "Journal of geriatric cardiology : JGC",
+    "doi": "10.26599/1671-5411.2026.11.002",
+    "date": "2026-11-01",
+    "authors": "Fan P, Kong D, Lu PP, Li XN, Sun YQ, Zhang XM, Fu CS, Ma MH, Qin XC, Hu AH, Gao LG, Zhou XL, Yang KQ, Tian T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43236038",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43236038",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "prediction",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "prediction",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7026,
+    "collected_at": "2026-12-25T13:42:53.405846+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-25",
+    "related_dois": [
+      "10.26599/1671-5411.2026.11.002"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1111/ppl.71249",
+    "title": "Two Gibberellin Oxidase Genes, PmGA2OX2 and PmGA20OX7, Respond to GA<sub>3</sub> to Regulate Plant Height in Prunus mume by Maintaining GA Homeostasis.",
+    "abstract": "Prunus mume is an economically important ornamental and fruit tree species. Breeding dwarf cultivars with enhanced branching is essential for improving yield and facilitating pot and bonsai cultivation; however, the hormonal and molecular mechanisms governing plant architecture remain largely elusive in this species. Through a combination of exogenous GA3 and paclobutrazol (PBZ) treatments, stem-tip transcriptome profiling, heterologous overexpression in 84 K poplar, transient overexpression in P. mume, and yeast one-hybrid, dual-luciferase and VIGS assays, this study delineated the gibberellin (GA)-mediated regulatory network governing plant height in P. mume and identified key GA metabolic genes together with their upstream transcriptional regulators. We confirmed that GA3 significantly promotes stem elongation in P. mume. Transcriptome analysis revealed that GA3 strongly upregulated inactivation/catabolic genes of cytokinin (CTK) and brassinosteroid (BR), and slightly reduced key JA biosynthetic genes (e.g., LOX, ACX), while concomitantly activating the GA-deactivating gene PmGA2OX2 and repressing the GA-biosynthetic gene PmGA20OX7. Heterologous transgenic verification showed that PmGA2OX2 overexpression confers dwarfism, increased branching and reduced endogenous GA content, whereas PmGA20OX7 overexpression produces the opposite phenotypes in 84 K poplar. Notably, in shoot tips with transient overexpression of PmGA2OX2, the gibberellin content decreased significantly. Furthermore, we identified the transcription factor PmHB1 as a positive regulator of PmGA2OX2. Collectively, these findings delineate a GA-mediated regulatory network modulating plant architecture in P. mume, advancing our mechanistic understanding of plant height control and providing candidate genetic resources for molecular breeding of ideal dwarf cultivars.",
+    "journal": "Physiologia plantarum",
+    "doi": "10.1111/ppl.71249",
+    "date": "2026-11-01",
+    "authors": "Guo S, Jiang P, Lu Y, Zhang C, Li W, Li L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43234463",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43234463",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7027,
+    "collected_at": "2026-12-25T13:42:53.405846+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-25",
+    "related_dois": [
+      "10.1111/ppl.71249"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "scoping review",
+      "review",
+      "journal article"
+    ],
+    "id": "10.1016/j.apjo.2026.100393",
+    "title": "Generative AI for ophthalmic imaging: A scoping review.",
+    "abstract": "BackgroundSynthetic data is a promising solution to regulatory and scarcity constraints in the development of generative artificial intelligence (AI) models and has been proposed as a means to transform clinical care in ophthalmology. However, translation into real-world clinical settings remains limited, with most reported applications being proof-of-concept and retrospective.PurposeTo perform a scoping review of the literature on synthetic data in ophthalmology with a focus on real-world clinical translation.MethodsA comprehensive screen of 4 databases identified 2973 articles published from January 2013 to December 2025. The studies employed generative AI model architectures including generative adversarial networks (GANs) and diffusion models. After duplicate removal, 1097 abstracts were screened, 97 full texts were assessed for eligibility and 93 were included in the final analysis. Data extraction was performed by a team of nine reviewers, including model architecture, evaluation metrics, training-test dataset split and translation.ResultsOf the 93 publications, applications spanning clinical, research and educational settings were reported. However, only a single study demonstrated prospective deployment of synthetic data in actual surgical cases, showing a significant gap between research and translation. In investigating potential barriers to translation, 24 studies did not report a usable dataset split and 29 did not report the volume of synthetic data generated, while 48 and 67 studies omitted qualitative and quantitative human assessment, respectively.ConclusionsThese barriers highlight major areas which we propose to enhance synthetic data translation in ophthalmic AI: improved transparency in data disclosure, holistic evaluation metrics, and a structured translation framework for real-world clinical use.",
+    "journal": "Asia-Pacific journal of ophthalmology (Philadelphia, Pa.)",
+    "doi": "10.1016/j.apjo.2026.100393",
+    "date": "2026-11-01",
+    "authors": "Eio E, Elangovan K, Gutierrez L, Cheng C, Wong D, Liyuan J, Ning CQW, Hong ASY, Ting DSW.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43212159",
+    "preprint": false,
+    "review": true,
+    "pmcid": "",
+    "pmid": "43212159",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7028,
+    "collected_at": "2026-12-25T13:42:53.405846+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-25",
+    "related_dois": [
+      "10.1016/j.apjo.2026.100393"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "brief-report",
+      "journal article"
+    ],
+    "id": "10.1093/bioinformatics/btag876",
+    "title": "CABS-flex standalone 3: an open command-line platform for protein flexibility simulation, peptide structure modeling, and protein-peptide docking.",
+    "abstract": "SummaryCABS-flex standalone 3 is an open command-line platform for fast CABS-based coarse-grained modeling of protein flexibility, peptide structures, and global or information-guided protein-peptide docking, coupled with all-atom reconstruction and analysis. The package builds on the established CABS-flex and CABS-dock ecosystem, widely used in structural bioinformatics for protein flexibility simulations and flexible protein-peptide docking. It provides a Python 3 implementation that brings together previous standalone functionality with recent developments in protein flexibility simulation, linear and cyclic peptide modeling, extended reporting and visualization, and deep-learning-based all-atom reconstruction with cg2all.Availability and implementationCABS-flex standalone 3 is implemented in Python 3 and is freely available as an open-source command-line package. Documentation is available at https://cabsflex.lcbio.pl. Source code is available at https://github.com/LCBio/CABSflex_standalone.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag876",
+    "date": "2026-11-01",
+    "authors": "Nithin C, Wróblewski K, Szukało P, Fasemire A, Kuriata A, Kurcinski M, Koliński A, Kmiecik S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43192998",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13873370",
+    "pmid": "43192998",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "protein",
+        "simulation"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "protein",
+          "simulation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7029,
+    "collected_at": "2026-12-25T13:42:53.405846+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-25",
+    "related_dois": [
+      "10.1093/bioinformatics/btag876"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1099/mgen.0.001896",
+    "title": "A threonine-to-aspartate ACA codon reassignment in uncultivated Acidimicrobiales bacteria.",
+    "abstract": "The list of alternative genetic codes continues to grow, yet sense-to-sense codon reassignments remain very rare. Here, we analyse a new sense-to-sense codon reassignment in bacteria, where the ACA codon, which canonically specifies threonine, has been predicted to encode aspartate. This so far unprecedented genetic code alteration is confined to a clade within the RAAP-2 family of the order Acidimicrobiales (phylum Actinomycetota). Validated by multiple alignments of highly conserved proteins, the reassignment is further supported by the presence of a tRNAUGU that lacks the G1:C72 threonylation identity element, suggesting that this tRNA is charged with aspartate instead of threonine. Our findings not only expand the set of known natural departures from the canonical genetic code by a novel type of sense-to-sense reassignment but also implicate the ACA codon that was so far considered invariably conserved in its meaning.",
+    "journal": "Microbial Genomics",
+    "doi": "10.1099/mgen.0.001896",
+    "date": "2026-11-01",
+    "authors": "Fakih F, Shulgina Y, Lukeš J, Butenko A.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43111394",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13819129",
+    "pmid": "43111394",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 7036,
+    "collected_at": "2026-12-25T13:42:53.405846+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-25",
+    "related_dois": [
+      "10.1099/mgen.0.001896"
+    ]
   }
 ]
