@@ -449861,5 +449861,274 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "地形ビデオモデルは、ヒトの視覚系の空間・機能的構成を予測する。",
     "abstract_ja": "ヒトの脳は、視覚処理を空間的に構造化された機能的クラスターへと編成している。近年のトポグラフィックニューラルネットワークは、カテゴリー選択的なクラスターをモデル化しているが、静的な画像や腹側皮質に限定されている。本研究では、高次視覚皮質全体における動的な視覚表現のトポグラフィックな組織化をモデル化する。我々は、ニューラルネットワークのユニットをシミュレーション上の皮質シート上に空間的に配置・変換する汎用的な手法を提案する。事前学習済みのビデオ基盤モデルに本手法を適用したところ、タスク性能と脳のアライメントを維持しつつ、空間的に構造化された応答相関が得られた。本手法は、顔・身体・動作選択的なパッチを含む腹側および背側のクラスターを捉え、アニマシー、物体サイズ、および静的コンテンツ対動的コンテンツに関するシステムレベルの選択性分布を反映している。機能的選択性はモデルとヒト組織の双方において滑らかに変化しており、主に汎用的な皮質処理が行われ、局所的な機能的クラスターへと連続的に移行していることが示唆される。以上を総合して、我々は高次視覚皮質の空間的・機能的組織化を理解するための計算論的フレームワークを提示する。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag964",
+    "title": "ModkitOpt: Accurate RNA modification site calling from nanopore sequencing",
+    "abstract": "AbstractSummaryModkitOpt is a pipeline for the systematic optimisation of modkit filtering thresholds and stoichiometry cutoffs using orthogonally validated modification sites. It substantially improves site-calling accuracy across modification types, even when the nanopore sample and validation sites are from different biological contexts. We report optimal site-calling parameters for m6A and pseU and provide practical recommendations for applying ModkitOpt.Availability and ImplementationModkitOpt is freely available under the MIT license at https://github.com/comprna/modkitopt.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag964",
+    "date": "2026-12-23",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag964/9280706?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7423,
+    "collected_at": "2026-12-24T23:38:13.573630+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/bioinformatics/btag964"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d7170e0a967ea75625ce64904e1ffa87277e60de0258b07719c879cbbb3520b1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:33:53.190738+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b4ca831ff8fd93b4c4ba28bcc697aee0fa6c3dbc391ed952a3299049fc72954b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:33:53.190738+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ModkitOpt: ナノポアシーケンシングによる高精度なRNA修飾部位の同定",
+    "abstract_ja": "要旨ModkitOptは、直交的に検証された修飾部位を用いて、Modkitのフィルタリング閾値および化学量論的カットオフを系統的に最適化するためのパイプラインである。ナノポア試料と検証部位が異なる生物学的コンテキストに属する場合であっても、修飾タイプ全般にわたって部位コールの精度を大幅に向上させる。本稿では、m6AおよびpseUにおける最適な部位コールパラメータを報告し、ModkitOptの適用に関する実践的な推奨事項を提示する。利用可能性と実装ModkitOptは、MITライセンスに基づき、https://github.com/comprna/modkitopt にて無償で利用可能である。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78559-w",
+    "title": "Large-scale proteomic characterization reveals clinically relevant subtypes of early-stage papillary thyroid cancer for prognostic prediction.",
+    "abstract": "Papillary thyroid cancer (PTC) has a rising incidence. The majority are diagnosed at an early stage, albeit with a minority exhibiting aggressive tendencies. Given its generally indolent nature, controversy persists regarding the management of early-stage PTCs, particularly surgical intervention and long-term surveillance strategies. Here, we conduct a large-scale proteomic characterization of early-stage PTC based on tumor samples from 797 patients. Proteomic profiling unveils clinically relevant modules and identifies six subtypes, capturing the spectrum of heterogeneity from indolent to progressive disease states. Notably, subtypes associated with higher progression risk display enhanced signatures of ribogenesis and epithelial-mesenchymal transition. Furthermore, integrating machine learning with protein co-expression network analysis, we identify predictive markers of PTC progression risk such as GPX3 and TMSB4X. Integration of clinical and proteomic data provides a valuable resource for  a deeper understanding of early-stage PTC biology and may inform personalized management strategies for patients with indolent or progressive disease.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78559-w",
+    "date": "2026-10-20",
+    "authors": "Pan J, Ye F, Yao Y, E W, Wang Y, Wu X, Wen S, Zhang Y, Ju F, Chen M, Hu P, Sun Y, Zhou Y, Guo G, You Q, Guo T, Wu Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43052258",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13782521",
+    "pmid": "43052258",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "prediction",
+        "proteomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "prediction",
+          "proteomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6907,
+    "collected_at": "2026-12-24T23:27:34.375710+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1038/s41467-026-78559-w"
+    ],
+    "translation": {
+      "title": {
+        "hash": "eac706130ec7924583e74746565a181328724aa727c3f9b25a47ab8caa880ff5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:33:53.190738+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d9373b374579601731ddcfe8ae8dddd5652be0a4c8365337a2971e9fd5369813",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:33:53.190738+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "大規模プロテオーム解析により、予後予測に有用な早期乳頭状甲状腺癌の臨床的意義を有するサブタイプが明らかになった。",
+    "abstract_ja": "乳頭状甲状腺癌（PTC）の罹患率は上昇傾向にある。その大部分は早期段階で診断されるが、一部には悪性傾向を示す症例も認められる。一般に良性であるという性質から、早期PTCの管理、特に外科的介入や長期経過観察戦略については依然として議論が分かれている。本研究では、797例の患者から得られた腫瘍検体に基づき、早期PTCの大規模なプロテオーム特性解析を行った。プロテオームプロファイリングにより、臨床的に意義のあるモジュールが明らかとなり、良性から進行期に至る不均一性のスペクトラムを捉える6つのサブタイプが同定された。特筆すべきは、進行リスクの高いサブタイプにおいて、リボジェネシスおよび上皮間葉転換のシグネチャーが増強されている点である。さらに、機械学習とタンパク質共発現ネットワーク解析を統合することで、GPX3やTMSB4XといったPTC進行リスクの予測マーカーを同定した。臨床データとプロテオームデータの統合は、早期PTCの生物学的機序をより深く理解するための貴重なリソースとなり、良性または進行性疾患を有する患者に対する個別化管理戦略の指針となり得る。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag947",
+    "title": "Computational array reconstruction with accumap for spatial transcriptomics",
+    "abstract": "AbstractSummaryOptics-free spatial transcriptomics assays recover the positions of barcoded beads from counts of barcodes transferred between neighboring beads, a computational array reconstruction problem that is currently solved with UMAP. Using a simulation calibrated on experimental ground-truth data, we show that realistic transfer and noise degrade UMAP and defeat a distance-based reconstruction that performs well on idealized simulations. We present accumap, which reconstructs bead arrays by fitting a Poisson model of bead-to-bead transfer together with two physical constraints, that beads are deposited at uniform density and that the directions between touching beads are isotropic, and which requires no imaging or calibration data. On the calibrated simulation accumap more than halves UMAP’s median position error and improves downstream spatial clustering. On all four replicates of the only experimental dataset with imaging ground truth it improves neighborhood recovery and pairwise distances for every UMAP initialization tested, and reduces median position error by 45–55 percent on three replicates, two of which were not used to set its weights.Availability and Implementationaccumap is implemented as a Python package, available at https://github.com/pachterlab/OP_2025_2 together with the calibrated simulator and notebooks reproducing every figure and table.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag947",
+    "date": "2026-12-23",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag947/9280705?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7424,
+    "collected_at": "2026-12-24T23:38:13.573630+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/bioinformatics/btag947"
+    ],
+    "translation": {
+      "title": {
+        "hash": "13195490282d7592d628e4a2223596bb3b05cd9c3ed625ae49ce66346dd0475f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:33:53.190738+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d901974caf52ffa3f16e21832d1b5c71f2a2683c2f6ca6ba7039eedf9c543b68",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:33:53.190738+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "空間トランスクリプトミクスのためのAccuMapを用いた計算機配列再構成",
+    "abstract_ja": "要旨\n光子非依存型の空間トランスクリプトミクスアッセイは、隣接するビーズ間で転移したバーコードのカウントからバーコード付きビーズの位置を復元する。この計算配列再構成問題は、現在UMAPによって解決されている。実験のグラウンドトゥルースデータで較正されたシミュレーションを用いて、現実的な転移とノイズがUMAPを劣化させ、理想化されたシミュレーションでは良好に機能する距離ベースの再構成を破綻させることを示す。本稿では、ビーズ間転移のポアソンモデルに、ビーズが一様な密度で配置されること、および接触するビーズ間の方向が等方的であるという2つの物理的制約を適合させることでビーズ配列を再構成するaccumapを提案する。本手法は、イメージングデータや較正データを必要としない。較正済みシミュレーションにおいて、accumapはUMAPの位置誤差の中央値を半分以下に低減し、後続の空間クラスタリングを改善する。イメージングのグラウンドトゥルースを持つ唯一の実験データセットの4つのレプリケートすべてにおいて、テストしたすべてのUMAP初期化で近傍復元とペアワイズ距離を改善し、3つのレプリケート（うち2つは重み設定に使用しなかった）で位置誤差の中央値を45～55%低減した。\n利用可能性と実装\naccumapはPythonパッケージとして実装されており、較正済みシミュレーターおよびすべての図表を再現するノートブックと共に、https://github.com/pachterlab/OP_2025_2 で公開されている。\n補足情報\n補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag957",
+    "title": "FusStatGRA-MLoc: Multi-level fusion of heterogeneous biological information and statistically-enhanced gated residual attention network for miRNA subcellular localization prediction",
+    "abstract": "AbstractMotivationmicroRNA (miRNA) subcellular localization is closely related to its biological function, yet experimental identification remains costly and limited in scale. Existing computational approaches often rely on single-source features and struggle with heterogeneous biological information and imbalanced multi-label data.ResultsWe propose FusStatGRA-MLoc, a multi-label framework for miRNA subcellular localization prediction that integrates heterogeneous biological relations and enhanced statistical features. FusStatGRA-MLoc combines similarity fusion across multiple miRNA-related networks, statistical enhancement of co-localization and sequence-derived features, and a residual attention-based graph representation learning architecture to capture high-order dependencies among miRNAs. Experiments on seven subcellular localizations demonstrate that FusStatGRA-MLoc consistently outperforms representative methods, achieving an average AUC of 0.9164 and an AUPR of 0.8028, with particularly robust performance under class imbalance. Ablation studies confirm the complementary contributions of each model component. Case studies further support the biological relevance of predicted localizations based on published experimental evidence. These results indicate that FusStatGRA-MLoc provides an effective computational tool for miRNA subcellular localization prediction and facilitates downstream functional analysis.AvailabilityThe data and source code for this study are available at https://github.com/henfbo/FusStatGRA-MLoc and archived on Zenodo (DOI: 10.5281/zenodo.20374493).Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag957",
+    "date": "2026-12-23",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag957/9280704?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7425,
+    "collected_at": "2026-12-24T23:38:13.573630+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/bioinformatics/btag957"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6113a41c46db90879f06b50f44987ae287c7135a55684f24ff6b07e387ebc480",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:33:53.190738+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bf5018346217caab444728acad6a44d0a7547785a074313d69ce09546a0b8710",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:33:53.190738+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "FusStatGRA-MLoc: miRNAの細胞内局在予測に向けた、異種生物学情報の多層融合と統計的強化型ゲート付き残差アテンションネットワーク",
+    "abstract_ja": "要旨動機マイクロRNA（miRNA）の細胞内局在はその生物学的機能と密接に関連しているが、実験的な同定には依然として多大なコストがかかり、規模も限定的である。既存の計算手法は単一ソースの特徴量に依存することが多く、不均一な生物学的情報や不均衡なマルチラベルデータへの対応に苦慮している。結果我々は、不均一な生物学的関係と強化された統計的特徴量を統合した、miRNA細胞内局在予測のためのマルチラベルフレームワーク「FusStatGRA-MLoc」を提案する。FusStatGRA-MLocは、複数のmiRNA関連ネットワークにわたる類似性融合、共局在および配列由来特徴量の統計的強化、そしてmiRNA間の高次依存関係を捉えるための残差アテンションに基づくグラフ表現学習アーキテクチャを組み合わせている。7つの細胞内局在に関する実験により、FusStatGRA-MLocが代表的な手法を一貫して上回り、平均AUC 0.9164、AUPR 0.8028を達成し、特にクラス不均衡条件下で堅牢な性能を示すことが実証された。アブレーションスタディにより、各モデル構成要素の相補的な寄与が確認された。ケーススタディでは、公表された実験的根拠に基づく予測局在の生物学的関連性がさらに裏付けられた。これらの結果は、FusStatGRA-MLocがmiRNA細胞内局在予測のための効果的な計算ツールとなり、後続の機能解析を促進することを示している。利用可能性本研究のデータおよびソースコードは https://github.com/henfbo/FusStatGRA-MLoc で公開されており、Zenodoにアーカイブされている（DOI: 10.5281/zenodo.20374493）。補足情報補足データはBioinformatics onlineで入手可能である。"
   }
 ]
