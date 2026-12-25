@@ -450130,5 +450130,300 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "FusStatGRA-MLoc: miRNAの細胞内局在予測に向けた、異種生物学情報の多層融合と統計的強化型ゲート付き残差アテンションネットワーク",
     "abstract_ja": "要旨動機マイクロRNA（miRNA）の細胞内局在はその生物学的機能と密接に関連しているが、実験的な同定には依然として多大なコストがかかり、規模も限定的である。既存の計算手法は単一ソースの特徴量に依存することが多く、不均一な生物学的情報や不均衡なマルチラベルデータへの対応に苦慮している。結果我々は、不均一な生物学的関係と強化された統計的特徴量を統合した、miRNA細胞内局在予測のためのマルチラベルフレームワーク「FusStatGRA-MLoc」を提案する。FusStatGRA-MLocは、複数のmiRNA関連ネットワークにわたる類似性融合、共局在および配列由来特徴量の統計的強化、そしてmiRNA間の高次依存関係を捉えるための残差アテンションに基づくグラフ表現学習アーキテクチャを組み合わせている。7つの細胞内局在に関する実験により、FusStatGRA-MLocが代表的な手法を一貫して上回り、平均AUC 0.9164、AUPR 0.8028を達成し、特にクラス不均衡条件下で堅牢な性能を示すことが実証された。アブレーションスタディにより、各モデル構成要素の相補的な寄与が確認された。ケーススタディでは、公表された実験的根拠に基づく予測局在の生物学的関連性がさらに裏付けられた。これらの結果は、FusStatGRA-MLocがmiRNA細胞内局在予測のための効果的な計算ツールとなり、後続の機能解析を促進することを示している。利用可能性本研究のデータおよびソースコードは https://github.com/henfbo/FusStatGRA-MLoc で公開されており、Zenodoにアーカイブされている（DOI: 10.5281/zenodo.20374493）。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag959",
+    "title": "Ontology-driven software engineering using LLMs for knowledge graphs in engineering biology",
+    "abstract": "AbstractMotivationLarge language models have transformed software engineering practices. However, generated artefacts are not always developer-friendly and may partially meet complex requirements. As the need to standardise, integrate, and develop tools in engineering biology increases, novel approaches are needed to create and maintain intuitive software sustainably.ResultsHere, we present an ontology-driven approach using large language models to create user-facing software libraries for knowledge graphs. We introduce an ontology-to-language framework to systematically map domain terms and graph structures. We then demonstrate this approach by creating an ontology for the latest Synthetic Biology Open Language standard and generating the sbol-script software library, which can be used within browsers or to develop applications with native web support. This ontology-driven software engineering approach and these resources are essential for the community and to facilitate the development of sustainable software projects.Availability and ImplementationThe SBOL3 Ontology and the sbol-script library are available from https://github.com/SynBioDex/sbol-owl3 and https://github.com/SynBioDex/sbol-script.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag959",
+    "date": "2026-12-23",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag959/9280703?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7426,
+    "collected_at": "2026-12-24T23:38:13.573630+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/bioinformatics/btag959"
+    ],
+    "translation": {
+      "title": {
+        "hash": "36bd210e599cae372bf215a06f5482e2a440d2a3cb8ce8785f784655d068b810",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:37:17.242856+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "cbf7bcbd611b7cfc884cc83c22d9dd9768db04bbb6059ef51a8cb4b7825599bf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:37:17.242856+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "工学生物学におけるナレッジグラフ向けLLMを用いたオントロジー駆動型ソフトウェア工学",
+    "abstract_ja": "要旨動機大規模言語モデルは、ソフトウェアエンジニアリングの実践に変革をもたらした。しかし、生成された成果物は必ずしも開発者にとって使いやすいとは限らず、複雑な要件を部分的にしか満たさない場合がある。工学生物学におけるツールの標準化、統合、および開発の必要性が高まる中、直感的なソフトウェアを持続可能な形で構築・維持するための新たなアプローチが求められている。成果本稿では、大規模言語モデルを用いたオントロジー駆動型アプローチにより、ナレッジグラフ向けのユーザー向けソフトウェアライブラリを構築する手法を提案する。ドメイン用語とグラフ構造を体系的にマッピングするためのオントロジー・トゥ・ランゲージ・フレームワークを導入する。次に、最新のSynthetic Biology Open Language標準のオントロジーを作成し、ブラウザ内での利用やネイティブなウェブサポートを備えたアプリケーション開発に利用可能なsbol-scriptソフトウェアライブラリを生成することで、本アプローチを実証する。このオントロジー駆動型ソフトウェアエンジニアリングアプローチおよびこれらのリソースは、コミュニティにとって不可欠であり、持続可能なソフトウェアプロジェクトの開発を促進するものである。利用可能性と実装SBOL3オントロジーおよびsbol-scriptライブラリは、https://github.com/SynBioDex/sbol-owl3 および https://github.com/SynBioDex/sbol-script から入手可能である。補足情報補足データはBioinformatics onlineで公開されている。"
+  },
+  {
+    "id": "10.64898/2026.12.22.776304",
+    "title": "Diverse temperate bacteriophages persist in the reduced genomes of fungal endosymbionts",
+    "abstract": "Endosymbiotic bacteria must navigate intracellular challenges with limited opportunity for genetic exchange. Despite their reduced genomes, many endosymbionts retain integrated temperate phages which provide a potential mechanism for gene transfer, population control, interstrain warfare, and even genes that target a eukaryotic host. Mycetohabitans spp. are gram-negative endohyphal symbionts of the fungus Rhizopus microsporus, a known plant pathogen and opportunistic human pathogen. We previously examined 28 complete Mycetohabitans genomes and found predicted prophage sequences in all of them. We characterized these phages in silico through PHROG annotation, synteny analysis, taxonomic clustering, and codon usage bias computation. Of the 57 Mycetohabitans phages investigated, most are members of Peduoviridae and Lindbergviridae, with only two phages assigned to Autographiviridae. While these phages were all located within the bacterial chromosome, their codon usage patterns were more similar to the unessential bacterial plasmid. We present in vivo data for virus production in Mycetohabitans endofungorum through transcriptomic analysis and fluorescent microscopy. Altogether, our data supports the presence of functional temperate prophages within this endosymbiotic genus and lays a foundation for future investigations into whether and how they impact the bacterial-fungal symbiosis.",
+    "journal": "",
+    "doi": "10.64898/2026.12.22.776304",
+    "date": "2026-12-24",
+    "authors": "West, C., Buchan, A., Justin, H., Abbot, B., Field, S., Pham, N. D., White, R. A., Labella, A., Carter, M. E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776304v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "bacteriophages",
+        "fungal",
+        "phage",
+        "phages",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7470,
+    "collected_at": "2026-12-24T23:38:13.573630+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.22.776304"
+    ],
+    "translation": {
+      "title": {
+        "hash": "fad2da6a1a61e5db62ed1c640e91cefce03c57e9f710e3188c711594b2458751",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:37:17.242856+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a67101bf69d1c9e6ca23d431498304b9faab7c8d7e50c43304949da472d91c74",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:37:17.242856+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "多様な温帯性バクテリオファージが真菌内共生体の還元ゲノムに残存する",
+    "abstract_ja": "細胞内共生細菌は、遺伝的交換の機会が限られる中で、細胞内の課題に対処しなければならない。ゲノムサイズは小さいものの、多くの細胞内共生菌は統合された温性ファージを保持しており、これが遺伝子伝達、個体群制御、菌株間の抗争、さらには真核生物宿主を標的とする遺伝子の伝達を可能にする潜在的なメカニズムとして機能している。Mycetohabitans属は、既知の植物病原体および日和見性ヒト病原体である真菌Rhizopus microsporusのグラム陰性エンドハイファル共生菌である。我々は以前、28種類の完全なMycetohabitansゲノムを解析し、それらすべてにおいて予測されたプロファージ配列を見出した。我々は、PHROGアノテーション、シンテニー解析、分類学的クラスタリング、およびコドン使用バイアスの算出を通じて、これらのファージをin silicoで特性評価した。調査した57種類のMycetohabitansファージのうち、大部分はPeduoviridae属およびLindbergviridae属に属しており、Autographiviridae属に分類されたのはわずか2種類であった。これらのファージはすべて細菌染色体内に位置していたが、そのコドン使用パターンは非必須細菌プラスミドにより類似していた。我々は、トランスクリプトーム解析および蛍光顕微鏡観察を通じて、Mycetohabitans endofungorumにおけるウイルス産生のin vivoデータを提示する。総じて、我々のデータは、この細胞内共生属内に機能的な温性プロファージが存在することを支持するものであり、それらが細菌・真菌共生にどのような影響を及ぼし、またどのように影響するのかという今後の研究の基盤となるものである。"
+  },
+  {
+    "id": "10.64898/2026.12.21.775964",
+    "title": "Rewiring transcription-regulatory sequence circuits constrains fitness recovery in a CPER-rescued infectious bronchitis virus",
+    "abstract": "Infectious bronchitis virus (IBV) causes substantial economic losses to the poultry industries worldwide, while the extensive genetic evolution and frequent recombination events complicate disease control. Coronavirus transcription-regulatory sequences (TRSs) mediate discontinuous RNA transcription through interactions between leader and body TRSs, and alterations in these sequences can influence viral replication. Here, we established a circular polymerase extension reaction (CPER)-based reverse-genetics platform for the IBV H120 vaccine strain and investigated the effects of TRS rewiring on viral RNA output and fitness recovery in mixed TRS backgrounds. Whole-genome sequencing generated a 27,653-nt H120 consensus genome (GenBank PQ902092), assembled from eight overlapping cDNA fragments and a synthetic regulatory linker. CPER-derived H120 was rescued in primary chicken embryo fibroblasts and exhibited viral RNA output comparable to parental H120 in embryonated eggs. Two endogenous body TRS motifs, 5'-CTTAACAA-3' and 5'-CTGAACAA-3', were used to generate TRS-1 and TRS-2 configurations. TRS-1 was associated with an approximately 45% reduction in viral RNA output, while incorporation of wild-type TRS elements permitted partial recovery. TRS-2 was associated with an approximately 50% reduction, and four of six TRS-2/wild-type chimeras showed further reductions relative to the TRS-2 parent. The reduction associated with TRS-2 persisted throughout 72 h, although the difference from CPER-rescued H120 narrowed over time. These findings establish CPER as a practical platform for IBV genome engineering and demonstrate that TRS recircuiting influences viral RNA output and fitness recovery in chimeric genomes, providing a basis for further investigation of this approach for improving the genetic stability of live attenuated IBV vaccines.",
+    "journal": "",
+    "doi": "10.64898/2026.12.21.775964",
+    "date": "2026-12-23",
+    "authors": "Gul, I., Shabir, N., Hassan, A., Haq, E.-u., Shah, R. A., Abdul-Careem, M. F.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.21.775964v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7465,
+    "collected_at": "2026-12-24T23:38:13.573630+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.21.775964"
+    ],
+    "translation": {
+      "title": {
+        "hash": "18fa3cf4abd80231c369aac00fbccf4b965bfba54dce4beb8cfcc2cc8821595e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:37:17.242856+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f28eac1b765e0f8b8a570e65fc986a1dc58d6c4df9484df453cdd08ef7baaafa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:37:17.242856+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "転写調節配列回路の再配線は、CPERによってレスキューされた感染性気管支炎ウイルスの適応度回復を制限する。",
+    "abstract_ja": "伝染性気管支炎ウイルス（IBV）は、世界中の家禽産業に多大な経済的損失をもたらしており、広範な遺伝的進化と頻繁な組換え事象が疾病制御を困難にしている。コロナウイルスの転写調節配列（TRS）は、リーダーTRSとボディTRSの相互作用を介して不連続なRNA転写を媒介しており、これらの配列の変化はウイルス複製に影響を及ぼし得る。本研究では、IBV H120ワクチン株に対する環状ポリメラーゼ伸長反応（CPER）に基づくリバースジェネティクスプラットフォームを構築し、混合TRS背景におけるTRSリワーリングがウイルスRNA産生量および適応度回復に及ぼす影響を検討した。全ゲノムシーケンシングにより、8つの重複するcDNA断片と合成調節リンカーからアセンブルされた27,653 ntのH120コンセンサスゲノム（GenBank PQ902092）が得られた。CPER由来のH120はニワトリ初代胚線維芽細胞でレスキューされ、胚性卵において親H120と同等のウイルスRNA産生量を示した。2つの内因性ボディTRSモチーフである5'-CTTAACAA-3'および5'-CTGAACAA-3'を用いて、TRS-1およびTRS-2構成を生成した。TRS-1はウイルスRNA産生量の約45%の減少に関連していたが、野生型TRS要素を組み込むことで部分的な回復が可能となった。TRS-2は約50%の減少に関連しており、6つのTRS-2/野生型キメラのうち4つは、TRS-2親と比較してさらなる減少を示した。TRS-2に伴う減少は72時間にわたって持続したが、CPERでレスキューされたH120との差は時間の経過とともに縮小した。これらの知見は、CPERをIBVゲノム工学の実用的なプラットフォームとして確立するものであり、TRSリサークティングがキメラゲノムにおけるウイルスRNA産生量および適応度回復に影響を与えることを実証し、生弱毒化IBVワクチンの遺伝的安定性を向上させるための本アプローチのさらなる検討の基礎を提供するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.22.776200",
+    "title": "Retron-like reverse transcriptases in bacteriophages occur with tandem RNA arrays and diverse partner genes",
+    "abstract": "Some jumbo bacteriophages carry a reverse transcriptase (RT) gene next to a series of DNA repeats that resemble a CRISPR array. We examined 197 non-redundant phage loci and found evidence linking these systems to retrons, bacterial elements whose RT copies part of a structured RNA into DNA. A subset of these loci carries tandem arrays of RNA repeats whose predicted secondary structures resemble those of bacterial retron precursor RNAs. Reanalysis of published RNA-seq data from phage SA1 infecting Mammaliicoccus lentus showed that RNA from the phage's five-repeat array is expressed alongside the RT and its downstream partner gene. Genes from at least seven protein families occur alongside the phage RTs. Some phages encode two distinct RTs, each sitting next to a separate copy of the same partner gene. These phage RTs phylogenetically group with viral and bacterial retron-class enzymes and are distinct from the prophage array-associated RT system UG27. Together, these findings identify a retron-related family of phage RTs. Sequence variation among the predicted RNA templates raises the possibility that a single enzyme produces several distinct DNA products from one array. These array-associated RTs could expand tools for multiplexed gene editing and intracellular DNA synthesis.",
+    "journal": "",
+    "doi": "10.64898/2026.12.22.776200",
+    "date": "2026-12-23",
+    "authors": "Finkelstein, I. J., Ye, Y.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776200v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "bacteriophages",
+        "phage",
+        "phages",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "phylogen",
+          "phylogenetic",
+          "transcript"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7466,
+    "collected_at": "2026-12-24T23:38:13.573630+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.22.776200"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cb4454649cdf5b0fa44355676a7abcb94bead6c723e5d2a8b05aad7ad57588b6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:37:17.242856+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5d4af234ce85a5125f986d268cbe8a3e5cab1fb58fb9654987cdb2f4819a3ec0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:37:17.242856+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "バクテリオファージにおけるレトロン様逆転写酵素は、タンデムRNAアレイと多様なパートナー遺伝子と共に存在する。",
+    "abstract_ja": "一部のジャンボバクテリオファージは、CRISPRアレイに類似した一連のDNAリピートの隣に、逆転写酵素（RT）遺伝子を保有している。我々は197箇所の非冗長なファージ遺伝子座を解析し、これらのシステムが、構造化RNAの一部をDNAにコピーする細菌要素であるレトロンに関連していることを示す証拠を見出した。これらの遺伝子座の一部は、予測される二次構造が細菌レトロン前駆体RNAに類似したRNAリピートのタンデムアレイを保有している。Mammaliococcus lentusに感染するファージSA1の既報のRNA-seqデータを再解析した結果、同ファージの5リピートアレイ由来のRNAが、RTおよびその下流パートナー遺伝子と共に発現していることが示された。少なくとも7つのタンパク質ファミリーに属する遺伝子が、ファージRTと共に存在している。一部のファージは2つの異なるRTをコードしており、それぞれが同一パートナー遺伝子の別々のコピーの隣に位置している。これらのファージRTは、系統学的にウイルスおよび細菌のレトロンクラス酵素とグループをなしており、プロファージアレイ関連RTシステムUG27とは異なる。以上の知見を総合すると、レトロン関連のファージRTファミリーが同定される。予測されるRNAテンプレート間の配列変異は、単一の酵素が一つのアレイから複数の異なるDNA産物を産生している可能性を示唆している。これらのアレイ関連RTは、多重遺伝子編集および細胞内DNA合成のためのツールを拡充し得る。"
   }
 ]
