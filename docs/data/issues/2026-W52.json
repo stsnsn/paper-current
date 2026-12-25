@@ -6,95 +6,6 @@
     "addition_tracking_since": "2026-11-08T16:41:37.586944+09:00",
     "addition_history": [
       {
-        "at": "2026-12-23T19:49:07.593779+09:00",
-        "papers": [
-          {
-            "id": "10.3389/fmicb.2026.2015597",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.1987553",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.1998988",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.2036903",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.2029637",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.2015096",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.2005757",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.2020129",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.2026983",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.2034247",
-            "preprint": false
-          },
-          {
-            "id": "10.1186/s40168-026-02620-5",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.1975995",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.2001732",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.1992805",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.2016160",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.1931084",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.1988755",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.2058823",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.2038717",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.2029055",
-            "preprint": false
-          },
-          {
-            "id": "10.3389/fmicb.2026.1926871",
-            "preprint": false
-          }
-        ]
-      },
-      {
         "at": "2026-12-24T03:02:27.738265+09:00",
         "papers": [
           {
@@ -575,31 +486,29 @@
             "preprint": false
           }
         ]
+      },
+      {
+        "at": "2026-12-25T23:18:51.548840+09:00",
+        "papers": [
+          {
+            "id": "10.1099/mgen.0.001896",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/bioinformatics/btag876",
+            "preprint": false
+          }
+        ]
       }
     ],
     "date": "2026-12-21",
     "publication_mode": "daily",
-    "updated_at": "2026-12-25T15:47:00.009908+09:00",
-    "daily_updated_at": "2026-12-25T15:47:00.009908+09:00",
+    "updated_at": "2026-12-25T23:18:51.548840+09:00",
+    "daily_updated_at": "2026-12-25T23:18:51.548840+09:00",
     "week_ends_at": "2026-12-28T00:00:00+09:00",
     "added_ids": [
-      "10.64898/2026.12.22.776200",
-      "10.1093/bioinformatics/btag959",
-      "10.12688/wellcomeopenres.28324.1",
-      "10.1038/s41467-026-78948-1",
-      "10.1038/s41467-026-79316-9",
-      "10.64898/2026.12.22.775581",
-      "10.1093/bioinformatics/btag964",
-      "10.64898/2026.12.22.776216",
-      "10.64898/2026.12.17.774737",
-      "10.1093/bioinformatics/btag963",
-      "10.1038/s41467-026-78559-w",
-      "10.64898/2026.12.22.776304",
-      "10.64898/2026.12.21.775964",
-      "10.1093/bioinformatics/btag955",
-      "10.1093/bioinformatics/btag947",
-      "10.64898/2026.12.22.776276",
-      "10.1093/bioinformatics/btag957"
+      "10.1099/mgen.0.001896",
+      "10.1093/bioinformatics/btag876"
     ],
     "added_date": "2026-12-25"
   },
@@ -18472,6 +18381,172 @@
         "Bioinformatics",
         "Brain research bulletin"
       ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC bioinformatics",
+          "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1099/mgen.0.001896",
+      "title": "A threonine-to-aspartate ACA codon reassignment in uncultivated Acidimicrobiales bacteria.",
+      "abstract": "The list of alternative genetic codes continues to grow, yet sense-to-sense codon reassignments remain very rare. Here, we analyse a new sense-to-sense codon reassignment in bacteria, where the ACA codon, which canonically specifies threonine, has been predicted to encode aspartate. This so far unprecedented genetic code alteration is confined to a clade within the RAAP-2 family of the order Acidimicrobiales (phylum Actinomycetota). Validated by multiple alignments of highly conserved proteins, the reassignment is further supported by the presence of a tRNAUGU that lacks the G1:C72 threonylation identity element, suggesting that this tRNA is charged with aspartate instead of threonine. Our findings not only expand the set of known natural departures from the canonical genetic code by a novel type of sense-to-sense reassignment but also implicate the ACA codon that was so far considered invariably conserved in its meaning.",
+      "journal": "Microbial Genomics",
+      "doi": "10.1099/mgen.0.001896",
+      "date": "2026-11-01",
+      "authors": "Fakih F, Shulgina Y, Lukeš J, Butenko A.",
+      "tags": [
+        "微生物学"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43111394",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13819129",
+      "pmid": "43111394",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "微生物学"
+        ]
+      },
+      "collection_order": 7036,
+      "collected_at": "2026-12-25T13:42:53.405846+00:00",
+      "collected_date": "2026-12-25",
+      "sources": [
+        "Europe PMC bioinformatics"
+      ],
+      "first_seen": "2026-12-25",
+      "related_dois": [
+        "10.1099/mgen.0.001896"
+      ],
+      "translation": {
+        "title": {
+          "hash": "0dcc27ae0730eac8f73ca0f6990780fb4b2b598b0adf7b6653f53c0dc0201bb2",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-25T14:16:14.696418+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "f5d466ad8f1c8240342f761eebb82f960eaa7942428297a5e6e0aa3a4b53e198",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-25T14:16:14.696418+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "未培養のアシディミクロビウム目細菌におけるスレオニンからアスパラギン酸へのACAコドンの再割り当て。",
+      "abstract_ja": "代替遺伝子コードのリストは拡大し続けているが、センス・トゥ・センスのコドン再割り当ては極めて稀である。本研究では、細菌における新たなセンス・トゥ・センスのコドン再割り当てについて解析する。この例では、通常トレオニンを指定するACAコドンが、アスパラギン酸をコードすると予測されていた。これまで前例のないこの遺伝子コードの改変は、アシディミクロビウム目（放線菌門）のRAAP-2ファミリー内の一系統群に限定して認められる。高度に保存されたタンパク質の複数回アライメントによって検証されたこの再割り当ては、G1:C72トレオニル化アイデンティティエレメントを欠くtRNAUGUの存在によってさらに裏付けられており、このtRNAがトレオニンではなくアスパラギン酸を担っていることが示唆される。本研究の知見は、新たなタイプのセンス・トゥ・センス再割り当てによって、既知の正準遺伝子コードからの自然な逸脱の例を拡大させるだけでなく、これまでその意味において不変に保存されていると考えられてきたACAコドンの関与を明らかにするものである。",
+      "answer_journal": "Microbial Genomics",
+      "question_type": "published",
+      "options": [
+        "Microbial Genomics",
+        "Veterinary microbiology",
+        "Romanian journal of internal medicine = Revue roumaine de medecine interne",
+        "Nucleic acid therapeutics"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC bioinformatics",
+          "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "brief-report",
+        "journal article"
+      ],
+      "id": "10.1093/bioinformatics/btag876",
+      "title": "CABS-flex standalone 3: an open command-line platform for protein flexibility simulation, peptide structure modeling, and protein-peptide docking.",
+      "abstract": "SummaryCABS-flex standalone 3 is an open command-line platform for fast CABS-based coarse-grained modeling of protein flexibility, peptide structures, and global or information-guided protein-peptide docking, coupled with all-atom reconstruction and analysis. The package builds on the established CABS-flex and CABS-dock ecosystem, widely used in structural bioinformatics for protein flexibility simulations and flexible protein-peptide docking. It provides a Python 3 implementation that brings together previous standalone functionality with recent developments in protein flexibility simulation, linear and cyclic peptide modeling, extended reporting and visualization, and deep-learning-based all-atom reconstruction with cg2all.Availability and implementationCABS-flex standalone 3 is implemented in Python 3 and is freely available as an open-source command-line package. Documentation is available at https://cabsflex.lcbio.pl. Source code is available at https://github.com/LCBio/CABSflex_standalone.",
+      "journal": "Bioinformatics",
+      "doi": "10.1093/bioinformatics/btag876",
+      "date": "2026-11-01",
+      "authors": "Nithin C, Wróblewski K, Szukało P, Fasemire A, Kuriata A, Kurcinski M, Koliński A, Kmiecik S.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43192998",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13873370",
+      "pmid": "43192998",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "protein",
+          "simulation"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "protein",
+            "simulation"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 7029,
+      "collected_at": "2026-12-25T13:42:53.405846+00:00",
+      "collected_date": "2026-12-25",
+      "sources": [
+        "Europe PMC bioinformatics"
+      ],
+      "first_seen": "2026-12-25",
+      "related_dois": [
+        "10.1093/bioinformatics/btag876"
+      ],
+      "translation": {
+        "title": {
+          "hash": "3bba8b30a7c4a155fcd647d8316a45b9fc2148b21cdd34461ba3a6fcb523598b",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-25T14:16:14.696418+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "d9cd34f0630671182485fc92b17515eb41bd96440de2a1facec0a85683122b47",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-25T14:16:14.696418+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "CABS-flex standalone 3：タンパク質の柔軟性シミュレーション、ペプチド構造モデリング、およびタンパク質-ペプチドドッキングのためのオープンなコマンドラインプラットフォーム。",
+      "abstract_ja": "概要CABS-flex standalone 3は、タンパク質の柔軟性、ペプチド構造、およびグローバルまたは情報誘導型のタンパク質-ペプチドドッキングの高速なCABSベースの粗粒度モデリングを、全原子再構成および解析と組み合わせて実現するオープンなコマンドラインプラットフォームである。本パッケージは、タンパク質の柔軟性シミュレーションや柔軟なタンパク質-ペプチドドッキングのために構造バイオインフォマティクスで広く利用されている、確立済みのCABS-flexおよびCABS-dockエコシステムを基盤としている。また、従来のスタンドアロン機能に、タンパク質の柔軟性シミュレーション、線形および環状ペプチドモデリング、拡張されたレポートおよび可視化、ならびにcg2allを用いた深層学習ベースの全原子再構成といった最新の開発成果を統合したPython 3実装を提供している。利用可能性と実装CABS-flex standalone 3はPython 3で実装されており、オープンソースのコマンドラインパッケージとして無料で提供されている。ドキュメントは https://cabsflex.lcbio.pl で公開されている。ソースコードは https://github.com/LCBio/CABSflex_standalone で公開されている。",
+      "answer_journal": "Bioinformatics",
+      "question_type": "published",
+      "options": [
+        "Bioinformatics",
+        "The American journal of clinical nutrition",
+        "Molecular medicine reports",
+        "Database"
+      ]
     }
   ],
   "journal_catalog": [
@@ -19382,6 +19457,13 @@
     },
     {
       "name": "Asian Pacific journal of cancer prevention : APJCP",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Asia-Pacific journal of ophthalmology (Philadelphia, Pa.)",
       "scope": [
         "genomics",
         "microbiology"
@@ -24241,6 +24323,13 @@
       ]
     },
     {
+      "name": "Journal of geriatric cardiology : JGC",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
       "name": "Journal of geriatric psychiatry and neurology",
       "scope": [
         "genomics",
@@ -24496,6 +24585,13 @@
     },
     {
       "name": "Journal of medical microbiology",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Journal of medical signals and sensors",
       "scope": [
         "genomics",
         "microbiology"
