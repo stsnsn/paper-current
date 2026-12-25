@@ -450425,5 +450425,285 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "バクテリオファージにおけるレトロン様逆転写酵素は、タンデムRNAアレイと多様なパートナー遺伝子と共に存在する。",
     "abstract_ja": "一部のジャンボバクテリオファージは、CRISPRアレイに類似した一連のDNAリピートの隣に、逆転写酵素（RT）遺伝子を保有している。我々は197箇所の非冗長なファージ遺伝子座を解析し、これらのシステムが、構造化RNAの一部をDNAにコピーする細菌要素であるレトロンに関連していることを示す証拠を見出した。これらの遺伝子座の一部は、予測される二次構造が細菌レトロン前駆体RNAに類似したRNAリピートのタンデムアレイを保有している。Mammaliococcus lentusに感染するファージSA1の既報のRNA-seqデータを再解析した結果、同ファージの5リピートアレイ由来のRNAが、RTおよびその下流パートナー遺伝子と共に発現していることが示された。少なくとも7つのタンパク質ファミリーに属する遺伝子が、ファージRTと共に存在している。一部のファージは2つの異なるRTをコードしており、それぞれが同一パートナー遺伝子の別々のコピーの隣に位置している。これらのファージRTは、系統学的にウイルスおよび細菌のレトロンクラス酵素とグループをなしており、プロファージアレイ関連RTシステムUG27とは異なる。以上の知見を総合すると、レトロン関連のファージRTファミリーが同定される。予測されるRNAテンプレート間の配列変異は、単一の酵素が一つのアレイから複数の異なるDNA産物を産生している可能性を示唆している。これらのアレイ関連RTは、多重遺伝子編集および細胞内DNA合成のためのツールを拡充し得る。"
+  },
+  {
+    "id": "10.64898/2026.12.22.776216",
+    "title": "Spontaneously induced prophages and extrachromosomal DNA elements are pervasive in acetogenic bacteria",
+    "abstract": "Acetogenic bacteria (acetogens) are a taxonomically diverse group of anaerobic bacteria that use the Wood-Ljungdahl pathway (WLP) to reduce carbon dioxide, mainly to acetate, and conserve energy by a chemiosmotic mechanism. Although their biochemistry and biotechnological potential have been extensively studied, little is known about the phages and extrachromosomal DNA elements (ecDNA) that associate with them. Here, we analyzed the composition and spontaneous induction of prophages and ecDNA elements in the 111 acetogen isolates sequenced to date through computational prediction, particle-protected DNA sequencing of Acetobacterium woodii, Clostridium ljungdahlii, Clostridium autoethanogenum and Sporomusa ovata and read-level analysis of publicly available sequencing datasets from 55 of the isolates. We found that prophages were significantly more numerous among mesophilic isolates, commonly carried toxin-antitoxin and defense systems, and were often spontaneously induced in isolate cultures. In one C. ljungdahlii prophage, we detected signatures of lateral transduction spanning 200-300 kbp of adjacent chromosome. Plasmids and unclassified ecDNA elements were similarly widespread, with many of them excising from the chromosome and encoding a diverse array of cargo genes. Among them was a 68-kbp element in S. ovata and a conserved plasmid in seven Terrisporobacter isolates that carried the complete selenocysteine recoding machinery together with a Sec-dependent Stickland fermentation module. These findings indicate that acetogen genomes are far more dynamic than their reference assemblies suggest, and that their ecDNA elements have the potential to contribute to metabolic adaptability and genetic engineering approaches in acetogens.",
+    "journal": "",
+    "doi": "10.64898/2026.12.22.776216",
+    "date": "2026-12-23",
+    "authors": "Crippa, D., Priest, T., Boeer, T., Homann, L., Poehlein, A., Schoelmerich, M. C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776216v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "assemblies",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7467,
+    "collected_at": "2026-12-24T23:38:13.573630+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.22.776216"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5bb2480b6dedd36f73d3fb07e896c95231ba3821a21d6005b925735494f00671",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:40:59.281233+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "588d0f9aaa8e82baa77e9fd3e1fbc8a68cb981bcaf0c07e69153ddd7482d5930",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:40:59.281233+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "自然誘導型プロファージおよび染色体外DNAエレメントは、酢酸産生菌に広く認められる。",
+    "abstract_ja": "酢酸生成菌（アセトゲンス）は、ウッド・リュンダール経路（WLP）を用いて二酸化炭素を主に酢酸へと還元し、化学浸透機構によってエネルギーを節約する、分類学的に多様な嫌気性細菌群である。その生化学的特性やバイオテクノロジー上の潜在能力については広範に研究されてきたが、これらに随伴するファージや染色体外DNAエレメント（ecDNA）についてはほとんど解明されていない。本研究では、これまでに計算予測、Acetobacterium woodii、Clostridium ljungdahlii、Clostridium autoethanogenumおよびSporomusa ovataの粒子保護DNAシーケンシング、ならびにこれらのうち55株の公開シーケンシングデータセットのリードレベル解析によって配列決定された111株のアセトゲンス分離株を対象に、プロファージおよびecDNAエレメントの組成と自発的誘導について解析した。その結果、プロファージは中温性分離株において有意に多く、一般に毒素・抗毒素系および防御系を保有しており、分離株の培養においてしばしば自発的に誘導されることが明らかとなった。あるC. ljungdahliiプロファージでは、隣接する染色体の200～300 kbpにわたる側方形質導入のシグネチャーが検出された。プラスミドおよび未分類のecDNAエレメントも同様に広く分布しており、その多くは染色体から切り出され、多様なカーゴ遺伝子をコードしていた。その中には、S. ovataにおける68 kbpのエレメントや、セレスノシステイン再コード機構とSec依存性スティックランド発酵モジュールを併せ持つ保存的なプラスミドが7株のTerrisporobacter分離株で認められた。これらの知見は、アセトゲンスのゲノムがリファレンスアセンブリが示唆するよりもはるかに動的であること、また、そのecDNAエレメントがアセトゲンスの代謝適応能や遺伝子工学的アプローチに寄与し得る可能性があることを示している。"
+  },
+  {
+    "id": "10.64898/2026.12.22.776276",
+    "title": "Ascorbic Acid Attenuates Virulence and Improves Host Survival during Pseudomonas aeruginosa Infection: In Vitro, In Silico, and In Vivo Evidence",
+    "abstract": "The rise of antimicrobial resistance in Pseudomonas aeruginosa highlights the critical need for novel therapeutic strategies targeting virulence rather than bacterial viability. This study evaluated the anti-quorum sensing (QS) activity, mechanism, and safety profile of ascorbic acid against six P. aeruginosa strains, including multidrug- and extensively drug-resistant clinical isolates. Broth microdilution assays revealed a minimum inhibitory concentration of 1000 ug/mL across all strains. Sub-inhibitory concentrations (250 to 750 ug/mL) demonstrated a concentration-dependent reduction in key QS-regulated virulence factors, inhibiting pyocyanin by up to 99.72%, elastase by 95.52%, and alginate production by 81.73%. Molecular docking simulations targeting LasR, PqsR, and RhlR transcriptional receptors supported these findings, predicting favorable binding affinities (-5.3 to -5.8 kcal/mol) through key hydrogen-bonding interactions with active site residues, such as Ser129, Gln194, and Ser135. In vitro toxicity assays established high host cell compatibility, maintaining cell viability above 94.95% and hemolysis below 3.99% across therapeutic ranges. Furthermore, in silico ADMET modeling confirmed an advantageous safety and pharmacokinetic profile without drug-drug interaction liabilities. In vivo efficacy evaluated in the Tenebrio molitor infection model demonstrated that ascorbic acid significantly enhanced host survival up to 70% against highly virulent (Pa14) and resistant (PaBro) strains without exhibiting systemic toxicity at 1000 ug/mL. Overall, these findings demonstrate that ascorbic acid acts as a potent, non-toxic anti-virulence agent capable of attenuating P. aeruginosa pathogenicity, supporting its potential as a promising adjunctive therapeutic against recalcitrant infections.",
+    "journal": "",
+    "doi": "10.64898/2026.12.22.776276",
+    "date": "2026-12-23",
+    "authors": "Rossano Bringas, V. M., Ramirez Villalva, A., Garcia-Contreras, R., Palacios Rodriguez, A. P., Hu Oxte, G. E., Sanchez Magana, M., Villa de la Torre, F. E., Martinez Gonzalez, G., Tescucano Alonso, A. R., Espinosa Arriaga, M., Almeida, J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776276v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7468,
+    "collected_at": "2026-12-24T23:38:13.573630+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.22.776276"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8e99f69ab2b8312270d126debedc7a033bb917f71da5fe3fc979c71cc1be6ced",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:40:59.281233+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "eb2f84f73c6b2924ddb497805af1b22459e6d1064deb1f60dbd3a07cce2dad9a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:40:59.281233+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アスコルビン酸は緑膿菌感染における病原性を減弱させ、宿主の生存率を向上させる：in vitro、in silico、およびin vivoにおけるエビデンス",
+    "abstract_ja": "Pseudomonas aeruginosaにおける薬剤耐性の増加は、細菌の生存能ではなく病原性を標的とした新規治療戦略の極めて重要な必要性を浮き彫りにしている。本研究では、多剤耐性および広範薬剤耐性を示す臨床分離株を含む6株のP. aeruginosaに対し、アスコルビン酸の抗クオラムセンシング（QS）活性、作用機序、および安全性プロファイルを評価した。ブロスマイクロダイリューションアッセイにより、全株において最小発育阻止濃度が1000 μg/mLであることが示された。亜阻害濃度（250～750 μg/mL）では、QSによって調節される主要な病原性因子の濃度依存的な減少が認められ、ピオシアニンを最大99.72%、エラスターゼを95.52%、アルギン酸産生を81.73%阻害した。LasR、PqsR、およびRhlR転写受容体を標的とした分子ドッキングシミュレーションがこれらの知見を裏付け、Ser129、Gln194、Ser135などの活性部位残基との主要な水素結合相互作用を通じて、良好な結合親和性（-5.3～-5.8 kcal/mol）が予測された。in vitro毒性試験では、高い宿主細胞適合性が確認され、治療域全体で細胞生存率が94.95%以上、溶血率が3.99%未満に維持された。さらに、in silico ADMETモデリングにより、薬物間相互作用の懸念がない有利な安全性および薬物動態プロファイルが確認された。Tenebrio molitor感染モデルで評価したin vivo有効性では、アスコルビン酸が1000 μg/mLの濃度で全身性毒性を示すことなく、高病原性株（Pa14）および耐性株（PaBro）に対して宿主生存率を最大70%有意に向上させることが示された。総じて、これらの知見は、アスコルビン酸がP. aeruginosaの病原性を減弱させ得る強力かつ非毒性の抗病原性剤として作用することを示しており、難治性感染症に対する有望な補助療法としての可能性を裏付けるものである。"
+  },
+  {
+    "id": "10.64898/2026.12.22.775581",
+    "title": "Comparison of Disease Following Infection with Historical (2007) and Contemporary (2026) Bundibugyo Virus Variants in Nonhuman Primates",
+    "abstract": "As the fastest growing recorded Ebola virus disease outbreak, the ongoing 2026 outbreak of Bundibugyo virus (BDBV) urgently requires accurate models of disease pathogenesis for the evaluation of medical countermeasures. The differences in sequence between the circulating BDBV isolated from the 2007, 2012 and 2026 outbreaks have already been documented. There is a significant gap in understanding how these differences may affect vaccine and therapeutic efficacy testing. To date, no published studies have been conducted using the 2026 variant of BDBV. As such, we sought to develop a well characterized NHP model using a 2026 BDBV virus. To this end, we conducted comparative studies in cynomolgus macaques of a 2007 BDBV variant and a molecular clone of the 2026 variant (rBDBV2026) representing the consensus sequence of the highest sequence depth isolate from early in the outbreak. These variants (BDBV2007 and rBDBV2026) differ by approximately 200 nucleotide substitutions spread across the virus genome, with changes in genes of known importance for pathogenesis (VP35, VP30, L). The comparative studies involved two cohorts of n=10 (n=20 in total) each challenged with a target dose of 10,000 PFU via IM administration, followed by a 35-day observation and bio-sampling period. Studies compared disease signs and clinical measurements and observed a notable difference in survival and the development of clinical symptoms between the two cohorts.",
+    "journal": "",
+    "doi": "10.64898/2026.12.22.775581",
+    "date": "2026-12-23",
+    "authors": "McKay, L. G., La Rosa, B., Storm, N., Westermann, T., LaVerriere, E., Staples, H., Seyler-Schmidt, M., Fonesca, L. T., Vivo Amore, D. G., Ripin, T. R., Ih, M. I., Purinton, J. T., Armstrong, N. J., Lo, M., O'Connell, A., Gertje, H., Lisboa, C., Petrosky, J., Behar, S., Crossland, N., Connor, J. H., Davey, R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775581v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7469,
+    "collected_at": "2026-12-24T23:38:13.573630+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.22.775581"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ed9ec00793ac26196a66ebc019bfb85ebcf933b4aee003c58af9c31a82547080",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:40:59.281233+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "50e62d45a8b51329f4277ff3a090388514ca9f268e609dcbc5fe70e23fb23a43",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:40:59.281233+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヒト以外の霊長類における過去（2007年）および現在（2026年）のブンディブギョウイルス変異株感染後の疾患の比較",
+    "abstract_ja": "記録上最も急速に拡大したエボラウイルス感染症のアウトブレイクである2026年現在進行中のブンディブギョウイルス（BDBV）のアウトブレイクにおいては、医学的対策の評価のため、疾患の病態形成に関する正確なモデルが急務となっている。2007年、2012年、および2026年のアウトブレイクから分離された循環BDBV間の配列の相違は、すでに報告されている。これらの相違がワクチンおよび治療効果試験にどのような影響を及ぼし得るかについて、理解には大きな隔たりがある。これまで、BDBVの2026年変異株を用いた研究は公表されていない。そこで我々は、2026年BDBVウイルスを用いて、特性が十分に解明されたNHPモデルの開発を試みた。この目的のため、カニクイザルを用いて、2007年BDBV変異株と、アウトブレイク初期に分離された最も配列深度の高い株のコンセンサス配列を代表する2026年変異株の分子クローン（rBDBV2026）との比較研究を実施した。これらの変異株（BDBV2007およびrBDBV2026）は、ウイルスゲノム全体にわたって約200箇所のヌクレオチド置換の相違があり、病態形成に重要であることが知られている遺伝子（VP35、VP30、L）に変化が認められた。比較研究では、n=10（計n=20）の2つのコホートに対し、10,000 PFUの標的用量を筋肉内投与し、その後35日間の観察および生体試料採取期間を設けた。研究では、疾患徴候および臨床的指標を比較したところ、2つのコホート間で生存率および臨床症状の発現に顕著な差が認められた。"
+  },
+  {
+    "id": "10.64898/2026.12.17.774737",
+    "title": "Complete Wolbachia genome recovery from whole insects by enrichment-mode adaptive sampling",
+    "abstract": "Complete genomes of obligate intracellular endosymbionts are difficult to recover directly from host material because bacterial DNA is scarce and repetitive regions complicate assembly. We combined enrichment-mode Oxford Nanopore adaptive sampling with long-read assembly to recover Wolbachia chromosomes from transinfected Aedes aegypti carrying wAlbB-Tw-Kao and naturally infected Cadra cautella carrying wCauB-sol. In a matched split-flow-cell comparison, adaptive sampling increased the Wolbachia proportion of sequenced bases from 0.56% to 83.7% among reads [≥]1 kb and produced approximately three times as many target bases as shotgun sequencing. Simulations and experimental read subsampling highlighted the complementary benefits of adaptive sampling and long reads: improved target recovery at low abundance and greater assembly contiguity at limited sequencing depth. Dedicated adaptive-sampling runs using one MinION flow cell per genome yielded circular chromosomes of 1.55 and 1.84 Mb, respectively, after read-supported repeat resolution. Despite high sequence identity in aligned regions, both chromosomes exhibited structural rearrangements and contained sequences absent from the corresponding reference genomes used for adaptive sampling, accounting for 3.70% and 10.46% of their respective chromosome lengths. In Tw-Kao, recovered reference-absent sequence included part of a WO prophage. Long DNA molecules accepted in reference-matching regions provided substantial coverage of adjacent reference-absent sequences, despite reduced local targeting efficiency. These results demonstrate that adaptive sampling using related reference genomes can recover complete Wolbachia chromosomes from both transinfected and naturally infected hosts, including variable regions absent from the references.",
+    "journal": "",
+    "doi": "10.64898/2026.12.17.774737",
+    "date": "2026-12-23",
+    "authors": "Huang, W.-K., Yang, C.-H., Chung, H., Lee, Y.-C., Wu, Y.-C., Chen, Y.-T., Wan, M.-H., Yeh, W.-S., Lin, G.-Y., Chen, Y.-H., Hong, Y.-P., Wu, T. H., Li, J.-C., Liu, W. -L., Chen, C.-H., Chen, Y.-T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774737v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7471,
+    "collected_at": "2026-12-24T23:38:13.573630+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.64898/2026.12.17.774737"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4c5996a05501e859a1480a9ac00eb8c10dafdacd1f13de427ade65cf9607ee54",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:40:59.281233+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8967062d3ed4cb08cc5da02b0ce9b13e81679a4d16fa7cd794b47d0a6fcef108",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:40:59.281233+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "濃縮モード適応サンプリングによる昆虫個体からのWolbachiaゲノムの完全復元",
+    "abstract_ja": "絶対細胞内共生体の全ゲノムを宿主材料から直接回収することは困難である。これは、細菌DNAが乏しく、反復領域がアセンブリを複雑にするためである。我々は、エンリッチメントモードのOxford Nanopore適応サンプリングとロングリードアセンブリを組み合わせることで、wAlbB-Tw-Kaoを保持するトランスインフェクション済みネッタイシマカ、およびwCauB-solを保持する自然感染カドラ・カウテラから、ウォルバキア染色体を回収した。マッチングさせたスプリットフローセル比較において、適応サンプリングは、1 kb [≥] 以上のリードにおけるシーケンシング塩基のウォルバキア含有率を0.56%から83.7%に上昇させ、ショットガンシーケンシングの約3倍の標的塩基を生成した。シミュレーションおよび実験的なリードサブサンプリングにより、適応サンプリングとロングリードの相補的な利点、すなわち低存在量における標的回収の向上と、限定的なシーケンシング深度におけるアセンブリの連続性の向上が浮き彫りとなった。ゲノム1つにつき1台のMinIONフローセルを用いた専用の適応サンプリングランでは、リード支持型反復解析の結果、それぞれ1.55 Mbおよび1.84 Mbの環状染色体が得られた。アライメント領域における配列同一性は高かったものの、両染色体ともに構造的再編成が認められ、適応サンプリングに使用した対応するリファレンスゲノムには存在しない配列が含まれており、これらはそれぞれの染色体長の3.70%および10.46%を占めていた。Tw-Kaoにおいて回収されたリファレンス非存在配列には、WOプロファージの一部が含まれていた。リファレンスマッチング領域で受理された長いDNA分子は、局所的なターゲティング効率は低下したものの、隣接するリファレンス非存在配列に対して十分なカバレッジを提供した。これらの結果は、関連リファレンスゲノムを用いた適応サンプリングにより、リファレンスに存在しない可変領域を含め、トランスインフェクション済みおよび自然感染済みの両方の宿主から完全なウォルバキア染色体を回収できることを示している。"
   }
 ]
