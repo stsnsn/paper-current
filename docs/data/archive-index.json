@@ -8673,10 +8673,10 @@
       "year": 2026,
       "month": 12,
       "path": "data/issues/2026-W52.json",
-      "count": 226,
+      "count": 230,
       "week_ends_at": "2026-12-28T00:00:00+09:00",
-      "updated_at": "2026-12-25T23:18:51.548840+09:00",
-      "archive_available_at": "2027-01-01T00:00:00+09:00",
+      "updated_at": "2026-12-26T05:25:26.526639+09:00",
+      "archive_available_at": "2027-01-02T00:00:00+09:00",
       "doi_keys": [
         "10.1016/j.syapm.2026.126780",
         "10.1016/j.syapm.2026.126783",
@@ -8784,8 +8784,12 @@
         "10.12688/wellcomeopenres.28233.1",
         "10.12688/wellcomeopenres.28234.1",
         "10.12688/wellcomeopenres.28269.1",
+        "10.12688/wellcomeopenres.28271.1",
         "10.12688/wellcomeopenres.28276.1",
+        "10.12688/wellcomeopenres.28278.1",
+        "10.12688/wellcomeopenres.28279.1",
         "10.12688/wellcomeopenres.28280.1",
+        "10.12688/wellcomeopenres.28281.1",
         "10.12688/wellcomeopenres.28324.1",
         "10.3389/fmars.2026.1989559",
         "10.3389/fmars.2026.2023543",
@@ -8937,7 +8941,7 @@
         "pmid:43226062",
         "pmid:43227146"
       ],
-      "sha256": "af67af87013d7564c5159ea69959decb42e5645d80ed5d9aadba922b3c042531"
+      "sha256": "b9ac5ef4be1d76dbe6ceba4ccb92172352f80ef090d0966879a13625779115b5"
     }
   ]
 }
