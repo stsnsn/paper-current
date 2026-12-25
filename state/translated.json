@@ -449562,5 +449562,304 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "可動要素と付属領域がクローン性真菌植物病原菌 Colletotrichum lupini の多様化を駆動する",
     "abstract_ja": "クローン性真菌系統がいかにして遺伝的多様性を生み出し、変化する環境に適応するのかについては、依然として十分に解明されていない。有性生殖が行われないため、より適応度の高い遺伝子型の出現は概ね妨げられるはずである。本研究では、ルピナス（Lupinus sp.）炭疽病を引き起こすクローン性真菌植物病原体Colletotrichum lupiniの極めて成功した系統が、いかにしてゲノム多様化を遂げ、病原性を獲得したかを調査した。世界的に分布する系統IIの18株について、構造的およびエピゲノム的変異を調べるため、高品質なロングリードゲノムアセンブリを構築した。厳格なクローン増殖にもかかわらず、各株は2種類のシロルピナス（L. albus）栽培品種において異なる病原性プロファイルを示した。広範な構造的変異は、3つの大型Starshipエレメント間のカーゴ変異や、推定病原性遺伝子を含む382 kbpのTEリッチ補助領域など、転移因子（TE）に関連していた。さらに、ミトコンドリア多遺伝子可動性エレメントとともに、Starship様エレメントの水平伝播によって追加の補助領域が形成された可能性が高い。近年のTE活性の亢進が、このゲノム可塑性を促進した可能性がある。本研究の結果は、極めて均質なクローン系統であっても、予想外に広範なゲノム多様性を保持し得ることを示している。近年のTE駆動型構造的変異と水平遺伝伝達は、適応的多様性の出現に寄与している可能性があり、クローン性真菌系統の進化的潜在能力は限定的であるという従来の見解に疑問を投げかけるものである。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag963",
+    "title": "Deep-GLOC: a knowledge-guided graph framework for resolving cholesterol metabolic programs and quantifying free cholesterol loading",
+    "abstract": "AbstractMotivationTranscriptomic quantification of cholesterol dysregulation typically relies on a single composite gene set, conflating mechanistically distinct processes and obscuring biologically meaningful variation. Cholesterol biosynthesis, uptake, esterification and excretion can shift in opposing directions across disease contexts, necessitating process-resolved analytical frameworks.ResultsWe proposed Deep-GLOC (Deep graph learning for cholesterol metabolic process resolution), a knowledge-guided graph representation learning framework for resolving core cholesterol metabolic processes. Deep-GLOC integrates transcriptomic co-expression and protein–protein interaction networks into a liver-relevant knowledge-augmented graph, applying graph attention to expand process-specific signatures from curated seed genes. In masked-seed recovery benchmarks against DeepWalk, random walk with restart (RWR), graph convolutional network (GCN) and node2vec, Deep-GLOC achieved the highest macro-average AUPRC, Recall@50 and Recall@100, with MRR and AUROC similar to those of supervised GCN. We further defined the free cholesterol loading score (FCLS), quantifying the balance between cholesterol input and clearance. Across bulk and single-cell cohorts, FCLS was associated with fatty liver severity, fibrosis, tumor dedifferentiation, stromal remodeling, and survival, and resolved distinct cholesterol-loading states at single-cell resolution.Availability and implementationThe source code is available at https://github.com/ChenHuangMUST/Deep-GLOC.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag963",
+    "date": "2026-12-24",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag963/9285890?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7421,
+    "collected_at": "2026-12-24T23:38:13.573630+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/bioinformatics/btag963"
+    ],
+    "translation": {
+      "title": {
+        "hash": "67335fe11d0bc4f76aaf093f2137be3556c41bf2f2a15a62b9c2c32a3a5bf14d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:30:23.296654+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "80d41ccd0d5b07af04a54d9ebfe70574b137c2b2ca96d6abdd1f956d0ae4e80c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:30:23.296654+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Deep-GLOC：コレステロール代謝プログラムの解明および遊離コレステロール負荷量の定量化のための知識誘導型グラフフレームワーク",
+    "abstract_ja": "要旨動機コレステロール調節異常のトランスクリプトーム定量化は、通常、単一の複合遺伝子セットに依存しており、機構的に異なるプロセスを混同させ、生物学的に意義のある変動を不明瞭にしている。コレステロールの生合成、取り込み、エステル化、および排泄は、疾患の状況に応じて相反する方向に変動し得るため、プロセス分解型の解析フレームワークが必要となる。結果我々は、中核となるコレステロール代謝プロセスを解明するための知識誘導型グラフ表現学習フレームワークであるDeep-GLOC（Deep graph learning for cholesterol metabolic process resolution）を提案した。Deep-GLOCは、トランスクリプトーム共発現ネットワークおよびタンパク質間相互作用ネットワークを肝臓に関連する知識拡張グラフに統合し、グラフアテンションを適用することで、キュレートされたシード遺伝子からプロセス固有のシグネチャーを拡張する。DeepWalk、ランダムウォーク・ウィズ・リスタート（RWR）、グラフ畳み込みネットワーク（GCN）、およびnode2vecを用いたマスクドシード復元ベンチマークにおいて、Deep-GLOCは最高のマクロ平均AUPRC、Recall@50、およびRecall@100を達成し、MRRおよびAUROCは教師ありGCNと同等であった。さらに、コレステロール取り込みとクリアランスのバランスを定量化する遊離コレステロール負荷スコア（FCLS）を定義した。バルクおよびシングルセルコホートにおいて、FCLSは脂肪肝の重症度、線維化、腫瘍脱分化、間質リモデリング、および生存率と関連しており、シングルセル解像度において異なるコレステロール負荷状態を解明した。利用可能性および実装ソースコードは https://github.com/ChenHuangMUST/Deep-GLOC で公開されている。補足情報補足データはBioinformatics onlineで入手可能である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-79316-9",
+    "title": "A national baseline for methane sink habitats and methanotroph diversity.",
+    "abstract": "Methane emissions account for nearly a third of the Earth's effective radiative forcing, with methanotrophs playing a critical role in mitigating emissions by oxidising methane in diverse environments. Despite their ecological importance, methanotrophic diversity and environmental distribution remain incompletely characterised due to cultivation challenges, incomplete or low-quality metagenome-assembled genomes, and limited taxonomic resolution in marker gene surveys. Here, we present a national study of the biogeography of novel and known methanotrophs across Denmark's major natural, urban and agricultural habitats, using genome-resolved classification of 10,683 metagenomes and 102 new methanotrophic species. By linking metabolic potential to habitat-specific distributions, we reveal uncharacterised methanotrophs as dominant in natural ecosystems. These findings provide a comprehensive baseline of methanotroph diversity, reveal clear contrasts between natural and disturbed habitats, and highlight candidate species and habitats for future methane-mitigation strategies.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79316-9",
+    "date": "2026-11-10",
+    "authors": "Knudsen KS, Sereika M, Jensen T, Delogu F, Schmider T, Jiang C, Kirkegaard RH, Tveit AT, Nielsen PH, Albertsen M, Singleton CM.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43218599",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13889752",
+    "pmid": "43218599",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "classification",
+        "genome",
+        "metagenom",
+        "metagenome",
+        "metagenome-assembled genome",
+        "metagenomes",
+        "methanotroph",
+        "methanotrophic",
+        "methanotrophs"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6920,
+    "collected_at": "2026-12-24T23:27:34.375710+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1038/s41467-026-79316-9"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b90d67aa1f154d8f2d6d24f0248f567491075931e0a23910e30508201bdc17af",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:30:23.296654+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d3d9704dfe6aaf7bd5f30152602662f184743e12be7ef0975cb00e2ee63a1ca0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:30:23.296654+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "メタン吸収源生息地およびメタン酸化細菌の多様性に関する全国ベースライン。",
+    "abstract_ja": "メタン排出量は地球の実効放射強制力のほぼ3分の1を占めており、メタン酸化細菌は多様な環境においてメタンを酸化させることで、排出量の低減に極めて重要な役割を果たしている。生態学的な重要性にもかかわらず、栽培上の課題、メタゲノムアセンブル済みゲノムの不完全性や品質の低さ、およびマーカー遺伝子調査における分類学的解像度の限界により、メタン酸化細菌の多様性と環境分布は依然として十分に解明されていない。本研究では、10,683個のメタゲノムおよび102種の新規メタン酸化細菌のゲノム解像度分類を用い、デンマークの主要な自然、都市、および農業生息地における新規および既知のメタン酸化細菌の生物地理学的な全国規模の調査結果を報告する。代謝能と生息地固有の分布を関連付けることで、自然生態系において未同定のメタン酸化細菌が優占していることを明らかにした。これらの知見は、メタン酸化細菌の多様性に関する包括的な基礎データを提供するとともに、自然生息地と攪乱された生息地との間の明確な対比を示し、将来のメタン低減戦略に向けた候補種および生息地を浮き彫りにする。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag955",
+    "title": "CNNreg: a convolutional neural network-based regression framework for bulk RNA-seq deconvolution",
+    "abstract": "AbstractMotivationWe developed CNNreg, a convolutional neural network-based regression framework for estimating cell type proportion from bulk RNA-seq data.ResultsWe compared CNNreg with four published deconvolution methods - BayesPrism, CIBERSORTx, dtangle and Scaden using pseudo-bulk datasets with known cell proportions and varying levels of random noise, generated from human glioblastoma multiforme (GBM), non-cancer human brain, human peripheral blood mononuclear cells, and unicellular Plasmodium falciparum. Although no single method consistently outperformed all others in terms of Pearson correlation and normalized root mean squared error, CNNreg achieved the best performance in several scenarios and ranked among the top-performing methods. We further applied deconvolution to a real bulk RNA-seq dataset comprising GBM patient samples from The Cancer Genome Atlas (TCGA). Among four malignant tumor cell states, a higher proportion of mesenchymal-like neoplastic cells was associated with shorter progression-free interval (PFI) and showed a trend towards shorter overall survival (OS), whereas a higher proportion of oligodendrocyte progenitor-like cells trended towards longer PFI and OS. Together, our study demonstrates the utility of deconvolution analysis in a patient RNA-seq cohort and highlights the power and flexibility of neural networks in regression analyses, extending their utility beyond their commonly perceived role as black-box machine learning models in RNA-seq deconvolution.Availability and implementationCNNreg is available on GitHub at https://github.com/mwang159/CNNreg. The R package CNNregR is available at https://github.com/mwang159/CNNregR.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag955",
+    "date": "2026-12-24",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag955/9285889?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "framework"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7422,
+    "collected_at": "2026-12-24T23:38:13.573630+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-24",
+    "related_dois": [
+      "10.1093/bioinformatics/btag955"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3124456b7cc4c7a2f0217ef2e0ba141bcbe49c033abfc533e76077f9de62246a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:30:23.296654+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ab01f040543a83b63e4808765138852d4e77cd02ba1e757f512b8e68c160d812",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:30:23.296654+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "CNNreg: バルクRNA-seqのデコンボリューションのための畳み込みニューラルネットワークに基づく回帰フレームワーク",
+    "abstract_ja": "要旨動機本研究では、バルクRNA-seqデータから細胞種の割合を推定するための、畳み込みニューラルネットワークに基づく回帰フレームワークであるCNNregを開発した。結果CNNregを、細胞割合が既知でランダムノイズレベルが異なる擬似バルクデータセット（ヒト膠芽腫（GBM）、非がん性ヒト脳、ヒト末梢血単核球、および単細胞熱帯熱マラリア原虫から生成）を用いて、既報の4つのデコンボリューション手法（BayesPrism、CIBERSORTx、dtangle、Scaden）と比較した。ピアソン相関係数および正規化二乗平均平方根誤差のいずれにおいても、一貫して他を凌駕する単一の手法は認められなかったが、CNNregは複数のシナリオにおいて最良の性能を示し、上位の手法にランクインした。さらに、The Cancer Genome Atlas (TCGA) のGBM患者サンプルからなる実際のバルクRNA-seqデータセットにデコンボリューションを適用した。4つの悪性腫瘍細胞状態のうち、間葉系様腫瘍細胞の割合が高いほど無増悪生存期間（PFI）が短く、全生存期間（OS）も短くなる傾向が認められた一方、オリゴデンドロサイト前駆細胞様細胞の割合が高いほどPFIおよびOSが長くなる傾向が認められた。以上の結果から、本研究は患者RNA-seqコホートにおけるデコンボリューション解析の有用性を実証し、回帰解析におけるニューラルネットワークの強力さと柔軟性を浮き彫りにするとともに、RNA-seqデコンボリューションにおける一般的な「ブラックボックス型機械学習モデル」としての役割を超えて、その有用性を拡張するものである。利用可能性および実装CNNregはGitHub（https://github.com/mwang159/CNNreg）で公開されている。RパッケージCNNregRはhttps://github.com/mwang159/CNNregRで公開されている。補足情報補足データはBioinformatics onlineで公開されている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78948-1",
+    "title": "A topographic video model predicts the spatio-functional organization of the human visual system.",
+    "abstract": "The human brain organizes visual processing into spatially structured functional clusters. Recent topographic neural networks model category-selective clusters but are limited to static images and ventral cortex. In this work, we model the topographic organization of dynamic visual representations across high-level visual cortex. We introduce a general method that spatially arranges and transforms units from a neural network onto a simulated cortical sheet. Applied to a pretrained video foundation model, the method produces spatially structured response correlations while preserving task performance and brain alignment. It captures ventral and dorsal clusters, including face-, body-, and motion-selective patches, and reflects system-level selectivity distributions for animacy, object size, and static versus dynamic content. Functional selectivity varies smoothly across both model and human tissue, suggesting predominantly general-purpose cortical processing with continuous transitions into local functional clusters. Taken together, we provide a computational framework for understanding the spatial and functional organization of high-level visual cortex.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78948-1",
+    "date": "2026-11-06",
+    "authors": "Tang Y, Shah Y, Kolly F, Yamins DLK, Schrimpf M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43199432",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13877902",
+    "pmid": "43199432",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "method"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 6956,
+    "collected_at": "2026-12-25T05:57:16.160181+00:00",
+    "collected_date": "2026-12-25",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-25",
+    "related_dois": [
+      "10.1038/s41467-026-78948-1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "09e7ddc7f4e45ff4041795b109a7c2dd88a441c428d3ad7eb9a10c9112ebab19",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:30:23.296654+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3da1915c33d632a217d3fa2caa69eeb2ef382d4617c7048ba54c77f9ba8f5484",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-25T06:30:23.296654+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "地形ビデオモデルは、ヒトの視覚系の空間・機能的構成を予測する。",
+    "abstract_ja": "ヒトの脳は、視覚処理を空間的に構造化された機能的クラスターへと編成している。近年のトポグラフィックニューラルネットワークは、カテゴリー選択的なクラスターをモデル化しているが、静的な画像や腹側皮質に限定されている。本研究では、高次視覚皮質全体における動的な視覚表現のトポグラフィックな組織化をモデル化する。我々は、ニューラルネットワークのユニットをシミュレーション上の皮質シート上に空間的に配置・変換する汎用的な手法を提案する。事前学習済みのビデオ基盤モデルに本手法を適用したところ、タスク性能と脳のアライメントを維持しつつ、空間的に構造化された応答相関が得られた。本手法は、顔・身体・動作選択的なパッチを含む腹側および背側のクラスターを捉え、アニマシー、物体サイズ、および静的コンテンツ対動的コンテンツに関するシステムレベルの選択性分布を反映している。機能的選択性はモデルとヒト組織の双方において滑らかに変化しており、主に汎用的な皮質処理が行われ、局所的な機能的クラスターへと連続的に移行していることが示唆される。以上を総合して、我々は高次視覚皮質の空間的・機能的組織化を理解するための計算論的フレームワークを提示する。"
   }
 ]
