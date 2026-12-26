@@ -453950,5 +453950,312 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "視覚世界アイトラッキングにおける実験効果の発現を検出する新規手法",
     "abstract_ja": "時系列データにおける実験効果の発現タイミングの特定は、心理言語学において極めて重要である。なぜなら、発現タイミングは、言語処理の過程で異なる種類の言語情報がいつ利用可能になるかという理論を制約するからである。視覚世界パラダイムにおいては、いくつかの発現検出手法が提案されてきた。近年採用例が増えているのは、Stone, Lago, and Schad (2021) によるブートストラップ法であるが、基礎となる発現値を復元する際の精度については、まだ正式な評価が行われていない。本研究では、2つのシミュレーション研究を通じてこの空白を埋め、一般化加法混合モデル（GAMM）と事後シミュレーションに基づく新たな発現検出手法を提案する。本手法は、タイムコースモデリングと発現推定を統合したものであり、実験条件や参加者グループ間での発現時間の直接的な比較を可能にする。シミュレーションの結果、GAMMベースの手法はブートストラップ法よりもバイアスが少なく精度の高い発現推定値を算出し、一般に信頼区間の被覆率も優れていることが示された。両手法とも基礎となる値よりも遅いタイミングで発現を推定する傾向があったが、その遅延はGAMMベースの手法の方が小さかった。曲線の急峻さの違いによっても、推定された発現間に偽の有意差が生じることがあったが、GAMMベースの手法ではこうしたケースの頻度が低かった。我々は、既報の2つの視覚世界データセットを再分析することでGAMMベースの手法の実用的な適用を実証し、その導入を容易にするユーザーフレンドリーなRパッケージを提供する。視覚世界パラダイムにおける効果タイミングのより正確な推定を可能にすることで、本手法は予測および言語理解に関する理論の進展に寄与し得る。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/wellcomeopenres.27944.1",
+    "title": "The genome sequence of the Scots Primrose, Primula scotica Hook. (Ericales: Primulaceae)",
+    "abstract": "We present a genome assembly of the hexaploid  Primula scotica (Scots Primrose; Streptophyta; Magnoliopsida; Ericales; Primulaceae). The assembly consists of two haplotypes with total lengths of 3,144.64 megabases and 2,627.38 megabases. The haplotype 1 assembly and the haplotype 2 assembly each contain 27 chromosomal pseudomolecules; these account for 96.44% and 94.41% of their respective sequences. The mitochondrial genome assembly has a length of 361.6 kilobases and the plastid genome assembly has a length of 154.67 kilobases. This assembly was generated as part of the Darwin Tree of Life project, which produces reference genomes for eukaryotic species found in Britain and Ireland.",
+    "journal": "",
+    "doi": "10.12688/wellcomeopenres.27944.1",
+    "date": "2026-10-22",
+    "authors": "Ruhsam M, Hollingsworth PM, Royal Botanic Garden Edinburgh Genome Acquisition Lab, Plant Genome Sizing Collective, Darwin Tree of Life Barcoding collective, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Darwin Tree of Life Consortium.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1347471",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7208,
+    "collected_at": "2026-12-26T05:50:10.384333+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.12688/wellcomeopenres.27944.1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "27d91546e021338c91fdf2b928882640d852de717a55fe9904c49aa22b2330af",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:57:32.598200+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e50338fd551e2607789a1e1ea7f79e926ca603624c8fa58625ed275fc183b8cc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:57:32.598200+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "スコットランドサクラソウ Primula scotica Hook. (Ericales: Primulaceae) のゲノム配列",
+    "abstract_ja": "本研究では、六倍体のPrimula scotica（スコットランドサクラソウ；ストレプトフィタ門；マグノリオプシダ綱；ツツジ目；サクラソウ科）のゲノムアセンブリを提示する。このアセンブリは、総長3,144.64メガベースおよび2,627.38メガベースの2つのハプロタイプから構成される。ハプロタイプ1のアセンブリおよびハプロタイプ2のアセンブリは、それぞれ27個の染色体擬似分子を含んでおり、これらはそれぞれの配列の96.44%および94.41%を占めている。ミトコンドリアゲノムアセンブリの長さは361.6キロベース、プラスチドゲノムアセンブリの長さは154.67キロベースである。本アセンブリは、英国およびアイルランドに生息する真核生物種のリファレンスゲノムを作成するDarwin Tree of Lifeプロジェクトの一環として作製された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11265019/v1",
+    "title": "Proximal Point Algorithms in Hadamard Spaces and Generalized Fermat-Torricelli Problem",
+    "abstract": "Abstract    In Hadamard spaces, we develop, in a stepwise manner, a double sum inexact cyclic proximal point algorithm and establish linear convergence of the sequences generated at each stage under metric subregularity assumptions on the underlying monotone operators. We further prove that the convergence becomes superlinear whenever either the regularity modulus degenerates or the proximal parameters vanish, provided the singularity set is a singleton. Using the geometry of weak sharp minima, we derive finite termination results for the proposed algorithm under suitable normal cone conditions. As an application, we investigate a new generalized Fermat–Torricelli problem in Hadamard spaces involving geodesic-preserving mappings and distances to convex subsets. Explicit resolvent formulas and numerical experiments are provided to illustrate and validate the theoretical convergence behaviour of the proposed algorithms.  Mathematics Subject Classification 2020  : 47H05, 49J53, 65K10, 90C25",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11265019/v1",
+    "date": "2026-10-21",
+    "authors": "Kundu K, Paul D, Choudhury BS.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1347071",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "algorithm",
+        "gene",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "algorithm",
+          "gene",
+          "sequence"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7217,
+    "collected_at": "2026-12-26T05:50:10.384333+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.21203/rs.3.rs-11265019/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a729b39f00408748450113288936c9c7eb07f65ed3615be4219f20ef3c220753",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:57:32.598200+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f3a2ceb1359c3c496348796839e9a6fca093d72db7322b34e84141a7fa9cd68b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:57:32.598200+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アダマール空間における近点アルゴリズムと一般化フェルマー＝トリチェリ問題",
+    "abstract_ja": "要旨    アダマール空間において、二重和不正確巡回近接点アルゴリズムを段階的に構築し、基礎となる単調作用素に関する計量劣正則性仮定の下で、各段階で生成される数列の線形収束性を確立する。さらに、特異点集合が単一である場合、正則性モジュラスが退化するか、あるいは近接パラメータが消失すれば、収束性は超線形となることを証明する。弱鋭最小値の幾何学を用いて、適切な正規錐条件下における提案アルゴリズムの有限終了結果を導出する。応用として、測地線保存写像と凸部分集合への距離を含む、アダマール空間における新たな一般化フェルマー＝トリチェリ問題を検討する。提案アルゴリズムの理論的な収束挙動を例示し検証するため、明示的なレゾルベント公式と数値実験を提示する。  数学主題分類 2020  : 47H05, 49J53, 65K10, 90C25"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11239594/v1",
+    "title": "Probe-Aware Small-Data Inverse Design and Experimental Benchmarking of Free-Space Second-Harmonic Generation in Au/ITO Hybrid Nanopillars",
+    "abstract": "Abstract  Small-data inverse design of nonlinear nanophotonic structures is difficult to trust, because surrogate labels, near-boundary field probes, and the nonlinear source model can each bias the result. We report a probe-aware workflow in which a surrogate trained on 35 samples only proposes candidate basins, and all five promoted candidates are evaluated by direct simulation without pooling inherited labels. Applied to Au nanopillars on an indium tin oxide (ITO) film, the workflow promotes a 200$\\times$70 nm pillar with a 1.25$\\times$ larger r110 total proxy and a 2.03$\\times$ larger Au-ITO interface proxy than a 140$\\times$70 nm reference at a 0.92 $\\mu$m pump. Representative free-space measurements give a corresponding SHG peak ratio of about 2.10 near 460 nm. Probe-offset tests identify which near-boundary metrics are diagnostic rather than label grade, and an independent exact-face, driven-$2\\omega$ finite-element cross-check closes the normalized energy balance to within 0.51\\% and preserves the ranking across 42 unit-norm relative interface-source cases. Because the pump is well separated from the estimated 1.40 $\\mu$m ITO epsilon-near-zero wavelength, the design trend is assigned to localized plasmonic concentration and Au-ITO interface fields rather than to direct ENZ excitation. The combined evidence supports a normalized-relative geometry ranking, not a calibrated susceptibility, absolute conversion efficiency, minimum-order claim, or direct ENZ-enhancement claim.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11239594/v1",
+    "date": "2026-10-21",
+    "authors": "Chiang P, Liao Y, Pan S, Wang S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1346994",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "benchmark",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7218,
+    "collected_at": "2026-12-26T05:50:10.384333+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.21203/rs.3.rs-11239594/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "687c013a7195a8114cd238d0cde9dbc31f6283e1c216c20ab17a49a3bee0bf25",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:57:32.598200+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6eb48ed6ccd0c4b288ae9fb9caa00faafdb6b2139adb943c4edf9eacff7e618f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:57:32.598200+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Au/ITOハイブリッドナノピラーにおけるプローブ認識型小データ逆設計と自由空間第二高調波発生の実験的ベンチマーク",
+    "abstract_ja": "要旨　非線形ナノフォトニック構造の小規模データによる逆設計は、サロゲートラベル、境界近傍場プローブ、および非線形ソースモデルがそれぞれ結果にバイアスを及ぼし得るため、信頼性に欠ける。本報では、35個のサンプルで学習させたサロゲートが候補バシンのみを提案し、推奨された5つの候補すべてを、継承されたラベルを統合することなく直接シミュレーションで評価する、プローブ認識型ワークフローを報告する。酸化インジウムスズ（ITO）膜上のAuナノピラーに適用したところ、本ワークフローは、0.92 $\\mu$mのポンプにおいて、140$\\times$70 nmの参照系よりもr110の総プロキシが1.25倍、Au-ITO界面プロキシが2.03倍大きい200$\\times$70 nmのピラーを推奨した。代表的な自由空間測定では、460 nm付近で約2.10という対応するSHGピーク比が得られた。プローブオフセット試験により、どの境界近傍指標がラベルグレードではなく診断的であるかが特定され、独立した厳密な面（exact-face）駆動型$2\\omega$有限要素クロスチェックにより、正規化エネルギーバランスを0.51\\%以内に収束させ、42例の単位ノルム相対界面-ソースケースにわたってランキングを維持した。ポンプが推定される1.40 $\\mu$mのITO $\\epsilon$近ゼロ波長から十分に離れているため、設計傾向は直接的なENZ励起ではなく、局所的なプラズモニック集中およびAu-ITO界面場に起因するものと考えられる。これらの統合的な証拠は、較正された感受率、絶対変換効率、最低次数の主張、あるいは直接的なENZ増強の主張ではなく、正規化相対幾何学的ランキングを支持するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.20944/preprints202610.2051.v1",
+    "title": "Measuring Value in AI Generated Visual Art: A Structured Methodological Review of Valuation Measures",
+    "abstract": "Studies of AI-generated visual art use value to describe aesthetic ratings, price judgments and acquisition decisions. A synthesis based on these labels alone can combine responses with different meanings. This structured methodological review examines the instruments behind those labels in 12 selected empirical reports from 2018–2026. Targeted searches, reference checking and examination of public methods, supplements and a codebook yielded 25 study units and 46 outcome-family records. Classification distinguished question content, response format and financial consequences, with separate records for source attribution and the object evaluated. Seven study units included economic wording answered without currency; five elicited sale-price judgments, five personal monetary willingness to pay, four purchase intentions or relative buying preferences, and two consequential auction bids. Categories overlap, including within mixed composites. Close reading identified scaled payment questions, a selling-price prediction described as willingness to pay, and an aesthetic-value composite containing economic items. Both auction samples came from one report. The contribution is a classification linked to source passages and a set of reporting fields that preserve these distinctions. For synthesis, a change in rated worth, a recommended or predicted selling price and a consequential bid should be interpreted as different outcomes. For new experiments, the question, response unit and acquisition rule need to be specified together.",
+    "journal": "",
+    "doi": "10.20944/preprints202610.2051.v1",
+    "date": "2026-10-21",
+    "authors": "Tan L, Tan L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1346620",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "method"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7219,
+    "collected_at": "2026-12-26T05:50:10.384333+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.20944/preprints202610.2051.v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a82b36864356252c6249d00fa1354938c311d724fc6bf8bb0e9907c5d8e54b61",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:57:32.598200+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bb414a11a4ed05e93ba04a99f35f9bc7a3dcf46b13a78932cf26233da2910a1b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:57:32.598200+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "AI生成視覚芸術における価値測定：評価指標に関する構造的方法論的レビュー",
+    "abstract_ja": "AI生成の視覚芸術に関する研究では、美的評価、価格判断、および取得決定を記述するために「利用価値」という概念が用いられている。これらのラベルのみに基づく統合分析では、異なる意味を持つ回答を統合することが可能である。本構造化方法論的レビューでは、2018年から2026年にかけて選定された12件の実証報告を対象に、それらのラベルの背後にある手法を検証する。対象を絞った検索、参考文献の確認、および公開手法・補足資料・コードブックの精査により、25の研究ユニットと46件のアウトカム・ファミリー記録が得られた。分類においては、設問内容、回答形式、および金銭的帰結を区別し、出典の帰属と評価対象をそれぞれ個別の記録とした。7つの研究ユニットには通貨表記のない経済的表現が含まれており、5つは販売価格の判断、5つは個人の金銭的支払意思額、4つは購入意向または相対的な購買選好、2つは結果的オークション入札を導き出していた。カテゴリーは、混合複合項目内を含め重複している。精読の結果、尺度化された支払設問、支払意思額として記述された販売価格予測、および経済的項目を含む美的価値複合項目が特定された。オークションのサンプルはいずれも1つの報告から得られたものである。本研究の貢献は、出典の一節に紐付けられた分類と、これらの区別を保持する一連の報告フィールドを提示した点にある。統合分析においては、評価された価値、推奨または予測された販売価格、および結果的入札の変化を、それぞれ異なるアウトカムとして解釈すべきである。新たな実験を行う際は、設問、回答ユニット、および取得ルールを併せて指定する必要がある。"
   }
 ]
