@@ -37,6 +37,13 @@
     ]
   },
   {
+    "name": "ACM transactions on computing for healthcare",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "ACS applied bio materials",
     "scope": [
       "genomics",
@@ -2037,6 +2044,13 @@
   },
   {
     "name": "Cell Host & Microbe",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Cell proliferation",
     "scope": [
       "genomics",
       "microbiology"
@@ -4308,6 +4322,13 @@
   },
   {
     "name": "Hearing research",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Helicobacter",
     "scope": [
       "genomics",
       "microbiology"
@@ -6974,6 +6995,13 @@
     ]
   },
   {
+    "name": "Lung cancer (Amsterdam, Netherlands)",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Lupus science & medicine",
     "scope": [
       "genomics",
@@ -7053,6 +7081,13 @@
     "name": "Materials (Basel, Switzerland)",
     "scope": [
       "ecology",
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Materials horizons",
+    "scope": [
       "genomics",
       "microbiology"
     ]
@@ -7904,6 +7939,13 @@
     "name": "Nature",
     "scope": [
       "ecology",
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Nature aging",
+    "scope": [
       "genomics",
       "microbiology"
     ]
@@ -9488,6 +9530,13 @@
     ]
   },
   {
+    "name": "School psychology (Washington, D.C.)",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Science",
     "scope": [
       "ecology",
@@ -9716,6 +9765,13 @@
   },
   {
     "name": "Structure (London, England : 1993)",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer",
     "scope": [
       "genomics",
       "microbiology"
