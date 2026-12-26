@@ -452718,5 +452718,317 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ハナアブの一種 Anasimyia lineata (Diptera: Syrphidae) のゲノム配列",
     "abstract_ja": "Anasimyia lineata（ハナアブ；節足動物門；昆虫綱；双翅目；ハナアブ科）の雄個体から得られたゲノムアセンブリを提示する。本アセンブリには、総長564.67メガベースおよび420.80メガベースの2つのハプロタイプが含まれている。ハプロタイプ1アセンブリの大部分（89.74%）は、XおよびY性染色体を含む7つの染色体擬似分子へとスキャフォールディングされた。ハプロタイプ2はスキャフォールドレベルでアセンブルされた。ミトコンドリアゲノムもアセンブルされており、その長さは15.69キロベースである。本アセンブリは、英国およびアイルランドに生息する真核生物種のゲノムを作製する「ダーウィン・ツリー・オブ・ライフ」プロジェクトの一環として作成された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-10756052/v1",
+    "title": "ARBITER: retrieval-augmented generation for automated PROBAST+AI risk-of-bias assessment of HIV, HBV and HCV prediction models: a proof-of-concept validation study",
+    "abstract": "Abstract  Clinical prediction models for blood-borne virus infections — HIV, hepatitis B (HBV), and hepatitis C (HCV) — are published widely, yet appraising their quality remains labour-intensive and inconsistently applied. We developed the Automated Risk-of-Bias Inspection Tool for Evidence Review (ARBITER) to characterise studies, separate model-development and model-evaluation pathways, and generate a categorical judgment with verbatim supporting evidence from manuscript text for each PROBAST+AI signalling question. We illustrate the application of ARBITER (using the Google Gemini 2.5 Pro API) to ten prediction model studies for HIV, HBV and HCV, comparing its accuracy against Claude Sonnet 4.6 (via its chat interface) and a human statistical expert; one study (Kerschberger 2021) informed pipeline refinement before assessment of the remaining nine. All three assessors achieved substantial agreement with expert consensus: ARBITER Cohen κ=0.701 (95%CI 0.650–0.754), Manual Reviewer κ=0.724 (95%CI 0.674–0.774), and Claude Sonnet 4.6 κ=0.714 (95%CI 0.617–0.794). Error analysis revealed characteristic, partly complementary patterns: ARBITER drew incorrect conclusions from correctly retrieved evidence; the manual reviewer overlooked briefly-reported detail both automated assessors captured; and Claude Sonnet 4.6 erred on the most demanding statistical questions. This reproducible, auditable approach improves through human feedback and, with further validation, could support evidence synthesis and reduce reviewer burden.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-10756052/v1",
+    "date": "2026-10-28",
+    "authors": "Leber W, Steele J, Huo Z, Wu J, Panovska-Griffiths J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1351930",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "prediction",
+        "tool",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "prediction",
+          "tool"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7155,
+    "collected_at": "2026-12-25T23:58:45.765676+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.21203/rs.3.rs-10756052/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "fdc050c6a46f4054788d3259f8d7440bfd50f1523306586c28496f13e622da87",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:41:01.544007+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "75e9ccd05237feb2c966bde28d1ce84af778fc49c950e59e8a4eb007fcb2687d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:41:01.544007+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ARBITER: HIV、HBVおよびHCV予測モデルのPROBAST+AIバイアスリスク自動評価のための検索拡張生成：概念実証検証研究",
+    "abstract_ja": "要旨　血液媒介性ウイルス感染症――HIV、B型肝炎（HBV）、およびC型肝炎（HCV）――の臨床予測モデルは広く公表されているが、その品質評価には依然として多大な労力を要し、適用方法も一貫していない。我々は、研究の特性評価、モデル開発とモデル評価の経路の分離、およびPROBAST+AIの各シグナル質問に対する原稿本文からの逐語的な裏付け根拠を伴うカテゴリー判定を生成するため、「エビデンスレビュー用自動バイアスリスク検査ツール（ARBITER）」を開発した。本稿では、ARBITER（Google Gemini 2.5 Pro APIを使用）をHIV、HBV、およびHCVの10件の予測モデル研究に適用し、その精度をClaude Sonnet 4.6（チャットインターフェース経由）および人間の統計専門家と比較する。このうち1件の研究（Kerschberger 2021）は、残りの9件の評価に先立つパイプラインの精緻化に活用された。3者すべての評価者が、専門家のコンセンサスと概ね一致した評価を示した：ARBITERのCohen κ=0.701（95%CI 0.650–0.754）、手動レビュー者のκ=0.724（95%CI 0.674–0.774）、およびClaude Sonnet 4.6のκ=0.714（95%CI 0.617–0.794）。エラー分析により、特徴的かつ部分的に補完的なパターンが明らかになった。すなわち、ARBITERは正しく抽出された根拠から誤った結論を導き出し、手動レビュー者は自動評価者の双方が捉えたものの、簡潔に報告されていた詳細を見落とし、Claude Sonnet 4.6は最も要求水準の高い統計的質問において誤りを犯した。この再現可能かつ監査可能なアプローチは、人間によるフィードバックを通じて改善され、さらなる検証を経ることで、エビデンスの統合を支援し、レビュー者の負担軽減に寄与し得る。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11168741/v1",
+    "title": "Synthesis of Protein-Grafted Edible Bioplastic: A Predictive Framework for Injection Molding",
+    "abstract": "Abstract    Conventional biopolymers frequently do not meet the severe mechanical shear, high barrier requirements, and rapid crystallization rates demanded by primary industrial packaging lines, such as beverage bottle manufacturing. This paper presents a structural methodology for novel, 100% bio-based, edible resins utilizing a rigid polysaccharide backbone grafted with hydrophobic plant proteins optimized for primary containers. By upcycling agricultural sidestreams, for example corn stover and brewers’ spent grain, the composite material is capable of matching the performance benchmarks of commercial polyethylene terephthalate (PET) and polypropylene (PP), as well as having considerably more advantageous features. Thermomechanical constraints are modeled to target a Melt Flow Index (MFI) of \\(\\:>10\\) g/10 min at 180\\(\\:{}^{\\circ\\:}\\)C and a tensile yield strength of \\(\\:>35\\) MPa. This framework establishes the interfacial chemistry, ingredients and mass fractions, industrial reactive extrusion protocols, as well as decentralized home-scale methods required to realize scalable, bio- and marine-degradable alternatives for global consumer packaging. Perhaps the greatest point to make is that there are a number of acceptable solutions to this issue.  \"Leaf Matrix II\"  : A 2022 Studio Shangri-La artwork representing biosynergistic flow; the continuous interfacial crosslinking and fluid molecular mechanics of biopolymers.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11168741/v1",
+    "date": "2026-10-28",
+    "authors": "Ikerd SK.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1351864",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "protein"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "framework",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7156,
+    "collected_at": "2026-12-25T23:58:45.765676+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.21203/rs.3.rs-11168741/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3adfe1ea8530529f54647c8576df2c6817eae4c7cb593355ced086cf96c3c4df",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:41:01.544007+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f043c605462a52e9c936ba175a63936504b43ad28ce645e15bfc2a5b508f4bb2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:41:01.544007+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "タンパク質グラフト化食用バイオプラスチックの合成：射出成形のための予測フレームワーク",
+    "abstract_ja": "要旨    従来のバイオポリマーは、飲料ボトル製造などの一次産業向け包装ラインで求められる、過酷な機械的せん断、高いバリア性、および迅速な結晶化速度という要件を満たせないことが多い。本論文では、一次容器向けに最適化された疎水性植物タンパク質をグラフトした剛性多糖類骨格を利用した、新規かつ100%バイオベースの食用樹脂の構造的手法を提示する。トウモロコシ茎葉や醸造廃穀などの農業副産物をアップサイクルすることで、この複合材料は市販のポリエチレンテレフタレート（PET）やポリプロピレン（PP）の性能基準に匹敵する性能を実現し、さらに著しく有利な特性を備える。熱機械的制約をモデル化し、180\\(\\:{}^{\\circ\\:}\\)Cにおいてメルトフローインデックス（MFI）\\(\\:>10\\) g/10 min、および引張降伏強度\\(\\:>35\\) MPaを目標とする。本フレームワークは、世界的な消費者向け包装において、スケールアップ可能でバイオおよび海洋分解性の代替材料を実現するために必要な界面化学、成分および質量分率、工業的な反応性押出プロトコル、ならびに分散型のホームスケール手法を確立するものである。おそらく最も重要な点は、この課題に対して許容可能な解決策が数多く存在することである。「Leaf Matrix II」：生合成フロー、すなわちバイオポリマーの連続的な界面架橋と流体分子力学を表現した2022年のStudio Shangri-Laによるアートワーク。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11047430/v1",
+    "title": "A Drude-Augmented Kramers–Kronig Framework for Predicting Optical Properties of Substitutionally Doped Low-Dimensional Semiconductors: Application to (8,0) SiC Nanotubes",
+    "abstract": "Abstract  We present a generalizable computational framework that combines a Kramers--Kronig transformation with a Drude free-carrier term to predict the optical and dielectric properties of substitutionally doped low-dimensional semiconductors. The framework is designed as a fast-screening alternative to full density functional theory (DFT) calculations, requiring only three physically transparent input parameters: the effective bandgap energy, the peak absorption energy, and the static dielectric constant. For metallic dopants, a Drude term is added with plasma frequency and scattering rate taken from optical fits of post-transition metals. The framework is validated against published first-principles DFT results for Al-, N-, and P-doped SiC nanotubes and against spectroscopic ellipsometry data for bulk 3C-SiC and 4H-SiC, showing good quantitative agreement. As a demonstration, we apply the framework to 15 dopant configurations of the pristine zigzag (8,0) silicon carbide nanotube (SiCNT), covering Group~III (B, Al, Ga, In, Tl), Group~V (N, P, As, Sb, Bi), and Group~VII (F, Cl, Br, I) elements. The framework captures the p-type to plasmonic transition in the Group~III series (absorption onset shifts from 2.0~eV to 1.0~eV), the monotonic bandgap narrowing in the Group~V series ($\\sim$3.7~eV for N to $\\sim$1.2~eV for Bi), and the systematic redshift in the halogen series (1.85~eV for pristine to $1.43 \\pm 0.20$~eV for Cl). The framework provides a reproducible, computationally inexpensive route to optical property prediction for doped low-dimensional systems and yields quantitative guidelines for UV photodetectors, visible-range photocatalysts, infrared sensors, and broadband plasmonic devices. Complete Python source code, material parameter database, and figure generation scripts are provided for full reproducibility.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11047430/v1",
+    "date": "2026-10-28",
+    "authors": "Mulatu A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1351828",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7157,
+    "collected_at": "2026-12-25T23:58:45.765676+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.21203/rs.3.rs-11047430/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "34d962b1723e2cb12cb4d577b429bcbec38e81664da45ecb8c4ac01d2ac34116",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:41:01.544007+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ef29c85c78f8a73f5c852035db638c16f888a64c9f7cd3454dd80430a5aae6e8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:41:01.544007+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "置換ドープ低次元半導体の光学特性予測のためのドルーデ増強クラマース・クローニッヒ・フレームワーク：(8,0) SiCナノチューブへの応用",
+    "abstract_ja": "要旨　本研究では、クラマース・クロニッヒ変換とドルーデ自由キャリア項を組み合わせた汎用的な計算フレームワークを提案し、置換ドープされた低次元半導体の光学特性および誘電特性を予測する。本フレームワークは、全密度汎関数理論（DFT）計算に代わる高速スクリーニング手法として設計されており、有効バンドギャップエネルギー、ピーク吸収エネルギー、および静的誘電率という、物理的に明確な3つの入力パラメータのみを必要とする。金属ドーパントに対しては、遷移後金属の光学フィッティングから得られたプラズマ周波数および散乱率を用いたドルーデ項を追加する。本フレームワークを、Al、N、およびPドープSiCナノチューブに関する既報の第一原理DFT結果、およびバルク3C-SiCおよび4H-SiCの分光エリプソメトリデータに対して検証したところ、良好な定量的一致が認められた。実証として、未ドープのジグザグ（8,0）炭化ケイ素ナノチューブ（SiCNT）の15種類のドーパント構成（第III族（B, Al, Ga, In, Tl）、第V族（N, P, As, Sb, Bi）、および第VII族（F, Cl, Br, I）元素）に本フレームワークを適用した。本フレームワークは、第III族系列におけるp型からプラズモニックへの転移（吸収開始点が2.0~eVから1.0~eVへシフト）、第V族系列における単調なバンドギャップ狭小化（Nで$\\sim$3.7~eV、Biで$\\sim$1.2~eV）、およびハロゲン系列における系統的な赤方偏移（未ドープで1.85~eV、Clで$1.43 \\pm 0.20$~eV）を捉える。本フレームワークは、ドープされた低次元系の光学特性予測に向けた、再現性が高く計算コストの低い手法を提供し、紫外光検出器、可視光域光触媒、赤外線センサ、および広帯域プラズモニックデバイスのための定量的な指針を提示する。完全な再現性を確保するため、完全なPythonソースコード、材料パラメータデータベース、および図生成スクリプトを提供する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/wellcomeopenres.28175.1",
+    "title": "The genome sequence of the Triplex Mourner, Dolerus triplicatus (Klug, 1818) (Hymenoptera: Tenthredinidae)",
+    "abstract": "Abstract We present a genome assembly from an individual female  Dolerus triplicatus (Triplex Mourner; Arthropoda; Insecta; Hymenoptera; Tenthredinidae). The assembly contains two haplotypes with total lengths of 243.49 megabases and 217.89 megabases. The haplotype 1 assembly and the haplotype 2 assembly each contain 8 chromosomal pseudomolecules; these account for 98.24% and 92.58% of their respective sequences. The mitochondrial genome has also been assembled, with a length of 22.98 kilobases. This assembly was generated as part of the Darwin Tree of Life project, which produces genomes for eukaryotic species found in Britain and Ireland.",
+    "journal": "",
+    "doi": "10.12688/wellcomeopenres.28175.1",
+    "date": "2026-10-28",
+    "authors": "Green A, Natural History Museum Genome Acquisition Lab, Darwin Tree of Life Barcoding Collective, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Darwin Tree of Life Consortium.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1351820",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7158,
+    "collected_at": "2026-12-25T23:58:45.765676+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.12688/wellcomeopenres.28175.1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2cd342d5ec0308b4dec283352999b8a33344de58c14ba74202c40bf45ad5adc7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:41:01.544007+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "28210052eac39016c8e041f7403ac95940b430ef5cb8dfa098474dd261a1b3e7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:41:01.544007+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "トリプルックス・マウナー Dolerus triplicatus (Klug, 1818) (膜翅目: テンスレディン科) のゲノム配列",
+    "abstract_ja": "要旨 本研究では、雌のDolerus triplicatus（Triplex Mourner; Arthropoda; Insecta; Hymenoptera; Tenthredinidae）のゲノムアセンブリを提示する。このアセンブリには、総長243.49メガベースおよび217.89メガベースの2つのハプロタイプが含まれている。ハプロタイプ1のアセンブリおよびハプロタイプ2のアセンブリには、それぞれ8つの染色体擬似分子が含まれており、これらはそれぞれの配列の98.24%および92.58%を占めている。ミトコンドリアゲノムもアセンブルされており、その長さは22.98キロベースである。本アセンブリは、英国およびアイルランドに生息する真核生物種のゲノムを作製するDarwin Tree of Lifeプロジェクトの一環として作成された。"
   }
 ]
