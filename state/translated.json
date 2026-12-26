@@ -454569,5 +454569,306 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ハイイロクラブラッシュ Schoenoplectus tabernaemontani (C.C.Gmel.) Palla (Poales: Cyperaceae) のゲノム配列",
     "abstract_ja": "要旨 本研究では、Schoenoplectus tabernaemontani（ハイイロクラブラッシュ；ストレプトフィタ門；マグノリオプシダ綱；イネ目；カヤツリグサ科）のゲノムアセンブリを提示する。本アセンブリは、総長551.15メガベースおよび539.56メガベースの2つのハプロタイプから構成される。ハプロタイプ1アセンブリの大部分（94.38%）は、21個の染色体擬似分子へとスキャフォールディングされた。ハプロタイプ2はスキャフォールドレベルでアセンブルされた。ミトコンドリア配列の長さは1422.39、424.24、10.84、233.17および90.21キロベースであり、プラスチドゲノムアセンブリの長さは233.87キロベースである。本アセンブリは、英国およびアイルランドに生息する真核生物種のリファレンスゲノムを構築するDarwin Tree of Lifeプロジェクトの一環として作成された。"
+  },
+  {
+    "id": "10.1111/1462-2920.70536",
+    "title": "Diazotrophic Communities of Great Lakes Benthic Algae, Sediment, and Water: Potential Implications for Nitrogen Cycling in Nearshore Areas",
+    "abstract": "Bacterial and diazotrophic communities were different across the Laurentian Great Lakes, likely driven by differences in nutrient availability. Non‐cyanobacterial diazotrophs, in particular sulfate‐reducing diazotrophs, dominate the nitrogen‐fixing communities associated with benthic algae, sediments and water. These diazotrophs may help meet nitrogen demands supporting algal growth and nuisance accumulation.\n\nABSTRACT\nNuisance blooms of Cladophora and other benthic algae pose significant ecological and environmental challenges in the Laurentian Great Lakes and inland lakes worldwide. The epiphytic microbiome of benthic algae is known to harbour diverse prokaryotic communities with distinct ecological functions, including nitrogen fixation. However, the diversity and dynamics of the epiphytic microbiome, and its relationships with surrounding water and sediment microbial communities, remain poorly understood. In this study, we collected benthic algae, water and sediment samples across Lakes Erie, Ontario, Michigan, and Huron and examined spatial and temporal patterns in prokaryotic and diazotrophic communities by using 16S rRNA gene and nifH amplicon sequencing. The abundance of nitrogen cycling genes was also quantified using conventional and high‐throughput qPCR. Our results revealed significant inter‐lake differences in bacterial and diazotrophic communities, likely driven by nutrient availability. Diazotrophic communities were dominated by non‐cyanobacterial diazotrophs, with sulfate‐reducing diazotrophs exhibiting higher relative abundance in the more productive lower lakes. qPCR results further revealed higher mean nifH abundance in sediment samples from Lakes Erie and Ontario than in those from Lake Michigan. Our findings suggest that benthic algal epiphytic microbiomes harbour diverse diazotrophs that may contribute to nitrogen availability, supporting algal growth and nuisance accumulation.\n\nBacterial and diazotrophic communities were different across the Laurentian Great Lakes, likely driven by differences in nutrient availability. Non-cyanobacterial diazotrophs, in particular sulfate-reducing diazotrophs, dominate the nitrogen-fixing communities associated with benthic algae, sediments and water. These diazotrophs may help meet nitrogen demands supporting algal growth and nuisance accumulation.\n\nABSTRACT\nNuisance blooms of Cladophora and other benthic algae pose significant ecological and environmental challenges in the Laurentian Great Lakes and inland lakes worldwide. The epiphytic microbiome of benthic algae is known to harbour diverse prokaryotic communities with distinct ecological functions, including nitrogen fixation. However, the diversity and dynamics of the epiphytic microbiome, and its relationships with surrounding water and sediment microbial communities, remain poorly understood. In this study, we collected benthic algae, water and sediment samples across Lakes Erie, Ontario, Michigan, and Huron and examined spatial and temporal patterns in prokaryotic and diazotrophic communities by using 16S rRNA gene and nifH amplicon sequencing. The abundance of nitrogen cycling genes was also quantified using conventional and high-throughput qPCR. Our results revealed significant inter-lake differences in bacterial and diazotrophic communities, likely driven by nutrient availability. Diazotrophic communities were dominated by non-cyanobacterial diazotrophs, with sulfate-reducing diazotrophs exhibiting higher relative abundance in the more productive lower lakes. qPCR results further revealed higher mean nifH abundance in sediment samples from Lakes Erie and Ontario than in those from Lake Michigan. Our findings suggest that benthic algal epiphytic microbiomes harbour diverse diazotrophs that may contribute to nitrogen availability, supporting algal growth and nuisance accumulation.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70536",
+    "date": "2026-12-25",
+    "authors": "Hao Wang, \nMuruleedhara Byappanahalli, \nKatarzyna Przybyla‐Kelly, \nMary Anne Evans, \nSatoshi Ishii",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70536?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "cyanobacteria",
+        "cyanobacterial",
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "prokaryotic"
+      ],
+      "context": {
+        "marine": [
+          "lake"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7473,
+    "collected_at": "2026-12-26T13:09:27.288086+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1111/1462-2920.70536"
+    ],
+    "translation": {
+      "title": {
+        "hash": "33dd5f7fb5b38e94cd93212e3b67c6d5a10206e36f85d0dd8acfdb7a450caf08",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:31:21.233809+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7437a6a0a7f31df70279139196597e9a86990fd28ceb52b1a0562cee65e64083",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:31:21.233809+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "五大湖の底生藻類・底質・水域における窒素栄養生物群集：沿岸域の窒素循環に及ぼす潜在的影響",
+    "abstract_ja": "ローレンシャン大湖群において、細菌群集と窒素固定細菌群集は異なっており、これはおそらく栄養塩の利用可能性の差に起因すると考えられる。非シアノバクテリア性窒素固定細菌、特に硫酸還元型窒素固定細菌が、底生藻類、堆積物、および水域に関連する窒素固定群集において優占している。これらの窒素固定細菌は、藻類の成長や有害生物の蓄積を支える窒素需要を満たす一助となっている可能性がある。\n\n要旨\nクラドフォラ属やその他の底生藻類による有害藻類ブルームは、ローレンシャン大湖群および世界中の内陸湖において、重大な生態学的・環境的課題となっている。底生藻類の着生微生物叢には、窒素固定を含む異なる生態学的機能を持つ多様な原核生物群集が存在することが知られている。しかし、着生微生物叢の多様性と動態、および周囲の水域・堆積物微生物群集との関係については、依然として十分に解明されていない。本研究では、エリー湖、オンタリオ湖、ミシガン湖、およびヒューロン湖において底生藻類、水、および堆積物の試料を採取し、16S rRNA遺伝子およびnifHアンプリコンシーケンシングを用いて、原核生物群集および窒素固定細菌群集の空間的・時間的パターンを検討した。また、従来法およびハイスループットqPCRを用いて、窒素循環遺伝子の存在量を定量した。その結果、細菌群集と窒素固定細菌群集の間に有意な湖間差が認められ、これはおそらく栄養塩の利用可能性に起因するものと考えられる。窒素固定細菌群集は非シアノバクテリア性窒素固定細菌が優占しており、生産性の高い下流域の湖では、硫酸還元型窒素固定細菌の相対存在量が高かった。qPCRの結果、エリー湖およびオンタリオ湖の堆積物試料における平均nifH存在量は、ミシガン湖の試料よりも高いことが明らかになった。本知見は、底生藻類の着生微生物叢に多様な窒素固定細菌が存在し、それらが窒素の利用可能性に寄与することで、藻類の成長や有害生物の蓄積を支えていることを示唆している。\n\nローレンシャン大湖群において、細菌群集と窒素固定細菌群集は異なっており、これはおそらく栄養塩の利用可能性の差に起因すると考えられる。非シアノバクテリア性窒素固定細菌、特に硫酸還元型窒素固定細菌が、底生藻類、堆積物、および水域に関連する窒素固定群集において優占している。これらの窒素固定細菌は、藻類の成長や有害生物の蓄積を支える窒素需要を満たす一助となっている可能性がある。\n\n要旨\nクラドフォラ属やその他の底生藻類による有害藻類ブルームは、ローレンシャン大湖群および世界中の内陸湖において、重大な生態学的・環境的課題となっている。底生藻類の着生微生物叢には、窒素固定を含む異なる生態学的機能を持つ多様な原核生物群集が存在することが知られている。しかし、着生微生物叢の多様性と動態、および周囲の水域・堆積物微生物群集との関係については、依然として十分に解明されていない。本研究では、エリー湖、オンタリオ湖、ミシガン湖、およびヒューロン湖において底生藻類、水、および堆積物の試料を採取し、16S rRNA遺伝子およびnifHアンプリコンシーケンシングを用いて、原核生物群集および窒素固定細菌群集の空間的・時間的パターンを検討した。また、従来法およびハイスループットqPCRを用いて、窒素循環遺伝子の存在量を定量した。その結果、細菌群集と窒素固定細菌群集の間に有意な湖間差が認められ、これはおそらく栄養塩の利用可能性に起因するものと考えられる。窒素固定細菌群集は非シアノバクテリア性窒素固定細菌が優占しており、生産性の高い下流域の湖では、硫酸還元型窒素固定細菌の相対存在量が高かった。qPCRの結果、エリー湖およびオンタリオ湖の堆積物試料における平均nifH存在量は、ミシガン湖の試料よりも高いことが明らかになった。本知見は、底生藻類の着生微生物叢に多様な窒素固定細菌が存在し、それらが窒素の利用可能性に寄与することで、藻類の成長や有害生物の蓄積を支えていることを示唆している。"
+  },
+  {
+    "id": "10.1093/ismeco/ycag378",
+    "title": "Increased gut microbial associations and functional shifts in fiber-deprived mice",
+    "abstract": "AbstractMicrobial community function emerges not only from the taxonomic composition and functional potential of individual taxa, but also from the interactions among community members. However, the ecological and environmental factors governing these microbial interactions remain poorly understood. Here, we investigated how dietary fiber availability modulates gut microbial associations in mice harboring either a complex or a defined gut microbiota using two distinct network modeling methods. In complex communities, fiber deprivation increased the number of inferred microbial associations and shifted functional capacity away from amino acid biosynthesis and stress-protection, observed in fiber-rich conditions, toward broader substrate utilization and adaptive metabolism. In defined microbial communities, a fiber-free diet shifted inferred microbial associations toward competition, consistent with competition for limited substrates in low-diversity communities. Together, these findings identify dietary fiber as an important determinant of microbial network structure and guide the study of diet-driven microbial associations in the gut ecosystem.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag378",
+    "date": "2026-12-26",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag378/9286189?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7472,
+    "collected_at": "2026-12-26T13:09:27.288086+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1093/ismeco/ycag378"
+    ],
+    "translation": {
+      "title": {
+        "hash": "fddc24412487ccede31bab1bc7424fbbafdb66c21e7e43af9c8dcfadfff97dc0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:31:21.233809+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0dfed1cfe907bb0ecd05294529fd1d3aad965c82319af648a7d30355ad489a33",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:31:21.233809+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "食物繊維欠乏マウスにおける腸内細菌叢の関連性の亢進と機能シフト",
+    "abstract_ja": "要旨微生物群集機能は、個々の分類群の分類学的組成や機能的ポテンシャルだけでなく、群集構成員間の相互作用からも生じる。しかし、これらの微生物相互作用を支配する生態学的・環境的要因については、十分に解明されていない。本研究では、2つの異なるネットワークモデリング手法を用いて、複雑な腸内細菌叢または定義された腸内細菌叢を有するマウスにおいて、食物繊維の利用可能性が腸内微生物の共生関係をどのように調節するかを調査した。複雑な群集では、食物繊維の欠乏により推定される微生物共生関係の数が増加し、機能的能力が、食物繊維が豊富な条件下で観察されるアミノ酸生合成やストレス防御から、より広範な基質利用や適応的代謝へとシフトした。定義された微生物群集では、食物繊維を含まない食事により、推定される微生物共生関係が競争へとシフトしたが、これは多様性の低い群集における限られた基質をめぐる競争と一致している。以上の知見を総合すると、食物繊維が微生物ネットワーク構造の重要な決定要因であることが明らかとなり、腸内生態系における食事駆動型の微生物共生関係の研究の指針となる。"
+  },
+  {
+    "id": "10.64898/2026.12.23.776514",
+    "title": "Cryptokoinomonas orifelis gen. nov., sp. nov., a pigment-forming bacterium isolated from the oral cavity of a domestic cat",
+    "abstract": "A bacterial strain forming diffusible brown pigment was isolated from the oral cavity of a domestic cat. Designated HSC-16F19T, the strain was affiliated with the family Neisseriaceae, shared 97.41% or lower 16S rRNA gene sequence identity with characterized forms, and >99% identity with homologs from three feline oral microbiome taxa. HSC-16F19T is Gram-negative, non-motile, facultatively anaerobic, bacilli, with optimum growth at 0.5% NaCl, 37 {degrees}C and pH 7-8. Weak anaerobic growth occurs after 12 days. HSC-16F19T is oxidase and catalase-positive, capable of glucose fermentation, starch hydrolysis and nitrate reduction. The most common fatty acids are 18:1 {omega}7c, 16:0, and 16:1 {omega}7c; most abundant polar lipids are diphosphatidylglycerol, phosphatidylethanolamine and phosphatidylglycerol; predominant respiratory ubiquinone is Q-8, and most abundant polyamines are cadaverine, and putrescine. The HSC-16F19T genome is 2.65 Mbp, is predicted to have 2,608 genes, three CRISPR arrays, one plasmid, six provirus regions and a G + C content of 57.10%. It shares <24% digital DNA-DNA hybridization with Neisseriaceae type strains, plus a maximum of 75.43% average amino acid identity, 61.04% conserved proteins, 79.28% average nucleotide identity (ANI), and 77.12% ANI based on the BLAST algorithm with described Neisseriaceae. Searches of metagenome data sets in the Sequence Read Archive using the Branchwater Genome Query revealed reads from related Neisseriaceae in some metagenomes shared 94% containment ANI with HSC-16F19T. Kaiju taxonomic analysis and ANI comparison identified a metagenome assembled genome from sheep saliva representing an organism in the same genus as HSC-16F19T. As the above, plus genome-based phylogenetic trees, indicate no close relationship between HSC-16F19T and any established Neisseriaceae genera, we here propose to classify our genome as representing the novel genus Cryptokoinomonas with the type species Cryptokoinomonas orifelis gen. nov., sp. nov. The type strain is HSC-16F19T (=DSM 112024T = NRRL B-65578T).",
+    "journal": "",
+    "doi": "10.64898/2026.12.23.776514",
+    "date": "2026-12-26",
+    "authors": "Wilson, H., De Leon, M. E., Eisen, J. A.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776514v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "average amino acid identity",
+        "average nucleotide identity",
+        "bacteria",
+        "bacterial",
+        "bacterium",
+        "metagenom",
+        "metagenome",
+        "metagenome assembled genome",
+        "metagenomes",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7474,
+    "collected_at": "2026-12-26T13:09:27.288086+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.64898/2026.12.23.776514"
+    ],
+    "translation": {
+      "title": {
+        "hash": "78b9523484517b4dd0e2be50fec88ae4a1ae149bbaf4ae0d3ebfa46f04ef27ef",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:31:21.233809+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "60537e59094170f391415af836bc090188a985697bcc9fcda380d384c71ad3eb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:31:21.233809+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "イエネコの口腔から分離された色素形成細菌 Cryptokoinomonas orifelis gen. nov., sp. nov.",
+    "abstract_ja": "イエネコの口腔から、拡散性の褐色色素を形成する細菌株が分離された。HSC-16F19Tと命名された本株は、ナイセリア科に属し、特性解析済みの形態株と97.41%以下の16S rRNA遺伝子配列同一性を、3つのネコ口腔マイクロバイオーム分類群のホモログとは99%を超える同一性を示した。HSC-16F19Tはグラム陰性、非運動性、通性嫌気性の桿菌であり、0.5% NaCl、37 {degrees}C、pH 7-8で至適増殖を示す。12日後には弱嫌気性増殖が起こる。HSC-16F19Tはオキシダーゼおよびカタラーゼ陽性であり、グルコース発酵、デンプン加水分解、および硝酸還元能を有する。最も一般的な脂肪酸は18:1 {omega}7c、16:0、および16:1 {omega}7cであり、最も豊富な極性脂質はジホスファチジルグリセロール、ホスファチジルエタノールアミン、およびホスファチジルグリセロールである。主要な呼吸性ユビキノンはQ-8であり、最も豊富なポリアミンはカダベリンおよびプトレシンである。HSC-16F19Tのゲノムサイズは2.65 Mbpであり、2,608個の遺伝子、3つのCRISPRアレイ、1つのプラスミド、6つのプロウイルス領域を有し、G+C含量は57.10%と予測される。ナイセリア科のタイプ株とのデジタルDNA-DNAハイブリダイゼーションは24%未満であり、さらに、既報のナイセリア科との平均アミノ酸同一性は最大75.43%、保存タンパク質は61.04%、平均ヌクレオチド同一性（ANI）は79.28%、BLASTアルゴリズムに基づくANIは77.12%であった。Branchwater Genome Queryを用いてSequence Read Archiveのメタゲノムデータセットを検索したところ、一部のメタゲノムにおいて近縁なナイセリア科由来のリードが検出され、HSC-16F19Tと94%の包含ANIを共有していた。Kaijuの分類学的解析およびANI比較により、ヒツジの唾液からアセンブルされたメタゲノムゲノムが、HSC-16F19Tと同属の生物であることを同定した。以上の結果およびゲノムに基づく系統樹が、HSC-16F19Tと既知のナイセリア科属との間に密接な関係がないことを示しているため、本研究では、本ゲノムを新属Cryptokoinomonas（タイプ種：Cryptokoinomonas orifelis gen. nov., sp. nov.）として分類することを提案する。タイプ株はHSC-16F19T（=DSM 112024T = NRRL B-65578T）である。"
+  },
+  {
+    "id": "10.64898/2026.12.23.776492",
+    "title": "Application of modern shallow-learning and tabular foundation models for the prediction of bacterial phenotypes",
+    "abstract": "Machine learning (ML) is applied to bacterial genomes for two purposes: predicting the phenotypes of unseen isolates and identifying the genetic variants that may cause them. Bacterial datasets violate standard ML assumptions, because isolates share a strong population structure and variants far outnumber samples. It is also largely untested whether modern tabular models recover true causal loci. Here we present bac-nortia, a command-line tool that trains gradient-boosted decision trees (CatBoost, XGBoost, LightGBM), a deep tabular model (TabNet) and tabular foundation models (TabPFN, TabICL) on bacterial genomic data. The tool filters and clusters variants, splits data by population clusters, and ranks features by their importance. On 15 curated datasets from ten species, the bac-nortia gradient-boosted and tabular foundation models outperformed existing microbial ML tools, with CatBoost being the strongest model on both binary and continuous phenotypes, although population structure still influenced training. Using gene embeddings from a genome language model as input, instead of binary k-mer matrices, greatly reduced the number of features and gave comparable accuracy on most datasets. Finally, we used feature importance to test whether the models recover experimentally validated causal loci, and compared them with existing ML tools and a linear mixed model genome-wide association study (GWAS) method, showing how ML models are equally capable at recovering causal variants as a single-variant GWAS. bac-nortia provides a unified pipeline to apply state-of-the-art ML models to bacterial genomics datasets.",
+    "journal": "",
+    "doi": "10.64898/2026.12.23.776492",
+    "date": "2026-12-25",
+    "authors": "Masoni, A., Galardini, M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776492v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "genomic",
+        "microbial",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7475,
+    "collected_at": "2026-12-26T13:09:27.288086+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.64898/2026.12.23.776492"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bdfb61b365bfa27c53e3a8bea5d24a163471a1b51c399120596c7cf0e54d2b1b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:31:21.233809+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5d2274454efe268f514012a177a186f3f2c87f16ad70e98ecce2ed86c11f7cbf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:31:21.233809+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "細菌表現型予測への最新の浅層学習および表形式基盤モデルの応用",
+    "abstract_ja": "機械学習（ML）は、未見の分離株の表現型予測と、それらを引き起こし得る遺伝的変異の同定という2つの目的で、細菌ゲノムに適用されている。細菌データセットは、分離株間に強い集団構造が存在し、変異の数がサンプル数を大幅に上回っているため、標準的なMLの仮定を満たさない。また、現代のテーブル型モデルが真の因果的遺伝子座を復元できるかどうかについても、ほとんど検証されていない。本研究では、細菌ゲノムデータを用いて勾配ブースティング決定木（CatBoost、XGBoost、LightGBM）、深層テーブル型モデル（TabNet）、およびテーブル型基盤モデル（TabPFN、TabICL）を学習させるコマンドラインツール「bac-nortia」を提案する。本ツールは、変異のフィルタリングとクラスタリングを行い、データを集団クラスターごとに分割し、特徴量を重要度順にランク付けする。10種の生物から選定した15のデータセットにおいて、bac-nortiaの勾配ブースティングモデルおよびテーブル型基盤モデルは、既存の微生物MLツールを上回る性能を示した。CatBoostは、集団構造が依然として学習に影響を与えていたものの、二値および連続型の表現型の双方において最も強力なモデルであった。二値k-mer行列の代わりにゲノム言語モデルによる遺伝子埋め込みを入力として用いることで、特徴量の数が大幅に削減され、ほとんどのデータセットで同等の精度が得られた。最後に、特徴量の重要度を用いて、モデルが実験的に検証された因果的遺伝子座を復元できるかを検証し、既存のMLツールおよび線形混合モデルを用いたゲノムワイド関連解析（GWAS）手法と比較した。その結果、MLモデルが単一変異GWASと同等に因果的変異を復元できることが示された。bac-nortiaは、最先端のMLモデルを細菌ゲノムデータセットに適用するための統一的なパイプラインを提供する。"
   }
 ]
