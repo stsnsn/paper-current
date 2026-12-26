@@ -1,2495 +1,5 @@
 window.PAPER_RECENT_DATA = [
   {
-    "discovery": [
-      {
-        "source": "Europe PMC bioinformatics",
-        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
-        "scope": "candidate"
-      }
-    ],
-    "publication_types": [
-      "im",
-      "journal article"
-    ],
-    "id": "10.1093/bib/bbag688",
-    "title": "Characterization of synthetic data generators for omics sequencing data: a systematic review.",
-    "abstract": "The analysis of omics data has revolutionized biology, leading to a better understanding of complex diseases and enabling the implementation of personalized medicine. Nevertheless, data scarcity driven by limited patient availability and high experimental costs, combined with the privacy-sensitive nature of omics data, continues to represent a significant bottleneck for computational research. Synthetic data generation has emerged as a promising strategy to address both challenges simultaneously, with potential for privacy-compliant data sharing, benchmarking of computational methods, and augmentation of limited datasets. Here we systematically survey 74 methods for generating synthetic omics data derived from sequencing, covering four major modalities: DNA methylation, bulk RNA sequencing, single-cell RNA sequencing, and metagenomics. We categorize methods by algorithmic framework, including parametric statistical models, machine learning approaches, and non-parametric methods, and characterize which biological and technical features each address, including count distributions, differential signals, spatial structure, feature correlations, and technical confounders. We assign each method a use case (benchmarking, experimental design, replication or augmentation) from recorded properties of the tool, classify the validation each paper reports, and identify no privacy evaluation of the output of any included generator. This survey provides a structured reference for computational researchers seeking to identify synthetic data generation tools appropriate for their specific biological context and experimental goals.",
-    "journal": "Briefings in Bioinformatics",
-    "doi": "10.1093/bib/bbag688",
-    "date": "2026-11-01",
-    "authors": "Derus NR, Tarozzi M, Dall'Olio D, Giampieri E, Castellani G, Sala C.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/43210923",
-    "preprint": false,
-    "review": false,
-    "pmcid": "",
-    "pmid": "43210923",
-    "metadata_source_url": "",
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "metagenom",
-        "metagenomics"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "DNA",
-          "metagenom",
-          "metagenomic"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "collection_order": 6028,
-    "collected_at": "2026-12-19T17:37:32.446314+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "Europe PMC bioinformatics"
-    ],
-    "first_seen": "2026-12-19",
-    "related_dois": [
-      "10.1093/bib/bbag688"
-    ],
-    "translation": {
-      "title": {
-        "hash": "69dff664eae8c9a20c4b42cc715cc233ff955151ab940cf77c734b1bf9fa8ecf",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-19T21:48:32.705924+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "6a5b2bba11c6ecb923afb3420d55bad3be48edb2a2d4d8f8a650fa0fdfebf339",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-19T21:48:32.705924+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "オミクスシーケンシングデータ用合成データジェネレータの特性評価：システマティックレビュー",
-    "abstract_ja": "オミクスデータの解析は生物学に革命をもたらし、複雑な疾患への理解を深めるとともに、個別化医療の実現を可能にした。しかしながら、患者数の限定や高額な実験コストに起因するデータ不足と、オミクスデータのプライバシー配慮という特性が相まって、計算機研究における重大なボトルネックとなり続けている。合成データ生成は、これら双方の課題に同時に対処する有望な戦略として台頭しており、プライバシーに配慮したデータ共有、計算手法のベンチマーク、および限定的なデータセットの拡充を実現する可能性を秘めている。本研究では、シーケンシングから導出される合成オミクスデータを生成するための74の手法を、DNAメチル化、バルクRNAシーケンシング、シングルセルRNAシーケンシング、およびメタゲノミクスという4つの主要なモダリティにわたって体系的に概観する。手法を、パラメトリック統計モデル、機械学習アプローチ、および非パラメトリック手法を含むアルゴリズム的枠組みによって分類し、カウント分布、差分シグナル、空間構造、特徴量相関、および技術的交絡因子など、各手法が対処する生物学的・技術的特性を明らかにする。さらに、ツールの記録された特性に基づき、各手法にユースケース（ベンチマーク、実験設計、再現または拡充）を割り当て、各論文で報告されている検証を分類するとともに、収録された生成器の出力に関するプライバシー評価が行われていないことを指摘する。本サーベイは、特定の生物学的コンテキストや実験目的に適した合成データ生成ツールを特定しようとする計算機研究者にとって、構造化されたリファレンスとなるものである。"
-  },
-  {
-    "discovery": [
-      {
-        "source": "Europe PMC bioinformatics",
-        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
-        "scope": "candidate"
-      }
-    ],
-    "publication_types": [
-      "journal article"
-    ],
-    "id": "10.1093/bioinformatics/btag877",
-    "title": "NANdomer: a Python package for reference-guided reconstruction and alignment of random oligomer sequences.",
-    "abstract": "MotivationRandom oligomers (randomers) contain stretches of randomized nucleotides that complicate conventional reference-based alignment of sequencing reads. We present NANdomer, an open-source Python package that generates basecall-consistent, read-specific references and alignments from an unaligned BAM file and a FASTA template defining randomized regions. NANdomer combines IUPAC-aware alignment with user-selectable identity thresholds and randomer-length filtering to produce an aligned BAM file for reference-dependent downstream analyses, including RNA modification analysis. The generated references reflect the basecalled sequences and may therefore retain basecalling errors.ResultsNANdomer provides an automated workflow for reference generation and alignment of randomer-containing reads. In an experimental direct RNA sequencing benchmark of reads containing four N8 regions, NANdomer retained between 3% and 10% of the input reads, depending on the moderate, high, and super filtering of the software. Benchmarking against Betta demonstrated its ability to process highly degenerate randomer datasets, while providing an openly available and straightforward workflow for downstream analysis.AvailabilityNANdomer is an open-source Python package available at https://github.com/Luxen13/NANdOmer under MIT licence. Version v1.0.0 is permanently archived on Zenodo (https://doi.org/10.5281/zenodo.22800255).",
-    "journal": "Bioinformatics",
-    "doi": "10.1093/bioinformatics/btag877",
-    "date": "2026-11-01",
-    "authors": "Alagna N, Drescher L, Gerber S.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/43207188",
-    "preprint": false,
-    "review": false,
-    "pmcid": "",
-    "pmid": "43207188",
-    "metadata_source_url": "",
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "alignment",
-        "gene",
-        "sequence"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "alignment",
-          "gene",
-          "sequence"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "collection_order": 6075,
-    "collected_at": "2026-12-19T17:37:32.446314+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "Europe PMC bioinformatics"
-    ],
-    "first_seen": "2026-12-19",
-    "related_dois": [
-      "10.1093/bioinformatics/btag877"
-    ],
-    "translation": {
-      "title": {
-        "hash": "68e1ca59508df34a8797de6959c516af94c2b9b0c171d588f99304baed7f4943",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-19T21:48:32.705924+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "83e86e39575aca40efeaa260b3be03ec4737998df63f0b1992b47d1fa6dbb16f",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-19T21:48:32.705924+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "NANdomer: ランダムなオリゴマー配列のリファレンスガイド付き再構成およびアライメントのためのPythonパッケージ。",
-    "abstract_ja": "動機ランダムオリゴマー（randomers）には、ランダム化されたヌクレオチド配列が含まれており、これがシーケンシングリードの従来のリファレンスベースのアライメントを困難にしている。本稿では、未アライメントのBAMファイルと、ランダム化領域を定義するFASTAテンプレートから、ベースコール整合性のあるリード固有のリファレンスおよびアライメントを生成するオープンソースのPythonパッケージ「NANdomer」を提案する。NANdomerは、IUPAC準拠のアライメントに、ユーザーが選択可能な同一性閾値とrandomer長フィルタリングを組み合わせることで、RNA修飾解析を含むリファレンス依存のダウンストリーム解析向けのアライメント済みBAMファイルを生成する。生成されたリファレンスはベースコールされた配列を反映しているため、ベースコールエラーが残る可能性がある。結果NANdomerは、randomerを含むリードのリファレンス生成およびアライメントのための自動化ワークフローを提供する。4つのN8領域を含むリードを用いた実験的なダイレクトRNAシーケンシングベンチマークにおいて、NANdomerは、ソフトウェアのモデレート、ハイ、およびスーパーフィルタリングに応じて、入力リードの3%から10%を保持した。Bettaを用いたベンチマークにより、高度に縮重したrandomerデータセットを処理できる能力が実証されるとともに、ダウンストリーム解析のためのオープンで簡便なワークフローが提供された。利用可能性NANdomerは、MITライセンスの下で https://github.com/Luxen13/NANdOmer で公開されているオープンソースのPythonパッケージである。バージョンv1.0.0はZenodo (https://doi.org/10.5281/zenodo.22800255) に恒久的にアーカイブされている。"
-  },
-  {
-    "id": "10.1186/s40168-026-02587-3",
-    "title": "A cascade of localized transitions drives system-wide microbial collapse",
-    "abstract": "Background\n                     Loss of resilience often precedes abrupt, catastrophic failure in complex natural systems, yet the mechanisms underlying resilience loss remain poorly understood. Here, we experimentally induce a critical transition in a model methanogenic microbial ecosystem (anaerobic bioreactor) by gradually increasing organic loading while tracking daily changes in microbial communities, metabolites, and microbial-chemical interactions inferred using empirical dynamic modeling (EDM). This approach enabled us to identify the molecular and network-level drivers of methane production collapse.\n                  \n                     Results\n                     We show that collapse does not arise from simultaneous failure across the microbial community near the tipping point. Instead, it emerges through a cascade of localized transitions involving dynamic shifts across 234 microbial populations, 154 metabolites, 85 network properties, and 48 core biochemical processes that occur sequentially and interactively as the system progresses toward collapse. This cascade progressively displaces methane-critical microbes and metabolites from network hubs, propagating disruptions that dismantle critical network architecture and impair core metabolic pathways. The cumulative effects of these localized transitions destabilize the network dynamics and are further amplified by strengthening positive feedback within the microbial–chemical interaction network, ultimately terminating methane production. Using an EDM framework, we developed a novel method to reconstruct high-resolution molecular maps of cascading transitions, enabling direct visualization of resilience loss driven by impaired key biochemical processes that ultimately lead to system collapse.\n                  \n                     Conclusion\n                     High-resolution daily monitoring of the microbiome, metabolome, and interactome, integrated with EDM-based molecular mapping, offers detailed molecular records of the collapse trajectory and reveals how localized transitions form a cascading sequence across chemical-microbial interaction networks. This approach provides a system-level perspective on the reorganization of these networks and biochemical functions associated with resilience loss and methane production collapse.\n                     \nVideo Abstract",
-    "journal": "Microbiome",
-    "doi": "10.1186/s40168-026-02587-3",
-    "date": "2026-12-19",
-    "authors": "",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02587-3",
-    "abstract_source": "rss",
-    "preprint": false,
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "methanogen",
-        "methanogenic",
-        "microbe",
-        "microbes",
-        "microbial",
-        "microbiome"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "discovery": [
-      {
-        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
-        "query": "RSS feed",
-        "scope": "journal"
-      }
-    ],
-    "collection_order": 7222,
-    "collected_at": "2026-12-19T17:48:16.722941+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "https://link.springer.com/search.rss?facet-journal-id=40168"
-    ],
-    "first_seen": "2026-12-19",
-    "related_dois": [
-      "10.1186/s40168-026-02587-3"
-    ],
-    "translation": {
-      "title": {
-        "hash": "d70185023e99f017b3a208471b9b8d6a3db0f40f10b73a632faa6c88b0512fdc",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-19T21:52:24.826341+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "b3dd3d2e2754c9034cdbfaf5b45a5f118a81b9d8d8be56f12d3b2991f8d62eba",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-19T21:52:24.826341+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "局所的な遷移の連鎖がシステム全体の微生物崩壊を引き起こす。",
-    "abstract_ja": "背景\n                     複雑な自然系では、レジリエンスの喪失が突発的かつ壊滅的な破綻に先立って起こることが多いが、レジリエンス喪失の根底にあるメカニズムは十分に解明されていない。本研究では、微生物群集、代謝物、および経験的動的モデリング（EDM）を用いて推定した微生物－化学的相互作用の日次変化を追跡しながら、有機物負荷を段階的に増加させることで、モデルメタン生成微生物生態系（嫌気性バイオリアクター）に臨界遷移を実験的に誘導した。このアプローチにより、メタン生成崩壊の分子レベルおよびネットワークレベルの駆動要因を特定することができた。\n                  \n                     結果\n                     我々は、崩壊がティッピングポイント付近で微生物群集全体が同時に破綻することによって生じるのではないことを示す。むしろ、システムが崩壊へと進行する過程で、234の微生物集団、154の代謝物、85のネットワーク特性、および48の中核生化学プロセスにわたる動的なシフトが逐次的かつ相互作用的に生じる、局所的な遷移のカスケードを通じて発生する。このカスケードは、メタン臨界微生物や代謝物をネットワークハブから段階的に排除し、臨界的なネットワーク構造を解体して中核的な代謝経路を損なう攪乱を伝播させる。これらの局所的な遷移の累積的影響はネットワークダイナミクスを不安定化させ、微生物－化学的相互作用ネットワーク内の正のフィードバックを強化することでさらに増幅され、最終的にメタン生成を終結させる。EDMフレームワークを用いて、我々はカスケード遷移の高解像度分子マップを再構成する新規手法を開発し、最終的にシステム崩壊に至る主要な生化学プロセスの障害によって駆動されるレジリエンス喪失の直接的な可視化を可能にした。\n                  \n                     結論\n                     マイクロバイオーム、メタボローム、およびインタラクトームの高解像度日次モニタリングをEDMベースの分子マッピングと統合することで、崩壊軌跡の詳細な分子記録が得られ、局所的な遷移が化学－微生物相互作用ネットワーク全体にわたってどのようにカスケードシーケンスを形成するかが明らかになる。このアプローチは、レジリエンス喪失およびメタン生成崩壊に関連するこれらのネットワークと生化学的機能の再編成について、システムレベルの視点を提供するものである。\n                     \nビデオ抄録"
-  },
-  {
-    "id": "10.1186/s40168-026-02603-6",
-    "title": "Retrievable bacterial strain diversity of the infant nasopharyngeal microbiome during the first year of life",
-    "abstract": "Background\n                     Microbial colonisation of the human body begins immediately after birth, with each body site forming a distinct ecological niche. While early gut microbial dynamics and their links to paediatric health have been extensively studied, the bacterial colonisation of the nasopharynx in early infancy remains poorly sampled and understood, particularly at the species and strain level.\n                  \n                     Results\n                     Here, we generated and analysed genomes for 925 isolates from six dominant genera in archival nasopharyngeal samples collected during periods of health from 58 infants enrolled in the Childhood Asthma Study (CAS) in Western Australia at 2, 6, and 12 months of age. Our results expanded genomic reference catalogues and resolved multiple strain clusters in dominant infant nasopharyngeal taxa. Plate-sweep metagenomics recovered four microbiome profile groups (MPGs) with age-dependent membership, consistent with prior observations while enabling high-resolution species and strain analyses. Within the recovered fraction, the dominant taxon shifted from early Staphylococcus aureus dominance to increased Moraxella catarrhalis dominance by 12 months of age. Taxa known to be sensitive to long-term frozen storage (e.g. Haemophilus) were poorly retrieved from archival samples.\n                  \n                     Conclusions\n                     Our study substantially expands the publicly available reference genome collection for cultured paediatric nasopharyngeal bacteria, revealing taxon-specific colonisation patterns within retrieved organisms. This work also provides a foundation for functional follow-up studies of the early-life nasopharyngeal microbiota and respiratory outcomes.\n                     \nVideo Abstract",
-    "journal": "Microbiome",
-    "doi": "10.1186/s40168-026-02603-6",
-    "date": "2026-12-19",
-    "authors": "",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://link.springer.com/article/10.1186/s40168-026-02603-6",
-    "abstract_source": "rss",
-    "preprint": false,
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "bacteria",
-        "bacterial",
-        "metagenom",
-        "metagenomics",
-        "microbial",
-        "microbiome",
-        "microbiota"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "genom",
-          "genome",
-          "genomic",
-          "metagenom",
-          "metagenomic"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "discovery": [
-      {
-        "source": "https://link.springer.com/search.rss?facet-journal-id=40168",
-        "query": "RSS feed",
-        "scope": "journal"
-      }
-    ],
-    "collection_order": 7221,
-    "collected_at": "2026-12-19T17:48:16.722941+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "https://link.springer.com/search.rss?facet-journal-id=40168"
-    ],
-    "first_seen": "2026-12-19",
-    "related_dois": [
-      "10.1186/s40168-026-02603-6"
-    ],
-    "translation": {
-      "title": {
-        "hash": "2b37000ef27cd3c6bd61471a49463197f3b08a3365fc455e4374575cfd03b866",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-19T21:48:32.705924+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "85f8002dd43ab3bc4ca25a2f4edb9462007f119a2d61993c67fc224a69969e39",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-19T21:48:32.705924+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "生後1年間における乳児鼻咽頭マイクロバイオームの回収可能な細菌株の多様性",
-    "abstract_ja": "背景\n                     ヒトの体内における微生物の定着は出生直後から始まり、各部位がそれぞれ固有の生態的ニッチを形成する。初期の腸内微生物動態と小児期の健康との関連については広範に研究されてきたが、乳児期初期における鼻咽頭の細菌定着については、特に種および菌株レベルでのサンプリングと理解が依然として不十分である。\n                  \n                     結果\n                     本研究では、西オーストラリア州の小児喘息研究（CAS）に登録された乳児58例を対象に、生後2、6、12か月の健康な時期に採取した鼻咽頭アーカイブ検体から、主要な6属に属する925株の分離株を作製し、そのゲノム解析を行った。その結果により、ゲノムリファレンスカタログが拡充され、乳児の鼻咽頭における主要な分類群内で複数の菌株クラスターが同定された。プレートスイープメタゲノミクスにより、年齢依存的な構成を持つ4つのマイクロバイオームプロファイル群（MPGs）が抽出され、これは先行研究の知見と一致すると同時に、高解像度の種および菌株解析を可能にした。抽出された分画において、主要な分類群は、生後12か月までに初期のStaphylococcus aureus優位から、Moraxella catarrhalis優位へのシフトが認められた。長期凍結保存に感受性があることが知られている分類群（例：Haemophilus）は、アーカイブ検体からほとんど検出されなかった。\n                  \n                     結論\n                     本研究は、培養された小児鼻咽頭細菌に関する公開利用可能なリファレンスゲノムコレクションを大幅に拡充し、抽出された微生物における分類群固有の定着パターンを明らかにした。また、本研究は、乳幼児期の鼻咽頭微生物叢および呼吸器アウトカムに関する機能的フォローアップ研究の基盤となるものである。\n                     \nビデオ抄録"
-  },
-  {
-    "discovery": [
-      {
-        "source": "Europe PMC bioinformatics",
-        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
-        "scope": "candidate"
-      }
-    ],
-    "publication_types": [
-      "research-article",
-      "journal article"
-    ],
-    "id": "10.1093/bib/bbag647",
-    "title": "Systematic benchmarking of Hi-C-based scaffolding methods in genome assembly.",
-    "abstract": "High-throughput chromosome conformation capture (Hi-C) technology is crucial for scaffolding, a key step to generate chromosome-level high-quality genome assemblies. However, although several Hi-C-based scaffolding tools have been developed, their utility in genome assembly remains constrained by inconsistent performance, making a systematic benchmarking urgently needed. Here, we present a comprehensive benchmark of five prominent Hi-C scaffolders using simulated contig assemblies considering various factors, including contig lengths, chimeric contig proportions, Hi-C coverage depths, and ploidy levels. Our analysis revealed that chimeric contigs and species ploidy are the two factors with the greatest impact on scaffolding performance, making contig clustering the primary bottleneck. Additionally, we developed a novel metric termed the Hi-C scaffolding index to assess both scaffolding accuracy and genome assembly quality. We further demonstrated its utility in detecting assembly errors, thereby facilitating assembly quality improvements. Finally, evaluations across six real datasets revealed that current tools exhibit uniform reliability on diploid genomes but display marked performance disparities on polyploid genomes. Overall, our study provides a rigorous benchmark of current Hi-C scaffolding methods and offers actionable guidance for algorithm optimization and tool selection.",
-    "journal": "Briefings in Bioinformatics",
-    "doi": "10.1093/bib/bbag647",
-    "date": "2026-11-01",
-    "authors": "Jiang Z, Wei C.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/43076352",
-    "preprint": false,
-    "review": false,
-    "pmcid": "PMC13794125",
-    "pmid": "43076352",
-    "metadata_source_url": "",
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "bioinformatics_method_or_resource",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "assembly",
-        "benchmark",
-        "genome",
-        "method"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "assemblies",
-          "assembly",
-          "genom",
-          "genome"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "collection_order": 6165,
-    "collected_at": "2026-12-19T21:15:26.354195+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "Europe PMC bioinformatics"
-    ],
-    "first_seen": "2026-12-19",
-    "related_dois": [
-      "10.1093/bib/bbag647"
-    ],
-    "translation": {
-      "title": {
-        "hash": "a4269a2312a8a865c37034c01ce59f48454818fb10af216ae4c98c5e62d56682",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-19T21:52:24.826341+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "f4b4cf0c948fbd700e9e6b49df5512f064f8bac63d6b1686b39aa220b9f74db9",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-19T21:52:24.826341+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "ゲノムアセンブリにおけるHi-Cベースのスキャフォールディング手法の系統的ベンチマーク解析",
-    "abstract_ja": "ハイスループット染色体コンフォメーションキャプチャ（Hi-C）技術は、染色体レベルの高品質なゲノムアセンブリを生成するための重要なステップであるスキャフォールディングにおいて不可欠である。しかし、Hi-Cベースのスキャフォールディングツールがいくつか開発されてきたものの、ゲノムアセンブリにおける有用性は性能のばらつきによって依然として制限されており、体系的なベンチマーク評価が急務となっている。本研究では、コンティグ長、キメラコンティグの割合、Hi-Cカバレッジ深度、および倍数性レベルを含む様々な要因を考慮したシミュレーション上のコンティグアセンブリを用い、主要なHi-Cスキャフォールディングツール5種の包括的なベンチマーク評価を行う。解析の結果、キメラコンティグと種の倍数性がスキャフォールディング性能に最も大きな影響を与える2つの要因であり、コンティグのクラスタリングが主要なボトルネックとなっていることが明らかになった。さらに、スキャフォールディングの精度とゲノムアセンブリの品質の両方を評価するため、「Hi-Cスキャフォールディング指数」と呼ばれる新たな指標を開発した。また、この指標がアセンブリエラーの検出に有用であることを実証し、アセンブリ品質の向上に寄与した。最後に、6つの実データセットを用いた評価により、現行のツールは二倍体ゲノムでは均一な信頼性を示す一方で、多倍体ゲノムでは顕著な性能差があることが明らかになった。総じて、本研究は現行のHi-Cスキャフォールディング手法に関する厳格なベンチマークを提供し、アルゴリズムの最適化およびツール選定に向けた実践的な指針を提示するものである。"
-  },
-  {
-    "discovery": [
-      {
-        "source": "Europe PMC bioinformatics",
-        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
-        "scope": "candidate"
-      }
-    ],
-    "publication_types": [
-      "research-article",
-      "journal article"
-    ],
-    "id": "10.1093/bib/bbag659",
-    "title": "Joint analysis of expression and variation in single-cell transcriptomic data by scMutEx.",
-    "abstract": "Characterizing somatic mutations from single-cell transcriptomic data and jointly analyzing them with gene expression are essential for the precise dissection of tumor heterogeneity. In this study, we introduce Single-cell Mutation and Gene Expression Integration (scMutEx), a comprehensive framework designed for the direct detection of somatic mutations from single-cell transcriptomic data, as well as the integrated analysis of these mutations in conjunction with gene expression profiles. scMutEx enhances mutation detection sensitivity in single-cell RNA sequencing (scRNA-seq) data through optimized parameter settings, barcode-aware genotype assignment, and a multi-step filtering process. Benchmarking against simulated datasets and matched whole-exome sequencing data demonstrates that scMutEx consistently outperforms existing methodologies. Beyond mutation identification, scMutEx offers extensive functional and clinical annotations and incorporates downstream analytical modules that facilitate the integrated exploration of transcriptomic characteristics and mutational landscapes at cell-population resolution. Application of scMutEx to non-small cell lung cancer samples enabled a multidimensional assessment of intratumoral heterogeneity across spatially distinct tumor regions and diverse cellular populations. Overall, scMutEx constitutes an integrated platform for the concurrent analysis of somatic mutations and gene expression derived from scRNA-seq, supporting the investigation of tumor heterogeneity, clonal evolution, and their interactions with the tumor microenvironment.",
-    "journal": "Briefings in Bioinformatics",
-    "doi": "10.1093/bib/bbag659",
-    "date": "2026-11-01",
-    "authors": "Zhao W, Yang F, Zong W, Zheng X, Bao Y.",
-    "tags": [
-      "微生物ゲノミクス",
-      "微生物進化"
-    ],
-    "source_url": "https://europepmc.org/article/MED/43111270",
-    "preprint": false,
-    "review": false,
-    "pmcid": "PMC13817905",
-    "pmid": "43111270",
-    "metadata_source_url": "",
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "bioinformatics_method_or_resource",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "framework",
-        "gene",
-        "transcriptomic"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "annotation",
-          "evolution",
-          "transcript"
-        ],
-        "evolution": [
-          "evolution"
-        ]
-      },
-      "tags": [
-        "微生物ゲノミクス",
-        "微生物進化"
-      ]
-    },
-    "collection_order": 6159,
-    "collected_at": "2026-12-19T21:15:26.354195+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "Europe PMC bioinformatics"
-    ],
-    "first_seen": "2026-12-19",
-    "related_dois": [
-      "10.1093/bib/bbag659"
-    ],
-    "translation": {
-      "title": {
-        "hash": "9840521503b23e46ebadcceb7d90a9e8519b29ef093f7df74f4c6820311a0646",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-19T21:52:24.826341+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "ea877069cf64590a38b422095b8147b70c14f6d20abaf4ef7f0670457096d9be",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-19T21:52:24.826341+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "scMutExによる単一細胞トランスクリプトームデータの発現および変動の統合解析",
-    "abstract_ja": "シングルセルトランスクリプトームデータから体細胞変異を特性評価し、遺伝子発現と統合的に解析することは、腫瘍不均一性を精緻に解明する上で不可欠である。本研究では、シングルセルトランスクリプトームデータから体細胞変異を直接検出し、これらの変異を遺伝子発現プロファイルと併せて統合的に解析するために設計された包括的フレームワーク、Single-cell Mutation and Gene Expression Integration（scMutEx）を提案する。scMutExは、最適化されたパラメータ設定、バーコード認識型の遺伝子型割り当て、および多段階のフィルタリングプロセスにより、シングルセルRNAシーケンシング（scRNA-seq）データにおける変異検出感度を向上させる。シミュレーションデータセットおよび対応する全エクソームシーケンシングデータを用いたベンチマーク評価により、scMutExが既存の手法を一貫して上回ることが実証された。変異同定にとどまらず、scMutExは広範な機能的・臨床的アノテーションを提供し、細胞集団レベルでのトランスクリプトーム特性と変異ランドスケープの統合的な探索を促進するダウンストリーム解析モジュールを備えている。非小細胞肺癌検体にscMutExを適用した結果、空間的に異なる腫瘍領域および多様な細胞集団にわたる腫瘍内不均一性の多次元的な評価が可能となった。総じて、scMutExはscRNA-seq由来の体細胞変異と遺伝子発現を同時に解析するための統合プラットフォームであり、腫瘍不均一性、クローン進化、およびそれらと腫瘍微小環境との相互作用の解明を支援するものである。"
-  },
-  {
-    "discovery": [
-      {
-        "source": "Europe PMC bioinformatics",
-        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
-        "scope": "candidate"
-      }
-    ],
-    "publication_types": [
-      "review",
-      "journal article"
-    ],
-    "id": "10.1093/bib/bbag696",
-    "title": "Artificial intelligence-driven metagenomic next-generation sequencing for pathogen detection: advances, challenges, and practical guidance.",
-    "abstract": "Metagenomic next-generation sequencing (mNGS) generates sequencing reads from the nucleic acids present in a clinical sample without prior assumptions; downstream bioinformatic analysis can then detect bacteria, fungi, viruses, and parasites. Its clinical adoption is limited by host background interference (often >99% of reads), low-abundance pathogen detection, and reagent contamination. Artificial intelligence (AI) offers methods to learn feature representations directly from sequencing data, reducing dependence on exact alignment. Here we review AI applications across the mNGS analysis pipeline: k-mer and alignment-based algorithms; deep learning with convolutional, recurrent and Transformer architectures; host depletion and background control; antimicrobial resistance prediction; and recent standardization efforts in China. We note where claims are supported by peer-reviewed evidence and where they rely on preprints or meeting abstracts. Challenges in data scarcity, model interpretability, and cross-platform consistency are discussed, together with evaluation-methodology pitfalls (including training-test contamination), and our recommendations are annotated with evidence levels.",
-    "journal": "Briefings in Bioinformatics",
-    "doi": "10.1093/bib/bbag696",
-    "date": "2026-11-01",
-    "authors": "Li R, Ma H, Feng Y.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/43209286",
-    "preprint": false,
-    "review": true,
-    "pmcid": "",
-    "pmid": "43209286",
-    "metadata_source_url": "",
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "bacteria",
-        "fungi",
-        "metagenom",
-        "metagenomic",
-        "virus",
-        "viruses"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "metagenom",
-          "metagenomic"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "collection_order": 6156,
-    "collected_at": "2026-12-19T21:15:26.354195+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "Europe PMC bioinformatics"
-    ],
-    "first_seen": "2026-12-19",
-    "related_dois": [
-      "10.1093/bib/bbag696"
-    ],
-    "translation": {
-      "title": {
-        "hash": "65352d8d9e023e75f0adc2c090b2cec159fd28e3528e49ca255057caa7095502",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-19T21:52:24.826341+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "2100c214b4c43ae215ac17b5e06c01188bcaf3db2e9a4b8af0fa2831e7ce3715",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-19T21:52:24.826341+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "人工知能駆動型メタゲノム次世代シーケンシングによる病原体検出：進展、課題、および実践的指針",
-    "abstract_ja": "メタゲノム次世代シーケンシング（mNGS）は、事前の仮定を設けることなく、臨床検体中に存在する核酸からシーケンシングリードを生成する。その後、後続のバイオインフォマティクス解析により、細菌、真菌、ウイルス、および寄生虫を検出することが可能である。その臨床応用は、宿主バックグラウンド干渉（多くの場合リードの99%超）、低存在量病原体の検出、および試薬汚染によって制限されている。人工知能（AI）は、シーケンシングデータから直接特徴表現を学習する手法を提供し、厳密なアライメントへの依存を軽減する。本稿では、mNGS解析パイプラインにおけるAIの応用例――k-merおよびアライメントベースのアルゴリズム、畳み込み・リカレント・Transformerアーキテクチャを用いた深層学習、宿主除去およびバックグラウンド制御、薬剤耐性予測、ならびに中国における近年の標準化への取り組み――について概説する。また、主張が査読済みのエビデンスによって裏付けられている点と、プレプリントや学会抄録に依拠している点について指摘する。データ不足、モデルの解釈可能性、およびクロスプラットフォームの一貫性に関する課題について、評価手法上の落とし穴（訓練・テスト間のコンタミネーションを含む）とともに論じ、我々の推奨事項にはエビデンスレベルを付記する。"
-  },
-  {
-    "discovery": [
-      {
-        "source": "Europe PMC bioinformatics",
-        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
-        "scope": "candidate"
-      }
-    ],
-    "publication_types": [
-      "comparative study",
-      "research-article",
-      "journal article"
-    ],
-    "id": "10.1093/gbe/evag238",
-    "title": "Comparison of Long-read Assembly and Population Genomics Reveals Patterns of Genetic Diversity Among Y Chromosomes in Hops (Humulus lupulus L.).",
-    "abstract": "Understanding the interplay between evolutionary dynamics and sex chromosome composition, including gene function, repeats, and allelic variants, is fundamental to studying sexual differentiation in dioecious plants. In hop (Humulus lupulus L), the Y chromosome is highly degenerated with a large Y nonrecombining region (Y-NR), providing a model to investigate how long-term recombination suppression has shaped Y chromosome evolution and diversity. However, most genome assemblies of hop have been from female plants, and therefore there is limited information on the hop Y chromosome, particularly at the population level. To investigate Y chromosome evolution in hop, we generated two chromosome scale genome assemblies from two male cultivars and analyzed population-level variation across diverse cultivars and experimental hop accessions. We show that the Y-NR spans most of the Y chromosome and displays clear signs of recombination suppression, including high linkage disequilibrium, strong genetic differentiation, and expansion of specific transposable elements. Despite this, the nucleotide diversity on the Y chromosome remains high in hop male populations. Population-level analysis of Y-linked variants identified four distinct haplogroups. The two major haplogroups are consistent with known pedigree relationships, including a major lineage linked to widely used downy mildew resistant German male 64053M and second lineage associated with Fuggle-derived lines. Additional haplogroups correspond to geographically distinct germplasm with limited evidence of admixture. We also identified highly differentiated regions between haplogroups involving genes associated with sterol biosynthesis, flowering and reproductive development, and RNA modifications. Our analysis also provides further insight into the complex nature of hop sex determination, highlighting the potential contributions of hormonal pathways, including ethylene signaling. These results build a comprehensive framework for understanding the evolution, diversity, and functional specialization of hop sex chromosomes.",
-    "journal": "Genome Biology and Evolution",
-    "doi": "10.1093/gbe/evag238",
-    "date": "2026-11-01",
-    "authors": "Appiah-Kubi R, Henning JA, Hendrix DA.",
-    "tags": [
-      "微生物ゲノミクス",
-      "微生物進化"
-    ],
-    "source_url": "https://europepmc.org/article/MED/43109926",
-    "preprint": false,
-    "review": false,
-    "pmcid": "PMC13817851",
-    "pmid": "43109926",
-    "metadata_source_url": "",
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "bioinformatics_method_or_resource",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "assembly",
-        "gene",
-        "genetic",
-        "genomic"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "assemblies",
-          "assembly",
-          "evolution",
-          "genom",
-          "genome",
-          "genomic"
-        ],
-        "evolution": [
-          "evolution",
-          "evolutionary"
-        ]
-      },
-      "tags": [
-        "微生物ゲノミクス",
-        "微生物進化"
-      ]
-    },
-    "collection_order": 6160,
-    "collected_at": "2026-12-19T21:15:26.354195+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "Europe PMC bioinformatics"
-    ],
-    "first_seen": "2026-12-19",
-    "related_dois": [
-      "10.1093/gbe/evag238"
-    ],
-    "translation": {
-      "title": {
-        "hash": "25c656ab85b07f61e898926866158d8e851c9107f9f6a7dcabf47e639b27342c",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-19T21:48:32.705924+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "f67b150e8ba1251b868c5e83b933e55083b7c908b1215ebc70d73cfe2d91516b",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-19T21:48:32.705924+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "ロングリードアセンブリと集団ゲノミクスの比較から明らかになったホップ（Humulus lupulus L.）のY染色体における遺伝的多様性のパターン",
-    "abstract_ja": "遺伝子機能、リピート、およびアレル変異を含む、進化動態と性染色体構成の相互作用を理解することは、雌雄異株植物における性分化の研究において不可欠である。ホップ（Humulus lupulus L）では、Y染色体は高度に退化しており、大きなY非組換え領域（Y-NR）が存在するため、長期的な組換え抑制がY染色体の進化と多様性をどのように形作ってきたかを調査するためのモデルとなる。しかし、ホップのゲノムアセンブリの多くは雌株に由来しており、そのためホップのY染色体に関する情報、特に集団レベルの情報には限りがある。ホップにおけるY染色体の進化を調査するため、我々は2つの雄性栽培品種から2つの染色体スケールのゲノムアセンブリを作成し、多様な栽培品種および実験的ホップ系統間における集団レベルの変異を解析した。その結果、Y-NRがY染色体の大部分にわたって存在し、高い連鎖不平衡、強い遺伝的分化、および特定の転移因子の拡大を含む、組換え抑制の明確な兆候を示すことが明らかになった。それにもかかわらず、ホップの雄集団におけるY染色体の塩基多様性は高いままである。Y連鎖変異の集団レベル解析により、4つの異なるハプログループが同定された。主要な2つのハプログループは、広く利用されているべと病耐性のドイツ産雄株64053Mに連なる主要な系統や、Fuggle由来系統に関連する第2の系統など、既知の家系関係と一致している。その他のハプログループは、混交の証拠が限られている地理的に異なる生殖質に対応している。また、ハプログループ間において、ステロール生合成、開花および生殖発生、ならびにRNA修飾に関連する遺伝子を含む、高度に分化した領域を同定した。本解析はさらに、ホップの性決定の複雑な性質に関するさらなる知見を提供し、エチレンシグナル伝達を含むホルモン経路の潜在的な寄与を浮き彫りにした。これらの結果は、ホップの性染色体の進化、多様性、および機能的特化を理解するための包括的な枠組みを構築するものである。"
-  },
-  {
-    "discovery": [
-      {
-        "source": "Europe PMC bioinformatics",
-        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
-        "scope": "candidate"
-      }
-    ],
-    "publication_types": [
-      "journal article"
-    ],
-    "id": "10.1038/s41467-026-78736-x",
-    "title": "SimPoly: Simulation of polymers with machine learning force fields derived from first principles.",
-    "abstract": "Polymers are a versatile class of materials with widespread industrial applications. Advanced computational tools could revolutionize their design, but the complex, multi-scale nature of polymers poses significant modeling challenges. Classical force fields often lack the accuracy and transferability that polymers demand, while quantum-chemical methods are prohibitively expensive for the large systems and long timescales involved. Here we develop a fast, scalable machine learning force field and show that, trained on quantum-chemical calculations alone, without any experimental data, it predicts measured bulk properties across a broad range of polymers. It reproduces polymer densities as accurately as, or better than, established classical force fields and captures the glass transition signature in the density-temperature curve, enabling the prediction of glass transition temperatures. To accelerate progress in this domain, we release a benchmark of experimental bulk properties for 130 polymers and an accompanying quantum-chemical dataset, laying the foundation for a fully in silico design pipeline for next-generation polymeric materials.",
-    "journal": "Nature Communications",
-    "doi": "10.1038/s41467-026-78736-x",
-    "date": "2026-11-09",
-    "authors": "Simm GNC, Hélie J, Schulz H, Chen Y, Simeon G, Kuzina A, Martinez-Baez E, Gasparotto P, Tocci G, Chen C, Li Y, Cheng L, Wang Z, Nguyen BH, Smith JA, Sun L.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/43206396",
-    "preprint": false,
-    "review": false,
-    "pmcid": "",
-    "pmid": "43206396",
-    "metadata_source_url": "",
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "bioinformatics_method_or_resource",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "benchmark",
-        "gene",
-        "pipeline"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "benchmark",
-          "gene",
-          "pipeline"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "collection_order": 6234,
-    "collected_at": "2026-12-20T00:55:33.536097+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "Europe PMC bioinformatics"
-    ],
-    "first_seen": "2026-12-20",
-    "related_dois": [
-      "10.1038/s41467-026-78736-x"
-    ],
-    "translation": {
-      "title": {
-        "hash": "3cc64072654a549d26a2664d35810dc18ff7810024322c4bdb5dd2fe85039c38",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T01:27:47.769828+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "a61884d8e75069fe5d6b802bdd60dc19d8ff622ab95dc1017b49e06598b5c7c2",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T01:27:47.769828+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "SimPoly: 第一原理から導出された機械学習力場による高分子のシミュレーション。",
-    "abstract_ja": "高分子は汎用性の高い材料群であり、産業分野で幅広く応用されている。高度な計算ツールはその設計に革命をもたらし得るが、高分子の複雑かつマルチスケールな性質は、モデリングにおいて重大な課題となる。従来の力場は、高分子に求められる精度や転移性に欠けることが多く、一方で量子化学的手法は、対象となる系が大規模で時間スケールが長いため、コストが極めて高い。本研究では、高速かつスケーラブルな機械学習力場を開発し、実験データを一切用いず量子化学計算のみで学習させた場合でも、広範な高分子にわたって測定されたバルク特性を予測できることを示す。本力場は、確立された従来の力場と同等かそれ以上の精度で高分子密度を再現し、密度-温度曲線におけるガラス転移のシグネチャーを捉えることで、ガラス転移温度の予測を可能にする。この分野の進展を加速させるため、130種類の高分子に関する実験バルク特性のベンチマークと、それに伴う量子化学データセットを公開し、次世代高分子材料のための完全なin silico設計パイプラインの基盤を構築する。"
-  },
-  {
-    "discovery": [
-      {
-        "source": "Europe PMC bioinformatics",
-        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
-        "scope": "candidate"
-      }
-    ],
-    "publication_types": [
-      "research support, non-u.s. gov't",
-      "research-article",
-      "journal article"
-    ],
-    "id": "10.1038/s41467-026-78947-2",
-    "title": "Genome-anchored foundation model embeddings improve molecular prediction from histology images.",
-    "abstract": "Precision oncology requires accurate molecular insights, yet obtaining these directly from genomics is costly and time-consuming for broad clinical use. Predicting complex molecular features and patient prognosis directly from routine whole-slide images (WSIs) remains a major challenge for current deep learning methods. Here we introduce PathLUPI, which uses transcriptomic privileged information during training to extract genome-anchored histological embeddings, enabling effective molecular prediction using only WSIs at inference. Through extensive evaluation across 49 molecular oncology tasks using 11,361 cases from 20 cohorts, PathLUPI demonstrates superior performance compared to conventional methods trained solely on WSIs. Crucially, it achieves an area under the receiver operating characteristic curve of at least 0.80 across 18 biomarker prediction and molecular subtyping tasks, and a concordance index of at least 0.70 across survival cohorts spanning five major cancer types. Moreover, PathLUPI embeddings reveal distinct cellular morphological signatures associated with specific genotypes, whose spatial fidelity is substantiated in representative high-resolution spatial transcriptomics samples. By effectively encoding molecular context to refine WSI representations, PathLUPI offers a strategy to bridge molecular insights with routine pathology workflows for wider clinical application.",
-    "journal": "Nature Communications",
-    "doi": "10.1038/s41467-026-78947-2",
-    "date": "2026-11-02",
-    "authors": "Jin C, Zhou F, Yu Y, Ma J, Wang Y, Xu Y, Zhou H, Jiang H, Luo L, Mao L, He Z, Zhang X, Zhang J, Chan RCK, Yao H, Chen H.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/43145068",
-    "preprint": false,
-    "review": false,
-    "pmcid": "PMC13841979",
-    "pmid": "43145068",
-    "metadata_source_url": "",
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "bioinformatics_method_or_resource",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "genome",
-        "inference",
-        "prediction",
-        "transcriptomic"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "genom",
-          "genome",
-          "genomic",
-          "transcript"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "collection_order": 6270,
-    "collected_at": "2026-12-20T00:55:33.536097+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "Europe PMC bioinformatics"
-    ],
-    "first_seen": "2026-12-20",
-    "related_dois": [
-      "10.1038/s41467-026-78947-2"
-    ],
-    "translation": {
-      "title": {
-        "hash": "ae29977c3f18c7dde73669c862f9e7bd376dda2cf956b3f653874e171f7f79e7",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T01:30:33.310712+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "19868a62015d37df355a0a2909d8be3855152df6c6bc1ee37634b5f95cc02f3e",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T01:30:33.310712+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "ゲノムアンカー型基盤モデル埋め込みは、組織画像からの分子予測を向上させる。",
-    "abstract_ja": "精密腫瘍学には正確な分子知見が求められるが、ゲノミクスからこれらを直接得ることは、広範な臨床応用においてコストと時間を要する。ルーチンの全スライド画像（WSI）から複雑な分子特徴や患者の予後を直接予測することは、現在の深層学習手法にとって依然として大きな課題である。本研究では、学習時にトランスクリプトームの特権情報を利用してゲノムアンカー型の組織学的埋め込みを抽出し、推論時にはWSIのみを用いて効果的な分子予測を可能にするPathLUPIを提案する。20のコホートから得られた11,361例を用いた49の分子腫瘍学タスクにわたる広範な評価により、PathLUPIはWSIのみで学習させた従来手法よりも優れた性能を示すことが明らかとなった。特筆すべきは、18のバイオマーカー予測および分子サブタイピングタスクにおいて少なくとも0.80の受信者動作特性曲線下面積を達成し、5つの主要ながん種にわたる生存コホートにおいて少なくとも0.70の一致指数を達成した点である。さらに、PathLUPIの埋め込みは、特定の遺伝子型に関連する明確な細胞形態学的シグネチャーを明らかにしており、その空間的忠実性は代表的な高解像度空間トランスクリプトミクスサンプルによって実証されている。分子コンテキストを効果的にエンコードしてWSI表現を精緻化することで、PathLUPIは分子知見とルーチンの病理ワークフローを橋渡しし、より広範な臨床応用を可能にする戦略を提供する。"
-  },
-  {
-    "discovery": [
-      {
-        "source": "Europe PMC bioinformatics",
-        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
-        "scope": "candidate"
-      }
-    ],
-    "publication_types": [
-      "research support, non-u.s. gov't",
-      "research-article",
-      "journal article",
-      "research support, n.i.h., extramural"
-    ],
-    "id": "10.1038/s41467-026-79191-4",
-    "title": "IDPForge: deep learning of proteins with global and local regions of disorder.",
-    "abstract": "Although machine learning has transformed protein structure prediction of folded protein ground states with remarkable accuracy, intrinsically disordered proteins and regions (IDPs/IDRs) are defined by diverse and dynamical structural ensembles that are predicted with low confidence by algorithms such as AlphaFold and RoseTTAFold. We present a machine learning method, IDPForge (Intrinsically Disordered Protein, FOlded and disordered Region GEnerator), that exploits a transformer protein language diffusion model to create all-atom IDP ensembles and IDR ensembles that maintains the folded domains. IDPForge does not require sequence-specific training, back transformations from coarse-grained representations, nor ensemble reweighting. The created IDP/IDR conformational ensembles show good agreement with both NMR and SAXS solution experimental data, and options for biasing with experimental restraints are available if desired. IDPForge with these diverse capabilities facilitates integrative and structural studies for proteins that contain intrinsic disorder, and is available as an open source resource for general use.",
-    "journal": "Nature Communications",
-    "doi": "10.1038/s41467-026-79191-4",
-    "date": "2026-10-30",
-    "authors": "De Castro S, Zhang O, Liu ZH, Forman-Kay JD, Head-Gordon T.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/43113686",
-    "preprint": false,
-    "review": false,
-    "pmcid": "PMC13820681",
-    "pmid": "43113686",
-    "metadata_source_url": "",
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "bioinformatics_method_or_resource",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "gene",
-        "method",
-        "protein"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "gene",
-          "method",
-          "protein"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "collection_order": 6322,
-    "collected_at": "2026-12-20T00:55:33.536097+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "Europe PMC bioinformatics"
-    ],
-    "first_seen": "2026-12-20",
-    "related_dois": [
-      "10.1038/s41467-026-79191-4"
-    ],
-    "translation": {
-      "title": {
-        "hash": "9d5d62ef11d4b0773fb53ae082a9d876a0d228765b21075d52b16a97370507b9",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T01:30:33.310712+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "954c84d135db4411489e58c79f8ac823dcb5355ca53c2eb7aae6fde463ec7288",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T01:30:33.310712+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "IDPForge: 大域的および局所的な無秩序領域を有するタンパク質の深層学習。",
-    "abstract_ja": "機械学習は、折り畳まれたタンパク質の基底状態の構造予測を驚異的な精度で実現したが、本来的に無秩序なタンパク質や領域（IDP/IDR）は、多様かつ動的な構造アンサンブルによって定義されており、AlphaFoldやRoseTTAFoldといったアルゴリズムでは信頼度が低く予測される。本研究では、Transformer型タンパク質言語拡散モデルを活用して、全原子レベルのIDPアンサンブルおよび折り畳みドメインを保持するIDRアンサンブルを構築する機械学習手法IDPForge（Intrinsically Disordered Protein, FOlded and disordered Region GEnerator）を提案する。IDPForgeは、配列特異的な学習や、粗視化表現からの逆変換、あるいはアンサンブルの再重み付けを必要としない。構築されたIDP/IDRコンフォメーションアンサンブルは、NMRおよびSAXS溶液の実験データの双方と良好な一致を示し、必要に応じて実験的な制約によるバイアス付与のオプションも利用可能である。こうした多様な機能を備えたIDPForgeは、本来的に無秩序な構造を持つタンパク質の統合的・構造的研究を容易にし、汎用的なオープンソースリソースとして提供されている。"
-  },
-  {
-    "discovery": [
-      {
-        "source": "Europe PMC bioinformatics",
-        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
-        "scope": "candidate"
-      }
-    ],
-    "publication_types": [
-      "research-article",
-      "journal article"
-    ],
-    "id": "10.1093/bib/bbag637",
-    "title": "G4SAINT enables interpretable prediction of RNA G-quadruplex binding proteins across the human proteome via domain-guided learning.",
-    "abstract": "RNA G-quadruplexes (RG4s) are noncanonical four-stranded RNA structures that regulate post-transcriptional processes and are linked to multiple diseases, yet identifying their binding proteins remains experimentally challenging and computationally limited. Here, we present G4SAINT, a deep learning framework that predicts RG4-binding potential directly from protein sequence, structural, and domain-guided features. G4SAINT integrates residue-level embeddings from protein language models with graph neural networks and domain-guided attention to capture complementary signals across modalities. Across multiple benchmarks, G4SAINT outperforms existing approaches and accurately highlights regions associated with RG4 recognition. By leveraging multi-task learning across related binding prediction tasks, it enables scalable application to large, uncharacterized human proteomes. Overall, G4SAINT provides a robust and extensible approach for systematic discovery of RG4-binding proteins, offering new opportunities for understanding RNA-protein interactions and identifying potential therapeutic targets. Our code and datasets are available at: https://github.com/o-nwn-o/G4SAINT.",
-    "journal": "Briefings in Bioinformatics",
-    "doi": "10.1093/bib/bbag637",
-    "date": "2026-11-01",
-    "authors": "Weng N, Xiong D, Shu H, Tao T, Sun X.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/43055515",
-    "preprint": false,
-    "review": false,
-    "pmcid": "PMC13783198",
-    "pmid": "43055515",
-    "metadata_source_url": "",
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "bioinformatics_method_or_resource",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "RNA",
-        "framework",
-        "prediction",
-        "protein",
-        "proteome",
-        "sequence"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "transcript"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "collection_order": 6294,
-    "collected_at": "2026-12-20T00:55:33.536097+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "Europe PMC bioinformatics"
-    ],
-    "first_seen": "2026-12-20",
-    "related_dois": [
-      "10.1093/bib/bbag637"
-    ],
-    "translation": {
-      "title": {
-        "hash": "3313146287e732424cafc66af0268b723aa4a3063ce692f7f2691b5c385efd1f",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T01:30:33.310712+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "b85a3c1f27583f6ad5013ebd84fc0cd40487a7911a6f44bc22e08097ccfceb33",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T01:30:33.310712+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "G4SAINTは、ドメイン誘導型学習により、ヒトプロテオーム全域におけるRNA G-四重鎖結合タンパク質の解釈可能な予測を可能にする。",
-    "abstract_ja": "RNA G-四重鎖（RG4）は、転写後プロセスを調節し、複数の疾患に関連する非正準的な4本鎖RNA構造であるが、その結合タンパク質の同定は依然として実験的に困難であり、計算資源にも限りがある。本研究では、タンパク質配列、構造、およびドメイン誘導型特徴量からRG4結合能を直接予測する深層学習フレームワークG4SAINTを提案する。G4SAINTは、タンパク質言語モデルによる残基レベルの埋め込み表現を、グラフニューラルネットワークおよびドメイン誘導型アテンションと統合することで、モダリティを横断した相補的なシグナルを捉える。複数のベンチマークにおいて、G4SAINTは既存の手法を凌駕し、RG4認識に関連する領域を正確に抽出する。関連する結合予測タスクにわたるマルチタスク学習を活用することで、未解析の大規模なヒトプロテオームへのスケーラブルな適用を可能にする。総じて、G4SAINTはRG4結合タンパク質の系統的な発見のための堅牢かつ拡張可能なアプローチを提供し、RNA-タンパク質相互作用の理解と潜在的な治療標的の同定に新たな機会をもたらす。本研究のコードおよびデータセットは、https://github.com/o-nwn-o/G4SAINT で公開されている。"
-  },
-  {
-    "discovery": [
-      {
-        "source": "Europe PMC bioinformatics",
-        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
-        "scope": "candidate"
-      }
-    ],
-    "publication_types": [
-      "research-article",
-      "journal article"
-    ],
-    "id": "10.1093/bib/bbag665",
-    "title": "PathoGenCVFM: integrating multi-source biological data via a cross-view-aware feature fusion model for pathogenic gene prediction.",
-    "abstract": "Integrating multi-source biological data for pathogenic gene prediction is of significance for disease treatment and drug discovery. However, possible noise accumulation and information mismatch in \"direct data integration\" will directly affect the prediction performance, while most feature fusion-based methods integrate multi-source data by simple feature fusion like feature concatenation or neural network, which lack the in-depth exploration of potential interaction patterns that different data sources at the level of disease-gene association (DGA). To overcome the above limitations, we propose an end-to-end cross-view-aware feature fusion model (PathoGenCVFM) for pathogenic gene prediction from multi-source biological data. In this model, to avoid the possible negative impact like \"direct data integration\", independent feature learners are designed for different data sources. Meanwhile, a view-aware mechanism-based diffusion model (VAM-based DM) is designed to uniformly manage these feature learners and accurately align the deep interaction between every data source. Unlike simply using feature concatenation or neural networks, VAM-based DM can fuse multi-source feature during the restoration of DGA where DGA always serves as the anchor for feature fusion, ensuring the underlying consistency at the level of pathogenic gene prediction. Moreover, a cross-view contrastive augmentation is designed to enhance the fusion features. Finally, the inner product between gene and disease's fusion features is calculated as the score of pathogenic gene prediction. A series of experiments, including ablation experiment, visualization, and case study, demonstrate the effectiveness of PathoGenCVFM.",
-    "journal": "Briefings in Bioinformatics",
-    "doi": "10.1093/bib/bbag665",
-    "date": "2026-11-01",
-    "authors": "Sun XG, Yu ZG, Lin X.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/43131129",
-    "preprint": false,
-    "review": false,
-    "pmcid": "PMC13832480",
-    "pmid": "43131129",
-    "metadata_source_url": "",
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "bioinformatics_method_or_resource",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "biological data",
-        "gene",
-        "prediction"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "biological data",
-          "gene",
-          "prediction"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "collection_order": 6223,
-    "collected_at": "2026-12-20T00:55:33.536097+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "Europe PMC bioinformatics"
-    ],
-    "first_seen": "2026-12-20",
-    "related_dois": [
-      "10.1093/bib/bbag665"
-    ],
-    "translation": {
-      "title": {
-        "hash": "e16eabe99e2bc42360b6715c959ae92ed4f6534eca74de91000449d90dd99314",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T01:27:47.769828+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "27da89dee3385e381955402c657a9f11b828bdf5dc2e52be414055f8d690c997",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T01:27:47.769828+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "PathoGenCVFM: 病原性遺伝子予測に向けた、クロスビュー認識型特徴量融合モデルによるマルチソース生物学的データの統合。",
-    "abstract_ja": "多ソース生物学的データの統合による病原性遺伝子予測は、疾患治療や創薬において重要な意義を持つ。しかし、「直接的なデータ統合」において生じ得るノイズの蓄積や情報の不整合は、予測性能に直接的な影響を及ぼす。また、特徴量融合に基づく手法の多くは、特徴量の連結やニューラルネットワークといった単純な特徴量融合によって多ソースデータを統合しており、疾患-遺伝子関連（DGA）レベルにおける異なるデータソース間の潜在的な相互作用パターンの深い探索が不足している。上述の限界を克服するため、我々は多ソース生物学的データからの病原性遺伝子予測に向けたエンドツーエンドのクロスビュー認識型特徴量融合モデル（PathoGenCVFM）を提案する。本モデルでは、「直接的なデータ統合」のような潜在的な悪影響を回避するため、異なるデータソースごとに独立した特徴量学習器を設計している。同時に、ビュー認識メカニズムに基づく拡散モデル（VAM-based DM）を設計し、これらの特徴量学習器を統一的に管理することで、各データソース間の深い相互作用を正確に整合させる。単に特徴量の連結やニューラルネットワークを用いるのとは異なり、VAM-based DMはDGAの復元過程において多ソース特徴量を融合させることができ、DGAが常に特徴量融合のアンカーとして機能することで、病原性遺伝子予測レベルにおける根本的な一貫性を確保する。さらに、融合特徴量を強化するためにクロスビュー対照拡張（cross-view contrastive augmentation）を設計した。最後に、遺伝子と疾患の融合特徴量の内積を病原性遺伝子予測のスコアとして算出する。アブレーション実験、可視化、およびケーススタディを含む一連の実験により、PathoGenCVFMの有効性を実証する。"
-  },
-  {
-    "discovery": [
-      {
-        "source": "Europe PMC bioinformatics",
-        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
-        "scope": "candidate"
-      }
-    ],
-    "publication_types": [
-      "research-article",
-      "journal article"
-    ],
-    "id": "10.1093/bib/bbag686",
-    "title": "NHGBLUP: a nonlinear genomic relationship framework for accurate prediction of complex traits across species.",
-    "abstract": "Genomic best linear unbiased prediction (GBLUP) is one of the most widely used methods for genomic prediction because of its simplicity and robust prediction performance. However, its reliance on a linear genomic relationship matrix may limit its ability to capture complex genomic relationships, thereby limiting prediction accuracy. In this study, we propose nonlinear hybrid genomic best linear unbiased prediction (NHGBLUP) as an extension of GBLUP that introduces a nonlinear hybrid genomic relationship matrix through a nonlinear transformation of genomic relationships. The performance of NHGBLUP and its dominance counterpart (NHGDBLUP) is evaluated using simulated populations with different heritabilities and dominance levels, together with 12 real datasets from livestock, crops, mice, and aquaculture species. In simulated populations, NHGBLUP significantly improved prediction accuracy over GBLUP, with increases of 11.82%-18.34%, whereas NHGDBLUP improved prediction accuracy over GDBLUP by 2.75%-3.61% across different genetic scenarios. Compared with the nonlinear kernel-based method reproducing kernel Hilbert space (RKHS), NHGBLUP outperformed RKHS at higher nonlinear weighting coefficients (α ≥ 0.7), while NHGDBLUP consistently achieved higher prediction accuracies across different genetic scenarios. Across real datasets, NHGBLUP improved prediction accuracy by 4.94%, 3.37%, 3.69%, and 5.32% in pigs, mice, maize, and fish, respectively. NHGDBLUP showed more stable performance across different nonlinear weighting coefficients and maintained prediction unbiasedness comparable to GDBLUP. Overall, NHGBLUP provides a readily implementable extension of GBLUP that enhances genomic prediction across diverse species and genetic architectures, offering a practical tool for genomic selection in animal and plant breeding.",
-    "journal": "Briefings in Bioinformatics",
-    "doi": "10.1093/bib/bbag686",
-    "date": "2026-11-01",
-    "authors": "Song H, Zhang J, Tang H, Zhang Q, Hu H.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/43183204",
-    "preprint": false,
-    "review": false,
-    "pmcid": "PMC13865981",
-    "pmid": "43183204",
-    "metadata_source_url": "",
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "bioinformatics_method_or_resource",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "framework",
-        "genomic",
-        "prediction"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "genom",
-          "genomic"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "collection_order": 6277,
-    "collected_at": "2026-12-20T00:55:33.536097+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "Europe PMC bioinformatics"
-    ],
-    "first_seen": "2026-12-20",
-    "related_dois": [
-      "10.1093/bib/bbag686"
-    ],
-    "translation": {
-      "title": {
-        "hash": "1f8d814ed72e5f5c448a11af77c785a77f5769cffda25c1eb5f6582a4c08c2de",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T01:30:33.310712+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "c64346598c96dfc619d99a44624448c3302cdbb72b50a5bfb01d38335f7a6dbf",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T01:30:33.310712+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "NHGBLUP：種間における複雑な形質の高精度な予測のための非線形ゲノム関係フレームワーク。",
-    "abstract_ja": "ゲノム最良線形不偏予測（GBLUP）は、その簡便さと頑健な予測性能により、ゲノム予測において最も広く用いられている手法の一つである。しかし、線形ゲノム関係行列に依存しているため、複雑なゲノム関係を捉える能力が制限され、結果として予測精度が低下する可能性がある。本研究では、ゲノム関係の非線形変換を通じて非線形ハイブリッドゲノム関係行列を導入する、GBLUPの拡張手法として非線形ハイブリッドゲノム最良線形不偏予測（NHGBLUP）を提案する。NHGBLUPおよびその優性対応手法（NHGDBLUP）の性能を、異なる遺伝率および優性レベルを持つシミュレーション集団と、家畜、作物、マウス、および水産養殖種からなる12の実データセットを用いて評価した。シミュレーション集団において、NHGBLUPはGBLUPと比較して予測精度を有意に向上させ、11.82%～18.34%の向上を示した。一方、NHGDBLUPは異なる遺伝的シナリオにおいて、GDBLUPよりも予測精度を2.75%～3.61%向上させた。非線形カーネルベースの手法である再現カーネルヒルベルト空間（RKHS）と比較して、NHGBLUPは非線形重み係数が高い場合（α ≥ 0.7）にRKHSを上回り、NHGDBLUPは異なる遺伝的シナリオにわたって一貫してより高い予測精度を達成した。実データセットにおいては、NHGBLUPはブタ、マウス、トウモロコシ、および魚類において、それぞれ4.94%、3.37%、3.69%、および5.32%の予測精度向上を示した。NHGDBLUPは異なる非線形重み係数においてより安定した性能を示し、GDBLUPに匹敵する予測の不偏性を維持した。総じて、NHGBLUPはGBLUPの容易に実装可能な拡張手法であり、多様な種や遺伝的構造にわたるゲノム予測を強化するものであり、動物および植物の育種におけるゲノム選抜のための実用的なツールを提供する。"
-  },
-  {
-    "discovery": [
-      {
-        "source": "Europe PMC bioinformatics",
-        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
-        "scope": "candidate"
-      }
-    ],
-    "publication_types": [
-      "journal article"
-    ],
-    "id": "10.1093/bioinformatics/btag868",
-    "title": "t2pmhc: a structure-informed graph neural network to predict TCR-pMHC binding.",
-    "abstract": "MotivationMapping of T cell receptors (TCRs) to their cognate MHC-presented peptides (pMHC) is central for the development of precision immunotherapies and vaccine design. However, accurate prediction of TCR affinity to peptide antigens remains an open challenge. Most approaches rely solely on sequence information, although increasing evidence suggests that TCR-pMHC binding is primarily determined by three-dimensional structural interactions within the TCR-pMHC complex. Consequently, sequence-based methods often fail to generalize to peptides not included in the training data (unseen peptides).ResultsHere we introduce t2pmhc, a structure-based graph neural network framework for predicting TCR-pMHC binding using predicted TCR-pMHC complex structures. We evaluated a Graph Convolutional Network (GCN) and a Graph Attention Network, both performing competitively with existing methods on seen peptides while demonstrating improved generalization to unseen peptides across a variety of public datasets. Evaluation with crystallographic structures yields high-confidence predictions, indicating that structure-prediction accuracy currently is the principal limitation of structure-based models. Analysis of node attention patterns in t2pmhc-GCN reveals biologically consistent patterns, assigning high attention to the peptide and the CDR3 regions. Within the peptide sequence, canonical MHC anchor residues are consistently downweighted, whereas potential TCR-binding residues are upweighted. These findings establish t2pmhc as a structure-informed framework for TCR-pMHC binding prediction, improving generalization to unseen antigens, a step toward integrating TCR repertoire sequencing into vaccine design and immunotherapy.Availability and implementationt2pmhc is available on GitHub (https://github.com/qbic-pipelines/t2pmhc). It is distributed via the Python Package Index (https://pypi.org/project/t2pmhc).",
-    "journal": "Bioinformatics",
-    "doi": "10.1093/bioinformatics/btag868",
-    "date": "2026-11-01",
-    "authors": "Polster M, Stadelmaier J, De Gottardi R, Ball E, Scheid J, Bauer J, Nelde A, Claassen M, Dubbelaar ML, Walz JS, Nahnsen S.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/43159472",
-    "preprint": false,
-    "review": false,
-    "pmcid": "",
-    "pmid": "43159472",
-    "metadata_source_url": "",
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "framework",
-        "gene",
-        "method",
-        "sequence"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "framework",
-          "gene",
-          "method",
-          "sequence"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "collection_order": 6278,
-    "collected_at": "2026-12-20T00:55:33.536097+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "Europe PMC bioinformatics"
-    ],
-    "first_seen": "2026-12-20",
-    "related_dois": [
-      "10.1093/bioinformatics/btag868"
-    ],
-    "translation": {
-      "title": {
-        "hash": "dbe9426518672cf50f5e4ad2eb13c95dbbb7808410f92c79f115bd82650427f2",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T01:27:47.769828+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "a632ffbb7144370779369ccf024efdde2678834bacf0f6e7d3fd512605cb1598",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T01:27:47.769828+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "t2pmhc: TCR-pMHC結合を予測する構造情報に基づくグラフニューラルネットワーク。",
-    "abstract_ja": "T細胞受容体（TCR）とそのコグネイトであるMHC提示ペプチド（pMHC）のモチベーションマッピングは、精密免疫療法の開発およびワクチン設計において中核的な役割を担う。しかし、ペプチド抗原に対するTCR親和性の正確な予測は、依然として未解決の課題である。ほとんどの手法は配列情報のみに依存しているが、TCR-pMHC結合は主にTCR-pMHC複合体内の三次元構造相互作用によって決定されることを示唆する証拠が増えている。その結果、配列ベースの手法は、学習データに含まれていないペプチド（未知ペプチド）への汎化に失敗することが多い。結果本稿では、予測されたTCR-pMHC複合体構造を用いてTCR-pMHC結合を予測する構造ベースのグラフニューラルネットワークフレームワーク「t2pmhc」を提案する。グラフ畳み込みネットワーク（GCN）とグラフアテンションネットワークを評価したところ、いずれも既知ペプチドにおいては既存手法と同等の性能を示し、一方で多様な公開データセットにおいて未知ペプチドへの汎化性能が向上することが確認された。結晶構造を用いた評価では高い信頼度の予測が得られ、構造予測の精度が現状における構造ベースモデルの主要な限界であることが示された。t2pmhc-GCNにおけるノードアテンションパターンの解析により、ペプチドおよびCDR3領域に高いアテンションを割り当てるという、生物学的に一貫したパターンが明らかになった。ペプチド配列内では、正準なMHCアンカー残基が一貫して重み付けされる一方、潜在的なTCR結合残基は重み付けされる。これらの知見により、t2pmhcはTCR-pMHC結合予測のための構造情報に基づくフレームワークとして確立され、未知抗原への汎化性能が向上した。これは、TCRレパトアシーケンシングをワクチン設計および免疫療法に統合するための一歩となる。利用可能性と実装t2pmhcはGitHub（https://github.com/qbic-pipelines/t2pmhc）で公開されている。また、Python Package Index（https://pypi.org/project/t2pmhc）を通じて配布されている。"
-  },
-  {
-    "discovery": [
-      {
-        "source": "Europe PMC bioinformatics",
-        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
-        "scope": "candidate"
-      }
-    ],
-    "publication_types": [
-      "preprint"
-    ],
-    "id": "10.64898/2026.11.03.763968",
-    "title": "Where single-cell foundation models help: a public-data benchmark of annotation, in silico perturbation and gene regulatory inference",
-    "abstract": "Single-cell foundation models (FMs) are proposed as general tools for cell-type annotation, in silico perturbation and gene-regulatory-network inference. We benchmarked five FMs (scGPT, Geneformer V1 and V2, Nicheformer, scFoundation), five newer FMs including CellGemma, CellOracle, supervised perturbation models and task-matched baselines on public data from cell-line and primary T cell Perturb-seq screens to a brain organoid screen, the developing mouse cortex and lung cancer biopsies, under a plan fixed in advance. FMs helped most when labels were transferred across species: Nicheformer reached 0.98 accuracy from human to mouse lung, above every baseline (at most 0.94), and fine-tuned Geneformer V2 reached macro-F1 0.88 from mouse to human, against at most 0.74. In K562, zero-shot perturbations captured the direction of real responses (up to 76%), Geneformer V2 tracked CRISPRa effect sizes with its overexpression protocol (ρ = 0.30), and its networks recovered tumour differential expression better than co-expression. Within a species, FM embeddings did not exceed principal components. In silico deletions followed target expression and, across seven screens with replicate-level ground truth, met the predefined criterion in none of 81 tests, nor did CellGemma’s generated responses (0 of 9 external tests), although K562 and RPE1 effects replicated between libraries. In contrast, gene vectors of seven of eight FMs, including three newer models, added to expression features, predicted which knockdowns have large effects in an independent genome-wide K562 screen (ρ between 0.34 and 0.44, against 0.26 with expression alone). We release the benchmark and its checks as the fmaudit package. Key Points • Five single-cell foundation models, a GRN-based simulator, supervised perturbation models including STATE, the generative model CellGemma and non-foundation baselines were compared on annotation, perturbation and GRN inference across cell lines, primary cells, genome-scale CRISPRi screens in primary T cells, a public organoid CRISPR screen, an in vivo mouse cortex screen and human tumour biopsies, all from public data. • Foundation models were most useful for transferring cell-type labels across species. From human to mouse Nicheformer exceeded every baseline, and fine-tuned Geneformer V2 did so from mouse to human. Within a species principal components matched or exceeded every model, also after fine-tuning. • Zero-shot in silico perturbations captured the direction of real K562 responses for several models, and with its native overexpression protocol Geneformer V2 also tracked CRISPRa effect sizes. In an organoid screen and in the mouse cortex, predicted knockout effects followed target expression and were no larger than those of expression-matched control genes. In genome-scale screens of primary CD4 T cells, K562 and RPE1, predicted effect sizes did not exceed target expression or the number of perturbed cells, although the measured effects replicated well in the two cell lines, and their shifts pointed towards the real response of the deleted gene only faintly (2 of 20 tests). The gene vectors that FMs learn, however (seven of eight models tested, including three newer ones), predicted which knockdowns have large effects beyond expression, as confirmed on an independent genome-wide K562 screen, and remained informative over STRING degree in a robustness analysis. CellGemma, a generative model fine-tuned on perturbation screens, met the rule in none of 9 tests outside its training screens, whereas its gene vectors added to expression features in primary T cells. • With patient-level ground truth, Geneformer V2 networks recovered tumour differential expression better than co-expression. Against measured perturbation effects in neural tissue, no model exceeded naive predictors such as the number of perturbed cells, and the measured effects themselves replicated only partly between libraries. • Benchmarks of single-cell foundation models should include task-matched simple baselines, replicate-level ground truth, permutation nulls within cell type and an expression-matched control for in silico knockouts. We release the baselines, checks and specificity test as the fmaudit package, with the permutation null as an analysis script.",
-    "journal": "",
-    "doi": "10.64898/2026.11.03.763968",
-    "date": "2026-11-04",
-    "authors": "Cupaioli F, Merelli I.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/PPR/PPR1358663",
-    "preprint": true,
-    "review": false,
-    "pmcid": "",
-    "pmid": "",
-    "metadata_source_url": "",
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "bioinformatics_method_or_resource",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "annotation",
-        "benchmark",
-        "gene",
-        "inference"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "annotation",
-          "genom",
-          "genome"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "collection_order": 6259,
-    "collected_at": "2026-12-20T00:55:33.536097+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "Europe PMC bioinformatics"
-    ],
-    "first_seen": "2026-12-20",
-    "related_dois": [
-      "10.64898/2026.11.03.763968"
-    ],
-    "translation": {
-      "title": {
-        "hash": "b5475cd58b3ce9de79ce1c99bb7b85da2c9e1ad7ae07b3c5c499ecf5a8105d37",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T01:33:17.933800+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "3c852475cbfd207972d9b3eeb177fc7df74de0fe98b43004d6278b10332899a3",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T01:33:17.933800+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "シングルセル基盤モデルが有用となる領域：アノテーション、in silico摂動、および遺伝子調節推論に関する公開データベンチマーク",
-    "abstract_ja": "シングルセル基盤モデル（FM）は、細胞種アノテーション、in silico摂動、および遺伝子調節ネットワーク推論のための汎用的なツールとして提案されている。我々は、事前に定めた計画に基づき、細胞株および初代T細胞のPerturb-seqスクリーニングから、脳オルガノイドスクリーニング、発達期マウス皮質、および肺がん生検に至る公開データを用いて、5つのFM（scGPT、Geneformer V1およびV2、Nicheformer、scFoundation）、CellGemmaを含む5つの新規FM、教師あり摂動モデル、およびタスクマッチ済みベースラインのベンチマーク評価を行った。FMが最も有用であったのは、種をまたいでラベルを転移させる場合であった。Nicheformerはヒトからマウス肺への転移において0.98の正解率を達成し、すべてのベースライン（最大0.94）を上回った。また、ファインチューニング済みのGeneformer V2は、マウスからヒトへの転移においてマクロF1スコア0.88を達成し、最大0.74を上回った。K562においては、ゼロショット摂動が実際の応答の方向を（最大76%）捉え、Geneformer V2は過剰発現プロトコルを用いてCRISPRaの効果量を追跡し（ρ = 0.30）、そのネットワークは共発現よりも腫瘍の発現変動をより良好に復元した。同一種内では、FMの埋め込み表現は主成分を上回らなかった。in silico欠損は標的発現に従い、レプリケートレベルのグラウンドトゥルースを用いた7つのスクリーニングにおいて、81件のテストのいずれにおいても事前に定義された基準を満たさず、CellGemmaが生成した応答（外部テスト9件中0件）も同様であったが、K562およびRPE1の効果はライブラリ間で再現された。対照的に、3つの新規モデルを含む8つのFMのうち7つの遺伝子ベクトルは、発現特徴量を補完し、独立したゲノムワイドK562スクリーニングにおいてどのノックダウンが大きな効果を持つかを予測した（ρは0.34から0.44の間であり、発現のみの場合の0.26に対し高い値を示した）。我々は、このベンチマークとそのチェック機能をfmauditパッケージとして公開する。要点 • 5つのシングルセル基盤モデル、GRNベースのシミュレータ、STATEを含む教師あり摂動モデル、生成モデルであるCellGemma、および非基盤ベースラインを、すべて公開データを用い、細胞株、初代細胞、初代T細胞におけるゲノムスケールのCRISPRiスクリーニング、公開オルガノイドCRISPRスクリーニング、in vivoマウス皮質スクリーニング、およびヒト腫瘍生検にわたるアノテーション、摂動、およびGRN推論において比較した。 • 基盤モデルは、種をまたいで細胞種ラベルを転移させる際に最も有用であった。ヒトからマウスへのNicheformerはすべてのベースラインを上回り、ファインチューニング済みのGeneformer V2はマウスからヒトへの転移において同様の結果を示した。同一種内では、ファインチューニング後であっても、主成分はすべてのモデルと同等か、あるいはそれを上回った。 • ゼロショットのin silico摂動は、いくつかのモデルにおいて実際のK562応答の方向を捉え、Geneformer V2はネイティブの過剰発現プロトコルを用いてCRISPRaの効果量を追跡した。オルガノイドスクリーニングおよびマウス皮質において、予測されたノックアウト効果は標的発現に従い、発現が一致した対照遺伝子の効果よりも大きくはなかった。初代CD4 T細胞のゲノムスケールスクリーニング（K562およびRPE1）では、予測された効果量は標的発現や摂動細胞数を超えなかったが、測定された効果は2つの細胞株で良好に再現され、そのシフトは欠損遺伝子の実際の応答をわずかに示すにとどまった（20件のテスト中2件）。しかし、FMが学習する遺伝子ベクトル（テストした8つのモデルのうち7つ、うち3つは新規モデル）は、独立したゲノムワイドK562スクリーニングで確認されたように、発現を超えてどのノックダウンが大きな効果を持つかを予測し、ロバスト性解析においてもSTRING度を超えて有用な情報を保持していた。摂動スクリーニングでファインチューニングされた生成モデルであるCellGemmaは、トレーニングスクリーニング以外の9つのテストのいずれにおいてもこのルールを満たさなかったが、一方でその遺伝子ベクトルは初代T細胞において発現特徴量を補完した。 • 患者レベルのグラウンドトゥルースを用いた場合、Geneformer V2のネットワークは共発現よりも腫瘍の発現変動をより良好に復元した。神経組織における測定された摂動効果に対し、摂動細胞数などの単純な予測子を上回るモデルはなく、測定された効果自体もライブラリ間で部分的にしか再現されなかった。 • シングルセル基盤モデルのベンチマークには、タスクマッチ済みの簡易ベースライン、レプリケートレベルのグラウンドトゥルース、細胞種内での置換ヌル、およびin silicoノックアウトのための発現一致対照を含めるべきである。我々は、ベースライン、チェック機能、および特異性テストをfmauditパッケージとして公開し、置換ヌルを解析スクリプトとして提供する。"
-  },
-  {
-    "id": "10.1186/s13059-026-04390-7",
-    "title": "A modality gap in personal-genome prediction by sequence-to-function models",
-    "abstract": "Sequence-to-function models predict regulatory activity accurately, but their performance on personal genomes varies across modalities. We benchmark AlphaGenome and Flashzoi against cis-genotype baselines for gene expression and chromatin accessibility. AlphaGenome approaches the baseline for accessibility but remains substantially weaker for expression, including in a matched analysis of 94 lymphoblastoid cell lines. Regulatory distance is associated with prediction difficulty, while repeat-associated estimates remain imprecise. These findings reveal a persistent modality gap and motivate further investigation of distal regulatory integration and RNA-specific processes.",
-    "journal": "Genome Biology",
-    "doi": "10.1186/s13059-026-04390-7",
-    "date": "2026-12-19",
-    "authors": "",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://link.springer.com/article/10.1186/s13059-026-04390-7",
-    "abstract_source": "rss",
-    "preprint": false,
-    "topic_filter": {
-      "accepted": true,
-      "reason": "bioinformatics_method_or_resource",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "genome",
-        "prediction",
-        "sequence"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "genom",
-          "genome"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "discovery": [
-      {
-        "source": "https://link.springer.com/search.rss?facet-journal-id=13059",
-        "query": "RSS feed",
-        "scope": "candidate"
-      }
-    ],
-    "collection_order": 7223,
-    "collected_at": "2026-12-20T01:06:09.246919+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "https://link.springer.com/search.rss?facet-journal-id=13059"
-    ],
-    "first_seen": "2026-12-20",
-    "related_dois": [
-      "10.1186/s13059-026-04390-7"
-    ],
-    "translation": {
-      "title": {
-        "hash": "e7838887783aaea7c22ac692caf8bc118108a09d60ae68075ae6d1fd9fbbfa63",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T01:27:47.769828+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "990fe089149947fc9b67ab6cab9a653d45c5493ffad460842422424e6e2295cb",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T01:27:47.769828+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "配列から機能へのモデルによるパーソナルゲノム予測におけるモダリティギャップ",
-    "abstract_ja": "シーケンス・トゥ・ファンクションモデルは調節活性を正確に予測するが、その性能は個人ゲノムにおいてモダリティごとに異なる。本研究では、遺伝子発現およびクロマチンアクセシビリティについて、AlphaGenomeおよびFlashzoiをシス遺伝子型のベースラインと比較評価した。AlphaGenomeはアクセシビリティに関してはベースラインに迫るものの、94種類のリンパ芽球様細胞株を用いたマッチング解析を含め、発現に関しては依然として著しく劣る。調節距離は予測の困難度と関連しており、反復関連の推定値は依然として不正確である。これらの知見は、根強いモダリティ間の格差を明らかにしており、遠位調節統合およびRNA特異的なプロセスに関するさらなる調査を促すものである。"
-  },
-  {
-    "id": "10.64898/2026.12.18.775384",
-    "title": "RNA-templated gene synthesis converges on membrane depolarization for antiviral defense",
-    "abstract": "Defense-associated reverse transcriptase 2 (DRT2) uses rolling-circle reverse transcription to synthesize protein-coding genes from a non-coding RNA template, revealing a new layer of genome coding capacity. While this mechanism explains how genomes generate protein-coding genes that are absent from chromosomal DNA, how the resulting Nearly Endless ORFs (NEOs) protect cells from phage remained unknown. Here, we develop a clade-aware discovery strategy that identifies nearly 2,000 NEOs spanning 22 bacterial phyla and defines the architectural principles governing RNA-templated gene synthesis. Despite extraordinary sequence diversity, 29 representative NEOs from across the phylogeny uniformly arrest growth and rapidly kill E. coli, suggesting that they target a conserved physiological vulnerability. Analysis of the Klebsiella pneumoniae NEO reveals a transmembrane-dependent mechanism that couples membrane localization and depolarization to nucleotide triphosphate depletion and cell death, and is required for phage defense. Together, these findings reveal that RNA-templated gene synthesis generates phylogenetically diverse membrane-active effectors that converge on a conserved mechanism of antiviral defense.",
-    "journal": "",
-    "doi": "10.64898/2026.12.18.775384",
-    "date": "2026-12-19",
-    "authors": "Buyukyoruk, M., Wilkinson, R. A., Scott, T., Pandey, S., Jones, G., Nygaard, T. K., Deluca, S., Wiedenheft, B.",
-    "tags": [
-      "微生物ゲノミクス",
-      "微生物進化"
-    ],
-    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775384v1?rss=1",
-    "abstract_source": "rss",
-    "preprint": true,
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "bacteria",
-        "bacterial",
-        "phage"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "DNA",
-          "genom",
-          "genome",
-          "phylogen",
-          "phylogenetic",
-          "phylogeny",
-          "transcript"
-        ],
-        "evolution": [
-          "phylogeny",
-          "phylogenetic"
-        ]
-      },
-      "tags": [
-        "微生物ゲノミクス",
-        "微生物進化"
-      ]
-    },
-    "discovery": [
-      {
-        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
-        "query": "RSS feed",
-        "scope": "candidate"
-      }
-    ],
-    "collection_order": 7224,
-    "collected_at": "2026-12-20T01:06:09.246919+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
-    ],
-    "first_seen": "2026-12-20",
-    "related_dois": [
-      "10.64898/2026.12.18.775384"
-    ],
-    "translation": {
-      "title": {
-        "hash": "8840e83b2626761c582694fe7b5804a8ab52650cb59da632189791ec6898ecce",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T01:33:17.933800+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "0fbd8cee870f618ef05e8b158d23fe35771e47b51004937b45bb9efc90cc790a",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T01:33:17.933800+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "RNA鋳型による遺伝子合成は、抗ウイルス防御のために膜脱分極へと収束する",
-    "abstract_ja": "防御関連逆転写酵素2（DRT2）は、ローリングサークル逆転写を用いて非コードRNAテンプレートからタンパク質コード遺伝子を合成し、ゲノムのコーディング能力の新たな側面を明らかにする。この機構は、ゲノムが染色体DNAには存在しないタンパク質コード遺伝子を生成する仕組みを説明するが、結果として生じるほぼ無限ORF（NEO）がどのようにしてファージから細胞を保護するのかは不明であった。ここで我々は、22の細菌門にわたる2,000近いNEOを同定し、RNAテンプレートによる遺伝子合成を支配する構造的原理を定義する、クレード認識型の探索戦略を開発する。並外れた配列多様性にもかかわらず、系統群全体にわたる29の代表的なNEOは一様に増殖を停止させ、大腸菌を速やかに死滅させることから、保存された生理学的脆弱性を標的としていることが示唆される。肺炎桿菌NEOの解析により、膜局在と脱分極をヌクレオチド三リン酸の枯渇および細胞死に結びつける膜貫通依存性機構が明らかになり、これがファージ防御に必要であることが示された。これらの知見を総合すると、RNAテンプレートによる遺伝子合成は、抗ウイルス防御の保存された機構に収束する、系統的に多様な膜活性エフェクターを生成することが明らかになる。"
-  },
-  {
-    "id": "10.64898/2026.12.18.775109",
-    "title": "The bacterial small protein ZinP is required for efficient ribosome assembly during zinc limitation",
-    "abstract": "Zinc is a metal essential for bacterial physiology. Several ribosomal proteins bind zinc and can serve as intracellular zinc reservoirs. Under zinc-limiting conditions, bacteria remodel their ribosomes by replacing zinc-binding ribosomal proteins with alternative, zinc-independent paralogs. During infection, pathogenic bacteria face host-imposed zinc restriction and have evolved strategies to cope with this deficiency. The small protein ZinP is present in genomes of several pathogenic bacteria, and was shown to be induced in a variety of infection models. In this study, we show that zinP expression is controlled by the transcriptional regulators Zur and AdcR, and is strongly induced under zinc-deficient conditions. Using cryo-electron microscopy, we demonstrate that in Streptococcus pyogenes, ZinP incorporates into the 50S ribosomal subunit and replaces the zinc-binding ribosomal protein bL36. ZinP exhibits a divergent structure from that of bL36, suggesting that these proteins are not paralogs; rather, under zinc limitation, ZinP acts as a functional analog of bL36 to enable the assembly of the 50S subunit. Deletion of zinP in S. pyogenes results in only a moderate phenotype under zinc-limited conditions in vitro and does not significantly affect virulence in mouse infection models. In contrast, deletion of zinP in S. agalactiae results in significant colonization deficiencies in a murine vaginal colonization model and attenuates virulence in a systemic infection model. Together, these findings establish ZinP as a structurally distinct analog of bL36 and reveal the contributions of ZinP to bacterial adaptation during colonization and infection.",
-    "journal": "",
-    "doi": "10.64898/2026.12.18.775109",
-    "date": "2026-12-19",
-    "authors": "Ignatov, D., Faiola, N. A., Lauer, S. M., Nikolov, A., Behler, A., Jimenez, G., Pushlar, N., Wilkening, R., Hahnke, K., Alagesan, K., Kondrot, F., Ahmed-Begrich, R., Shanmuganathan, V., Buerger, J., Hilal, T., Burcham, L., Cook, L., Charpentier, E.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775109v1?rss=1",
-    "abstract_source": "rss",
-    "preprint": true,
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "assembly",
-        "bacteria",
-        "bacterial",
-        "protein"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "assembly",
-          "genom",
-          "genome",
-          "transcript"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "discovery": [
-      {
-        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
-        "query": "RSS feed",
-        "scope": "candidate"
-      }
-    ],
-    "collection_order": 7226,
-    "collected_at": "2026-12-20T06:27:33.429381+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
-    ],
-    "first_seen": "2026-12-20",
-    "related_dois": [
-      "10.64898/2026.12.18.775109"
-    ],
-    "translation": {
-      "title": {
-        "hash": "6a0599bb1e7d158147171c3e3cbd181e4c19abcaed955925ce9bbc9339750769",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T06:49:24.051306+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "64b5bca4fc505de9ee39aaf41b36559b577950ec8f8d686bfcb17506452c45f7",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T06:49:24.051306+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "細菌の低分子タンパク質ZinPは、亜鉛制限下における効率的なリボソーム構築に必要である。",
-    "abstract_ja": "亜鉛は細菌の生理機能に必須の金属である。いくつかのリボソームタンパク質は亜鉛と結合し、細胞内の亜鉛貯蔵庫として機能し得る。亜鉛制限条件下では、細菌は亜鉛結合性リボソームタンパク質を、代替となる亜鉛非依存性パラログに置き換えることでリボソームを再構築する。感染時、病原性細菌は宿主による亜鉛制限に直面し、この欠乏に対処するための戦略を進化させてきた。低分子タンパク質ZinPはいくつかの病原性細菌のゲノムに存在し、さまざまな感染モデルにおいて誘導されることが示されている。本研究では、ZinPの発現が転写調節因子ZurおよびAdcRによって制御されており、亜鉛欠乏条件下で強く誘導されることを示す。クライオ電子顕微鏡法を用いて、Streptococcus pyogenesにおいて、ZinPが50Sリボソームサブユニットに組み込まれ、亜鉛結合性リボソームタンパク質bL36を置換することを実証する。ZinPはbL36とは異なる構造を示し、これらのタンパク質がパラログではないことが示唆される。むしろ、亜鉛制限下では、ZinPはbL36の機能的アナログとして作用し、50Sサブユニットの組み立てを可能にする。S. pyogenesにおけるZinPの欠失は、in vitroの亜鉛制限条件下で中程度の表現型をもたらすのみであり、マウス感染モデルにおける病原性に有意な影響を及ぼさない。対照的に、S. agalactiaeにおけるZinPの欠失は、マウス腟内定着モデルにおいて有意な定着不全を引き起こし、全身感染モデルにおいて病原性を減弱させる。以上の知見を総合すると、ZinPはbL36とは構造的に異なるアナログであることが確立され、定着および感染時の細菌の適応に対するZinPの寄与が明らかになる。"
-  },
-  {
-    "id": "10.64898/2026.12.18.775138",
-    "title": "Erv14 and Svp26 regulate extracellular secreted protein and COPII networks by proximity labeling in Aspergillus niger",
-    "abstract": "The filamentous fungus Aspergillus niger is a cornerstone of protein production, yet the mechanistic basis of its exceptional protein secretion capacity remains incompletely understood, hindering rational strain improvement. Here, we systematically dissect the COPII vesicle trafficking machinery, focusing on both the nine cargo receptors and the core regulatory components SarA and Sec24. Using multiple approaches, including gene deletion, CRISPRi transcriptional repression and TurboID-based proximity labeling proteomics (newly established in A. niger), we systematically uncover the functional landscape of the machinery. Phenotypic screening reveals that five cargo receptors, Erp1, Erp2, Erv14, Svp26 and Emp47, are critical for growth, stress tolerance, and secretion, with Erv14 and Svp26 specifically required for efficient glucoamylase export. Meanwhile, CRISPRi-mediated repression of SarA and Sec24 severely impairs growth and extracellular enzyme production. Integrative transcriptomic and proximity proteomics analyses assign distinct receptor functions: Erp1 links to mitochondrial proteins, Erv14 to membrane protein trafficking, and Svp26 to carbon-source transport. Strikingly, we find that Erp1 and Svp26 preferentially interact with Sec23 over Sec24, revealing an unexpected cargo-receptor interface that diverges from the canonical Sec24-centric adaptor model. Moreover, the secreted protein glucoamylase trafficking depends on ER quality control factors (PdiA, KarA) and Ssp120. Collectively, these findings establish mechanistic nodes for engineering high-efficiency protein secretion in filamentous fungi.",
-    "journal": "",
-    "doi": "10.64898/2026.12.18.775138",
-    "date": "2026-12-19",
-    "authors": "Bi, F., Zheng, J., Ye, Y., Wang, B., PAN, L.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775138v1?rss=1",
-    "abstract_source": "rss",
-    "preprint": true,
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "Aspergillus",
-        "fungi"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "transcript"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "discovery": [
-      {
-        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
-        "query": "RSS feed",
-        "scope": "candidate"
-      }
-    ],
-    "collection_order": 7225,
-    "collected_at": "2026-12-20T06:27:33.429381+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
-    ],
-    "first_seen": "2026-12-20",
-    "related_dois": [
-      "10.64898/2026.12.18.775138"
-    ],
-    "translation": {
-      "title": {
-        "hash": "05fc1fd24c495a4e9d1d9b1567dadb42abd8cd70432fb64ad5bf018d07ef280e",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T06:49:24.051306+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "7f06a6af0fcd27fcb17e244079451a3fb2e2dd602d15e5db85f62b95e0bc68e2",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T06:49:24.051306+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "Erv14およびSvp26は、Aspergillus nigerにおける近接標識により細胞外分泌タンパク質およびCOPIIネットワークを調節する。",
-    "abstract_ja": "糸状菌Aspergillus nigerはタンパク質産生の要であるが、その卓越したタンパク質分泌能の機構的基盤は依然として十分に解明されておらず、合理的な株の改良を妨げている。本研究では、9種類のカーゴ受容体と、中核的な調節因子であるSarAおよびSec24の双方に着目し、COPII小胞輸送機構を系統的に解析した。遺伝子欠失、CRISPRiによる転写抑制、およびTurboIDベースの近接標識プロテオミクス（A. nigerにおいて新たに確立）を含む複数の手法を用い、本機構の機能的ランドスケープを系統的に明らかにした。表現型スクリーニングにより、5種類のカーゴ受容体（Erp1、Erp2、Erv14、Svp26、Emp47）が増殖、ストレス耐性、および分泌に不可欠であり、特にErv14とSvp26は効率的なグルコアミラーゼの輸送に必要であることが明らかになった。一方、CRISPRiによるSarAおよびSec24の抑制は、増殖および細胞外酵素産生を著しく阻害する。統合的なトランスクリプトーム解析および近接プロテオミクス解析により、それぞれ異なる受容体機能が割り当てられた。すなわち、Erp1はミトコンドリアタンパク質に、Erv14は膜タンパク質輸送に、Svp26は炭素源輸送にそれぞれ関与している。特筆すべきは、Erp1とSvp26がSec24よりもSec23と優先的に相互作用することであり、これは従来のSec24中心のアダプターモデルとは異なる、予想外のカーゴ-受容体界面を明らかにしている。さらに、分泌タンパク質であるグルコアミラーゼの輸送は、ER品質管理因子（PdiA、KarA）およびSsp120に依存している。総じて、これらの知見は、糸状菌における高効率なタンパク質分泌を工学的に制御するための機構的ノードを確立するものである。"
-  },
-  {
-    "id": "10.64898/2026.12.18.775171",
-    "title": "The transcription factor network governing Candida albicans CNS infection reveals target organ-distinct functions of canonical virulence regulators.",
-    "abstract": "Candida albicans is one of the most common causes of human mycosis and can affect a wide range of organ systems including liver, spleen, kidney, eye, and brain during disseminated infection. The majority of our knowledge of the mechanisms governing C. albicans dissemination has come from studies of its ability to infect the kidney in mouse models. To expand this knowledge base, we developed a mouse model that improves our ability to study C. albicans brain dissemination through the use of a mouse strain with a reduced ability to clear C. albicans from the brain because it lacks the interleukin 1 receptor. Using this model, we screened a large library of C. albicans transcription factor deletion mutants with a pooled competitive fitness assay to identify 44 transcription factor mutants with reduced fitness in either the brain (10), kidney (5), or both (29). From the set of transcription factor mutants with reduced fitness only in the brain, we found that the regulation of glycolytic metabolism was dependent only on Tye7 in the brain whereas in the kidney it is redundant with Gal4. The biofilm regulator Bcr1 governs initial brain infection through its regulation of a second transcription factor, Ahr1. Our characterization of the role of two canonical regulators of hyphal morphogenesis, Efg1 and Flo8, revealed that they play distinct roles in the brain but similar roles in the kidney. Finally, we show that the Efg1/Flo8 target gene ECE1 (candidalysin), is dispensable for C. albicans dissemination to the kidney and brain, indicating that mechanisms other than hyphae-associated damage must make significant contributions to the ability of C. albicans to disseminate to these target organs.",
-    "journal": "",
-    "doi": "10.64898/2026.12.18.775171",
-    "date": "2026-12-19",
-    "authors": "Wakade, R. S., Ollinger, T., Solis, N., Rakowski, D., Ristow, L. J., Kramara, J., Beattie, S., wellington, m., Filler, S., Krysan, D. J.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775171v1?rss=1",
-    "abstract_source": "rss",
-    "preprint": true,
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "Candida"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "transcript"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "discovery": [
-      {
-        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
-        "query": "RSS feed",
-        "scope": "candidate"
-      }
-    ],
-    "collection_order": 7227,
-    "collected_at": "2026-12-20T06:27:33.429381+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
-    ],
-    "first_seen": "2026-12-20",
-    "related_dois": [
-      "10.64898/2026.12.18.775171"
-    ],
-    "translation": {
-      "title": {
-        "hash": "cb6580a862611c489b4e86a0f36ff1a377af2c6e87a397f4eb9f887072273922",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T06:49:24.051306+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "aed52ff3e3343b8e3e7a56ce2d4de6ff3c8c410c9b1cb0d1aa9c930d30d97157",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T06:49:24.051306+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "Candida albicansの中枢神経系感染を制御する転写因子ネットワークは、古典的な病原性調節因子の標的臓器特異的な機能を明らかにしている。",
-    "abstract_ja": "Candida albicansはヒト真菌症の最も一般的な原因の一つであり、播種感染時には肝臓、脾臓、腎臓、眼、脳を含む広範な臓器系に影響を及ぼし得る。C. albicansの播種を制御するメカニズムに関する知見の大部分は、マウスモデルを用いた腎臓への感染能に関する研究から得られたものである。この知見基盤を拡充するため、我々は、インターロイキン1受容体を欠いているため脳からC. albicansを除去する能力が低下したマウス系統を用い、C. albicansの脳播種の研究を可能にするマウスモデルを開発した。このモデルを用いて、C. albicansの転写因子欠損変異体の膨大なライブラリをプール競争適応度アッセイでスクリーニングし、脳（10例）、腎臓（5例）、あるいはその両方（29例）において適応度が低下した44種類の転写因子変異体を同定した。脳においてのみ適応度が低下した転写因子変異体のセットから、解糖系代謝の調節は脳ではTye7のみに依存しているのに対し、腎臓ではGal4と冗長的であることが判明した。バイオフィルム調節因子Bcr1は、第2の転写因子であるAhr1を調節することで、初期の脳感染を制御している。菌糸形態形成の2つの古典的調節因子であるEfg1およびFlo8の役割を解析した結果、これらは脳では異なる役割を果たすが、腎臓では同様の役割を果たすことが明らかになった。最後に、Efg1/Flo8の標的遺伝子ECE1（カンディダラジン）が、腎臓および脳へのC. albicansの播種において非必須であることを示し、菌糸関連損傷以外のメカニズムが、C. albicansのこれらの標的臓器への播種能に大きく寄与しているはずであることを明らかにした。"
-  },
-  {
-    "discovery": [
-      {
-        "source": "Europe PMC bioinformatics",
-        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
-        "scope": "candidate"
-      }
-    ],
-    "publication_types": [
-      "research-article",
-      "journal article"
-    ],
-    "id": "10.1038/s41467-026-78776-3",
-    "title": "The Emirati pangenome featuring a diploid chromosome-level reference.",
-    "abstract": "Reference genomes are essential for identifying and representing human genomic variation, yet single-genome sequences fail to capture population-specific diversity. We present the Emirati pangenome comprising a trio-based, diploid chromosome-level assembly from deep, multi-platform sequencing data and 57 additional high-quality HiFi sequencing-based chromosome-scale assemblies, 27 of which are trio-based. Haplotypes demonstrate high contiguity (median N50 of 151.9 Mb) and good base accuracy (median QV score of 59.31). Of all assembled chromosomes, 31.8% are telomere-to-telomere (T2T) scaffolds (chromosome-spanning sequences flanked by telomeric repeats at both ends), and 64.3% achieved chromosome-level continuity (single scaffolds spanning an entire chromosome but retaining one or more sequence gaps or lacking a telomeric signature at one or both ends). These assemblies form the foundation of the population-specific pangenome graph of the Emirati Reference Genome Project (ERGP), which captures genomic variation comparable to the globally diverse HPRC reference graph, while covering regionally enriched variation. Applying the ERGP pangenome to short‑read genotyping of an independent Emirati cohort revealed structural variant sites in linkage disequilibrium with phenotype‑associated GWAS variants, demonstrating the value of population-graph-based variant inference. The ERGP reference complements human pangenomes and provides a critical foundation for population-specific genomics and precision medicine in the United Arab Emirates.",
-    "journal": "Nature Communications",
-    "doi": "10.1038/s41467-026-78776-3",
-    "date": "2026-10-20",
-    "authors": "Olbrich M, Mousa M, Wohlers I, Al-Aamri A, Alnaqbi H, Alsuwaidi AH, Manoharan HV, Marzouka NA, Bartels L, Ramachandran SE, Thomas AA, Gasso MP, Almehairbi M, Alameri M, Tay G, Hamoudi R, Ibrahim S, Al Ghaithi N, Alsafar H.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/43052272",
-    "preprint": false,
-    "review": false,
-    "pmcid": "PMC13782551",
-    "pmid": "43052272",
-    "metadata_source_url": "",
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "bioinformatics_method_or_resource",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "assembly",
-        "pangenome",
-        "sequencing"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "assemblies",
-          "assembly",
-          "genom",
-          "genome",
-          "genomic",
-          "pangenom",
-          "pangenome"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "collection_order": 6417,
-    "collected_at": "2026-12-20T13:17:00.140270+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "Europe PMC bioinformatics"
-    ],
-    "first_seen": "2026-12-20",
-    "related_dois": [
-      "10.1038/s41467-026-78776-3"
-    ],
-    "translation": {
-      "title": {
-        "hash": "eab3c9f5e45a97b7dac68f9adcf9ecd73126729b5595e2824dd41cd4533dc801",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T13:51:28.898080+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "d910422fc0d0ce77146fa253d72447ae0772a4caa48ebae1293f1315044b01ee",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T13:51:28.898080+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "二倍体染色体レベルのリファレンスを備えたエミレーツ・パンゲノム。",
-    "abstract_ja": "リファレンスゲノムは、ヒトゲノム変異の同定および表現に不可欠であるが、単一ゲノム配列では集団特異的な多様性を捉えきれない。本研究では、深層マルチプラットフォームシーケンシングデータに基づくトリオベースの二倍体染色体レベルアセンブリと、57件の追加的な高品質HiFiシーケンシングに基づく染色体スケールアセンブリ（うち27件はトリオベース）からなるエミレーツ・パンゲノムを提示する。ハプロタイプは高い隣接性（N50の中央値 151.9 Mb）と良好な塩基精度（QVスコアの中央値 59.31）を示す。アセンブルされた全染色体のうち、31.8%がテロメア間（T2T）スキャフォールド（両端をテロメアリピートが挟む染色体横断的配列）であり、64.3%が染色体レベルの連続性（染色体全体にわたる単一スキャフォールドでありながら、1つ以上の配列ギャップを保持しているか、あるいは一方または両端にテロメアシグネチャーを欠くもの）を達成した。これらのアセンブリは、エミレーツ・リファレンスゲノムプロジェクト（ERGP）の集団特異的パンゲノムグラフの基盤となっており、同グラフは、世界的に多様なHPRCリファレンスグラフに匹敵するゲノム変異を捉えつつ、地域的に濃縮された変異をカバーしている。独立したエミレーツのコホートのショートリードジェノタイピングにERGPパンゲノムを適用したところ、表現型関連GWASバリアントと連鎖不平衡にある構造変異部位が明らかになり、集団グラフに基づく変異推論の有用性が実証された。ERGPリファレンスはヒトパンゲノムを補完するものであり、アラブ首長国連邦における集団特異的ゲノミクスおよび精密医療にとって極めて重要な基盤となる。"
-  },
-  {
-    "discovery": [
-      {
-        "source": "Europe PMC bioinformatics",
-        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
-        "scope": "candidate"
-      }
-    ],
-    "publication_types": [
-      "research support, non-u.s. gov't",
-      "research-article",
-      "journal article"
-    ],
-    "id": "10.1038/s41467-026-79323-w",
-    "title": "Isoform-resolved spatial transcriptomics on a lab-made high-density array via a single-chip NGS-TGS workflow.",
-    "abstract": "Spatial transcriptomics maps gene expression within tissue sections, but dominant short-read approaches have limited ability to resolve full-length transcript structures such as alternative splicing. Long-read sequencing provides transcript-structure information, although its higher sequencing error rates can complicate spatial-barcode identification on high-density arrays. Here, we show a lab-made, high-density spatial transcriptomics system that uses a tri-part combinatorial barcode design to expand barcode capacity and facilitate spatial assignment of long reads. By splitting full-length complementary DNA generated from a single capture chip, the workflow combines high-depth short-read quantification with single-molecule long-read profiling within the same spatial coordinate system. In incompatible tomato-pepper grafts and mouse embryos, the approach identifies spatially localized unannotated isoforms and intron-retention events, and reveals regional differences in isoform usage that are not apparent from gene-level expression alone. Together, this system provides a framework for combining spatial gene-expression quantification with full-length transcript-structure analysis in the same tissue.",
-    "journal": "Nature Communications",
-    "doi": "10.1038/s41467-026-79323-w",
-    "date": "2026-11-01",
-    "authors": "Yue Z, Liu M, Liu Y, Lu D, Ji W, Zhang M, Wang Y, Shi Y, Miao Y, Wang S, Jiang Y, Ma Z, Wang Y, Zhao J, Liu N, Lv C, Zhai J, Li B.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/43126849",
-    "preprint": false,
-    "review": false,
-    "pmcid": "PMC13830298",
-    "pmid": "43126849",
-    "metadata_source_url": "",
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "bioinformatics_method_or_resource",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "transcriptomic",
-        "workflow"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "DNA",
-          "transcript"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "collection_order": 6489,
-    "collected_at": "2026-12-20T13:17:00.140270+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "Europe PMC bioinformatics"
-    ],
-    "first_seen": "2026-12-20",
-    "related_dois": [
-      "10.1038/s41467-026-79323-w"
-    ],
-    "translation": {
-      "title": {
-        "hash": "ef089bc8fa79510b6356685aa1fec710092612cfd7e8405f7b2ac5f245fe967e",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T13:49:02.299007+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "3bbb6853d4fc85daa721280ad9df1de9077f915abd42ad69bf15c3eb1bc0d8b2",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T13:49:02.299007+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "シングルチップNGS-TGSワークフローを用いた、自作高密度アレイによるアイソフォーム分解空間トランスクリプトミクス。",
-    "abstract_ja": "空間トランスクリプトミクスは組織切片内の遺伝子発現をマッピングするが、主流のショートリード手法では、選択的スプライシングなどの全長転写産物構造を解析する能力に限界がある。ロングリードシーケンシングは転写産物構造情報を提供するが、シーケンシングエラー率が高いため、高密度アレイにおける空間バーコードの同定を困難にすることがある。本研究では、トリパート型コンビナトリアルバーコード設計を用いてバーコード容量を拡大し、ロングリードの空間的割り当てを容易にする、研究室で作製した高密度空間トランスクリプトミクスシステムを提示する。単一のキャプチャチップから生成された全長相補的DNAを分割することで、本ワークフローは、同一の空間座標系内で、高深度のショートリード定量と単一分子ロングリードプロファイリングを組み合わせる。不適合なトマト・ピーマン接ぎ木体およびマウス胚において、本手法は空間的に局在化した未アノテーションのアイソフォームおよびイントロン保持事象を同定し、遺伝子レベルの発現だけでは明らかにならないアイソフォーム利用の領域差を明らかにする。総じて、本システムは、同一組織内で空間的な遺伝子発現定量と全長転写産物構造解析を組み合わせるためのフレームワークを提供する。"
-  },
-  {
-    "discovery": [
-      {
-        "source": "Europe PMC bioinformatics",
-        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
-        "scope": "candidate"
-      }
-    ],
-    "publication_types": [
-      "research-article",
-      "journal article"
-    ],
-    "id": "10.1093/bib/bbag652",
-    "title": "Survival-SPOT: survival-guided causal structure learning via maximum-entropy strategy.",
-    "abstract": "Causal structure learning provides a powerful approach for reconstructing regulatory relationships, but existing methods mainly rely on molecular measurements and rarely incorporate survival information during network inference. A major challenge is that survival associations are obtained at the gene level, whereas network structures are defined by pairwise relationships, making it difficult to directly integrate prognostic signals into graph learning. To overcome this information-scale mismatch, we propose Survival-SPOT, a survival-guided acyclic directed mixed graph (ADMG) structure learning framework that converts gene-level survival information into pairwise structural guidance. Specifically, we derive a maximum-entropy endpoint lifting strategy to generate survival-guided structural preferences and integrate them into ADMG optimization through weighted sparsity regularization. This formulation provides a theoretically justified mechanism for incorporating survival information into network learning while preserving the original ADMG learning objective and avoiding unsupported causal interpretation of survival associations. Across ten synthetic ADMG benchmarks, Survival-SPOT showed improved graph recovery performance and lower skeleton-level false discovery rates under survival-guided learning. Across eight cancer cohorts, Survival-SPOT showed improved held-out survival alignment compared with expression-only network learning under matched network complexity. Additional stability and pathway analyses revealed differences in retained network structures and their associations with survival-related biological processes. Overall, Survival-SPOT demonstrated improved performance compared with several existing causal discovery and network learning methods. Our code and dataset can be found at https://github.com/lilili561/survival-SPOT.git.",
-    "journal": "Briefings in Bioinformatics",
-    "doi": "10.1093/bib/bbag652",
-    "date": "2026-11-01",
-    "authors": "Li L, Li D.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/43077407",
-    "preprint": false,
-    "review": false,
-    "pmcid": "PMC13795345",
-    "pmid": "43077407",
-    "metadata_source_url": "",
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "bioinformatics_method_or_resource",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "framework",
-        "gene"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "framework",
-          "gene"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "collection_order": 6495,
-    "collected_at": "2026-12-20T13:17:00.140270+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "Europe PMC bioinformatics"
-    ],
-    "first_seen": "2026-12-20",
-    "related_dois": [
-      "10.1093/bib/bbag652"
-    ],
-    "translation": {
-      "title": {
-        "hash": "c12c8024e5bb7a06964ed4375553d5e0ef6aca257242ddfc63f4139fca423104",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T13:49:02.299007+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "1fd865c8af545f4a5d1a236fced459712a241e2a8434e137fe248c6afd63fde2",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T13:49:02.299007+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "Survival-SPOT: 最大エントロピー戦略による生存誘導型因果構造学習",
-    "abstract_ja": "因果構造学習は、調節関係を再構築するための強力な手法であるが、既存の手法は主に分子レベルの測定に依存しており、ネットワーク推論において生存情報を組み込むことは稀である。大きな課題は、生存関連が遺伝子レベルで取得されるのに対し、ネットワーク構造はペアワイズ関係によって定義されるため、予後シグナルをグラフ学習に直接組み込むことが困難である点にある。このような情報スケールの不一致を克服するため、我々は生存情報に基づく非巡回有向混合グラフ（ADMG）構造学習フレームワークであるSurvival-SPOTを提案する。本手法は、遺伝子レベルの生存情報をペアワイズ構造ガイダンスに変換する。具体的には、最大エントロピー端点リフティング戦略を導出して生存情報に基づく構造選好を生成し、重み付きスパース性正則化を通じてこれをADMG最適化に統合する。この定式化により、元のADMG学習目的を保持しつつ、生存情報をネットワーク学習に組み込むための理論的に妥当なメカニズムが提供され、生存関連の根拠のない因果的解釈を回避できる。10種類の合成ADMGベンチマークにおいて、Survival-SPOTは生存情報に基づく学習の下で、グラフ復元性能の向上とスケルトンレベルの偽発見率の低下を示した。8つのがんコホートにおいて、Survival-SPOTは、ネットワーク複雑度を一致させた条件下で、発現のみに基づくネットワーク学習と比較して、ホールドアウト生存アライメントの改善を示した。さらなる安定性解析およびパスウェイ解析により、保持されたネットワーク構造と、それらと生存関連の生物学的プロセスとの関連性に差異があることが明らかとなった。総じて、Survival-SPOTは、既存のいくつかの因果発見およびネットワーク学習手法と比較して、性能の向上を示した。我々のコードおよびデータセットは https://github.com/lilili561/survival-SPOT.git で公開されている。"
-  },
-  {
-    "discovery": [
-      {
-        "source": "Europe PMC bioinformatics",
-        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
-        "scope": "candidate"
-      }
-    ],
-    "publication_types": [
-      "review-article",
-      "review",
-      "journal article"
-    ],
-    "id": "10.1093/bib/bbag683",
-    "title": "From static prediction to dynamic consensus: binding pocket detection across protein molecular dynamics ensembles.",
-    "abstract": "The traditional \"one drug, one target\" paradigm assumes that drugs interact with a single specific binding site. Modern pharmacology recognizes instead that proteins are dynamic entities capable of accommodating ligands at multiple regions, including transient and cryptic pockets. Pocket detection tools, however, were designed to operate on single static conformations, and the choice of which tool to apply to a conformational ensemble remains largely empirical. Here we review and repurpose six representative pocket detection tools spanning geometry-based, energy-based, and machine/deep learning approaches, and quantify their agreement on MD-derived conformational ensembles of two structurally distinct systems: GLUT1, a glucose transporter with established relevance to brain energy metabolism and neurological disease, analysed along an imposed conformational transition, and aldose reductase (AR), used as a cryptic-pocket reference case. We combine inter-tool concordance, HDBSCAN-based spatial clustering, volumetric IoU analysis, and temporal persistence scoring, and we assess the robustness of the resulting consensus regions through sensitivity analyses of empirically defined parameters. For the tool configurations evaluated here, different algorithmic classes capture complementary aspects of pocket dynamics; concordance between tools does not follow algorithmic family, and output-retention rules are a first-order determinant of apparent disagreement. The principal consensus regions are stable under moderate variation of the analysis parameters, whereas coarser clustering settings merge neighboring sites. We propose this consensus-oriented workflow as a decision-support step for prioritizing recurrent and transient candidate pockets in dynamic protein systems, upstream of dedicated pocket-dynamics tools.",
-    "journal": "Briefings in Bioinformatics",
-    "doi": "10.1093/bib/bbag683",
-    "date": "2026-11-01",
-    "authors": "Marigliani G, Petrizzelli F, Mangoni M, Bianco SD, Orzella I, Guzzi PH, Caputo V, Gasbarrini A, Biagini T, Mazza T.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/43171169",
-    "preprint": false,
-    "review": true,
-    "pmcid": "PMC13858785",
-    "pmid": "43171169",
-    "metadata_source_url": "",
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "bioinformatics_method_or_resource",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "prediction",
-        "protein",
-        "tool",
-        "workflow"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "prediction",
-          "protein",
-          "tool",
-          "workflow"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "collection_order": 6485,
-    "collected_at": "2026-12-20T13:17:00.140270+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "Europe PMC bioinformatics"
-    ],
-    "first_seen": "2026-12-20",
-    "related_dois": [
-      "10.1093/bib/bbag683"
-    ],
-    "translation": {
-      "title": {
-        "hash": "cfb58dae5387b45c15b34ee4a660322048c2d4fd09865b781e779a8e6fb3d744",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T13:49:02.299007+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "bc08ffb9947ec23b76c5fc8c7ce1eec4d0baf569894a821ace908c2e6100192d",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T13:49:02.299007+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "静的予測から動的コンセンサスへ：タンパク質分子動力学アンサンブルにおける結合ポケット検出",
-    "abstract_ja": "従来の「単一薬剤・単一標的」パラダイムでは、薬剤が単一の特定の結合部位と相互作用すると想定されてきた。一方、現代の薬理学では、タンパク質は一過性ポケットやクリプティックポケットを含む複数の領域でリガンドを取り込むことができる動的な実体であると認識されている。しかし、ポケット検出ツールは単一の静的なコンフォメーションを対象に動作するように設計されており、コンフォメーションアンサンブルのいずれにどのツールを適用するかという選択は、依然として大部分が経験的なものに留まっている。本研究では、幾何学的手法、エネルギーベース手法、および機械学習／深層学習アプローチにわたる6つの代表的なポケット検出ツールをレビューし、再活用するとともに、構造的に異なる2つの系――脳のエネルギー代謝や神経疾患との関連性が確立されており、強制的なコンフォメーション遷移に沿って解析されたグルコース輸送体GLUT1と、クリプティックポケットの参照例として用いられたアルドース還元酵素（AR）――のMD由来コンフォメーションアンサンブルにおける一致度を定量化する。我々は、ツール間の一致度、HDBSCANに基づく空間クラスタリング、体積IoU解析、および時間的持続性スコアリングを組み合わせ、経験的に定義されたパラメータの感度解析を通じて、得られたコンセンサス領域の頑健性を評価する。ここで評価したツール構成において、異なるアルゴリズムクラスがポケットダイナミクスの相補的な側面を捉えており、ツール間の一致度はアルゴリズムファミリーに従わず、出力保持則が見かけ上の不一致の一次決定要因となっている。主要なコンセンサス領域は、解析パラメータの適度な変動に対して安定している一方、より粗いクラスタリング設定では隣接する部位が統合される。我々は、動的なタンパク質系において、専用のポケットダイナミクスツールに先立つ、反復的および一過性の候補ポケットを優先順位付けするための意思決定支援ステップとして、このコンセンサス指向のワークフローを提案する。"
-  },
-  {
-    "discovery": [
-      {
-        "source": "Europe PMC bioinformatics",
-        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
-        "scope": "candidate"
-      }
-    ],
-    "publication_types": [
-      "research-article",
-      "journal article"
-    ],
-    "id": "10.1093/bioinformatics/btag879",
-    "title": "DCAP-PROTAC: conformational landscape-aware and multi-resolution protein semantic modeling for PROTAC-induced degradation prediction.",
-    "abstract": "MotivationProteolysis-targeting chimeras (PROTACs) induce targeted protein degradation by bridging a protein of interest (POI) and an E3 ubiquitin ligase. Accurate degradation prediction remains challenging due to the dependence of PROTACs on cooperative ternary-complex formation, where linker conformational flexibility and protein contextual semantics are often insufficiently captured by existing static or single-scale computational representations.ResultsWe present DCAP-PROTAC, a multimodal framework centered on Linker Conformational Landscape Profiling (LCLP) for PROTAC-induced degradation prediction. LCLP converts optimized linker conformer ensembles into compact statistics describing spatial span, energy distribution, compactness, and torsional flexibility. In addition, we present a multi-resolution protein sequence encoder, termed PRISM, which combines convolutional, recurrent, and Transformer-based branches to capture local motifs, sequential dependencies, and long-range POI/E3 contextual semantics, thereby enabling complementary multi-scale protein context modeling. Fragment-level EGNN encodings, whole-molecule ChemBERTa semantics, LCLP descriptors, and PRISM protein representations are integrated via a dual-stream bidirectional cross-attention module to predict degradation state. On both the ET-PROTACs and the larger PROTAC-STAN benchmarks, DCAP-PROTAC outperforms traditional machine-learning and deep-learning baselines, ranking first on all six evaluation metrics on PROTAC-STAN and on five of six on ET-PROTACs; on ET-PROTACs it achieves an AUROC of 0.9094, an AUPR of 0.9507, and an F1 score of 0.9147. Matched-pair case studies further show that LCLP reduces linker-induced false-positive predictions and captures activity boundaries consistent with experimental changes in degradation. DCAP-PROTAC therefore provides a conformationally informed bioinformatics framework for more reliable prediction of PROTACs activity.Availability and implementationThe source code and datasets are available at https://codeocean.com/capsule/6887573/tree and https://github.com/tony-soochow/DCAP-PROTAC.",
-    "journal": "Bioinformatics",
-    "doi": "10.1093/bioinformatics/btag879",
-    "date": "2026-11-01",
-    "authors": "Liu Z, Ju F, Hu G, Zhu F.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/43205910",
-    "preprint": false,
-    "review": false,
-    "pmcid": "PMC13881379",
-    "pmid": "43205910",
-    "metadata_source_url": "",
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "prediction",
-        "protein"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "prediction",
-          "protein"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "collection_order": 6482,
-    "collected_at": "2026-12-20T13:17:00.140270+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "Europe PMC bioinformatics"
-    ],
-    "first_seen": "2026-12-20",
-    "related_dois": [
-      "10.1093/bioinformatics/btag879"
-    ],
-    "translation": {
-      "title": {
-        "hash": "b7fe8f25f7c67dc2e11c15bf44811a29e03fdeab63e2e4908a3880917b7e0798",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T13:49:02.299007+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "5826a992f9848234df71cb98c77e3576494f5ab90b43e524dc8186335c55943e",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T13:49:02.299007+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "DCAP-PROTAC: PROTAC誘導性分解予測のためのコンフォメーションランドスケープを考慮したマルチ解像度タンパク質セマンティックモデリング",
-    "abstract_ja": "MotivationProteolysis-targeting chimeras (PROTACs) は、標的タンパク質 (POI) とE3ユビキチンリガーゼを架橋させることで、標的タンパク質の分解を誘導する。PROTACsは協同的な三元複合体形成に依存しているため、正確な分解予測は依然として困難な課題である。この過程において、リンカーのコンフォメーション柔軟性やタンパク質のコンテキスト上のセマンティクスは、既存の静的あるいは単一スケールの計算表現では十分に捉えられないことが多い。結果本研究では、PROTAC誘導性分解予測のための、リンカーコンフォメーションランドスケーププロファイリング (LCLP) を中心としたマルチモーダルフレームワークであるDCAP-PROTACを提案する。LCLPは、最適化されたリンカーコンフォーマーアンサンブルを、空間的広がり、エネルギー分布、コンパクト性、およびねじれ柔軟性を記述するコンパクトな統計量に変換する。さらに、畳み込み、リカレント、およびTransformerベースのブランチを組み合わせて、局所的なモチーフ、逐次的依存性、および長距離のPOI/E3コンテキストセマンティクスを捉える、PRISMと呼ばれるマルチレゾリューションタンパク質配列エンコーダを提示する。これにより、相補的なマルチスケールタンパク質コンテキストモデリングが可能となる。フラグメントレベルのEGNNエンコーディング、分子全体のChemBERTaセマンティクス、LCLP記述子、およびPRISMタンパク質表現は、デュアルストリーム双方向クロスアテンションモジュールを介して統合され、分解状態を予測する。ET-PROTACsおよびより大規模なPROTAC-STANベンチマークの双方において、DCAP-PROTACは従来の機械学習および深層学習ベースラインを上回り、PROTAC-STANでは6つの評価指標すべてで1位、ET-PROTACsでは6つ中5つの指標で1位となった。ET-PROTACsでは、AUROC 0.9094、AUPR 0.9507、F1スコア 0.9147を達成した。マッチドペアのケーススタディにより、LCLPがリンカーに起因する偽陽性予測を低減し、分解における実験的な変化と整合する活性境界を捉えることがさらに示された。したがって、DCAP-PROTACは、PROTACsの活性をより信頼性高く予測するための、コンフォメーション情報に基づいたバイオインフォマティクスフレームワークを提供する。利用可能性と実装ソースコードおよびデータセットは、https://codeocean.com/capsule/6887573/tree および https://github.com/tony-soochow/DCAP-PROTAC で公開されている。"
-  },
-  {
-    "discovery": [
-      {
-        "source": "Europe PMC bioinformatics",
-        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
-        "scope": "candidate"
-      }
-    ],
-    "publication_types": [
-      "preprint"
-    ],
-    "id": "10.12688/wellcomeopenres.28035.1",
-    "title": "The genome sequence of a fibrecap mushroom, Inocybe grammopodia Malençon, 1970 (Agaricales: Inocybaceae)",
-    "abstract": "We present a genome assembly of  Inocybe grammopodia (Basidiomycota; Agaricomycetes; Agaricales; Inocybaceae). The genome sequence has a total length of 49.42 megabases. Most of the assembly (95.1%) is scaffolded into 13 chromosomal pseudomolecules. The mitochondrial genome has been assembled, with a length of 61.51 kilobases. Gene annotation of this assembly on Ensembl identified 14,120 protein-coding genes. This assembly was generated as part of the Darwin Tree of Life project, which produces reference genomes for eukaryotic species found in Britain and Ireland.",
-    "journal": "",
-    "doi": "10.12688/wellcomeopenres.28035.1",
-    "date": "2026-11-09",
-    "authors": "Cullington P, Woof K, Douglas B, Gaya E, Royal Botanic Gardens Kew Genome Acquisition Lab, Darwin Tree of Life Barcoding collective, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Darwin Tree of Life Consortium.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/PPR/PPR1381717",
-    "preprint": true,
-    "review": false,
-    "pmcid": "",
-    "pmid": "",
-    "metadata_source_url": "",
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "bioinformatics_method_or_resource",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "assembly",
-        "genome"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "annotation",
-          "assembly",
-          "genom",
-          "genome"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "collection_order": 6438,
-    "collected_at": "2026-12-20T13:17:00.140270+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "Europe PMC bioinformatics"
-    ],
-    "first_seen": "2026-12-20",
-    "related_dois": [
-      "10.12688/wellcomeopenres.28035.1"
-    ],
-    "translation": {
-      "title": {
-        "hash": "426bd966679dc85ef9230e3590871c2f6214e10b3294bfbb45147409d472b79f",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T13:53:58.962809+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "0974c63d333bb4b685e8c64f96a451618da675e2bd5e7099663f2f0e73a9cb62",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T13:53:58.962809+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "繊維帽菌 Inocybe grammopodia Malençon, 1970 (Agaricales: Inocybaceae) のゲノム配列",
-    "abstract_ja": "Inocybe grammopodia（担子菌門；ハラタケ綱；ハラタケ目；イノシベ科）のゲノムアセンブリを提示する。ゲノム配列の全長は49.42メガベースである。アセンブリの大部分（95.1%）は、13本の染色体擬似分子にスキャフォールディングされている。ミトコンドリアゲノムもアセンブルされており、その全長は61.51キロベースである。Ensemblを用いた本アセンブリの遺伝子アノテーションにより、14,120個のタンパク質符号化遺伝子が同定された。本アセンブリは、英国およびアイルランドに生息する真核生物種のリファレンスゲノムを構築するDarwin Tree of Lifeプロジェクトの一環として作成された。"
-  },
-  {
-    "id": "10.64898/2026.12.14.773100",
-    "title": "A Scalable, Gene-Centric Framework for Tracking blaKPC Dissemination",
-    "abstract": "Antimicrobial resistance (AMR) poses a major threat to public health and is driven by the widespread dissemination of AMR genes among microorganisms via mobile genetic elements. Current transmission models rely largely on vertical inheritance and chromosomal variation, limiting their ability to account for horizontal gene transfer. Although plasmid-based analyses partially address this limitation, they cannot adequately capture genes that frequently mobilise between plasmids within cells. To overcome this, we developed a novel methodology to track AMR gene dissemination through analysis of the genomic context surrounding an AMR gene. By treating the gene itself as the unit of inheritance, bacterial genome sequences can be analysed and compared based on shared AMR gene context, enabling the detection of gene mobility and transmission relationships between isolates. The blaKPC gene was investigated because it encodes a clinically important carbapenemase and is commonly associated with the active Tn4401 transposon. Frequent mobilisation of blaKPC between plasmids and bacterial species in some settings makes transmission difficult to resolve without extensive manual investigation. Using a globally distributed collection of publicly available bacterial genomes containing blaKPC, we developed a scalable framework to measure evolutionary distance between isolates using blaKPC as the unit of inheritance. Evolutionary distance was defined using variation in Tn4401, including both single nucleotide and structural variation, together with variation in the genomic regions flanking the transposon, termed genomic context distance. Distances derived from these variants were visualised as networks, with clusters of isolates with identical blaKPC genomic contexts visually spaced using an additional repulsive force. The methodology was validated using published blaKPC outbreak datasets, demonstrating its accuracy, scalability, and applicability in real-world epidemiological investigations.",
-    "journal": "",
-    "doi": "10.64898/2026.12.14.773100",
-    "date": "2026-12-20",
-    "authors": "Docherty-Kenny, M., Roughan, M., Williams, O., Llamas, B., Sheppard, A. E.",
-    "tags": [
-      "微生物ゲノミクス",
-      "微生物進化"
-    ],
-    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773100v1?rss=1",
-    "abstract_source": "rss",
-    "preprint": true,
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "bacteria",
-        "bacterial",
-        "framework",
-        "gene",
-        "genome",
-        "genomic",
-        "method",
-        "microorganism",
-        "microorganisms"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "evolution",
-          "genom",
-          "genome",
-          "genomic"
-        ],
-        "evolution": [
-          "evolution",
-          "evolutionary"
-        ]
-      },
-      "tags": [
-        "微生物ゲノミクス",
-        "微生物進化"
-      ]
-    },
-    "discovery": [
-      {
-        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
-        "query": "RSS feed",
-        "scope": "candidate"
-      }
-    ],
-    "collection_order": 7229,
-    "collected_at": "2026-12-20T13:27:32.153166+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
-    ],
-    "first_seen": "2026-12-20",
-    "related_dois": [
-      "10.64898/2026.12.14.773100"
-    ],
-    "translation": {
-      "title": {
-        "hash": "e8b0301e70c69b4d464a6d6f43d2ab0f3af54eb4e68808bb6223f25dd01c199a",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T13:51:28.898080+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "248406bf83fe9e262acc9986a67f299382753ec8fe8dc4aff585c1af9349a0ca",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T13:51:28.898080+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "blaKPCの拡散を追跡するためのスケーラブルな遺伝子中心型フレームワーク",
-    "abstract_ja": "薬剤耐性（AMR）は公衆衛生に対する重大な脅威となっており、可動性遺伝因子を介した微生物間におけるAMR遺伝子の広範な拡散によって引き起こされている。現在の伝播モデルは主に垂直伝播と染色体変異に依存しており、水平遺伝子伝達を考慮する能力に限界がある。プラスミドベースの解析はこの限界を部分的に解消するものの、細胞内でプラスミド間を頻繁に移動する遺伝子を十分に捕捉することはできない。この課題を克服するため、我々はAMR遺伝子を取り巻くゲノムコンテキストの解析を通じて、AMR遺伝子の拡散を追跡する新たな手法を開発した。遺伝子自体を遺伝単位として扱うことで、細菌ゲノム配列を共有されたAMR遺伝子コンテキストに基づいて解析・比較することが可能となり、分離株間における遺伝子の可動性と伝播関係の検出が可能となる。blaKPC遺伝子は、臨床的に重要なカルバペネマーゼをコードし、活性型Tn4401トランスポゾンと一般的に関連しているため、本研究の対象とした。一部の環境において、プラスミド間および細菌種間でblaKPCが頻繁に移動するため、広範な手作業による調査を行わなければ伝播の解明は困難である。blaKPCを含む世界的に利用可能な公開細菌ゲノムコレクションを用いて、blaKPCを遺伝単位として分離株間の進化的距離を測定するスケーラブルなフレームワークを開発した。進化的距離は、単一塩基変異および構造変異を含むTn4401の変異と、トランスポゾンを挟むゲノム領域の変異（ゲノムコンテキスト距離と呼ぶ）を用いて定義した。これらの変異から導出された距離はネットワークとして可視化され、同一のblaKPCゲノムコンテキストを持つ分離株のクラスターは、追加の斥力を用いて視覚的に間隔を空けて配置された。本手法は、公開されているblaKPCアウトブレイクデータセットを用いて検証され、その精度、スケーラビリティ、および実世界の疫学調査への適用可能性が実証された。"
-  },
-  {
-    "id": "10.64898/2026.12.14.773836",
-    "title": "A chromosome-level reference genome and annotation for sundial lupine (Lupinus perennis)",
-    "abstract": "Sundial lupine (Lupinus perennis) is a perennial legume that is native to eastern North America, considered at risk in multiple jurisdictions, and is a food source for several at-risk butterflies. Genomic work with this species has been constrained by the absence of a contiguous, annotated reference genome. Here, we present a phased chromosome-level reference genome generated from PacBio HiFi and Omni-C sequencing. The primary annotated haplotype (haplotype 2) spans 805.55 Mb across 684 scaffolds, with contig N50 value of 3.19 and scaffold N50 value of 29.27 Mb. The alternate haplotype (haplotype 1) spans 785.72 Mb across 1,657 scaffolds, with corresponding contig and scaffold N50 values of 2.90 and 27.97 Mb. In each haplotype, 24 scaffolds longer than 10 Mb contain 84.79% and 86.32% of the respective assembly spans, consistent with the expected chromosome number of 2n = 48. Using the eukaryota_odb10 marker set, BUSCO recovered 98.43% and 98.04% complete marker groups in the primary and alternate haplotypes, respectively. Corresponding completeness estimates using fabales_odb12 were 90.9% and 90.7%. Genome annotation identified 36,220 protein coding genes using ab initio gene prediction, which was supported by RNA-seq from six tissue types and protein homology. Repetitive elements comprise 70.50% of the primary assembly. Combined chloroplast and mitochondrial matches cover 10.84 Mb and 34.78 Mb across primary and alternate haplotypes, found predominantly outside the largest 24 scaffolds. This reference genome supports studies of conservation genomics, adaptation, and genome evolution in the genus Lupinus.",
-    "journal": "",
-    "doi": "10.64898/2026.12.14.773836",
-    "date": "2026-12-20",
-    "authors": "So, C. P., Hargreaves, A. L., Schoen, D. J., Kimball-Rhines, C.",
-    "tags": [
-      "微生物ゲノミクス",
-      "微生物進化"
-    ],
-    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773836v1?rss=1",
-    "abstract_source": "rss",
-    "preprint": true,
-    "topic_filter": {
-      "accepted": true,
-      "reason": "bioinformatics_method_or_resource",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "annotation",
-        "genome"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "annotation",
-          "assembly",
-          "evolution",
-          "genom",
-          "genome",
-          "genomic"
-        ],
-        "evolution": [
-          "evolution"
-        ]
-      },
-      "tags": [
-        "微生物ゲノミクス",
-        "微生物進化"
-      ]
-    },
-    "discovery": [
-      {
-        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
-        "query": "RSS feed",
-        "scope": "candidate"
-      }
-    ],
-    "collection_order": 7230,
-    "collected_at": "2026-12-20T13:27:32.153166+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
-    ],
-    "first_seen": "2026-12-20",
-    "related_dois": [
-      "10.64898/2026.12.14.773836"
-    ],
-    "translation": {
-      "title": {
-        "hash": "91be4222f78c597878fea2fe40a80bc9912928b35bf6685b43a714c9fb631299",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T13:51:28.898080+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "d5c3486656b9faaf23174ad58404663a0ed0912ff9da6a7bf852ebb89d0a3975",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T13:51:28.898080+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "サンダイヤルルピナス（Lupinus perennis）の染色体レベルのリファレンスゲノムおよびアノテーション",
-    "abstract_ja": "サンダイアルルピナス（Lupinus perennis）は、北米東部原産の多年生マメ科植物であり、複数の管轄区域で絶滅危惧種に指定されているほか、絶滅危惧種に指定されている数種のチョウの餌となっている。本種のゲノム解析は、連続的かつアノテーション済みのリファレンスゲノムが存在しないことが制約となってきた。本報では、PacBio HiFiおよびOmni-Cシーケンシングから構築した、段階的な染色体レベルのリファレンスゲノムを提示する。主要なアノテーション済みハプロタイプ（ハプロタイプ2）は、684個のスキャフォールドにわたって805.55 Mbに及び、コンティグN50値は3.19、スキャフォールドN50値は29.27 Mbである。代替ハプロタイプ（ハプロタイプ1）は、1,657個のスキャフォールドにわたって785.72 Mbに及び、対応するコンティグおよびスキャフォールドN50値はそれぞれ2.90および27.97 Mbである。各ハプロタイプにおいて、10 Mbを超える24個のスキャフォールドにそれぞれのアセンブリスパンの84.79%および86.32%が含まれており、これは予想される染色体数2n = 48と一致している。eukaryota_odb10マーカーセットを用いたところ、BUSCOにより主要ハプロタイプおよび代替ハプロタイプにおいて、それぞれ98.43%および98.04%の完全マーカー群が検出された。fabales_odb12を用いた対応する完全性推定値は90.9%および90.7%であった。ゲノムアノテーションでは、ab initio遺伝子予測を用いて36,220個のタンパク質コード遺伝子が同定され、これは6種類の組織型からのRNA-seqおよびタンパク質相同性によって裏付けられた。反復配列は主要アセンブリの70.50%を占める。葉緑体およびミトコンドリアの一致配列は、主要ハプロタイプおよび代替ハプロタイプにわたってそれぞれ10.84 Mbおよび34.78 Mbに及び、主に最大規模の24個のスキャフォールドの外側に分布していた。本リファレンスゲノムは、ルピナス属における保全ゲノミクス、適応、およびゲノム進化の研究を支援するものである。"
-  },
-  {
-    "id": "10.64898/2026.12.15.770732",
-    "title": "Long-read genome assembly and annotation of the European larch Larix decidua",
-    "abstract": "European larch (Larix decidua Mill.) is a widespread conifer of the mountains of central and eastern Europe. We sequenced one individual with PacBio HiFi long reads (314 Gb from three SMRT cells) and assembled its nuclear genome into 1,044 contigs spanning 11.0 Gb, with a contig N50 of 71.7 Mb. The assembly contains 94.8% of the expected single-copy orthologs and has a consensus quality value of 69.4. We also assembled the plastid genome (122,539 bp) and part of the mitochondrial genome (4.9 Mb in five contigs). Repeats were annotated and masked (74.5% of the genome). Gene prediction combined RNA-seq data from L. decidua and related Larix species with protein homology evidence and produced 41,713 protein-coding genes (50,404 transcripts), 88% of whose transcripts carry a functional annotation. Reads, assemblies, annotations and quality-control tables are available in public repositories and can be reused for population genomics, comparative genomics and studies of conservation and breeding in larch.",
-    "journal": "",
-    "doi": "10.64898/2026.12.15.770732",
-    "date": "2026-12-20",
-    "authors": "Hinsinger, D. D., Berard, A., Le Clainche, I., Echarafi, Y., Canaguier, A., Benoit, V., Paques, L., Istace, B., Gavory, F., Aury, J.-M., Faivre Rampant, P.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.15.770732v1?rss=1",
-    "abstract_source": "rss",
-    "preprint": true,
-    "topic_filter": {
-      "accepted": true,
-      "reason": "bioinformatics_method_or_resource",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "annotation",
-        "assembly",
-        "genome"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "annotation",
-          "assemblies",
-          "assembly",
-          "genom",
-          "genome",
-          "genomic",
-          "transcript"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "discovery": [
-      {
-        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
-        "query": "RSS feed",
-        "scope": "candidate"
-      }
-    ],
-    "collection_order": 7231,
-    "collected_at": "2026-12-20T13:27:32.153166+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
-    ],
-    "first_seen": "2026-12-20",
-    "related_dois": [
-      "10.64898/2026.12.15.770732"
-    ],
-    "translation": {
-      "title": {
-        "hash": "1014fca9d84f00f6fd3e1058d2cade621a63cdd68cb30e5cbc140ce4d8a3e88a",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T13:53:58.962809+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "3a31ee47cba26d014b03511610d8e18de395f8db5b332955c77638195b5c178e",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T13:53:58.962809+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "ヨーロッパカラマツ Larix decidua のロングリードゲノムアセンブリとアノテーション",
-    "abstract_ja": "ヨーロッパカラマツ（Larix decidua Mill.）は、中・東ヨーロッパの山岳地帯に広く分布する針葉樹である。本研究では、PacBio HiFiロングリード（3つのSMRT細胞から314 Gb）を用いて個体1株のシーケンシングを行い、その核ゲノムを11.0 Gbに及ぶ1,044個のコンティグにアセンブルした。コンティグN50は71.7 Mbである。このアセンブルには、期待されるシングルコピーオーソログの94.8%が含まれており、コンセンサス品質値は69.4である。また、プラスチドゲノム（122,539 bp）およびミトコンドリアゲノムの一部（5つのコンティグにわたる4.9 Mb）もアセンブルした。リピート配列にはアノテーションを施し、マスク処理を行った（ゲノムの74.5%）。遺伝子予測では、L. deciduaおよび近縁のカラマツ属種のRNA-seqデータとタンパク質相同性の根拠を組み合わせ、41,713個のタンパク質符号化遺伝子（50,404個の転写産物）を同定した。これらの転写産物の88%に機能アノテーションが付与されている。リード、アセンブル、アノテーション、および品質管理表は公開リポジトリで利用可能であり、カラマツの集団ゲノミクス、比較ゲノミクス、ならびに保全および育種に関する研究に再利用できる。"
-  },
-  {
-    "id": "10.64898/2026.12.16.774411",
-    "title": "Xinjiang desert microbiomes reveal exceptional taxonomic novelty and functional diversity",
-    "abstract": "Deserts microbiomes sustain nutrient cycling and ecosystem functioning under extreme conditions, yet their genomic diversity and biochemical potential remain poorly characterized. Here we present the XDesert catalog, comprising 9,025 species-level genomes reconstructed from 259 soil metagenomes across five geographically isolated desert regions from northern to southern Xinjiang. XDesert spanned 50 phyla, and 98.38% lacked species-level assignments. Regionally distinct communities harbored shared defense capacities, whereas resistance profiles differed among regions, CRISPR-Cas prevalence varied among phyla, and DNA-repair repertoires remained relatively consistent across regions. Six canonical Fe/Mn-SODs and five putative miniature SOD-like proteins lacking two canonical metal-coordinating histidines yielded recombinant preparations that inhibited WST-8 reduction. We further identified 33,233 biosynthetic gene clusters and prioritized clusters from the uncultivated acidobacterial family UBA5704 as antifungal candidates, and RiPPs as antimicrobial candidates with 35 of 69 synthetic RiPP-derived peptides inhibited bacterial growth. This study substantially expands the known biodiversity and taxonomic novelty of desert microbiomes and provides an extensive reservoir for investigating stress responses and discovering bioactive molecules.",
-    "journal": "",
-    "doi": "10.64898/2026.12.16.774411",
-    "date": "2026-12-20",
-    "authors": "Chen, J., Zhu, Z., Zhang, Z., Chen, T., Yu, J., Ding, R., Jia, Q., Liu, Y., Sun, Y., Wang, D., Wang, F., Chen, Y., Wang, Y., Bi, Y., Zhu, J., Zhou, C., Peng, L., Zhan, L., Jing, X., Chen, H., Zhu, L., Fan, G., Kristiansen, K., Lee, S. M.-Y., Huang, H., Jiang, L.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774411v1?rss=1",
-    "abstract_source": "rss",
-    "preprint": true,
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "bacteria",
-        "bacterial",
-        "metagenom",
-        "metagenomes",
-        "microbiome",
-        "microbiomes"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "DNA",
-          "genom",
-          "genome",
-          "genomic",
-          "metagenom",
-          "metagenome"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "discovery": [
-      {
-        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
-        "query": "RSS feed",
-        "scope": "candidate"
-      }
-    ],
-    "collection_order": 7228,
-    "collected_at": "2026-12-20T13:27:32.153166+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
-    ],
-    "first_seen": "2026-12-20",
-    "related_dois": [
-      "10.64898/2026.12.16.774411"
-    ],
-    "translation": {
-      "title": {
-        "hash": "2cf081c176a31d3ab117f983bc1e14aed6d7b863527b32bde2adefa9604c200a",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T13:51:28.898080+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "aa94e2b4608f3c2df840c5409136e597c2107765bf72fd6c2a7843126c7f3899",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T13:51:28.898080+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "新疆砂漠の微生物叢が示す卓越した分類学的新規性と機能的多様性",
-    "abstract_ja": "砂漠の微生物叢は、極限条件下において栄養循環と生態系機能を維持しているが、そのゲノム多様性と生化学的ポテンシャルは依然として十分に解明されていない。本研究では、新疆の北部から南部にかけて地理的に隔離された5つの砂漠地域の259の土壌メタゲノムから再構築された、9,025種レベルのゲノムからなるXDesertカタログを提示する。XDesertは50の門を網羅しており、98.38%に種レベルの割り当てがなされていなかった。地域的に異なる群集は共通の防御能を有していた一方、耐性プロファイルは地域間で異なり、CRISPR-Casの普及度は門によって異なり、DNA修復レパートリーは地域間で比較的一貫していた。6種類の正準Fe/Mn-SODと、2つの正準金属配位ヒスチジンを欠く5種類の推定ミニチュアSOD様タンパク質から、WST-8還元を阻害する組換え調製物が得られた。さらに、33,233個の生合成遺伝子クラスターを同定し、未培養のアシドバクテリア科UBA5704のクラスターを抗真菌候補として、RiPPsを抗微生物候補として優先順位付けした。合成RiPP由来ペプチド69種のうち35種が細菌の増殖を阻害した。本研究は、砂漠微生物叢の既知の生物多様性と分類学的新規性を大幅に拡大し、ストレス応答の調査および生物活性分子の発見のための広範なリザーバーを提供するものである。"
-  },
-  {
-    "id": "10.64898/2026.12.18.775137",
-    "title": "Widespread transversion DNA damage and its implications for ancient and historical genomics",
-    "abstract": "Studies of ancient and historical DNA routinely account for cytosine deamination, yet other forms of DNA damage receive considerably less attention. Oxidative DNA damage can generate G>T and C>A misincorporations that are retained when analyses are restricted to transversions, potentially biasing downstream analyses. Here, we developed ODam, a tool that quantifies excess G>T and C>A mismatches relative to background transversions directly from mapped sequencing reads, and applied it to 575 modern, historical, and ancient genomic datasets representing 14 taxa. We found widespread evidence of elevated oxidative-style mismatch rates in historical and ancient samples relative to modern samples, although rates varied considerably among datasets. To investigate their downstream consequences, we extended SCAR, a tool for simulating mutations and DNA degradation in sequencing reads, to simulate oxidative-style misincorporations using empirical damage profiles. Simulations using black robin and Drosophila genomic data demonstrated that oxidative-style misincorporations can substantially inflate heterozygosity estimates obtained using ANGSD. However, explicit sequencing-error modelling with ATLAS largely mitigated these biases in both species. In contrast, broad patterns of population structure remained robust to simulated damage in our test datasets. Our findings highlight a widespread but underappreciated source of potential bias that may exaggerate estimates of genetic diversity loss through time, while demonstrating that its consequences depend on the dataset and analytical approach. Together, ODam and SCAR provide complementary tools for identifying potentially damage-derived mismatches and evaluating their consequences for genomic inference.",
-    "journal": "",
-    "doi": "10.64898/2026.12.18.775137",
-    "date": "2026-12-19",
-    "authors": "Jain, J., Hartmann, M., Hofreiter, M., Westbury, M. V.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775137v1?rss=1",
-    "abstract_source": "rss",
-    "preprint": true,
-    "topic_filter": {
-      "accepted": true,
-      "reason": "bioinformatics_method_or_resource",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "genomic",
-        "sequencing",
-        "tool"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "DNA",
-          "genom",
-          "genomic"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "discovery": [
-      {
-        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
-        "query": "RSS feed",
-        "scope": "candidate"
-      }
-    ],
-    "collection_order": 7232,
-    "collected_at": "2026-12-20T13:27:32.153166+00:00",
-    "collected_date": "2026-12-20",
-    "sources": [
-      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
-    ],
-    "first_seen": "2026-12-20",
-    "related_dois": [
-      "10.64898/2026.12.18.775137"
-    ],
-    "translation": {
-      "title": {
-        "hash": "116e1acd5680967b3e518a9b0c3cc884fa3dbb8d87218d1dea4e074f71378f8f",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T13:53:58.962809+00:00",
-        "format": "pfml3-ja-v1"
-      },
-      "abstract": {
-        "hash": "2643e6a81e1d8183bf698278cac77390478023dda1a0da9c37606ea4abd87e52",
-        "model": "plamo-3-translate-2b",
-        "date": "2026-12-20T13:53:58.962809+00:00",
-        "format": "pfml3-ja-v1"
-      }
-    },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
-    "title_ja": "広範なトランスバージョンDNA損傷と古代・歴史ゲノミクスへの示唆",
-    "abstract_ja": "古代および歴史的なDNAに関する研究では、通常、シトシン脱アミノ化が考慮されるが、その他の形態のDNA損傷への注目は著しく低い。酸化的DNA損傷はG>TおよびC>Aのミスマッチを生じさせ、解析をトランスバージョンに限定するとこれらが保持されるため、後続の解析にバイアスが生じる可能性がある。本研究では、マッピング済みのシーケンシングリードから、背景トランスバージョンに対する過剰なG>TおよびC>Aミスマッチを定量化するツールであるODamを開発し、14の分類群を代表する575の現代、歴史的、および古代のゲノムデータセットに適用した。その結果、現代のサンプルと比較して、歴史的および古代のサンプルにおいて酸化的様式のミスマッチ率の上昇を示す広範な証拠が認められたが、その率はデータセット間で大きく異なっていた。これらの後続的な影響を調査するため、シーケンシングリードにおける変異とDNA分解をシミュレートするツールであるSCARを拡張し、経験的な損傷プロファイルを用いて酸化的様式のミスインコーポレーションをシミュレートした。ブラックロビンおよびショウジョウバエのゲノムデータを用いたシミュレーションにより、酸化的様式のミスインコーポレーションが、ANGSDを用いて得られたヘテロ接合性推定値を大幅に増大させ得ることが示された。しかし、ATLASを用いた明示的なシーケンシングエラーモデリングにより、両種においてこれらのバイアスは概ね軽減された。対照的に、我々のテストデータセットにおける集団構造の広範なパターンは、シミュレートされた損傷に対しても頑健であった。本研究の知見は、時間経過に伴う遺伝的多様性の喪失の推定値を過大評価させる可能性のある、広範ながら十分に認識されていない潜在的なバイアスの要因を浮き彫りにすると同時に、その影響がデータセットや解析手法に依存することを示している。総じて、ODamとSCARは、損傷に起因する可能性のあるミスマッチを特定し、ゲノム推論におけるその影響を評価するための相補的なツールとなる。"
-  },
-  {
     "id": "10.1186/s40168-026-02571-x",
     "title": "Mapping thermal adaptation landscapes of core Daqu microbiota to temperature-centric successional assembly",
     "abstract": "Background\n                     The assembly mechanisms of microbial communities in extreme environments have always been a central topic in microbial ecology research. Although humans have utilized Daqu for millennia, the mechanisms governing bioheat-driven assembly of core microbiota in Daqu starter remain elusive. To bridge this knowledge gap, this study focuses on: (i) Whether core taxa persistently exist in Daqu from distinct geographic origins and fermentation processes; (ii) How temperature regulates the hierarchical assembly of Daqu’s core microbial communities; (iii) The intrinsic mechanisms underlying temperature-driven microbial succession during Daqu fermentation. Through integrating biogeographic analysis of 367 Daqu samples stratified by peak fermentation temperature (45–65 °C) and combining cultivation-based validation experiments, temperature-centric assembly principles were deciphered.\n                  \n                     Results\n                     Our findings indicate that temperature exerted the strongest selection on community structure (P  1%), occurrence frequency (> 50%), and niche width (> 4), with 61 bacterial and 13 fungal dominant Amplicon Sequence Variants (ASVs) partitioned into four thermal zones (45–50 °C, 50–55 °C, 55–60 °C, 60–65 °C). Experimental quantification of cardinal temperatures (Tmin/opt/max) for 23 isolates representing all core genera, combined with literature data from 311 type strains, resolved a thermal trait continuum delineating four thermal guilds: Eurythermal mesophiles (psychrotolerant) (Saccharomycopsis, Aspergillus, Pantoea, Weissella) colonizing 4–37 °C niches; Moderately eurythermal mesophiles (Pediococcus, Lactobacillus, Saccharopolyspora) growing within 15–40 °C; Eurythermal mesophiles (thermotolerant) (Bacillus, Staphylococcus, Lentibacillus, Scopulibacillus, Streptomyces) mediating metabolic transitions (15–50 °C); Moderately eurythermal thermophiles (Kroppenstedtia, Thermoactinomyces, Thermoascus, Thermomyces) requiring sustained high temperatures (30–60 °C) for key enzymatic steps. Succession tracking confirmed dynamic guild alignment with thermal shifts, demonstrating that thermal niches hierarchically filter microbiota assembly.\n                  \n                     Conclusions\n                     Our study reveals how temperature orchestrates the hierarchical assembly of the core microbiota, ultimately steering community succession. This discovery demonstrates the potential to optimize fermentation microbiome structure through predictive manipulation of abiotic parameters. Collectively, these insights lay the groundwork for improving between-batch reproducibility and enhancing flavor complexity in fermented food production.\n                     \nVideo Abstract",
@@ -23742,5 +21252,1225 @@ window.PAPER_RECENT_DATA = [
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "メキシコ・ユカタン半島北東部カルスト帯水層における地下水微生物叢の評価",
     "abstract_ja": "カルスト帯水層の地下水微生物叢は、特に脆弱なカルスト帯水層における地下水資源の生物学的複雑性を理解することの重要性が広く知られているにもかかわらず、他の水圏環境の微生物叢に比べて研究が進んでいないことが多い。本研究の主な目的は、メキシコ・キンタナ・ロー州の北東部カルスト帯水層の地下水における微生物群集の組成と構造を解析することであった。雨季に、湿地（YB04）、3か所のシンクホール（YB05、YB08、YB13）、および1か所のドリーネ湖（YB09）から5つの水試料を採取した。全DNAを単離し、Illuminaプラットフォームを用いて16S rRNA遺伝子のシーケンシングを行った。計350,530件の高品質なリードが得られ、1,669個のアンプリコン配列変異（ASV）が同定された。すべての試料において、Actinobacteriota属とProteobacteria属が優占的な門（16～25%）として認められたが、ドリーネ湖ではシアノバクテリア属が最も豊富であった（29%）。シャノン指数で測定したアルファ多様性は、ドリーネ湖（YB09）の3.7からシンクホール地点（YB05）の5.4の範囲であった。ブレイ・カーティス非類似度解析の結果、ドリーネ湖（YB09）は最も構造的に分化した細菌群集を有していた一方、2つのシンクホール地点（YB05およびYB08）は最大の構造的類似性を示した。本研究は、メキシコのカルスト帯水層における地下水細菌群集の多様性と構造に関する知見を広げるものであり、これらの脆弱な生態系の今後のモニタリングおよび保全のための基礎データを提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41598-026-59948-z",
+    "title": "A mixed-methods evaluation of a language model-powered breast cancer note augmentation tool for patients.",
+    "abstract": "Large language models (LLMs) have the potential to make clinical notes more understandable to patients, but tools must be tested with patients pre-deployment. We developed a patient-facing tool that uses an LLM (GPT-4-031) to generate \"augmentations\" to notes: simplified note text, defined medical terminology, frequently asked questions, extracted key information, and to-do items. We evaluated the tool with 200 healthy female participants and 8 notes. Compared to control, participants with access to augmentations had greater self-reported confidence (2.83 ± 0.05 augmentations, 2.18 ± 0.07 control, p<0.001) and scored higher on comprehension questions (0.63 ± 0.02 augmentations, 0.54 ± 0.04 control, p<0.001). We conducted interviews with 7 participants with a history of breast cancer and their own notes who described ease of use and perceived improvements in note understanding, but also reported concerns around LLMs. Three clinicians conducted an error analysis and found most errors to be minor and related to assumed context.",
+    "journal": "Scientific Reports",
+    "doi": "10.1038/s41598-026-59948-z",
+    "date": "2026-11-05",
+    "authors": "Mannhardt N, Bondi-Kelly E, Lam BD, Mozannar H, Stanwyck CO, Asiedu M, Buendia A, Urman T, Riaz IB, Ricciardi CE, Agrawal M, Ghassemi M, Sontag D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43019216",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13739728",
+    "pmid": "43019216",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "tool"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7278,
+    "collected_at": "2026-12-26T18:05:04.843311+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1038/s41598-026-59948-z"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4eab6904534270e716e6028262c1a0ac87fbf1369b704f289ebe15ab268ea0b2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:40:59.960169+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "30a7a69524e36f9b1ce8099b87802d2f8dc5d7f8d331efa1bd16af14c483e18b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:40:59.960169+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "患者向け言語モデルを活用した乳がんノート補完ツールの混合研究法による評価",
+    "abstract_ja": "大規模言語モデル（LLM）は、診療録を患者にとってより理解しやすいものにする可能性を秘めているが、ツールは導入前に患者を対象とした検証を行う必要がある。本研究では、LLM（GPT-4-031）を用いて、診療録への「拡張」――簡略化された記載文、定義済みの医学用語、よくある質問、抽出された重要情報、およびToDo項目――を生成する患者向けツールを開発した。健常な女性参加者200名と8件の診療録を用いて本ツールを評価した。対照群と比較して、拡張機能を利用できた参加者は、自己報告による自信度が高く（拡張機能あり群 2.83 ± 0.05、対照群 2.18 ± 0.07、p < 0.001）、理解度質問のスコアも高かった（拡張機能あり群 0.63 ± 0.02、対照群 0.54 ± 0.04、p < 0.001）。乳がんの既往歴があり、自身の診療録を保有する参加者7名を対象にインタビューを実施したところ、使いやすさや診療録の理解が向上したとの認識が示された一方で、LLMに関する懸念も報告された。3名の臨床医がエラー分析を行った結果、ほとんどのエラーは軽微なものであり、想定された文脈に起因することが判明した。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.20944/preprints202611.0748.v1",
+    "title": "Other-Modality Evidence for Prioritizing CAR-T Target Genes: A Label Audit and Benchmark in Two Input Regimes",
+    "abstract": "Background:  Ranking genes as CAR-T cell targets is limited by the small number of validated positives (168 of 3,220 candidate genes). Antibody-drug conjugates (ADCs), bispecific antibodies and monoclonal antibodies pursue the same kind of surface antigen, so evidence that another modality already targets a gene may help prioritize it for CAR-T therapy. Results: We built an audited evidence table for 3,220 genes that combines single-cell tumor expression for five cancers, protein topology, normal-tissue expression and CAR-T labels from three trial registries, a CAR-construct library and a curated list, together with ADC, bispecific and monoclonal antibody labels. A model with four outputs, one per modality (CAR-T, ADC, bispecific, monoclonal antibody), was scored in an evidence regime and a biology-only regime under nested, gene-grouped cross-validation with fresh-split re-checks. A label-free count of other-modality evidence reached an end-to-end Matthews correlation coefficient (MCC) of 0.516, matching the best learners. Biology alone ranked curated targets well above chance (ROC-AUC 0.78; best MCC 0.283), with logistic regression and XGBoost ahead of a multilayer perceptron (0.207). A two-stage screen-then-classify design reduced class imbalance from 1:16 to between 1:3.8 and 1:8.4 and produced a tiered gene list; with evidence inputs it reached MCC 0.503 with 32 false positives, against 68 for single-stage XGBoost. Conclusions: Other-modality evidence is the strongest available signal for prioritizing CAR-T target genes, and compact, interpretable learners are sufficient with limited data. The audited evidence table and the two-regime design give a transparent basis for ranking candidate genes.",
+    "journal": "",
+    "doi": "10.20944/preprints202611.0748.v1",
+    "date": "2026-11-06",
+    "authors": "Pentyala SC.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1361509",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "benchmark",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7267,
+    "collected_at": "2026-12-26T18:05:04.843311+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.20944/preprints202611.0748.v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "886076c0837a7726d116155b44e871749922a6454a5b395e15379a1b95c74681",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:43:56.050573+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "761b718eae7d14bb67f3f36051acb6013708d54b40caea2a7634e45c29133baf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:43:56.050573+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "CAR-T標的遺伝子の優先順位付けに関する他モダリティによるエビデンス：2つのインプットレジームにおけるラベル監査とベンチマーク",
+    "abstract_ja": "背景：CAR-T細胞の標的遺伝子のランキングは、検証済みの陽性例数が少ないこと（候補遺伝子3,220個中168個）によって制限されている。抗体薬物複合体（ADC）、二重特異性抗体、およびモノクローナル抗体はいずれも同一種類の表面抗原を標的とするため、別のモダリティが既にその遺伝子を標的としているという証拠は、CAR-T療法における優先順位付けの一助となり得る。結果：我々は、5種類のがんにおける単一細胞腫瘍発現、タンパク質トポロジー、正常組織発現、および3つの試験レジストリからのCAR-Tラベル、CARコンストラクトライブラリ、キュレート済みリストに、ADC、二重特異性抗体、およびモノクローナル抗体のラベルを組み合わせた、3,220個の遺伝子を対象とした監査済みエビデンステーブルを構築した。4つの出力（各モダリティにつき1つ：CAR-T、ADC、二重特異性、モノクローナル抗体）を持つモデルを、エビデンスレジームおよび生物学のみのレジームにおいて、新規分割による再チェックを伴う入れ子型の遺伝子グループ別交差検証の下でスコアリングした。他のモダリティのエビデンスをラベルなしでカウントした結果、エンドツーエンドのMatthews相関係数（MCC）は0.516に達し、最良の学習器と同等の結果となった。生物学のみのモデルは、キュレート済み標的を偶然レベルを大幅に上回る順位付けし（ROC-AUC 0.78、最良のMCC 0.283）、ロジスティック回帰およびXGBoostは多層パーセプトロン（0.207）を上回った。2段階の「スクリーニング後に分類する」設計により、クラス不均衡は1:16から1:3.8～1:8.4の間に低減し、階層化された遺伝子リストが得られた。エビデンスを入力とした場合、MCCは0.503、偽陽性数は32件となり、単一段階のXGBoostの68件を下回った。結論：他のモダリティのエビデンスは、CAR-T標的遺伝子の優先順位付けにおいて利用可能な最も強力なシグナルであり、限られたデータ量であっても、コンパクトで解釈可能な学習器で十分である。監査済みエビデンステーブルと2段階設計は、候補遺伝子をランキングするための透明性の高い基盤を提供する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11239201/v1",
+    "title": "A Generative Adversarial Network for Goal Oriented Subgoal Training Exploration and Rewards",
+    "abstract": "Abstract  Exploration and long-horizon credit assignment remain central challenges in continuous-control reinforcement learning, particularly as environment complexity increases. We propose a Generative Adversarial Network for Goal-oriented Subgoal Training, Exploration, and Rewards (GANGSTER), a generative subgoal framework that augments off-policy reinforcement learning with a conditional generative adversarial network trained using structured loss components capturing subgoal desirability, reachability, and diversity. GANGSTER is integrated with both Twin Delayed Deep Deterministic Policy Gradient (TD3) and Soft Actor Critic (SAC) without modifying their core update rules. Across multiple Multi-Joint dynamics with Contact (MuJoCo) environments, the approach can improve sample efficiency, post-solution stability, and final policy performance relative to baseline algorithms, with the largest gains observed in high-complexity tasks. Empirical analysis shows that performance improvements scale with environment complexity and that individual loss components play interpretable and complementary roles. In Ant-v5, GANGSTER reduces time-to-solve by approximately ~31\\% while increasing final performance by 53\\% compared to baseline TD3, and for SAC in the HalfCheetah-v5 environment, GANGSTER increases final performance by 10\\% while improving solution consistency to over 99\\%.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11239201/v1",
+    "date": "2026-11-05",
+    "authors": "Rudnisky W, Wang Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1359073",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7288,
+    "collected_at": "2026-12-26T18:05:04.843311+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.21203/rs.3.rs-11239201/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "482067755fa13d42c505e2844de46dc9e979997070689c7136876207fb7df347",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:50:03.602139+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3cd6de8e6040a0fec1d38171d663810771e71118f298ae24ffcff46fa5878f22",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:50:03.602139+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "目標指向型サブゴール学習の探索と報酬のための生成敵対的ネットワーク",
+    "abstract_ja": "要旨  探索および長期のクレジット割り当ては、特に環境の複雑性が増すにつれて、継続的制御強化学習における中心的な課題であり続けている。本研究では、目標指向型サブゴール学習・探索・報酬のための生成敵対的ネットワーク（GANGSTER）を提案する。これは、サブゴールの望ましさ、到達可能性、および多様性を捉える構造化損失成分を用いて学習させた条件付き生成敵対的ネットワークにより、オフポリシー強化学習を拡張する生成型サブゴールフレームワークである。GANGSTERは、Twin Delayed Deep Deterministic Policy Gradient (TD3) および Soft Actor Critic (SAC) の双方のコア更新ルールを変更することなく統合されている。Contact (MuJoCo) 環境における複数の多関節ダイナミクスにおいて、本手法はベースラインアルゴリズムと比較して、サンプル効率、解到達後の安定性、および最終的な方策性能を向上させることができ、特に高複雑性タスクにおいて最大の改善が認められた。実証分析の結果、性能向上は環境の複雑性に応じてスケールし、個々の損失成分が解釈可能かつ相補的な役割を果たすことが示された。Ant-v5において、GANGSTERはベースラインのTD3と比較して解到達時間を約31\\%短縮し、最終的な性能を53\\%向上させた。また、HalfCheetah-v5環境におけるSACでは、GANGSTERは最終的な性能を10\\%向上させるとともに、解の一貫性を99\\%超に高めた。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11245090/v1",
+    "title": "A Symbolic State-Space Framework for Quantifying the Dynamical Structure of Multimodal Conversational Interaction",
+    "abstract": "Abstract  Human conversation depends on the sequential coordination of multiple communicative channels. We present a general methodological framework for quantifying the dynamical organisation of multimodal conversational behaviour. Conversational behaviour is represented as trajectories through a discrete, symbolic state space that combines speech, gaze, backchannels, and laughter from both interlocutors. We apply a set of dynamical and information-theoretic analyses, namely recurrence quantification analysis (RQA), cross-recurrence analysis, information-theoretic measures (block entropies, entropy rate, excess entropy), Markov transition summaries, and a leave-one-covariate-out (LOCO) procedure for quantifying modality-specific contributions to conversational structure. As a proof-of-concept application, using a corpus of dyadic conversations recorded across three conversational contexts (introduction, a collaborative tangram task, and open discussion), we show that conversational trajectories exhibit clear recurrence structure alongside substantial local variability. Structure was systematically modulated by task demands: the most constrained collaborative task produced the strongest recurrence and the lowest entropy. Modality-specific analyses further showed that speech and gaze were the dominant structure-contributing channels, whereas backchannels and laughter contributed only weakly to global dynamical organisation. We describe the encoding, metrics, and statistical procedures so that the framework can be applied to other multimodal interaction datasets.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11245090/v1",
+    "date": "2026-11-06",
+    "authors": "Wünsche M, Spaniol M, Jording M, Grice M, Vogeley K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1360316",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene",
+          "method"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7272,
+    "collected_at": "2026-12-26T18:05:04.843311+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.21203/rs.3.rs-11245090/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6eb94d1889e5a8d550f91660676271cfa11a2654728ef716dd56b9a90c35df38",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:47:12.701069+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e21958e1f0375fb825357a74d3c6565a01eb90b491bae3066fdd46a264c300f3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:47:12.701069+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マルチモーダル対話インタラクションの動的構造を定量化するための記号的状態空間フレームワーク",
+    "abstract_ja": "要旨　人間の会話は、複数のコミュニケーションチャネルの逐次的な協調に依存している。本稿では、マルチモーダルな会話行動の動的な組織化を定量化するための汎用的な方法論的枠組みを提示する。会話行動は、対話者双方の発話、視線、バックチャネル、および笑いを組み合わせた離散的な記号的状態空間を通じた軌跡として表現される。我々は、会話構造に対するモダリティ固有の寄与を定量化するため、再帰定量化分析（RQA）、交差再帰分析、情報理論的指標（ブロックエントロピー、エントロピー率、過剰エントロピー）、マルコフ遷移要約、およびleave-one-covariate-out（LOCO）手続きという一連の動的・情報理論的解析を適用する。概念実証的な応用として、3つの会話文脈（自己紹介、協調タングラム課題、および自由討論）で記録されたダイアド会話コーパスを用い、会話軌跡が顕著な局所的変動を伴う明確な再帰構造を示すことを明らかにする。構造はタスクの要求によって系統的に調節されており、最も制約の厳しい協調タスクにおいて最も強い再帰性と最も低いエントロピーが認められた。モダリティ固有の解析により、発話と視線が構造に寄与する支配的なチャネルである一方、バックチャネルと笑いは大域的な動的組織化への寄与がわずかであることがさらに示された。本枠組みを他のマルチモーダル相互作用データセットにも適用できるよう、エンコーディング、指標、および統計的手続きについて記述する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.64898/2026.11.04.764386",
+    "title": "From Fill to Freeze: Redesigning homeRNA to Enable Robust Sampling and Scalable Downstream Processing Workflows for Remote Blood Transcriptomics",
+    "abstract": "In-person research can introduce barriers to participation, including proximity to a study site and scheduling constraints. Our lab developed the homeRNA platform to address these barriers, enabling remote blood collection and RNA stabilization for transcriptomic research. To increase the applicability of homeRNA for large-scale studies, a redesigned version was developed with modifications to 1) improve usability for both participants and downstream processing laboratories, 2) allow for high-throughput manufacturing, and 3) extend the shelf life of the stabilizer tube. In this work, we systematically tested this design against anticipated stresses that can occur throughout a remote study (e.g., high temperature exposure during shipment) to identify and characterize its limitations. We found that the homeRNA device can be prepared and stored at room temperature at least three months in advance of sampling with continued shelf life analysis underway. We also found that the homeRNA platform produces RNA of sufficient quality for downstream transcriptomic analysis under standard shipping durations (i.e., 2 days in transit) and ambient-to-high temperature conditions (i.e., 25-40 °C) and that RNA quality is unaffected by variable blood volumes collected by participants (mean RIN=7.8 in blood volumes 0.25-1 mL). Lastly, we also found that samples can be stored in typical cold storage temperatures and even up to standard room temperature for at least 4 weeks (mean RIN=8.1 after 4 weeks of storage at -80 to 20 °C). This work validates that the new homeRNA platform is robust to many of the expected stresses that samples can experience during remote studies.",
+    "journal": "",
+    "doi": "10.64898/2026.11.04.764386",
+    "date": "2026-11-06",
+    "authors": "Eakman M, Robertson IH, Wei X, Stefanovic F, Caira T, Guckenberger DJ, Adams KN, Berthier E, Brown LG, Thongpang S, Theberge AB.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1361080",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "transcriptomic",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7270,
+    "collected_at": "2026-12-26T18:05:04.843311+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.64898/2026.11.04.764386"
+    ],
+    "translation": {
+      "title": {
+        "hash": "45427fda7df66b9d2d6581d3841f3eefb2735e4056f6df5e982f165efc363c4f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:47:12.701069+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6d65eb83457bf87b093efa83e9b7a6114c368aeb1783f584753369406466037e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:47:12.701069+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "充填から凍結まで：リモート血液トランスクリプトミクスにおける堅牢なサンプリングとスケーラブルなダウンストリーム処理ワークフローを実現するhomeRNAの再設計",
+    "abstract_ja": "対面形式の研究では、研究実施場所への近接性やスケジュールの制約など、参加への障壁が生じることがある。当研究室では、これらの障壁に対処するため、リモートでの採血およびトランスクリプトーム研究向けのRNA安定化を可能にするhomeRNAプラットフォームを開発した。大規模研究におけるhomeRNAの適用性を高めるため、1) 参加者および下流処理研究室双方のユーザビリティ向上、2) ハイスループット製造の実現、3) 安定化チューブの保存期間の延長という改良を加えた再設計版を開発した。本研究では、この設計をリモート研究において想定される負荷（例：輸送中の高温曝露）に対して系統的に検証し、その限界を特定・特性評価した。その結果、homeRNAデバイスはサンプリングの少なくとも3か月前から室温で調製・保存が可能であり、保存期間の分析を継続的に実施できることが分かった。また、標準的な輸送期間（すなわち輸送中2日間）および常温から高温条件（すなわち25～40 °C）において、homeRNAプラットフォームは下流のトランスクリプトーム解析に十分な品質のRNAを産生し、参加者が採取する血液量の変動（血液量0.25～1 mLにおける平均RIN=7.8）によってもRNAの品質に影響がないことが確認された。最後に、サンプルを一般的な低温保存温度、さらには標準的な室温まで少なくとも4週間保存可能であることも判明した（-80～20 °Cで4週間保存後の平均RIN=8.1）。本研究により、新しいhomeRNAプラットフォームが、リモート研究においてサンプルがさらされる可能性のある多くの想定負荷に対して堅牢であることが実証された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.64898/2026.11.04.764422",
+    "title": "Measuring satellite arrays of the human Y chromosome from sequencing reads",
+    "abstract": "Human Y chromosome satellites vary widely but remain difficult to measure in large cohorts. We developed Yruler, which uses pangenome assemblies to measure satellite lengths, composition and Y dosage from sequencing reads without alignment. Across cohorts, we find lineage-associated differences in centromere and non-centromeric array length, and show that heterochromatin components vary unequally within lineages. Yruler enables population-scale studies of how Y satellite variation relates to health and disease.",
+    "journal": "",
+    "doi": "10.64898/2026.11.04.764422",
+    "date": "2026-11-06",
+    "authors": "Ortigas-Vasquez A, Guarracino A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1361154",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "alignment",
+        "pangenome",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "pangenom",
+          "pangenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7269,
+    "collected_at": "2026-12-26T18:05:04.843311+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.64898/2026.11.04.764422"
+    ],
+    "translation": {
+      "title": {
+        "hash": "eb018d2f787c8d6b83c89963160122ee748052ed3356c87a57dfd698c6ae9b6a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:47:12.701069+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4b37d10d16ff0fac9745a45cc773a6c6908f9d6762cb20bdcb1f813c9f045a5b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:47:12.701069+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "シーケンシングリードによるヒトY染色体の衛星アレイの計測",
+    "abstract_ja": "ヒトY染色体サテライトは多様性に富むが、大規模なコホートにおける測定は依然として困難である。我々は、パンゲノムアセンブリを用いて、アライメントなしでシーケンシングリードからサテライトの長さ、組成、およびY用量を測定するYrulerを開発した。複数のコホートにおいて、セントロメアおよび非セントロメアアレイ長に系統関連の差異が認められ、ヘテロクロマチン成分が系統内で不均等に変化することが示された。Yrulerにより、Yサテライトの変異が健康や疾患にどのように関連しているかについて、集団規模での研究が可能となる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.64898/2026.11.04.764438",
+    "title": "Virtual dynamics of spatiotemporal single-cell interactions",
+    "abstract": "Building virtual cells and tissues requires reconstructing how interacting cell populations evolve in space and time, yet spatial omics experiments provide only sparse snapshots of this process. Here, we introduce  CytoBridge , a computational method that reconstructs continuous virtual cell dynamics from discrete spatial transcriptomic data. Starting from a joint transcriptomic–spatial space, CytoBridge learns stochastic trajectories of cell states, positions, and population sizes through an unbalanced mean-field Schrödinger bridge formulation that explicitly incorporates cell–cell interaction as a dynamical driver. A time-varying interaction graph built from spatial proximity and ligand–receptor priors allows the velocity to be decomposed into an interaction component estimated from observed neighborhoods and ligand–receptor features, and an intrinsic-context component that captures intrinsic regulatory processes and unmeasured contextual influences. Applied to five datasets across three spatial transcriptomics platforms and spanning development, regeneration, and neurodegeneration, CytoBridge accurately generates tissue dynamics at unmeasured time points, follows ligand–receptor signaling through measured and unmeasured stages, and supports hypothesis-generating in silico perturbation. CytoBridge provides a general method for turning heterogeneous spatiotemporal transcriptomic measurements into continuously evolving virtual tissues.",
+    "journal": "",
+    "doi": "10.64898/2026.11.04.764438",
+    "date": "2026-11-06",
+    "authors": "Zhang Z, Wang Z, Tian Q, Hou H, Han J, Shen J, Sun Y, Zhou X, Peng Q, Nie Q, Li T, Zhou P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1361056",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "method",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7271,
+    "collected_at": "2026-12-26T18:05:04.843311+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.64898/2026.11.04.764438"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2a65dd1edc14f5d36d5f861374c86550bb959fb6111b2896f53860f5400797df",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:47:12.701069+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fb959657e8f580185c3505dc2f222798e35103f0b28b753a5b9e8aea70171eee",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:47:12.701069+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "時空間的な単一細胞間相互作用の仮想ダイナミクス",
+    "abstract_ja": "仮想細胞および組織の構築には、相互作用する細胞集団が空間的・時間的にどのように進化するかを再構成する必要があるが、空間オミクス実験で得られるのは、このプロセスの断片的なスナップショットに過ぎない。本研究では、離散的な空間トランスクリプトームデータから連続的な仮想細胞ダイナミクスを再構成する計算手法「CytoBridge」を提案する。CytoBridgeは、トランスクリプトームと空間領域の結合空間を起点とし、細胞間相互作用を動的な駆動要因として明示的に組み込んだ不平衡平均場シュレーディンガーブリッジ定式化を通じて、細胞状態、位置、および集団サイズの確率的軌跡を学習する。空間的近接性とリガンド・受容体事前分布から構築された時間変動相互作用グラフにより、速度を、観測された近傍領域およびリガンド・受容体特徴量から推定される相互作用成分と、固有の調節プロセスおよび未測定の文脈的影響を捉える固有文脈成分に分解することが可能となる。3つの空間トランスクリプトームプラットフォームにわたる5つのデータセット（発生、再生、および神経変性を網羅）に適用した結果、CytoBridgeは未測定の時点における組織ダイナミクスを正確に生成し、測定済みおよび未測定の段階を通じてリガンド・受容体シグナル伝達を追跡し、仮説生成のためのin silico摂動をサポートする。CytoBridgeは、不均一な時空間トランスクリプトーム測定値を連続的に進化する仮想組織へと変換するための汎用的な手法を提供する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.64898/2026.11.05.26367378",
+    "title": "Agentic Pipeline for Large-Scale Clinical Data Queries in Enterprise Electronic Health Records",
+    "abstract": "Using electronic health record (EHR) data to answer clinical research questions is challenging. It requires understanding the research question, finding relevant information across different sources, and combining that information to produce meaningful results. We developed an agentic large language model (LLM) pipeline that decomposes investigator-authored requests into source-specific tasks, generates and executes SQL on EHR, integrates structured and unstructured EHR evidence, and applies study-specific clinical note adjudication. We evaluated this workflow against data analyst–identified cohorts across 50 pediatric orthopedic clinical data query requests. Of these, 43 were included in manual-review-adjusted performance analyses. The median adjusted positive predictive value, sensitivity among patients identified by either approach, and corresponding F1 score were 0.93 (95% CI, 0.88–0.98), 0.92 (95% CI, 0.90–0.95) and 0.90 (95% CI, 0.87–0.94), respectively. These findings support the feasibility of translating natural-language research intent into executable, autonomous multi-stage EHR workflows.",
+    "journal": "",
+    "doi": "10.64898/2026.11.05.26367378",
+    "date": "2026-11-06",
+    "authors": "Pawar K, Tavabi N, Kalepalli A, Kalepalli N, Blackmon M, Williamson A, Kiapour AM.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1361302",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "pipeline"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "pipeline"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7268,
+    "collected_at": "2026-12-26T18:05:04.843311+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.64898/2026.11.05.26367378"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6550d71b96535673fe02c76857d65461314de0a67708c4a03f3f42bdcfcc0410",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:43:56.050573+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9d5ac4a2cab594115a8df70498fdd3cae538b957dabc6d2cdc08dca5940116c4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:43:56.050573+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "エンタープライズ電子カルテにおける大規模臨床データクエリのためのエージェント型パイプライン",
+    "abstract_ja": "電子健康記録（EHR）データを用いて臨床研究の問いに答えることは困難である。これには、研究上の問いを理解し、異なる情報源から関連情報を抽出し、それらを組み合わせて有意義な結果を導き出すことが求められる。我々は、研究者が作成したリクエストを情報源ごとのタスクに分解し、EHR上でSQLを生成・実行し、構造化および非構造化のEHRエビデンスを統合し、さらに研究固有の臨床ノート判定を適用するエージェント型大規模言語モデル（LLM）パイプラインを開発した。このワークフローを、データアナリストが特定したコホートを対象に、50件の小児整形外科臨床データクエリリクエストを用いて評価した。このうち43件を、手動レビューによる調整済み性能解析に組み込んだ。調整済み陽性的中率、いずれかの手法で特定された患者における感度、および対応するF1スコアの中央値は、それぞれ0.93（95% CI, 0.88–0.98）、0.92（95% CI, 0.90–0.95）、0.90（95% CI, 0.87–0.94）であった。これらの知見は、自然言語による研究意図を、実行可能で自律的な多段階EHRワークフローへと変換することの実現可能性を裏付けるものである。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag958",
+    "title": "The Portable Microhaplotype Object and Tools",
+    "abstract": "AbstractMotivationThe rapid increase in the generation of amplicon and molecular inversion probe (MIP) targeted sequencing data offers immense potential for research, medicine, and public health, however the lack of an established standard for these data has led to disparate solutions for data storage. A widely accepted standard is essential for data sharing, reuse, and the coordinated development of interoperable analysis tools.ResultsWe propose the Portable Microhaplotype Object (PMO), a standardized format for efficiently and losslessly storing phased targeted sequencing data with defined start and end positions (microhaplotypes). PMO defines a structured schema for efficiently and losslessly representing genetic data together with relevant metadata, with JSON proposed as the default representation for data exchange and storage. The format includes few required fields and a curated set of optional fields leveraging established ontologies. To facilitate ease of use, we developed pmotools-python, an open-source package for creating, manipulating, validating, and exporting PMO data into common formats. Additionally, we provide a simple web-based app to quickly create PMO files from tabular inputs, making the format accessible to a wide variety of users. Example datasets from Plasmodium, Anopheles, Escherichia coli, and Staphylococcus aureus demonstrate the broad applicability of the approach. PMO will streamline data sharing, foster interoperability, and accelerate the development of harmonized analysis tools.AvailabilityThe Portable Microhaplotype Object (PMO) specification, software, example datasets, and tutorials, are available at https://plasmogenepi.github.io/PMO_Docs/. Versioned releases of the PMO schema, pmotools-python, and pmotools-app are archived at Zenodo (https://doi.org/10.5281/zenodo.20550924, https://doi.org/10.5281/zenodo.20549057, and https://doi.org/10.5281/zenodo.20550287, respectively).Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag958",
+    "date": "2026-12-26",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag958/9286534?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7487,
+    "collected_at": "2026-12-26T18:15:50.274169+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1093/bioinformatics/btag958"
+    ],
+    "translation": {
+      "title": {
+        "hash": "94824ff31b0186846797f2eed6d3b136a41f831155bc40d16b736d9334c338a3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:43:56.050573+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "cdff6e983bf65aa2df0c034812ee3afda7cba5a8e814ff356e133fec35730e95",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:43:56.050573+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ポータブル・マイクロハプロタイプ・オブジェクトおよびツール",
+    "abstract_ja": "要旨動機アンプリコンおよび分子反転プローブ（MIP）標的シーケンシングデータの生成が急速に増加しており、研究、医学、および公衆衛生において多大な可能性を秘めている。しかし、これらのデータに関する確立された標準が存在しないため、データ保存の手法は多岐にわたっている。データの共有、再利用、および相互運用可能な解析ツールの協調的な開発には、広く受け入れられた標準が不可欠である。結果我々は、開始位置と終了位置が定義された段階的標的シーケンシングデータ（マイクロハプロタイプ）を効率的かつロスレスに保存するための標準化フォーマットであるPortable Microhaplotype Object（PMO）を提案する。PMOは、遺伝データと関連するメタデータを効率的かつロスレスに表現するための構造化スキーマを定義しており、データ交換および保存のデフォルト表現としてJSONを提案している。本フォーマットには、必須フィールドが少なく、確立されたオントロジーを活用した厳選されたオプションフィールドセットが含まれている。使いやすさを向上させるため、PMOデータの作成、操作、検証、および共通フォーマットへのエクスポートを行うオープンソースパッケージであるpmotools-pythonを開発した。さらに、表形式の入力からPMOファイルを迅速に作成できるシンプルなウェブベースのアプリケーションを提供し、幅広いユーザーが本フォーマットを利用できるようにした。Plasmodium、Anopheles、Escherichia coli、およびStaphylococcus aureusの例示データセットにより、本アプローチの広範な適用可能性が実証された。PMOはデータ共有を効率化し、相互運用性を促進し、調和された解析ツールの開発を加速させるだろう。利用可能性Portable Microhaplotype Object（PMO）の仕様、ソフトウェア、例示データセット、およびチュートリアルは、https://plasmogenepi.github.io/PMO_Docs/ で公開されている。PMOスキーマ、pmotools-python、およびpmotools-appのバージョン付きリリースは、Zenodo（それぞれ https://doi.org/10.5281/zenodo.20550924、https://doi.org/10.5281/zenodo.20549057、および https://doi.org/10.5281/zenodo.20550287）にアーカイブされている。補足情報補足データはBioinformatics onlineで公開されている。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag960",
+    "title": "Matcha: Multi-Stage Riemannian Flow Matching for Accurate and Physically Valid Molecular Docking",
+    "abstract": "AbstractMotivationAccurate prediction of protein-ligand binding poses is crucial for structure-based drug design, yet existing methods struggle to balance speed, accuracy, and physical plausibility.ResultsWe introduce Matcha, a molecular docking method that combines multi-stage flow matching with physically-aware post-processing. The approach consists of three sequential stages applied consecutively to progressively refine docking predictions, each implemented as a flow matching model operating on appropriate geometric spaces (ℝ3, SO(3), and SO(2)). Prediction quality is enhanced through GNINA energy minimization and unsupervised physical validity filters that eliminate unrealistic poses. The final pose is selected by ranking minimized candidates with a composite GNINA score. Compared with various approaches, Matcha demonstrates superior physical plausibility across all considered benchmarks and works approximately 28× faster than modern large-scale co-folding models.AvailabilityThe Matcha inference and evaluation code, model checkpoints, processed splits, prepared structures and benchmarking artifacts are available at https://github.com/LigandPro/Matcha.Supplementary InformationSupplementary methods, mathematical derivations and additional benchmark analyses are available online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag960",
+    "date": "2026-12-26",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag960/9286535?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7486,
+    "collected_at": "2026-12-26T18:15:50.274169+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1093/bioinformatics/btag960"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c34a625da47163cddb7e8a367987630611983f70e64f6b88ee831fd27035dc32",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:43:56.050573+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "405c033329a71df92f354556dd97952516725abddb7a23a8267789586f780126",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:43:56.050573+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "抹茶：高精度かつ物理的に妥当な分子ドッキングのための多段階リーマン流マッチング",
+    "abstract_ja": "要旨動機タンパク質-リガンド結合ポーズの高精度な予測は、構造ベース創薬において極めて重要であるが、既存の手法では速度、精度、および物理的妥当性のバランスを取ることが困難である。結果マルチステージのフローマッチングと物理的特性を考慮した後処理を組み合わせた分子ドッキング手法「Matcha」を提案する。本手法は、ドッキング予測を段階的に精緻化するために順次適用される3つのステージで構成されており、各ステージは適切な幾何学的空間（ℝ3、SO(3)、およびSO(2)）上で動作するフローマッチングモデルとして実装されている。予測品質は、GNINAエネルギーの最小化と、非現実的なポーズを排除する教師なしの物理的妥当性フィルタによって向上する。最終的なポーズは、複合GNINAスコアを用いて最小化された候補を順位付けすることで選択される。各種手法と比較して、Matchaは検討したすべてのベンチマークにおいて優れた物理的妥当性を示し、最新の大規模共フォールディングモデルよりも約28倍高速に動作する。利用可能性Matchaの推論・評価用コード、モデルチェックポイント、処理済みスプリット、構築済み構造、およびベンチマーク用アーティファクトは、https://github.com/LigandPro/Matcha で公開されている。補足情報補足手法、数学的導出、および追加のベンチマーク解析はオンラインで公開されている。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag971",
+    "title": "DeCoBase: Real-Time Data Readout in DNA Storage System via Decoding-Coupled Basecalling",
+    "abstract": "AbstractMotivationTo transition deoxyribonucleic acid (DNA) data storage from a conceptual cold-storage archive to a broadly applicable technology, in which data are accessed repeatedly, establishing rapid and low-cost data access has emerged as an essential requirement. Illumina sequencing is widely adopted for large-scale archiving owing to its low error rate and high throughput, but readout is bottlenecked by post-run batch processing for analysis and decoding, while real-time adaptation is hindered by insertion and deletion (indel) errors.ResultsWe propose DeCoBase, a real-time readout pipeline that eliminates batch delays by executing sequence analysis and decoding at each sequencing cycle. A streaming tracking mechanism identifies and corrects indels during sequencing without extra error-correcting codes. Selective signal evaluation prevents corrupted observations from degrading decoding, and adaptive re-clustering salvages discarded reads. In a cycle-by-cycle replay of Illumina MiSeq run data, the pipeline starts recovering data 13.5 hours earlier than conventional pipelines and achieves perfect recovery at 10.3% lower reading cost (3.85 bases/bit) without code changes, 86% of the reduction by an oracle with ideal clustering and alignment. By extending real-time readout, previously confined to nanopore sequencing, to the Illumina platform, this method advances DNA data storage toward a practical medium for rapid-access applications.Availability and implementationhttps://github.com/PParkJy/DeCoBase (10.5281/zenodo.24676799).",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag971",
+    "date": "2026-12-26",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag971/9286537?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7484,
+    "collected_at": "2026-12-26T18:15:50.274169+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1093/bioinformatics/btag971"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a515e01413b5b0ccd5417b34d9980b4025e5846028d58b857c4f61c82d8b4feb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:37:52.506530+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c08baa7f542716724c54b09cf2adcffed3608c067835a0e8401158f9ef6a77e8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:37:52.506530+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DeCoBase: デコーディング結合型ベースコーリングによるDNAストレージシステムにおけるリアルタイムデータ読み出し",
+    "abstract_ja": "要旨動機デオキシリボ核酸（DNA）データストレージを、概念的なコールドストレージアーカイブから、データが繰り返しアクセスされる汎用的な技術へと移行させるにあたり、迅速かつ低コストなデータアクセスの確立が不可欠な要件となっている。Illuminaシーケンシングは、低エラー率と高スループットにより大規模なアーカイブに広く採用されているが、リードアウトは解析およびデコーディングのためのラン後バッチ処理によってボトルネックとなり、リアルタイム適応は挿入・欠失（indel）エラーによって妨げられている。結果我々は、各シーケンシングサイクルで配列解析とデコーディングを実行することでバッチ遅延を排除する、リアルタイムリードアウトパイプライン「DeCoBase」を提案する。ストリーミングトラッキング機構により、追加の誤り訂正コードを用いることなく、シーケンシング中にindelを特定し補正する。選択的シグナル評価により、破損した観測値がデコーディングを劣化させるのを防ぎ、適応的再クラスタリングによって破棄されたリードを救済する。Illumina MiSeqランデータのサイクルごとのリプレイにおいて、本パイプラインは従来のパイプラインよりも13.5時間早くデータの復旧を開始し、コード変更なしに10.3%低いリードコスト（3.85塩基/ビット）で完全な復旧を実現した。この削減率は、理想的なクラスタリングとアライメントを用いたオラクルによる削減率の86%に相当する。これまでナノポアシーケンシングに限定されていたリアルタイムリードアウトをIlluminaプラットフォームに拡張することで、本手法はDNAデータストレージを、迅速アクセスアプリケーション向けの実用的な媒体へと進化させる。利用可能性および実装https://github.com/PParkJy/DeCoBase (10.5281/zenodo.24676799)。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag972",
+    "title": "Relation-Aware Graph–Hypergraph Networks for Antibody Sequence–Structure Co-Design",
+    "abstract": "AbstractMotivationThe design of antibody complementarity-determining regions (CDRs) is pivotal for therapeutic development, yet remains challenged by the complexity of the antibody–antigen interface. Existing methods, which largely rely on pairwise relationships, struggle to capture intrinsic multi-body interactions and global structural constraints.ResultsWe propose OrigoAb-CoDesign for the joint design of antibody CDR sequence and structure. The core of the model is a Relation-Aware Graph–Hypergraph Network that unifies graph-based pairwise modeling with biophysical hypergraphs to capture high-order cooperative effects. Its heterogeneous hypergraph uses epitope–paratope interaction patches, spatial structural clusters, and high-degree hub structures. A dual-pathway architecture integrates a Relation-Aware Equivariant Graph Network with an Equivariant Hypergraph Encoder while preserving SE(3)-equivariance. We also introduce the Structure–Sequence Decoupling Index, which balances structural reliability with sequence novelty. Experiments show that OrigoAb-CoDesign outperforms state-of-the-art baselines across standard benchmarks and affinity optimization tasks.Availability and implementationThe code will be available on https://github.com/jinzhuwei/OrigoAb-CoDesign.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag972",
+    "date": "2026-12-26",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag972/9286536?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7485,
+    "collected_at": "2026-12-26T18:15:50.274169+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1093/bioinformatics/btag972"
+    ],
+    "translation": {
+      "title": {
+        "hash": "07e18be2c7231512487b7602778f71d74289632acd11236f2b6df1f74b8769ff",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:40:59.960169+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "67c263f79523f20f1b2ada483e3b11347a3f5a430acaf21b12dce14180dca76f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:40:59.960169+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "抗体配列・構造共設計のための関係認識型グラフ・ハイパーグラフネットワーク",
+    "abstract_ja": "要旨動機抗体相補性決定領域（CDR）の設計は創薬において極めて重要であるが、抗体－抗原界面の複雑さゆえに依然として課題となっている。主にペアワイズ関係に依存する既存の手法では、本質的な多体相互作用や大域的な構造制約を捉えることが困難である。結果抗体CDRの配列と構造を統合的に設計するためのOrigoAb-CoDesignを提案する。本モデルの中核となるのは、グラフベースのペアワイズモデリングと生物物理学的ハイパーグラフを統合し、高次協調効果を捉えるRelation-Aware Graph–Hypergraph Networkである。そのヘテロジニアス・ハイパーグラフは、エピトープ－パラトープ相互作用パッチ、空間的構造クラスター、および高次ハブ構造を利用する。デュアルパスウェイアーキテクチャにより、SE(3)等変性を維持しつつ、Relation-Aware Equivariant Graph NetworkとEquivariant Hypergraph Encoderを統合した。また、構造的信頼性と配列の新規性のバランスを取るStructure–Sequence Decoupling Indexを導入する。実験の結果、OrigoAb-CoDesignは標準的なベンチマークおよび親和性最適化タスクにおいて、最先端のベースラインを上回る性能を示すことが明らかとなった。利用可能性と実装コードは https://github.com/jinzhuwei/OrigoAb-CoDesign で公開される。"
+  },
+  {
+    "id": "10.1093/femsec/fiag144",
+    "title": "From complexity to specificity: microbial partners shape methanotroph growth and gene expression",
+    "abstract": "AbstractMethanotroph–methylotroph cross-feeding is well established, but whether these associations shape methanotroph growth and physiology, and whether such effects depend on the specific partner combination, remains unclear. Here, we used split-plate shared-headspace co-cultures to test pairwise interactions between the non-methanotrophic methylotroph Methylotenera mobilis 13 and either Methylobacter tundripaludum 21/22 or Methylocystis sp. LW5. By preventing direct contact and diffusion-mediated exchange through the growth medium, this system isolated interactions operating through the shared headspace. The same Methylotenera partner had opposite effects on different methanotrophs, increasing biomass accumulation of Methylobacter but reducing growth of Methylocystis. These contrasting outcomes were accompanied by partner-associated transcriptional responses, with Methylobacter showing broad changes in redox, respiratory and membrane-associated functions rather than strong induction of CH4 oxidation genes. Volatile compound profiles also differed among partner combinations, including candidate sulfur-containing headspace signatures in Methylobacter-containing treatments. Reanalysis of published 13CH4-SIP datasets supported the ecological relevance of this pairing, showing Methylotenera as a recurrent methylotrophic partner in CH4-labelled communities. Together, our findings suggest that CH4-cycling function depends not only on which guilds are present, but also on which taxa interact and the nature of those interactions.",
+    "journal": "FEMS Microbiology Ecology",
+    "doi": "10.1093/femsec/fiag144",
+    "date": "2026-12-26",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsec/advance-article/doi/10.1093/femsec/fiag144/9286303?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "methanotroph",
+        "methanotrophic",
+        "methanotrophs",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7479,
+    "collected_at": "2026-12-26T18:15:50.274169+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1093/femsec/fiag144"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6d863fce04df95dfd1e240b6d9d42f0dc55d5dfac84a8d9aad6df14f5c499dd0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:37:52.506530+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "82c13c2d04ed276c0503666a55ed20230054a12a411d641197f243706f1f5f3c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:37:52.506530+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "複雑性から特異性へ：微生物パートナーがメタン酸化菌の増殖と遺伝子発現を制御する",
+    "abstract_ja": "要旨 メタン酸化細菌とメチル栄養細菌のクロスフィーディングは十分に確立されているが、こうした共生関係がメタン酸化細菌の増殖や生理機能に影響を与えるのか、またそのような効果が特定のパートナーの組み合わせに依存するのかについては、依然として明らかになっていない。本研究では、分割プレートを用いた共有ヘッドスペース共培養により、非メタン酸化型メチル栄養細菌であるMethylotenera mobilis 13と、Methylobacter tundripaludum 21/22またはMethylocystis sp. LW5との間のペアワイズ相互作用を検証した。増殖培地を介した直接接触および拡散による交換を防ぐことで、本系では共有ヘッドスペースを介して作用する相互作用を単離した。同一のMethyloteneraパートナーは、異なるメタン酸化細菌に対して相反する影響を及ぼし、Methylobacterのバイオマス蓄積を増加させる一方で、Methylocystisの増殖を減少させた。これらの対照的な結果には、パートナーに関連した転写応答が伴っており、MethylobacterではCH4酸化遺伝子の強力な誘導ではなく、酸化還元、呼吸、および膜関連機能における広範な変化が認められた。揮発性化合物プロファイルもパートナーの組み合わせによって異なり、Methylobacterを含む処理条件下では、硫黄含有ヘッドスペースシグネチャーの候補が認められた。既報の13CH4-SIPデータセットを再解析した結果、このペアリングの生態学的な関連性が裏付けられ、CH4標識コミュニティにおいてMethyloteneraが繰り返し出現するメチル栄養パートナーであることが示された。以上の知見を総合すると、CH4循環機能は、どのギルドが存在するかだけでなく、どの分類群が相互作用するか、およびそれらの相互作用の性質にも依存することが示唆される。"
+  },
+  {
+    "id": "10.1093/femsmc/xtag068",
+    "title": "Inoculum source shapes polyethylene terephthalate transformation by consortia enriched from landfill soil, cattle manure, and seawater",
+    "abstract": "AbstractPolyethylene terephthalate (PET) resists microbial attack because of its crystallinity, hydrophobicity, and stable ester bonds. We tested the hypothesis that the inoculum source determines how far enrichment consortia transform PET under identical conditions. Consortia from landfill soil, cattle manure, and seawater were enriched in parallel for 180 days with PET beads as the sole added carbon source. The cattle manure consortium caused the largest gravimetric weight loss (40.3 ± 3.5%, against 24.8 ± 2.8% for landfill soil and 15.2 ± 2.1% for seawater), the largest fall in number-average molecular weight (61%), and the highest terephthalic acid concentration in the medium (38.7 ± 4.2 mg L⁻¹). Electron microscopy, infrared spectra, and zeta potential showed surface erosion, biofilm formation, and altered surface chemistry. Of 99 metagenome-assembled genomes, 16 met the high-quality and 83 the medium-quality standard of the minimum information about a metagenome-assembled genome (MIMAG). Eight homologs of the Ideonella sakaiensis PET hydrolase with an intact serine-aspartate-histidine catalytic triad occurred in six genomes from the cattle manure and seawater enrichments, and two genomes carried a 98% identical homolog of its mono(2-hydroxyethyl) terephthalate hydrolase. Cattle manure is an accessible inoculum for PET-degrading communities, and the activity of the detected genes remains to be tested.",
+    "journal": "FEMS Microbes",
+    "doi": "10.1093/femsmc/xtag068",
+    "date": "2026-12-26",
+    "authors": "",
+    "tags": [
+      "海洋微生物",
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsmicrobes/advance-article/doi/10.1093/femsmc/xtag068/9286302?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenome",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "seawater"
+        ],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7482,
+    "collected_at": "2026-12-26T18:15:50.274169+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1093/femsmc/xtag068"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b8fd057965223c856b3dc247a0bf1f6fd1c9baf2d4b37a790d052c43ce8262ab",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:37:52.506530+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1440e34a39240ac28f790cbeff64e9abcd8ccd839270ab4ef85eafaf5ea33709",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:37:52.506530+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "埋立地土壌、牛糞、および海水から濃縮したコンソーシアムによるポリエチレンテレフタレートの接種源の形態変換",
+    "abstract_ja": "要旨ポリエチレンテレフタレート（PET）は、その結晶性、疎水性、および安定したエステル結合により、微生物による攻撃に耐える。我々は、同一条件下において、接種源がPETの富化コンソーシアムの形質転換程度を決定づけるという仮説を検証した。埋立地土壌、牛糞、および海水由来のコンソーシアムを、唯一の炭素源としてPETビーズを用い、180日間並行して富化させた。牛糞コンソーシアムは、重量ベースで最大の重量減少（40.3 ± 3.5%に対し、埋立地土壌は24.8 ± 2.8%、海水は15.2 ± 2.1%）、数平均分子量の最大の低下（61%）、および培地中で最高のテレフタル酸濃度（38.7 ± 4.2 mg L⁻¹）を示した。電子顕微鏡観察、赤外分光法、およびゼータ電位により、表面侵食、バイオフィルム形成、および表面化学の変化が認められた。メタゲノムアセンブルされた99個のゲノムのうち、16個がメタゲノムアセンブルゲノムに関する最小情報（MIMAG）の高品質基準を、83個が中品質基準を満たしていた。セリン-アスパラギン酸-ヒスチジンの触媒三基が保持されたIdeonella sakaiensis PETヒドロラーゼのホモログ8種が、牛糞および海水富化由来の6つのゲノムに認められ、2つのゲノムがそのモノ(2-ヒドロキシエチル)テレフタレートヒドロラーゼの98%同一のホモログを保持していた。牛糞はPET分解菌群にとって入手しやすい接種源であり、検出された遺伝子の活性については今後の検証が必要である。"
+  },
+  {
+    "id": "10.1093/femsml/uqag046",
+    "title": "Legionella pneumophila: effector protein expression and real time secretion kinetics in human cells and in Acanthamoeba castellanii",
+    "abstract": "AbstractLegionella pneumophila replicates within free-living amoebae and in lung macrophages, causing a severe form of pneumonia. With at least 330 type IV secreted proteins, L. pneumophila encodes the largest known arsenal of secreted effectors. To elucidate their function, it is important to monitor their secretion in real time, a challenging task due to their high number and sometimes high toxicity when artificially expressed. Here, we applied a dual proteomics approach to track the effector proteins in human THP-1 and A. castellanii cells at different time points during infection, showing that a general temporal pattern of effector production was observed. Indeed, effector expression followed two distinct temporal kinetics: “early effectors”, detected at 6h post-infection (pi) in A. castellanii and 3h pi in THP-1 cells, and “late effectors”, detected at 24h and 18h pi, respectively. Interestingly, we identified ten effectors expressed only in THP-1 cells, raising the possibility of human-specific effector proteins for L. pneumophila. To further assess the effector secretion kinetics and compare them with the proteomics results we used the split-NanoLuc system using either an IPTG inducible or the native promoter in either THP-1 or A. castellanii cells. Using the native promoter clearly revealed a temporal regulation of effector secretion. Taken together, we provide comprehensive insights into the temporal coordination of effector protein production and secretion during infection. Furthermore, this is the first analysis using a real time assay for effector secretion in protozoa, the natural hosts of Legionella spp. and other environmental bacteria, and promises to unlock the analyses of the temporal regulation in molecular effector biology.",
+    "journal": "microLife",
+    "doi": "10.1093/femsml/uqag046",
+    "date": "2026-12-26",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/microlife/advance-article/doi/10.1093/femsml/uqag046/9286300?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6277/advanceAccess_4060.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7483,
+    "collected_at": "2026-12-26T18:15:50.274169+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "https://academic.oup.com/rss/site_6277/advanceAccess_4060.xml"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1093/femsml/uqag046"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c010f9e2e7f9684672a47c0891d79e873f5f0016e93d58257cab65b3e94ba837",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:40:59.960169+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "60546958152635f2cd5ca88d8a130e3ba3ad42cb211002baa351b9c17d1f827b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:40:59.960169+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Legionella pneumophila：ヒト細胞およびAcanthamoeba castellaniiにおけるエフェクタータンパク質の発現とリアルタイム分泌動態",
+    "abstract_ja": "要旨Legionella pneumophilaは、自由生活性アメーバ内および肺マクロファージ内で複製し、重篤な型の肺炎を引き起こす。少なくとも330種類のIV型分泌タンパク質を有するL. pneumophilaは、既知の分泌エフェクターの中で最大規模のレパートリーを有している。これらの機能を解明するには、分泌をリアルタイムでモニタリングすることが重要であるが、その数の多さと、人工的に発現させた際に時に高い毒性を示すことから、これは困難な課題である。本研究では、デュアルプロテオミクス手法を用いて、感染の異なる時点におけるヒトTHP-1細胞およびA. castellanii細胞内のエフェクタータンパク質を追跡し、エフェクター産生の全般的な時間的パターンが観察されることを示した。実際、エフェクターの発現は2つの異なる時間的動態を示した。すなわち、A. castellaniiでは感染後6時間（pi）、THP-1細胞では3時間piに検出された「早期エフェクター」と、それぞれ24時間および18時間piに検出された「後期エフェクター」である。興味深いことに、THP-1細胞のみで発現する10種類のエフェクターを同定し、L. pneumophilaに特異的なヒト由来エフェクタータンパク質が存在する可能性が浮上した。エフェクター分泌動態をさらに評価し、プロテオミクスの結果と比較するため、THP-1またはA. castellanii細胞において、IPTG誘導性プロモーターまたは天然プロモーターを用いたスプリットNanoLucシステムを使用した。天然プロモーターを用いたところ、エフェクター分泌の時間的調節が明確に明らかになった。以上の結果を総合すると、感染過程におけるエフェクタータンパク質の産生および分泌の時間的協調に関する包括的な知見が得られる。さらに、本研究は、Legionella属菌やその他の環境細菌の自然宿主である原虫におけるエフェクター分泌のリアルタイムアッセイを用いた初の解析であり、分子エフェクター生物学における時間的調節の解析を切り拓くものである。"
+  },
+  {
+    "id": "10.1093/femsre/fuag072",
+    "title": "Rhizosphere Microbiome-Mediated Plant Abiotic Stress Tolerance: From Chemical Communication to Transgenerational Stress Memory",
+    "abstract": "AbstractAbiotic stresses severely threaten plant growth and development. Beneficial rhizosphere microorganisms play a pivotal role in mitigating stress damage through complex interactions with plants. Notably, this microbe-induced stress tolerance is not limited to the current generation and, in some cases, can be transmitted across plant generations. However, the mechanistic synthesis linking bidirectional chemical communication, microbe-mediated contemporary cross-stress adaptation, and transgenerational stress memory has not been thoroughly reviewed. This review first examines the bidirectional chemical communication under abiotic stress, covering plant-derived signals, microbial perception mechanisms, and major classes of beneficial microbe-derived signaling substances. Then, the multilayered mechanisms through which these initial dialogues trigger cross-stress tolerance are dissected, spanning rhizosphere environment modulation, physiological priming, and rewiring of core molecular signaling networks. Crucially, this review explores how these transient priming transitions into persistent epigenetic memory through DNA methylation, histone modifications, and small RNA regulation. Finally, this review also highlights that this memory can be transmitted across generations through heritable epigenetic reprogramming, vertical microbiome transmission, and soil legacy effects. This review thereby elucidates the regulatory framework governing plant-microbe interactions from initial signal exchange to sustained stress tolerance and transgenerational memory, providing theoretical guidance for microbiome-driven stress-resilient agroforestry.",
+    "journal": "FEMS Microbiology Reviews",
+    "doi": "10.1093/femsre/fuag072",
+    "date": "2026-12-26",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsre/advance-article/doi/10.1093/femsre/fuag072/9286292?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbe",
+        "microbial",
+        "microbiome",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7480,
+    "collected_at": "2026-12-26T18:15:50.274169+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1093/femsre/fuag072"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4ad804751c589227b923b2076d5ed6f27c39e36090f418849b348e8e5f93409d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:37:52.506530+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "13fbf03160c6641348c7415f5aeb3e1fce8b39580f660e17d57ece551c55c1a1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:37:52.506530+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "根圏微生物叢を介した植物の非生物的ストレス耐性：化学的コミュニケーションから世代間ストレス記憶まで",
+    "abstract_ja": "要旨非生物的ストレスは、植物の成長と発達に深刻な脅威をもたらす。有益な根圏微生物は、植物との複雑な相互作用を通じてストレスによる損傷を軽減する上で極めて重要な役割を担っている。特筆すべきは、この微生物誘導性ストレス耐性が現世代に限定されるものではなく、場合によっては植物の世代を超えて伝達され得る点である。しかしながら、双方向の化学的コミュニケーション、微生物を介した同時期のクロスストレス適応、および世代間ストレス記憶を結びつけるメカニズムの体系的な整理は、これまで十分に行われてこなかった。本総説では、まず非生物的ストレス下における双方向の化学的コミュニケーションについて検討し、植物由来のシグナル、微生物の感知機構、および有益な微生物由来の主要なシグナル伝達物質群を網羅する。次いで、これらの初期対話がクロスストレス耐性を誘発する多層的なメカニズムを、根圏環境の調節、生理学的プライミング、および中核的な分子シグナル伝達ネットワークの再配線にわたって解析する。極めて重要な点として、本総説では、これらの一過性のプライミングが、DNAメチル化、ヒストン修飾、および小分子RNA調節を通じて、いかにして持続的なエピジェネティック記憶へと移行するかを探究する。最後に、本総説では、この記憶が遺伝可能なエピジェネティック・リプログラミング、垂直方向のマイクロバイオーム伝達、および土壌レガシー効果を通じて世代を超えて伝達され得ることを強調する。以上により、本総説は、初期のシグナル交換から持続的なストレス耐性および世代間記憶に至るまで、植物と微生物の相互作用を制御する調節枠組みを解明し、マイクロバイオーム駆動型のストレス耐性アグロフォレストリーに向けた理論的指針を提示する。"
+  },
+  {
+    "id": "10.1093/femsyr/foag073",
+    "title": "Genome-enabled breeding of industrial yeasts through functional amino acid engineering",
+    "abstract": "AbstractThe completion of the Saccharomyces cerevisiae genome sequence and advances in whole-genome analysis have accelerated our understanding of yeast metabolism and enabled the rational improvement of industrial strains. Amino acid metabolism is particularly important because amino acids contribute to cellular stress tolerance, flavor formation, and the nutritional composition of fermented products and yeast-derived ingredients. Although resistance to toxic amino acid analogues has long been used to isolate amino acid-overproducing mutants, identifying causative mutations was often challenging before the genomic era. In this minireview, I summarize studies on breeding amino acid-overproducing yeasts and identifying or designing beneficial mutations through whole-genome sequencing, candidate-gene analysis, and structure-guided protein engineering. Functional analyses and structural modeling of mutant enzymes revealed mechanisms underlying the overproduction of proline, ornithine, isoleucine, valine, leucine, phenylalanine, lysine, threonine, methionine, and related compounds. In many cases, amino acid substitutions reduced sensitivity to feedback inhibition, enhancing amino acid biosynthesis. These findings led to the concept of “functional amino acid engineering,” which aims to improve fermentation performance, flavor diversity, and the nutritional composition of yeast biomass and fermented products. This minireview highlights how genome-enabled research has transformed classical yeast breeding into a more mechanistically informed approach and discusses future opportunities for food fermentation and sustainable biotechnology.",
+    "journal": "FEMS Yeast Research",
+    "doi": "10.1093/femsyr/foag073",
+    "date": "2026-12-26",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsyr/advance-article/doi/10.1093/femsyr/foag073/9286299?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces",
+        "yeast",
+        "yeasts"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7481,
+    "collected_at": "2026-12-26T18:15:50.274169+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1093/femsyr/foag073"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a8d2cdf6cc249da0bb0f229d77bb8d6d17ce2ca15723814dffa0356ebf4bb5aa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:40:59.960169+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0f039aba217e68fc3b9df659ac5c96e77aabb974bee2d7c71b21bd20e100ce4f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:40:59.960169+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "機能性アミノ酸工学による工業用酵母のゲノムイネーブルド育種",
+    "abstract_ja": "要旨Saccharomyces cerevisiaeのゲノム配列の完成と全ゲノム解析の進展により、酵母代謝に関する理解が加速し、産業株の合理的な改良が可能となった。アミノ酸代謝は、アミノ酸が細胞のストレス耐性、風味形成、および発酵産物や酵母由来成分の栄養組成に寄与するため、特に重要である。毒性アミノ酸類似体に対する耐性は、アミノ酸過剰産生変異株の単離に長らく利用されてきたが、ゲノム時代以前は、原因となる変異の同定が困難なことが多かった。本ミニレビューでは、アミノ酸過剰産生酵母の育種、および全ゲノム配列解析、候補遺伝子解析、構造ガイド型タンパク質工学による有益な変異の同定または設計に関する研究をまとめる。変異酵素の機能解析および構造モデリングにより、プロリン、オルニチン、イソロイシン、バリン、ロイシン、フェニルアラニン、リシン、トレオニン、メチオニン、および関連化合物の過剰産生の根底にあるメカニズムが明らかになった。多くの場合、アミノ酸置換によってフィードバック阻害に対する感受性が低下し、アミノ酸生合成が促進された。これらの知見は、発酵性能、風味の多様性、および酵母バイオマスや発酵産物の栄養組成の向上を目指す「機能的アミノ酸工学」という概念につながった。本ミニレビューでは、ゲノムを活用した研究がいかにして従来の酵母育種をよりメカニズムに基づいたアプローチへと変容させたかを強調し、食品発酵および持続可能なバイオテクノロジーにおける今後の展望について論じる。"
   }
 ];
