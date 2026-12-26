@@ -457081,5 +457081,311 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "エンタープライズ電子カルテにおける大規模臨床データクエリのためのエージェント型パイプライン",
     "abstract_ja": "電子健康記録（EHR）データを用いて臨床研究の問いに答えることは困難である。これには、研究上の問いを理解し、異なる情報源から関連情報を抽出し、それらを組み合わせて有意義な結果を導き出すことが求められる。我々は、研究者が作成したリクエストを情報源ごとのタスクに分解し、EHR上でSQLを生成・実行し、構造化および非構造化のEHRエビデンスを統合し、さらに研究固有の臨床ノート判定を適用するエージェント型大規模言語モデル（LLM）パイプラインを開発した。このワークフローを、データアナリストが特定したコホートを対象に、50件の小児整形外科臨床データクエリリクエストを用いて評価した。このうち43件を、手動レビューによる調整済み性能解析に組み込んだ。調整済み陽性的中率、いずれかの手法で特定された患者における感度、および対応するF1スコアの中央値は、それぞれ0.93（95% CI, 0.88–0.98）、0.92（95% CI, 0.90–0.95）、0.90（95% CI, 0.87–0.94）であった。これらの知見は、自然言語による研究意図を、実行可能で自律的な多段階EHRワークフローへと変換することの実現可能性を裏付けるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.64898/2026.11.04.764422",
+    "title": "Measuring satellite arrays of the human Y chromosome from sequencing reads",
+    "abstract": "Human Y chromosome satellites vary widely but remain difficult to measure in large cohorts. We developed Yruler, which uses pangenome assemblies to measure satellite lengths, composition and Y dosage from sequencing reads without alignment. Across cohorts, we find lineage-associated differences in centromere and non-centromeric array length, and show that heterochromatin components vary unequally within lineages. Yruler enables population-scale studies of how Y satellite variation relates to health and disease.",
+    "journal": "",
+    "doi": "10.64898/2026.11.04.764422",
+    "date": "2026-11-06",
+    "authors": "Ortigas-Vasquez A, Guarracino A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1361154",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "alignment",
+        "pangenome",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "pangenom",
+          "pangenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7269,
+    "collected_at": "2026-12-26T18:05:04.843311+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.64898/2026.11.04.764422"
+    ],
+    "translation": {
+      "title": {
+        "hash": "eb018d2f787c8d6b83c89963160122ee748052ed3356c87a57dfd698c6ae9b6a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:47:12.701069+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4b37d10d16ff0fac9745a45cc773a6c6908f9d6762cb20bdcb1f813c9f045a5b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:47:12.701069+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "シーケンシングリードによるヒトY染色体の衛星アレイの計測",
+    "abstract_ja": "ヒトY染色体サテライトは多様性に富むが、大規模なコホートにおける測定は依然として困難である。我々は、パンゲノムアセンブリを用いて、アライメントなしでシーケンシングリードからサテライトの長さ、組成、およびY用量を測定するYrulerを開発した。複数のコホートにおいて、セントロメアおよび非セントロメアアレイ長に系統関連の差異が認められ、ヘテロクロマチン成分が系統内で不均等に変化することが示された。Yrulerにより、Yサテライトの変異が健康や疾患にどのように関連しているかについて、集団規模での研究が可能となる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.64898/2026.11.04.764386",
+    "title": "From Fill to Freeze: Redesigning homeRNA to Enable Robust Sampling and Scalable Downstream Processing Workflows for Remote Blood Transcriptomics",
+    "abstract": "In-person research can introduce barriers to participation, including proximity to a study site and scheduling constraints. Our lab developed the homeRNA platform to address these barriers, enabling remote blood collection and RNA stabilization for transcriptomic research. To increase the applicability of homeRNA for large-scale studies, a redesigned version was developed with modifications to 1) improve usability for both participants and downstream processing laboratories, 2) allow for high-throughput manufacturing, and 3) extend the shelf life of the stabilizer tube. In this work, we systematically tested this design against anticipated stresses that can occur throughout a remote study (e.g., high temperature exposure during shipment) to identify and characterize its limitations. We found that the homeRNA device can be prepared and stored at room temperature at least three months in advance of sampling with continued shelf life analysis underway. We also found that the homeRNA platform produces RNA of sufficient quality for downstream transcriptomic analysis under standard shipping durations (i.e., 2 days in transit) and ambient-to-high temperature conditions (i.e., 25-40 °C) and that RNA quality is unaffected by variable blood volumes collected by participants (mean RIN=7.8 in blood volumes 0.25-1 mL). Lastly, we also found that samples can be stored in typical cold storage temperatures and even up to standard room temperature for at least 4 weeks (mean RIN=8.1 after 4 weeks of storage at -80 to 20 °C). This work validates that the new homeRNA platform is robust to many of the expected stresses that samples can experience during remote studies.",
+    "journal": "",
+    "doi": "10.64898/2026.11.04.764386",
+    "date": "2026-11-06",
+    "authors": "Eakman M, Robertson IH, Wei X, Stefanovic F, Caira T, Guckenberger DJ, Adams KN, Berthier E, Brown LG, Thongpang S, Theberge AB.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1361080",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "transcriptomic",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7270,
+    "collected_at": "2026-12-26T18:05:04.843311+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.64898/2026.11.04.764386"
+    ],
+    "translation": {
+      "title": {
+        "hash": "45427fda7df66b9d2d6581d3841f3eefb2735e4056f6df5e982f165efc363c4f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:47:12.701069+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6d65eb83457bf87b093efa83e9b7a6114c368aeb1783f584753369406466037e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:47:12.701069+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "充填から凍結まで：リモート血液トランスクリプトミクスにおける堅牢なサンプリングとスケーラブルなダウンストリーム処理ワークフローを実現するhomeRNAの再設計",
+    "abstract_ja": "対面形式の研究では、研究実施場所への近接性やスケジュールの制約など、参加への障壁が生じることがある。当研究室では、これらの障壁に対処するため、リモートでの採血およびトランスクリプトーム研究向けのRNA安定化を可能にするhomeRNAプラットフォームを開発した。大規模研究におけるhomeRNAの適用性を高めるため、1) 参加者および下流処理研究室双方のユーザビリティ向上、2) ハイスループット製造の実現、3) 安定化チューブの保存期間の延長という改良を加えた再設計版を開発した。本研究では、この設計をリモート研究において想定される負荷（例：輸送中の高温曝露）に対して系統的に検証し、その限界を特定・特性評価した。その結果、homeRNAデバイスはサンプリングの少なくとも3か月前から室温で調製・保存が可能であり、保存期間の分析を継続的に実施できることが分かった。また、標準的な輸送期間（すなわち輸送中2日間）および常温から高温条件（すなわち25～40 °C）において、homeRNAプラットフォームは下流のトランスクリプトーム解析に十分な品質のRNAを産生し、参加者が採取する血液量の変動（血液量0.25～1 mLにおける平均RIN=7.8）によってもRNAの品質に影響がないことが確認された。最後に、サンプルを一般的な低温保存温度、さらには標準的な室温まで少なくとも4週間保存可能であることも判明した（-80～20 °Cで4週間保存後の平均RIN=8.1）。本研究により、新しいhomeRNAプラットフォームが、リモート研究においてサンプルがさらされる可能性のある多くの想定負荷に対して堅牢であることが実証された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.64898/2026.11.04.764438",
+    "title": "Virtual dynamics of spatiotemporal single-cell interactions",
+    "abstract": "Building virtual cells and tissues requires reconstructing how interacting cell populations evolve in space and time, yet spatial omics experiments provide only sparse snapshots of this process. Here, we introduce  CytoBridge , a computational method that reconstructs continuous virtual cell dynamics from discrete spatial transcriptomic data. Starting from a joint transcriptomic–spatial space, CytoBridge learns stochastic trajectories of cell states, positions, and population sizes through an unbalanced mean-field Schrödinger bridge formulation that explicitly incorporates cell–cell interaction as a dynamical driver. A time-varying interaction graph built from spatial proximity and ligand–receptor priors allows the velocity to be decomposed into an interaction component estimated from observed neighborhoods and ligand–receptor features, and an intrinsic-context component that captures intrinsic regulatory processes and unmeasured contextual influences. Applied to five datasets across three spatial transcriptomics platforms and spanning development, regeneration, and neurodegeneration, CytoBridge accurately generates tissue dynamics at unmeasured time points, follows ligand–receptor signaling through measured and unmeasured stages, and supports hypothesis-generating in silico perturbation. CytoBridge provides a general method for turning heterogeneous spatiotemporal transcriptomic measurements into continuously evolving virtual tissues.",
+    "journal": "",
+    "doi": "10.64898/2026.11.04.764438",
+    "date": "2026-11-06",
+    "authors": "Zhang Z, Wang Z, Tian Q, Hou H, Han J, Shen J, Sun Y, Zhou X, Peng Q, Nie Q, Li T, Zhou P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1361056",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "method",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7271,
+    "collected_at": "2026-12-26T18:05:04.843311+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.64898/2026.11.04.764438"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2a65dd1edc14f5d36d5f861374c86550bb959fb6111b2896f53860f5400797df",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:47:12.701069+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fb959657e8f580185c3505dc2f222798e35103f0b28b753a5b9e8aea70171eee",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:47:12.701069+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "時空間的な単一細胞間相互作用の仮想ダイナミクス",
+    "abstract_ja": "仮想細胞および組織の構築には、相互作用する細胞集団が空間的・時間的にどのように進化するかを再構成する必要があるが、空間オミクス実験で得られるのは、このプロセスの断片的なスナップショットに過ぎない。本研究では、離散的な空間トランスクリプトームデータから連続的な仮想細胞ダイナミクスを再構成する計算手法「CytoBridge」を提案する。CytoBridgeは、トランスクリプトームと空間領域の結合空間を起点とし、細胞間相互作用を動的な駆動要因として明示的に組み込んだ不平衡平均場シュレーディンガーブリッジ定式化を通じて、細胞状態、位置、および集団サイズの確率的軌跡を学習する。空間的近接性とリガンド・受容体事前分布から構築された時間変動相互作用グラフにより、速度を、観測された近傍領域およびリガンド・受容体特徴量から推定される相互作用成分と、固有の調節プロセスおよび未測定の文脈的影響を捉える固有文脈成分に分解することが可能となる。3つの空間トランスクリプトームプラットフォームにわたる5つのデータセット（発生、再生、および神経変性を網羅）に適用した結果、CytoBridgeは未測定の時点における組織ダイナミクスを正確に生成し、測定済みおよび未測定の段階を通じてリガンド・受容体シグナル伝達を追跡し、仮説生成のためのin silico摂動をサポートする。CytoBridgeは、不均一な時空間トランスクリプトーム測定値を連続的に進化する仮想組織へと変換するための汎用的な手法を提供する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11245090/v1",
+    "title": "A Symbolic State-Space Framework for Quantifying the Dynamical Structure of Multimodal Conversational Interaction",
+    "abstract": "Abstract  Human conversation depends on the sequential coordination of multiple communicative channels. We present a general methodological framework for quantifying the dynamical organisation of multimodal conversational behaviour. Conversational behaviour is represented as trajectories through a discrete, symbolic state space that combines speech, gaze, backchannels, and laughter from both interlocutors. We apply a set of dynamical and information-theoretic analyses, namely recurrence quantification analysis (RQA), cross-recurrence analysis, information-theoretic measures (block entropies, entropy rate, excess entropy), Markov transition summaries, and a leave-one-covariate-out (LOCO) procedure for quantifying modality-specific contributions to conversational structure. As a proof-of-concept application, using a corpus of dyadic conversations recorded across three conversational contexts (introduction, a collaborative tangram task, and open discussion), we show that conversational trajectories exhibit clear recurrence structure alongside substantial local variability. Structure was systematically modulated by task demands: the most constrained collaborative task produced the strongest recurrence and the lowest entropy. Modality-specific analyses further showed that speech and gaze were the dominant structure-contributing channels, whereas backchannels and laughter contributed only weakly to global dynamical organisation. We describe the encoding, metrics, and statistical procedures so that the framework can be applied to other multimodal interaction datasets.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11245090/v1",
+    "date": "2026-11-06",
+    "authors": "Wünsche M, Spaniol M, Jording M, Grice M, Vogeley K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1360316",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene",
+          "method"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7272,
+    "collected_at": "2026-12-26T18:05:04.843311+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.21203/rs.3.rs-11245090/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6eb94d1889e5a8d550f91660676271cfa11a2654728ef716dd56b9a90c35df38",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:47:12.701069+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e21958e1f0375fb825357a74d3c6565a01eb90b491bae3066fdd46a264c300f3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:47:12.701069+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マルチモーダル対話インタラクションの動的構造を定量化するための記号的状態空間フレームワーク",
+    "abstract_ja": "要旨　人間の会話は、複数のコミュニケーションチャネルの逐次的な協調に依存している。本稿では、マルチモーダルな会話行動の動的な組織化を定量化するための汎用的な方法論的枠組みを提示する。会話行動は、対話者双方の発話、視線、バックチャネル、および笑いを組み合わせた離散的な記号的状態空間を通じた軌跡として表現される。我々は、会話構造に対するモダリティ固有の寄与を定量化するため、再帰定量化分析（RQA）、交差再帰分析、情報理論的指標（ブロックエントロピー、エントロピー率、過剰エントロピー）、マルコフ遷移要約、およびleave-one-covariate-out（LOCO）手続きという一連の動的・情報理論的解析を適用する。概念実証的な応用として、3つの会話文脈（自己紹介、協調タングラム課題、および自由討論）で記録されたダイアド会話コーパスを用い、会話軌跡が顕著な局所的変動を伴う明確な再帰構造を示すことを明らかにする。構造はタスクの要求によって系統的に調節されており、最も制約の厳しい協調タスクにおいて最も強い再帰性と最も低いエントロピーが認められた。モダリティ固有の解析により、発話と視線が構造に寄与する支配的なチャネルである一方、バックチャネルと笑いは大域的な動的組織化への寄与がわずかであることがさらに示された。本枠組みを他のマルチモーダル相互作用データセットにも適用できるよう、エンコーディング、指標、および統計的手続きについて記述する。"
   }
 ]
