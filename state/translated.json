@@ -455475,5 +455475,311 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "細胞周期は上皮間葉転換を抑制する",
     "abstract_ja": "細胞周期相は、遺伝子発現の変動要因として十分に研究されていない。EMTはその好例である。転移を駆動するこの細胞状態遷移は、組織、刺激、および微小環境条件にわたって広く研究されてきたが、細胞周期の影響は単一細胞EMT解析において通常、回帰解析によって除外されている。本研究では、TGF-β刺激下のMCF10A乳腺上皮細胞（用量および時点を変化させた）の2つの独立したscRNA-seqデータセットを用い、G1状態と細胞周期相（S/G2/M）におけるEMTを比較した。G1細胞は細胞周期相の細胞と比較して、一貫してEMT遺伝子の発現が高く、RNA速度も亢進しており、特にG1のEMT中間状態において最も強い亢進が認められた。go-or-grow仮説と一致して、EMTと細胞周期プログラムは逆相関しており、さらにこの反相関はRNA速度にも及び、TGF-β用量とともに強まる。我々は、アクチン細胞骨格および細胞外マトリックス遺伝子に富み、細胞周期の影響を回帰解析で除外すると失われてしまう77遺伝子からなるG1特異的EMTシグネチャーを同定した。この遺伝子セットは、有糸分裂の細胞骨格上の要求に縛られないG1細胞が、EMTを実行するより高い能力を有するという仮説を示唆している。さらに、細胞周期モジュールと結合したEMT遺伝子調節モデルを開発し、シミュレーションを通じて、このモデルがこのEMTと細胞周期の逆相関関係を再現することを見出した。このモデルを用いて、細胞周期選択的化学療法は、転移能の高いG1中間状態を濃縮させると予測される。したがって、EMTへの影響を考慮すると、細胞周期相はEMT状態から除外されるべきではない。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.64898/2026.11.06.764440",
+    "title": "A Deformulating Multi-Attribute SEC Method for Simultaneous Quantification of Total RNA, Conjugated Antibody, and Free Antibody in Targeted Lipid Nanoparticles",
+    "abstract": "Targeted lipid nanoparticles (tLNPs) hold promise for improving cell- and tissue-selective delivery of therapeutic payloads but introduce analytical challenges associated with characterizing both encapsulated cargo and surface-associated targeting ligands within the same formulation. Conventional nucleic acid and protein assays can be affected by nanoparticle scattering, matrix interference, or a limited ability to distinguish conjugated antibody from free antibody. Here, we report an online deformulating size-exclusion high-performance liquid chromatography (SE-HPLC) method that enables simultaneous quantification of total RNA, conjugated antibody, and free antibody from 5 μL of tLNP sample. Following injection, exposure to a mobile phase containing sodium dodecyl sulfate and isopropanol disrupts the nanoparticles, enabling chromatographic separation of RNA, conjugated antibody, and free (unconjugated) antibody while minimizing sample handling prior to analysis. RNA was quantified by UV260 detection, whereas antibody was quantified by UV280 or intrinsic fluorescence detection to maximize sensitivity. The method demonstrated linear response over the evaluated concentration ranges, spike recoveries of 88-122%, and precision below 5% relative standard deviation. Application to purified tLNP formulations demonstrated simultaneous assessment of total RNA and conjugated antibody content, while confirming the absence of detectable free antibody following purification. Together, these results establish online deformulating SE-HPLC as a practical multi-attribute analytical method for characterization of tLNPs, enabling concurrent assessment of total RNA concentration, conjugated antibody concentration, and free antibody concentration using standard HPLC instrumentation.",
+    "journal": "",
+    "doi": "10.64898/2026.11.06.764440",
+    "date": "2026-11-09",
+    "authors": "Filteau JR, Manuilov AP, Rubin GM, Zhou H, Ghosh P, Wei M, Xu L, Dhamankar H, Bernhardt P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1362470",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "RNA",
+          "method"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7255,
+    "collected_at": "2026-12-26T12:58:48.577930+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.64898/2026.11.06.764440"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e2d156794f4f040c811458c4d2f7fab4023e3c045f860c5e35c35aca4ab888e4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:41:40.801801+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d28932fa739d7caf5256bdbf22108605d49a02ac7d634686824bb92479e8be9e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:41:40.801801+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "標的脂質ナノ粒子中の全RNA、結合抗体、および遊離抗体の同時定量のための脱定式化多属性SEC法",
+    "abstract_ja": "標的化脂質ナノ粒子（tLNPs）は、治療用ペイロードの細胞・組織選択的送達の向上が期待される一方で、同一製剤内で封入貨物と表面関連標的化リガンドの両方を特性評価するという分析上の課題を伴う。従来の核酸およびタンパク質アッセイは、ナノ粒子の散乱、マトリックス干渉、あるいは共役抗体と遊離抗体を区別する能力の限界による影響を受けることがある。本報では、5 μLのtLNP試料から、全RNA、共役抗体、および遊離抗体を同時に定量可能なオンライン変形型サイズ排除高速液体クロマトグラフィー（SE-HPLC）法について報告する。注入後、ドデシル硫酸ナトリウムおよびイソプロパノールを含む移動相に曝露することでナノ粒子が破壊され、分析前の試料取り扱いを最小限に抑えつつ、RNA、共役抗体、および遊離（非共役）抗体のクロマトグラフィー分離が可能となる。RNAはUV260検出により定量し、抗体は感度を最大化するためUV280または固有蛍光検出により定量した。本法は、評価した濃度範囲において線形応答を示し、スパイク回収率は88～122%、精密度は相対標準偏差5%未満であった。精製tLNP製剤への適用により、全RNA量と共役抗体量の同時評価が可能となり、同時に精製後に検出可能な遊離抗体が存在しないことが確認された。以上の結果から、オンライン変形型SE-HPLCはtLNPsの特性評価のための実用的な多属性分析法として確立され、標準的なHPLC装置を用いて全RNA濃度、共役抗体濃度、および遊離抗体濃度を同時に評価することが可能となる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11148280/v1",
+    "title": "TriMagic: Single-Image 3D Generation Integrating Semantic-Role Multi-Token Conditioning and Dynamic Pseudo-Multi-View Supervision",
+    "abstract": "Abstract  Generating 3D models from single images supports digital heritage displays, but unseen regions are unconstrained, causing Janus artifacts, cross-view conflicts, and inconsistent textures. We propose TriMagic, a single-image 3D generation framework combining semantic-role multi-tokens with dynamic pseudo-multi-view supervision. Three learnable tokens, guided toward shape, color, and texture by role-specific prompts, contrastive alignment, and residual diversity constraints, form complementary instance representations. Zero123++ provides pseudo views; against their generation errors, empirical view weights, three-stage scheduling after warm-up, and separate absolute weighting of real and pseudo views refine the generation loss. Anchored dual-view sampling pairs the real reference with one random pseudo view in each pseudo-supervision update, while a Stable Diffusion prior and multi-reference-weighted Zero123 guidance constrain novel views. On NeRF4, RealFusion15, and our Artifact, PSNR improves over Magic123 from 24.62/19.50/27.58 to 24.75/20.01/28.99 dB; Artifact LPIPS rises from 0.03 to 0.04, with gains in semantic similarity and reference-view fidelity.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11148280/v1",
+    "date": "2026-11-09",
+    "authors": "Pang M, Cui X, Jiao S, Li Y, Xiong F.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1362127",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7256,
+    "collected_at": "2026-12-26T12:58:48.577930+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.21203/rs.3.rs-11148280/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7e2f6564bfaa10954d44f7ad275a4935b366b7367aedf050275d304f69409747",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:41:40.801801+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "959496dbce7bb0b31f142d0cf20f38dafa8bc753767f8b3bfc549567a0fbfc7f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:41:40.801801+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "TriMagic: 意味役割マルチトークン条件付けと動的擬似多視点教師信号を統合した単一画像3D生成",
+    "abstract_ja": "要旨  単一画像からの3Dモデル生成はデジタル遺産の展示を支援するが、未観測領域が制約されないため、ヤヌスアーティファクトやクロスビュー間の競合、テクスチャの不整合が生じる。本研究では、セマンティックロール・マルチトークンと動的擬似マルチビュー教師信号を組み合わせた単一画像3D生成フレームワーク「TriMagic」を提案する。ロール固有のプロンプト、対照アライメント、および残差多様性制約によって形状・色・テクスチャへと誘導される3つの学習可能トークンが、相補的なインスタンス表現を形成する。Zero123++が擬似ビューを提供し、その生成誤差に対し、経験的なビュー重み、ウォームアップ後の3段階スケジューリング、および実ビューと擬似ビューの個別の絶対重み付けによって生成損失を精緻化する。アンカー付きデュアルビューサンプリングは、各擬似教師信号更新において実リファレンスと1つのランダムな擬似ビューをペアにし、一方でStable Diffusionの事前分布とマルチリファレンス重み付きZero123ガイダンスが新規ビューを制約する。NeRF4、RealFusion15、および本研究のArtifactにおいて、PSNRはMagic123の24.62/19.50/27.58から24.75/20.01/28.99 dBへと向上し、ArtifactのLPIPSは0.03から0.04へと上昇し、セマンティック類似性とリファレンスビューの忠実度が向上した。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11334561/v1",
+    "title": "How to Protect Learner Autonomy in the Age of Generative AI: EMM",
+    "abstract": "Abstract  Generative AI is increasingly used to interpret feedback and prepare consequential educational conversations, yet manipulation benchmarks largely evaluate models as external observers. The gap is particularly salient in student supervision, where an assistant drafting a student’s reply must recognize unreasonable pressure without treating legitimate academic demands as abuse. To fill this gap, we introduce EMM (E*** Mental Manipulation), an education-centered benchmark that pairs first-person student reply generation with 14-way observer-style classification on the same advisor utterances. Its educational set contains 1,014 Chinese-language cases: 676 manipulative utterances across 13 categories and 338 matched healthy, high-pressure controls. We extend the protocol to workplace and parent-child relationships, yielding 3,042 evaluation cases, and provide a disjoint 11,521-example three-domain SFT corpus. Across 15 model configurations, we find a recognition–response gap: an accurate manipulation label does not always lead to an aware first-person reply, while high awareness can coincide with over-defensiveness on healthy cases. Three-domain SFT improves manipulation awareness for three matched models but reduces their healthy-case calibration. A 2×2 ablation shows that third-person generation does not consistently outperform first-person generation; a minimal-prompt ablation shows that tuned models retain more awareness without explicit boundary guidance but remain prompt-sensitive. EMM provides an audit protocol for evaluating recognition and proportionate response together in learner-facing AI. Whether better benchmark performance protects student autonomy in practice requires further study.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11334561/v1",
+    "date": "2026-11-09",
+    "authors": "Yin Y, Yin J, Peng S, Hong D, Huang J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1361771",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "classification",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "benchmark",
+          "classification",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7257,
+    "collected_at": "2026-12-26T12:58:48.577930+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.21203/rs.3.rs-11334561/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b5cc0ff8b0ea4c2c11d7c610a722aaf6db1558e44625fb24262dd0da95d71953",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:41:40.801801+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "76a5979a83b1ac6c4adf5ce5d1d75003081f06cae028d59fe968ee15db0b7d15",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:41:40.801801+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "生成AI時代における学習者の自律性の保護方法：EMM",
+    "abstract_ja": "要旨　生成AIは、フィードバックの解釈や重要な教育的対話の準備にますます活用されているが、操作ベンチマークの多くはモデルを外部観察者として評価している。この乖離は特に学生の監督において顕著であり、学生の回答を起案するアシスタントは、正当な学術的要求を濫用として扱うことなく、不当な圧力を認識しなければならない。このギャップを埋めるため、我々はEMM（E*** Mental Manipulation）を提案する。これは、学生による一人称の回答生成と、同一のアドバイザー発話に対する14通りの観察者スタイルの分類を組み合わせた、教育中心のベンチマークである。その教育用セットには1,014件の中国語事例が含まれており、13カテゴリーにわたる676件の操作的な発話と、338件の対応する健全な高圧力コントロールで構成されている。我々はこのプロトコルを職場や親子関係へと拡張し、3,042件の評価事例を得たほか、独立した11,521例からなる3ドメインSFTコーパスを提供した。15種類のモデル構成において、認識と応答の乖離が確認された。すなわち、正確な操作ラベルが必ずしも意識的な一人称の回答につながるとは限らず、一方で高い意識性は、健全な事例において過剰な防御性を伴うことがある。3ドメインSFTは、対応させた3つのモデルにおいて操作への意識を向上させたが、健全な事例におけるキャリブレーションを低下させた。2×2のアブレーションにより、三人称の生成が一人称の生成を一貫して上回るわけではないことが示された。また、最小限のプロンプトを用いたアブレーションでは、チューニング済みモデルは明示的な境界ガイダンスがなくてもより多くの意識性を保持するが、依然としてプロンプト感受性が高いことが示された。EMMは、学習者向けAIにおいて認識と比例的な応答を同時に評価するための監査プロトコルを提供する。より優れたベンチマーク性能が、実際の場面で学生の自律性を保護することになるかどうかは、さらなる研究が必要である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11331994/v1",
+    "title": "Negative examples in protein–protein and drug–target interaction prediction: a critical review of training strategies and evaluation practices",
+    "abstract": "Abstract  Models for protein–protein and drug–target interaction prediction usually rely on constructed negative examples because experimentally supported non-interactions are scarce. Unobserved pairs may be sampled at random, filtered by biological rules or replaced with presumed-inactive decoys. These choices affect the patterns a model learns and the difficulty of the benchmark used to assess it. This critical review brings together evidence from interaction prediction, virtual screening and positive-unlabelled learning to examine how negative construction influences model evaluation. We distinguish the evidence supporting a negative label from the rule used to select a pair, and compare the rationale, empirical support and limitations of common selection strategies. Across these studies, more confident negative labels do not necessarily produce more informative tests: selection can make negatives easier to distinguish, amplify degree-related shortcuts or introduce decoy bias. The distinction between training and evaluation helps explain some apparently conflicting findings. A sampling rule that assists learning may give a misleading performance estimate when it also defines the test set. We use this distinction to develop conditional recommendations for selecting negatives, choosing data splits and reporting class ratios and baseline results. A reporting checklist also identifies information that experimental groups can retain to make inactive measurements reusable. We also relate these findings to negative sampling in link prediction, recommendation and knowledge-graph completion. Explicit descriptions of both training and test negatives are needed to interpret reported gains and assess their relevance to the intended biological application.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11331994/v1",
+    "date": "2026-11-09",
+    "authors": "Li J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1361755",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "prediction",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "prediction",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7258,
+    "collected_at": "2026-12-26T12:58:48.577930+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.21203/rs.3.rs-11331994/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d09b179ef5e867dcb49d1262665e316b307e4c98345703443136b7edddbc8bc3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:41:40.801801+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "09832be82551cea21d5ea5c13dec3372634787f208c9ae98e4927922fff2d133",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:41:40.801801+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "タンパク質－タンパク質および薬物－標的相互作用予測における負例：学習戦略と評価手法に関する批判的検討",
+    "abstract_ja": "要旨　タンパク質間および薬物－標的相互作用の予測モデルは、実験的に裏付けられた非相互作用の事例が乏しいため、通常、構築されたネガティブ例に依存している。未観測のペアは、ランダムにサンプリングされるか、生物学的ルールによってフィルタリングされるか、あるいは不活性と想定されるデコイに置き換えられる。これらの選択は、モデルが学習するパターンや、評価に用いられるベンチマークの難易度に影響を与える。本批判的レビューでは、相互作用予測、バーチャルスクリーニング、およびポジティブ・アンラベルド学習から得られた知見を集約し、ネガティブ例の構築がモデル評価にどのような影響を及ぼすかを検討する。我々は、ネガティブラベルを支持する根拠と、ペアの選択に用いられるルールを区別し、一般的な選択戦略の理論的根拠、実証的根拠、および限界を比較する。これらの研究において、より確信度の高いネガティブラベルが、必ずしもより情報量の多いテストをもたらすとは限らない。選択によってネガティブ例の識別が容易になったり、程度に関連するショートカットが増幅されたり、あるいはデコイバイアスが生じたりする場合がある。学習と評価の区別は、一見矛盾するように見えるいくつかの知見を説明する一助となる。学習を支援するサンプリングルールが、同時にテストセットを定義している場合、誤解を招く性能推定値を与える可能性がある。我々はこの区別を用いて、ネガティブ例の選択、データ分割の選定、およびクラス比率とベースライン結果の報告に関する条件付き推奨事項を策定する。また、報告用チェックリストにより、実験グループが不活性な測定値を再利用可能な状態にするために保持すべき情報を特定する。さらに、これらの知見を、リンク予測、推薦、およびナレッジグラフ補完におけるネガティブサンプリングに関連付ける。報告された性能向上を解釈し、それが意図した生物学的応用にどの程度関連しているかを評価するためには、学習用およびテスト用のネガティブ例の両方に関する明示的な記述が必要である。"
   }
 ]
