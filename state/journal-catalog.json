@@ -402,6 +402,13 @@
     ]
   },
   {
+    "name": "American journal of speech-language pathology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "American journal of stem cells",
     "scope": [
       "genomics",
@@ -1319,6 +1326,13 @@
   },
   {
     "name": "Biophysical journal",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Biophysical reports",
     "scope": [
       "genomics",
       "microbiology"
@@ -2984,6 +2998,13 @@
   },
   {
     "name": "Documenta ophthalmologica. Advances in ophthalmology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Drug delivery and translational research",
     "scope": [
       "genomics",
       "microbiology"
@@ -4950,6 +4971,13 @@
     ]
   },
   {
+    "name": "JACC. Heart failure",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "JACS Au",
     "scope": [
       "genomics",
@@ -5000,6 +5028,13 @@
   },
   {
     "name": "JMIR formative research",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "JMIR medical education",
     "scope": [
       "genomics",
       "microbiology"
@@ -6514,6 +6549,13 @@
   },
   {
     "name": "Journal of the National Cancer Institute",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Journal of the Optical Society of America. A, Optics, image science, and vision",
     "scope": [
       "genomics",
       "microbiology"
@@ -9292,6 +9334,13 @@
     ]
   },
   {
+    "name": "SAR and QSAR in environmental research",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Science",
     "scope": [
       "ecology",
@@ -9822,6 +9871,13 @@
   },
   {
     "name": "Ultrasonics sonochemistry",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Ultrasound in obstetrics & gynecology : the official journal of the International Society of Ultrasound in Obstetrics and Gynecology",
     "scope": [
       "genomics",
       "microbiology"
