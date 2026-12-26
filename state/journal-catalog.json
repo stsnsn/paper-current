@@ -912,6 +912,13 @@
     ]
   },
   {
+    "name": "Arthritis care & research",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Arthritis research & therapy",
     "scope": [
       "genomics",
@@ -2227,6 +2234,13 @@
     ]
   },
   {
+    "name": "Cirugia espanola",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Clinica chimica acta; international journal of clinical chemistry",
     "scope": [
       "genomics",
@@ -3512,6 +3526,13 @@
     "name": "Evolutionary applications",
     "scope": [
       "ecology",
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Evolutionary computation",
+    "scope": [
       "genomics",
       "microbiology"
     ]
@@ -6512,6 +6533,13 @@
     ]
   },
   {
+    "name": "Journal of robotic surgery",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "The Journal of steroid biochemistry and molecular biology",
     "scope": [
       "genomics",
@@ -6725,6 +6753,13 @@
   },
   {
     "name": "Journal of visualized experiments : JoVE",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Journal of voice : official journal of the Voice Foundation",
     "scope": [
       "genomics",
       "microbiology"
@@ -6975,6 +7010,13 @@
     "name": "Marine pollution bulletin",
     "scope": [
       "ecology",
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Mass spectrometry reviews",
+    "scope": [
       "genomics",
       "microbiology"
     ]

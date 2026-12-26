@@ -673776,5 +673776,412 @@
     "related_dois": [
       "10.1007/s11701-026-04100-2"
     ]
+  },
+  {
+    "id": "10.1093/ismeco/ycag378",
+    "title": "Increased gut microbial associations and functional shifts in fiber-deprived mice",
+    "abstract": "AbstractMicrobial community function emerges not only from the taxonomic composition and functional potential of individual taxa, but also from the interactions among community members. However, the ecological and environmental factors governing these microbial interactions remain poorly understood. Here, we investigated how dietary fiber availability modulates gut microbial associations in mice harboring either a complex or a defined gut microbiota using two distinct network modeling methods. In complex communities, fiber deprivation increased the number of inferred microbial associations and shifted functional capacity away from amino acid biosynthesis and stress-protection, observed in fiber-rich conditions, toward broader substrate utilization and adaptive metabolism. In defined microbial communities, a fiber-free diet shifted inferred microbial associations toward competition, consistent with competition for limited substrates in low-diversity communities. Together, these findings identify dietary fiber as an important determinant of microbial network structure and guide the study of diet-driven microbial associations in the gut ecosystem.",
+    "journal": "ISME Communications",
+    "doi": "10.1093/ismeco/ycag378",
+    "date": "2026-12-26",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/ismecommun/advance-article/doi/10.1093/ismeco/ycag378/9286189?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7472,
+    "collected_at": "2026-12-26T13:09:27.288086+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "https://academic.oup.com/rss/site_6596/advanceAccess_4180.xml"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1093/ismeco/ycag378"
+    ]
+  },
+  {
+    "id": "10.1111/1462-2920.70536",
+    "title": "Diazotrophic Communities of Great Lakes Benthic Algae, Sediment, and Water: Potential Implications for Nitrogen Cycling in Nearshore Areas",
+    "abstract": "Bacterial and diazotrophic communities were different across the Laurentian Great Lakes, likely driven by differences in nutrient availability. Non‐cyanobacterial diazotrophs, in particular sulfate‐reducing diazotrophs, dominate the nitrogen‐fixing communities associated with benthic algae, sediments and water. These diazotrophs may help meet nitrogen demands supporting algal growth and nuisance accumulation.\n\nABSTRACT\nNuisance blooms of Cladophora and other benthic algae pose significant ecological and environmental challenges in the Laurentian Great Lakes and inland lakes worldwide. The epiphytic microbiome of benthic algae is known to harbour diverse prokaryotic communities with distinct ecological functions, including nitrogen fixation. However, the diversity and dynamics of the epiphytic microbiome, and its relationships with surrounding water and sediment microbial communities, remain poorly understood. In this study, we collected benthic algae, water and sediment samples across Lakes Erie, Ontario, Michigan, and Huron and examined spatial and temporal patterns in prokaryotic and diazotrophic communities by using 16S rRNA gene and nifH amplicon sequencing. The abundance of nitrogen cycling genes was also quantified using conventional and high‐throughput qPCR. Our results revealed significant inter‐lake differences in bacterial and diazotrophic communities, likely driven by nutrient availability. Diazotrophic communities were dominated by non‐cyanobacterial diazotrophs, with sulfate‐reducing diazotrophs exhibiting higher relative abundance in the more productive lower lakes. qPCR results further revealed higher mean nifH abundance in sediment samples from Lakes Erie and Ontario than in those from Lake Michigan. Our findings suggest that benthic algal epiphytic microbiomes harbour diverse diazotrophs that may contribute to nitrogen availability, supporting algal growth and nuisance accumulation.\n\nBacterial and diazotrophic communities were different across the Laurentian Great Lakes, likely driven by differences in nutrient availability. Non-cyanobacterial diazotrophs, in particular sulfate-reducing diazotrophs, dominate the nitrogen-fixing communities associated with benthic algae, sediments and water. These diazotrophs may help meet nitrogen demands supporting algal growth and nuisance accumulation.\n\nABSTRACT\nNuisance blooms of Cladophora and other benthic algae pose significant ecological and environmental challenges in the Laurentian Great Lakes and inland lakes worldwide. The epiphytic microbiome of benthic algae is known to harbour diverse prokaryotic communities with distinct ecological functions, including nitrogen fixation. However, the diversity and dynamics of the epiphytic microbiome, and its relationships with surrounding water and sediment microbial communities, remain poorly understood. In this study, we collected benthic algae, water and sediment samples across Lakes Erie, Ontario, Michigan, and Huron and examined spatial and temporal patterns in prokaryotic and diazotrophic communities by using 16S rRNA gene and nifH amplicon sequencing. The abundance of nitrogen cycling genes was also quantified using conventional and high-throughput qPCR. Our results revealed significant inter-lake differences in bacterial and diazotrophic communities, likely driven by nutrient availability. Diazotrophic communities were dominated by non-cyanobacterial diazotrophs, with sulfate-reducing diazotrophs exhibiting higher relative abundance in the more productive lower lakes. qPCR results further revealed higher mean nifH abundance in sediment samples from Lakes Erie and Ontario than in those from Lake Michigan. Our findings suggest that benthic algal epiphytic microbiomes harbour diverse diazotrophs that may contribute to nitrogen availability, supporting algal growth and nuisance accumulation.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70536",
+    "date": "2026-12-25",
+    "authors": "Hao Wang, \nMuruleedhara Byappanahalli, \nKatarzyna Przybyla‐Kelly, \nMary Anne Evans, \nSatoshi Ishii",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70536?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "cyanobacteria",
+        "cyanobacterial",
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "prokaryotic"
+      ],
+      "context": {
+        "marine": [
+          "lake"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7473,
+    "collected_at": "2026-12-26T13:09:27.288086+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1111/1462-2920.70536"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.23.776514",
+    "title": "Cryptokoinomonas orifelis gen. nov., sp. nov., a pigment-forming bacterium isolated from the oral cavity of a domestic cat",
+    "abstract": "A bacterial strain forming diffusible brown pigment was isolated from the oral cavity of a domestic cat. Designated HSC-16F19T, the strain was affiliated with the family Neisseriaceae, shared 97.41% or lower 16S rRNA gene sequence identity with characterized forms, and >99% identity with homologs from three feline oral microbiome taxa. HSC-16F19T is Gram-negative, non-motile, facultatively anaerobic, bacilli, with optimum growth at 0.5% NaCl, 37 {degrees}C and pH 7-8. Weak anaerobic growth occurs after 12 days. HSC-16F19T is oxidase and catalase-positive, capable of glucose fermentation, starch hydrolysis and nitrate reduction. The most common fatty acids are 18:1 {omega}7c, 16:0, and 16:1 {omega}7c; most abundant polar lipids are diphosphatidylglycerol, phosphatidylethanolamine and phosphatidylglycerol; predominant respiratory ubiquinone is Q-8, and most abundant polyamines are cadaverine, and putrescine. The HSC-16F19T genome is 2.65 Mbp, is predicted to have 2,608 genes, three CRISPR arrays, one plasmid, six provirus regions and a G + C content of 57.10%. It shares <24% digital DNA-DNA hybridization with Neisseriaceae type strains, plus a maximum of 75.43% average amino acid identity, 61.04% conserved proteins, 79.28% average nucleotide identity (ANI), and 77.12% ANI based on the BLAST algorithm with described Neisseriaceae. Searches of metagenome data sets in the Sequence Read Archive using the Branchwater Genome Query revealed reads from related Neisseriaceae in some metagenomes shared 94% containment ANI with HSC-16F19T. Kaiju taxonomic analysis and ANI comparison identified a metagenome assembled genome from sheep saliva representing an organism in the same genus as HSC-16F19T. As the above, plus genome-based phylogenetic trees, indicate no close relationship between HSC-16F19T and any established Neisseriaceae genera, we here propose to classify our genome as representing the novel genus Cryptokoinomonas with the type species Cryptokoinomonas orifelis gen. nov., sp. nov. The type strain is HSC-16F19T (=DSM 112024T = NRRL B-65578T).",
+    "journal": "",
+    "doi": "10.64898/2026.12.23.776514",
+    "date": "2026-12-26",
+    "authors": "Wilson, H., De Leon, M. E., Eisen, J. A.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776514v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "average amino acid identity",
+        "average nucleotide identity",
+        "bacteria",
+        "bacterial",
+        "bacterium",
+        "metagenom",
+        "metagenome",
+        "metagenome assembled genome",
+        "metagenomes",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7474,
+    "collected_at": "2026-12-26T13:09:27.288086+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.64898/2026.12.23.776514"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.23.776492",
+    "title": "Application of modern shallow-learning and tabular foundation models for the prediction of bacterial phenotypes",
+    "abstract": "Machine learning (ML) is applied to bacterial genomes for two purposes: predicting the phenotypes of unseen isolates and identifying the genetic variants that may cause them. Bacterial datasets violate standard ML assumptions, because isolates share a strong population structure and variants far outnumber samples. It is also largely untested whether modern tabular models recover true causal loci. Here we present bac-nortia, a command-line tool that trains gradient-boosted decision trees (CatBoost, XGBoost, LightGBM), a deep tabular model (TabNet) and tabular foundation models (TabPFN, TabICL) on bacterial genomic data. The tool filters and clusters variants, splits data by population clusters, and ranks features by their importance. On 15 curated datasets from ten species, the bac-nortia gradient-boosted and tabular foundation models outperformed existing microbial ML tools, with CatBoost being the strongest model on both binary and continuous phenotypes, although population structure still influenced training. Using gene embeddings from a genome language model as input, instead of binary k-mer matrices, greatly reduced the number of features and gave comparable accuracy on most datasets. Finally, we used feature importance to test whether the models recover experimentally validated causal loci, and compared them with existing ML tools and a linear mixed model genome-wide association study (GWAS) method, showing how ML models are equally capable at recovering causal variants as a single-variant GWAS. bac-nortia provides a unified pipeline to apply state-of-the-art ML models to bacterial genomics datasets.",
+    "journal": "",
+    "doi": "10.64898/2026.12.23.776492",
+    "date": "2026-12-25",
+    "authors": "Masoni, A., Galardini, M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776492v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "genomic",
+        "microbial",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7475,
+    "collected_at": "2026-12-26T13:09:27.288086+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.64898/2026.12.23.776492"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.23.776547",
+    "title": "Assessing Groundwater microbiomes from the northeast karst aquifer in the Yucatan Peninsula, Mexico",
+    "abstract": "Groundwater microbiomes from karst aquifers are often less studied than those from other aquatic environments, despite the well-known importance of understanding the biological complexity of groundwater resources, especially in vulnerable karst aquifers. The primary objective of this study was to analyze the composition and structure of microbial communities in groundwater from the northeast karst aquifer in Quintana Roo, Mexico. During the rainy season, five water samples were collected from a wetland (YB04), three sinkholes (YB05, YB08, YB13), and one doline lake (YB09). Total DNA was isolated, and the 16S rRNA gene was sequenced through an Illumina platform. A total of 350 530 highquality reads were obtained, and 1 669 Amplicon Sequence Variants (ASVs) were identified. All samples exhibited Actinobacteriota and Proteobacteria as the dominant phyla (16-25%), except for the doline lake, where Cyanobacteria was the most abundant (29%). Alpha diversity measured by the Shannon index ranged from 3.7 at the doline lake (YB09) to 5.4 at the sinkhole site (YB05). Bray-Curtis dissimilarity analysis revealed that the doline lake (YB09) harbored the bacterial community with the most divergent structure, whereas the two sinkhole sites (YB05 and YB08) showed the greatest structural similarity. This study expands knowledge of the diversity and structure of groundwater bacterial communities in a karst aquifer in Mexico, providing baseline data for future monitoring and conservation of these vulnerable ecosystems.",
+    "journal": "",
+    "doi": "10.64898/2026.12.23.776547",
+    "date": "2026-12-25",
+    "authors": "Hernandez-Zepeda, C., Carrillo-Jovel, H., Rosiles-Gonzalez, G., Carrillo-Diaz De Leon, M., Steichen, S., Moreno-Valenzuela, O., Brown, J., Garcia-Maldonado, J. Q.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776547v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "cyanobacteria",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [
+          "aquatic",
+          "lake"
+        ],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7476,
+    "collected_at": "2026-12-26T13:09:27.288086+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.64898/2026.12.23.776547"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.19.775461",
+    "title": "A Model for Energetic Metabolism in Ammonia-Oxidizing Archaea",
+    "abstract": "Ammonia-oxidizing archaea (AOA) are a rare example of archaea that have spread to a wide variety of oxic and moderate environments. In addition to this unusual ubiquity, they play a key role in the nitrogen cycle which has consequently made them a highly environmentally relevant topic, particularly in the context of nitrogen management in agricultural soils. Even so, very little is known regarding how AOA harness the energy gained from their primary metabolism and use it to fuel both growth and carbon fixation. To address many of these open questions, complexome results from native protein gel electrophoresis of the two distantly related AOA species, Nitrososphaera viennensis and Nitrosocaldus cavascurensis, were integrated with comparative genomics from 43 well-studied and near complete genomes to identify a set of core membrane complexes that would facilitate the transfer of electrons into the cell. Functional genomic data from various studies and observations from pure cultures, including high abundance of F420 identified through autofluorescence, were then used to identify abundant and/or conserved electron carriers to complete the model. The results illustrate a highly conserved pathway utilizing blue copper proteins in the pseudo-periplasm, intercellular ferredoxins, a novel and conserved membrane complex, and the use of highly abundant intracellular F420 as a reservoir for balancing reducing equivalents. A comparison of the final model with what is known in ammonia-oxidizing bacteria (AOB) clearly illustrates how each clade is shaped by the fundamental differences in the two domains of life in which this energetic metabolism arose.",
+    "journal": "",
+    "doi": "10.64898/2026.12.19.775461",
+    "date": "2026-12-25",
+    "authors": "Hodgskiss, L. H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775461v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Nitrososphaera",
+        "archaea",
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7477,
+    "collected_at": "2026-12-26T13:09:27.288086+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.64898/2026.12.19.775461"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.23.776195",
+    "title": "Prebiotic substrate prioritization in Segatella copri, a therapeutic target for gut microbiome repair in undernourished Bangladeshi children",
+    "abstract": "Segatella copri is a target of a recently developed microbiota-directed complementary food formulation (MDCF-2) that, in randomized controlled clinical trials of 12-18-month-old Bangladeshi children with moderate acute malnutrition, produced significantly better ponderal and linear growth than a calorically less dense, commonly employed ready-to-use supplementary food. S. copri strains harbor polysaccharide utilization loci (PULs) encoding carbohydrate-active enzymes (CAZymes) that enable the breakdown of complex carbohydrates. S. copri BgF5_2 is an isolate with high genomic similarity to S. copri strains (metagenome-assembled genomes, MAGs) whose abundances correlate positively with ponderal growth responses to MDCF-2 and whose PUL responses were used to identify bioactive glycan structures in MDCF-2. These findings provided a rationale for examining the effects of different glycans on the growth and expression of CAZymes in this strain. Here, we examine the effects of various MDCF-2-related pectic poly- and oligosaccharides and hemicellulosic structural elements, on growth and transcriptional responses of S. copri BgF5_2 PULs and their associated CAZymes. Comparative analyses of PUL gene composition and expression plus transcription factor (TF) regulons support a model where CAZymes from different PULs plus non-PUL associated CAZymes, carbohydrate transporters and intracellular catabolic enzymes coordinate degradation of various pectin structures (including methylated homogalacturonan and xylogalacturonan) in S. copri. These findings enhance our understanding of carbohydrate structures that selectively activate PULs in S. copri and provide insights that should help guide design of pectin-containing prebiotics targeting the microbiomes of children with undernutrition.",
+    "journal": "",
+    "doi": "10.64898/2026.12.23.776195",
+    "date": "2026-12-25",
+    "authors": "Kiehn, E., Hibberd, M. C., Henrissat, S., Chen, Y., Holck, J., Pfaff, L., Rodionov, D., Barratt, M. J., Meyer, A. S., Henrissat, B., Gordon, J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776195v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenome",
+        "microbiome",
+        "microbiomes",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7478,
+    "collected_at": "2026-12-26T13:09:27.288086+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.64898/2026.12.23.776195"
+    ]
   }
 ]
