@@ -451795,5 +451795,312 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ハイスループットな液滴ベースの酵素的DNAメチルームプロファイリングにより、エピジェネティックな不均一性の単一細胞レベルでの解析が可能となる。",
     "abstract_ja": "DNAメチル化は、遺伝子発現、細胞アイデンティティ、および疾患関連の調節プログラムを制御する基本的なエピジェネティック修飾である。しかし、ハイスループットな単一細胞DNAメチル化技術は、DNA分解、CpG回収率の低さ、および亜硫酸塩ベースの手法の拡張性の低さによって制限されてきた。本報では、単一の乳化工程でバーコードライゲーションを行い、続いて乳化後のシトシンからウラシルへの変換を行う、ドロップレットベースの単一細胞酵素的メチロームシーケンシング法であるscEM-seqを提案する。この設計により、DNA損失が大幅に低減され、1実験あたり数万個の単一細胞の堅牢なプロファイリングが可能となる。scEM-seqは、他のドロップレットベースのマイクロ流体法と比較して、CpGカバレッジが適度に向上し、リード利用がバランスよくなされた高品質な単一細胞メチロームを生成する。末梢血単核球に適用した場合、scEM-seqは主要な免疫系統を正確に解析し、前立腺癌組織においては、多様な悪性細胞状態および患者固有のエピジェネティックおよびコピー数構造を明らかにする。scEM-seqは、多様な生物学的・疾患的コンテキストにおけるエピジェネティック不均一性のスケーラブルな単一細胞解析を可能にし、DNAメチル化に基づく研究の範囲を細胞調節および疾患へと拡大する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11274651/v1",
+    "title": "A Joint Learning and Optimization Approach for the Two-Stage Stochastic Service Network Design Problem",
+    "abstract": "Abstract  Freight consolidation carriers must plan shipping capacity for an upcoming operating season under uncertainty in shipment volumes. This often takes the form of an optimization problem: a two-stage Stochastic Service Network Design (SSND) problem, that is computationally intractable for realistic network sizes. We propose a neural network-augmented optimization framework for such a problem with general integer first-stage variables. The approach replaces the computationally expensive second-stage recourse cost subproblem with a feedforward neural network embedded directly into a mixed-integer programming formulation, which is solved as a surrogate model. Unlike prior work adopting such an approach, which assumes (bounded) binary first-stage, a challenge for effective learning in this setting is generating training data that adequately covers a bigger feasible solution space. Thus, we introduce and compare three data generation strategies: a random approach, a novel perturbation-based approach that seeds training samples from solutions of single-scenario problems, and a hybrid of the two. Experiments across 18 instances show that the choice of data generation method impacts solution quality and that the approach, overall, is a viable heuristic for this class of problems. The perturbation-based and hybrid approaches both outperform the random approach on a variety of metrics, and they result in better service network designs. The perturbation and hybrid approaches are then further benchmarked against Sample Average Approximation (which is often used to solve this problem) and results show comparable solution quality while offering complementary trade-offs in computational effort and scalability, thus making the framework a viable alternative for freight consolidation carriers.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11274651/v1",
+    "date": "2026-10-29",
+    "authors": "Baubaid A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1352869",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7135,
+    "collected_at": "2026-12-25T23:58:45.765676+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.21203/rs.3.rs-11274651/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6b1a91e12b8e337ff176f025801fce3f6ef4f134efd63d01cdd35580fb5de29c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:31:36.086687+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a64ee7d6319042ec81b9beaa6a571b2586957cabf48003623f71def2aebeb308",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:31:36.086687+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "二段階確率的サービスネットワーク設計問題に対する共同学習・最適化アプローチ",
+    "abstract_ja": "要旨　貨物混載運送事業者は、輸送量の不確実性がある中で、次回の運行シーズンに向けた輸送能力の計画策定を行う必要がある。これは多くの場合、最適化問題、すなわち2段階の確率的サービスネットワーク設計（SSND）問題として定式化されるが、現実的なネットワーク規模においては計算量的に扱いが困難である。本稿では、一般的な整数型の第1段階変数を用いた、このような問題に対するニューラルネットワーク拡張型最適化フレームワークを提案する。本手法は、計算コストの高い第2段階のリコースコスト部分問題を、混合整数計画問題の定式化に直接組み込まれたフィードフォワードニューラルネットワークに置き換え、これを代理モデルとして解くものである。このような手法を採用した先行研究では、（有界な）二値型の第1段階を想定していたが、本設定において効果的な学習を実現する上での課題は、より広範な実行可能解空間を十分にカバーする訓練データを生成することにある。そこで、ランダム手法、単一シナリオ問題の解から訓練サンプルを生成する新規の摂動ベース手法、およびこれら2つのハイブリッド手法という3つのデータ生成戦略を導入し、比較を行う。18の事例を用いた実験により、データ生成手法の選択が解の品質に影響を与えること、および本手法が全体としてこの種の問題に対する有効なヒューリスティックであることが示された。摂動ベース手法およびハイブリッド手法は、いずれも多様な指標においてランダム手法を上回り、より優れたサービスネットワーク設計を実現した。さらに、摂動手法およびハイブリッド手法を、本問題の解決にしばしば用いられる標本平均近似法（Sample Average Approximation）と比較検証した結果、同等の解品質を維持しつつ、計算負荷とスケーラビリティにおいて相補的なトレードオフが得られることが示された。したがって、本フレームワークは貨物混載運送事業者にとって有効な代替手段となり得る。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/wellcomeopenres.27946.1",
+    "title": "The genome sequence of a ground beetle, Ocys tachysoides (Antoine, 1933) (Coleoptera: Carabidae)",
+    "abstract": "We present a genome assembly from an individual male  Ocys tachysoides (ground beetle; Arthropoda; Insecta; Coleoptera; Carabidae). The primary assembly has a total length of 493.76 megabases. Most of the primary assembly (83.47%) is scaffolded into 7 chromosomal pseudomolecules, including the X sex chromosome. The mitochondrial genome has also been assembled, with a length of 18.2 kilobases. This assembly was generated as part of the Darwin Tree of Life project, which produces genomes for eukaryotic species found in Britain and Ireland.",
+    "journal": "Wellcome open research",
+    "doi": "10.12688/wellcomeopenres.27946.1",
+    "date": "2026-10-21",
+    "authors": "Owen C, Turner CR, Barclay MVL, Natural History Museum Genome Acquisition Lab, Darwin Tree of Life Barcoding Collective, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Darwin Tree of Life Consortium.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1346582",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7209,
+    "collected_at": "2026-12-26T05:50:10.384333+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.12688/wellcomeopenres.27946.1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "95a6cf12f291130bd1b591f95e96508ff52400d2ddf6f79feb2839e8b5bdb603",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:31:36.086687+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "621ffbe3d30fbd0304f6f07dbf2b8dd4ac56a6866991e0c42b7448986359eaff",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:31:36.086687+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "オサムシ Ocys tachysoides (Antoine, 1933) (Coleoptera: Carabidae) のゲノム配列",
+    "abstract_ja": "Ocys tachysoides（オサムシ；節足動物門；昆虫綱；鞘翅目；オサムシ科）の雄個体のゲノムアセンブリを提示する。一次アセンブリの全長は493.76メガベースである。一次アセンブリの大部分（83.47%）は、X性染色体を含む7つの染色体擬似分子へとスキャフォールディングされている。ミトコンドリアゲノムもアセンブルされており、その全長は18.2キロベースである。本アセンブリは、英国およびアイルランドに生息する真核生物種のゲノムを作製する「ダーウィン・ツリー・オブ・ライフ」プロジェクトの一環として作成された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/wellcomeopenres.28172.1",
+    "title": "The genome sequence of the Dark-kneed Dagger Fly, Empis opaca Meigen, 1804 (Diptera: Empididae)",
+    "abstract": "We present a genome assembly from an individual  Empis opaca (Dark-kneed Dagger Fly; Arthropoda; Insecta; Diptera; Empididae). The assembly contains two haplotypes with total lengths of 542.88 megabases and 435.77 megabases. Most of the haplotype 1 assembly (73.83%) was scaffolded into six chromosomal pseudomolecules. Haplotype 2 was assembled to scaffold level. The mitochondrial genome has also been assembled, with a length of 18.77 kilobases. This assembly was generated as part of the Darwin Tree of Life project, which produces genomes for eukaryotic species found in Britain and Ireland.",
+    "journal": "",
+    "doi": "10.12688/wellcomeopenres.28172.1",
+    "date": "2026-10-29",
+    "authors": "Crowley LM, Falk S, University of Oxford and Wytham Woods Genome Acquisition Lab, Darwin Tree of Life Barcoding Collective, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Darwin Tree of Life Consortium.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1352547",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7136,
+    "collected_at": "2026-12-25T23:58:45.765676+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.12688/wellcomeopenres.28172.1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "61b24deae71887d72189b5448aca85c2cb35e6d62039768bc5344a9ce278b1a9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:31:36.086687+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "cb69137ffa75903439ee4247a601fc65f38ab5b954206a743feba022cc5084c5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:31:36.086687+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Dark-kneed Dagger Fly, Empis opaca Meigen, 1804 (Diptera: Empididae) のゲノム配列",
+    "abstract_ja": "本研究では、個体Empis opaca（Dark-kneed Dagger Fly; Arthropoda; Insecta; Diptera; Empididae）のゲノムアセンブリを提示する。このアセンブリには、総長542.88メガベースおよび435.77メガベースの2つのハプロタイプが含まれている。ハプロタイプ1アセンブリの大部分（73.83%）は、6つの染色体擬似分子へとスキャフォールディングされた。ハプロタイプ2はスキャフォールドレベルでアセンブルされた。ミトコンドリアゲノムもアセンブルされており、その長さは18.77キロベースである。このアセンブリは、英国およびアイルランドに生息する真核生物種のゲノムを作製するDarwin Tree of Lifeプロジェクトの一環として作成された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/wellcomeopenres.28242.1",
+    "title": "The genome sequence of the lauxaniid fly, Trigonometopus frontalis (Meigen, 1830) (Diptera: Lauxaniidae)",
+    "abstract": "We present a genome assembly from an individual female  Trigonometopus frontalis (lauxaniid fly; Arthropoda; Insecta; Diptera; Lauxaniidae). The assembly contains two haplotypes with total lengths of 671.53 megabases and 650.58 megabases. Most of the haplotype 1 assembly (99.8%) was scaffolded into six chromosomal pseudomolecules. Haplotype 2 was assembled to scaffold level. The mitochondrial genome has also been assembled, with a length of 19.04 kilobases. This assembly was generated as part of the Darwin Tree of Life project, which produces genomes for eukaryotic species found in Britain and Ireland.",
+    "journal": "",
+    "doi": "10.12688/wellcomeopenres.28242.1",
+    "date": "2026-10-28",
+    "authors": "Falk S, Crowley LM, University of Oxford and Wytham Woods Genome Acquisition Lab, Darwin Tree of Life Barcoding Collective, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Darwin Tree of Life Consortium.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1394720",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7137,
+    "collected_at": "2026-12-25T23:58:45.765676+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.12688/wellcomeopenres.28242.1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "568d7327d819415dab3274dbe8aea199c89b9c2757d1fbf31292579e15206270",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:31:36.086687+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a59bb1f160ed5a1055b7f310caa69f1c05fe30214a0ce5447332e2bc52d77f54",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:31:36.086687+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ラウクサニドバエ Trigonometopus frontalis (Meigen, 1830) (Diptera: Lauxaniidae) のゲノム配列",
+    "abstract_ja": "雌のTrigonometopus frontalis（ラウクサニドバエ；節足動物門；昆虫綱；双翅目；ラウクサニドバエ科）のゲノムアセンブリを提示する。本アセンブリには、総長671.53メガベースおよび650.58メガベースの2つのハプロタイプが含まれている。ハプロタイプ1アセンブリの大部分（99.8%）は、6つの染色体擬似分子へとスキャフォールディングされた。ハプロタイプ2はスキャフォールドレベルでアセンブルされた。ミトコンドリアゲノムもアセンブルされており、その長さは19.04キロベースである。本アセンブリは、英国およびアイルランドに生息する真核生物種のゲノムを作製するDarwin Tree of Lifeプロジェクトの一環として作成された。"
   }
 ]
