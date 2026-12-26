@@ -675436,5 +675436,461 @@
     "related_dois": [
       "10.21203/rs.3.rs-11239201/v1"
     ]
+  },
+  {
+    "id": "10.1093/femsec/fiag144",
+    "title": "From complexity to specificity: microbial partners shape methanotroph growth and gene expression",
+    "abstract": "AbstractMethanotroph–methylotroph cross-feeding is well established, but whether these associations shape methanotroph growth and physiology, and whether such effects depend on the specific partner combination, remains unclear. Here, we used split-plate shared-headspace co-cultures to test pairwise interactions between the non-methanotrophic methylotroph Methylotenera mobilis 13 and either Methylobacter tundripaludum 21/22 or Methylocystis sp. LW5. By preventing direct contact and diffusion-mediated exchange through the growth medium, this system isolated interactions operating through the shared headspace. The same Methylotenera partner had opposite effects on different methanotrophs, increasing biomass accumulation of Methylobacter but reducing growth of Methylocystis. These contrasting outcomes were accompanied by partner-associated transcriptional responses, with Methylobacter showing broad changes in redox, respiratory and membrane-associated functions rather than strong induction of CH4 oxidation genes. Volatile compound profiles also differed among partner combinations, including candidate sulfur-containing headspace signatures in Methylobacter-containing treatments. Reanalysis of published 13CH4-SIP datasets supported the ecological relevance of this pairing, showing Methylotenera as a recurrent methylotrophic partner in CH4-labelled communities. Together, our findings suggest that CH4-cycling function depends not only on which guilds are present, but also on which taxa interact and the nature of those interactions.",
+    "journal": "FEMS Microbiology Ecology",
+    "doi": "10.1093/femsec/fiag144",
+    "date": "2026-12-26",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsec/advance-article/doi/10.1093/femsec/fiag144/9286303?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "methanotroph",
+        "methanotrophic",
+        "methanotrophs",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7479,
+    "collected_at": "2026-12-26T18:15:50.274169+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1093/femsec/fiag144"
+    ]
+  },
+  {
+    "id": "10.1093/femsre/fuag072",
+    "title": "Rhizosphere Microbiome-Mediated Plant Abiotic Stress Tolerance: From Chemical Communication to Transgenerational Stress Memory",
+    "abstract": "AbstractAbiotic stresses severely threaten plant growth and development. Beneficial rhizosphere microorganisms play a pivotal role in mitigating stress damage through complex interactions with plants. Notably, this microbe-induced stress tolerance is not limited to the current generation and, in some cases, can be transmitted across plant generations. However, the mechanistic synthesis linking bidirectional chemical communication, microbe-mediated contemporary cross-stress adaptation, and transgenerational stress memory has not been thoroughly reviewed. This review first examines the bidirectional chemical communication under abiotic stress, covering plant-derived signals, microbial perception mechanisms, and major classes of beneficial microbe-derived signaling substances. Then, the multilayered mechanisms through which these initial dialogues trigger cross-stress tolerance are dissected, spanning rhizosphere environment modulation, physiological priming, and rewiring of core molecular signaling networks. Crucially, this review explores how these transient priming transitions into persistent epigenetic memory through DNA methylation, histone modifications, and small RNA regulation. Finally, this review also highlights that this memory can be transmitted across generations through heritable epigenetic reprogramming, vertical microbiome transmission, and soil legacy effects. This review thereby elucidates the regulatory framework governing plant-microbe interactions from initial signal exchange to sustained stress tolerance and transgenerational memory, providing theoretical guidance for microbiome-driven stress-resilient agroforestry.",
+    "journal": "FEMS Microbiology Reviews",
+    "doi": "10.1093/femsre/fuag072",
+    "date": "2026-12-26",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsre/advance-article/doi/10.1093/femsre/fuag072/9286292?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbe",
+        "microbial",
+        "microbiome",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7480,
+    "collected_at": "2026-12-26T18:15:50.274169+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "https://academic.oup.com/rss/site_5386/advanceAccess_3247.xml"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1093/femsre/fuag072"
+    ]
+  },
+  {
+    "id": "10.1093/femsyr/foag073",
+    "title": "Genome-enabled breeding of industrial yeasts through functional amino acid engineering",
+    "abstract": "AbstractThe completion of the Saccharomyces cerevisiae genome sequence and advances in whole-genome analysis have accelerated our understanding of yeast metabolism and enabled the rational improvement of industrial strains. Amino acid metabolism is particularly important because amino acids contribute to cellular stress tolerance, flavor formation, and the nutritional composition of fermented products and yeast-derived ingredients. Although resistance to toxic amino acid analogues has long been used to isolate amino acid-overproducing mutants, identifying causative mutations was often challenging before the genomic era. In this minireview, I summarize studies on breeding amino acid-overproducing yeasts and identifying or designing beneficial mutations through whole-genome sequencing, candidate-gene analysis, and structure-guided protein engineering. Functional analyses and structural modeling of mutant enzymes revealed mechanisms underlying the overproduction of proline, ornithine, isoleucine, valine, leucine, phenylalanine, lysine, threonine, methionine, and related compounds. In many cases, amino acid substitutions reduced sensitivity to feedback inhibition, enhancing amino acid biosynthesis. These findings led to the concept of “functional amino acid engineering,” which aims to improve fermentation performance, flavor diversity, and the nutritional composition of yeast biomass and fermented products. This minireview highlights how genome-enabled research has transformed classical yeast breeding into a more mechanistically informed approach and discusses future opportunities for food fermentation and sustainable biotechnology.",
+    "journal": "FEMS Yeast Research",
+    "doi": "10.1093/femsyr/foag073",
+    "date": "2026-12-26",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsyr/advance-article/doi/10.1093/femsyr/foag073/9286299?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces",
+        "yeast",
+        "yeasts"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7481,
+    "collected_at": "2026-12-26T18:15:50.274169+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1093/femsyr/foag073"
+    ]
+  },
+  {
+    "id": "10.1093/femsmc/xtag068",
+    "title": "Inoculum source shapes polyethylene terephthalate transformation by consortia enriched from landfill soil, cattle manure, and seawater",
+    "abstract": "AbstractPolyethylene terephthalate (PET) resists microbial attack because of its crystallinity, hydrophobicity, and stable ester bonds. We tested the hypothesis that the inoculum source determines how far enrichment consortia transform PET under identical conditions. Consortia from landfill soil, cattle manure, and seawater were enriched in parallel for 180 days with PET beads as the sole added carbon source. The cattle manure consortium caused the largest gravimetric weight loss (40.3 ± 3.5%, against 24.8 ± 2.8% for landfill soil and 15.2 ± 2.1% for seawater), the largest fall in number-average molecular weight (61%), and the highest terephthalic acid concentration in the medium (38.7 ± 4.2 mg L⁻¹). Electron microscopy, infrared spectra, and zeta potential showed surface erosion, biofilm formation, and altered surface chemistry. Of 99 metagenome-assembled genomes, 16 met the high-quality and 83 the medium-quality standard of the minimum information about a metagenome-assembled genome (MIMAG). Eight homologs of the Ideonella sakaiensis PET hydrolase with an intact serine-aspartate-histidine catalytic triad occurred in six genomes from the cattle manure and seawater enrichments, and two genomes carried a 98% identical homolog of its mono(2-hydroxyethyl) terephthalate hydrolase. Cattle manure is an accessible inoculum for PET-degrading communities, and the activity of the detected genes remains to be tested.",
+    "journal": "FEMS Microbes",
+    "doi": "10.1093/femsmc/xtag068",
+    "date": "2026-12-26",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/femsmicrobes/advance-article/doi/10.1093/femsmc/xtag068/9286302?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenome",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "seawater"
+        ],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7482,
+    "collected_at": "2026-12-26T18:15:50.274169+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "https://academic.oup.com/rss/site_6274/advanceAccess_4057.xml"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1093/femsmc/xtag068"
+    ]
+  },
+  {
+    "id": "10.1093/femsml/uqag046",
+    "title": "Legionella pneumophila: effector protein expression and real time secretion kinetics in human cells and in Acanthamoeba castellanii",
+    "abstract": "AbstractLegionella pneumophila replicates within free-living amoebae and in lung macrophages, causing a severe form of pneumonia. With at least 330 type IV secreted proteins, L. pneumophila encodes the largest known arsenal of secreted effectors. To elucidate their function, it is important to monitor their secretion in real time, a challenging task due to their high number and sometimes high toxicity when artificially expressed. Here, we applied a dual proteomics approach to track the effector proteins in human THP-1 and A. castellanii cells at different time points during infection, showing that a general temporal pattern of effector production was observed. Indeed, effector expression followed two distinct temporal kinetics: “early effectors”, detected at 6h post-infection (pi) in A. castellanii and 3h pi in THP-1 cells, and “late effectors”, detected at 24h and 18h pi, respectively. Interestingly, we identified ten effectors expressed only in THP-1 cells, raising the possibility of human-specific effector proteins for L. pneumophila. To further assess the effector secretion kinetics and compare them with the proteomics results we used the split-NanoLuc system using either an IPTG inducible or the native promoter in either THP-1 or A. castellanii cells. Using the native promoter clearly revealed a temporal regulation of effector secretion. Taken together, we provide comprehensive insights into the temporal coordination of effector protein production and secretion during infection. Furthermore, this is the first analysis using a real time assay for effector secretion in protozoa, the natural hosts of Legionella spp. and other environmental bacteria, and promises to unlock the analyses of the temporal regulation in molecular effector biology.",
+    "journal": "microLife",
+    "doi": "10.1093/femsml/uqag046",
+    "date": "2026-12-26",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/microlife/advance-article/doi/10.1093/femsml/uqag046/9286300?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6277/advanceAccess_4060.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7483,
+    "collected_at": "2026-12-26T18:15:50.274169+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "https://academic.oup.com/rss/site_6277/advanceAccess_4060.xml"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1093/femsml/uqag046"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag971",
+    "title": "DeCoBase: Real-Time Data Readout in DNA Storage System via Decoding-Coupled Basecalling",
+    "abstract": "AbstractMotivationTo transition deoxyribonucleic acid (DNA) data storage from a conceptual cold-storage archive to a broadly applicable technology, in which data are accessed repeatedly, establishing rapid and low-cost data access has emerged as an essential requirement. Illumina sequencing is widely adopted for large-scale archiving owing to its low error rate and high throughput, but readout is bottlenecked by post-run batch processing for analysis and decoding, while real-time adaptation is hindered by insertion and deletion (indel) errors.ResultsWe propose DeCoBase, a real-time readout pipeline that eliminates batch delays by executing sequence analysis and decoding at each sequencing cycle. A streaming tracking mechanism identifies and corrects indels during sequencing without extra error-correcting codes. Selective signal evaluation prevents corrupted observations from degrading decoding, and adaptive re-clustering salvages discarded reads. In a cycle-by-cycle replay of Illumina MiSeq run data, the pipeline starts recovering data 13.5 hours earlier than conventional pipelines and achieves perfect recovery at 10.3% lower reading cost (3.85 bases/bit) without code changes, 86% of the reduction by an oracle with ideal clustering and alignment. By extending real-time readout, previously confined to nanopore sequencing, to the Illumina platform, this method advances DNA data storage toward a practical medium for rapid-access applications.Availability and implementationhttps://github.com/PParkJy/DeCoBase (10.5281/zenodo.24676799).",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag971",
+    "date": "2026-12-26",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag971/9286537?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7484,
+    "collected_at": "2026-12-26T18:15:50.274169+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1093/bioinformatics/btag971"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag972",
+    "title": "Relation-Aware Graph–Hypergraph Networks for Antibody Sequence–Structure Co-Design",
+    "abstract": "AbstractMotivationThe design of antibody complementarity-determining regions (CDRs) is pivotal for therapeutic development, yet remains challenged by the complexity of the antibody–antigen interface. Existing methods, which largely rely on pairwise relationships, struggle to capture intrinsic multi-body interactions and global structural constraints.ResultsWe propose OrigoAb-CoDesign for the joint design of antibody CDR sequence and structure. The core of the model is a Relation-Aware Graph–Hypergraph Network that unifies graph-based pairwise modeling with biophysical hypergraphs to capture high-order cooperative effects. Its heterogeneous hypergraph uses epitope–paratope interaction patches, spatial structural clusters, and high-degree hub structures. A dual-pathway architecture integrates a Relation-Aware Equivariant Graph Network with an Equivariant Hypergraph Encoder while preserving SE(3)-equivariance. We also introduce the Structure–Sequence Decoupling Index, which balances structural reliability with sequence novelty. Experiments show that OrigoAb-CoDesign outperforms state-of-the-art baselines across standard benchmarks and affinity optimization tasks.Availability and implementationThe code will be available on https://github.com/jinzhuwei/OrigoAb-CoDesign.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag972",
+    "date": "2026-12-26",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag972/9286536?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7485,
+    "collected_at": "2026-12-26T18:15:50.274169+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1093/bioinformatics/btag972"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag960",
+    "title": "Matcha: Multi-Stage Riemannian Flow Matching for Accurate and Physically Valid Molecular Docking",
+    "abstract": "AbstractMotivationAccurate prediction of protein-ligand binding poses is crucial for structure-based drug design, yet existing methods struggle to balance speed, accuracy, and physical plausibility.ResultsWe introduce Matcha, a molecular docking method that combines multi-stage flow matching with physically-aware post-processing. The approach consists of three sequential stages applied consecutively to progressively refine docking predictions, each implemented as a flow matching model operating on appropriate geometric spaces (ℝ3, SO(3), and SO(2)). Prediction quality is enhanced through GNINA energy minimization and unsupervised physical validity filters that eliminate unrealistic poses. The final pose is selected by ranking minimized candidates with a composite GNINA score. Compared with various approaches, Matcha demonstrates superior physical plausibility across all considered benchmarks and works approximately 28× faster than modern large-scale co-folding models.AvailabilityThe Matcha inference and evaluation code, model checkpoints, processed splits, prepared structures and benchmarking artifacts are available at https://github.com/LigandPro/Matcha.Supplementary InformationSupplementary methods, mathematical derivations and additional benchmark analyses are available online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag960",
+    "date": "2026-12-26",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag960/9286535?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7486,
+    "collected_at": "2026-12-26T18:15:50.274169+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1093/bioinformatics/btag960"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag958",
+    "title": "The Portable Microhaplotype Object and Tools",
+    "abstract": "AbstractMotivationThe rapid increase in the generation of amplicon and molecular inversion probe (MIP) targeted sequencing data offers immense potential for research, medicine, and public health, however the lack of an established standard for these data has led to disparate solutions for data storage. A widely accepted standard is essential for data sharing, reuse, and the coordinated development of interoperable analysis tools.ResultsWe propose the Portable Microhaplotype Object (PMO), a standardized format for efficiently and losslessly storing phased targeted sequencing data with defined start and end positions (microhaplotypes). PMO defines a structured schema for efficiently and losslessly representing genetic data together with relevant metadata, with JSON proposed as the default representation for data exchange and storage. The format includes few required fields and a curated set of optional fields leveraging established ontologies. To facilitate ease of use, we developed pmotools-python, an open-source package for creating, manipulating, validating, and exporting PMO data into common formats. Additionally, we provide a simple web-based app to quickly create PMO files from tabular inputs, making the format accessible to a wide variety of users. Example datasets from Plasmodium, Anopheles, Escherichia coli, and Staphylococcus aureus demonstrate the broad applicability of the approach. PMO will streamline data sharing, foster interoperability, and accelerate the development of harmonized analysis tools.AvailabilityThe Portable Microhaplotype Object (PMO) specification, software, example datasets, and tutorials, are available at https://plasmogenepi.github.io/PMO_Docs/. Versioned releases of the PMO schema, pmotools-python, and pmotools-app are archived at Zenodo (https://doi.org/10.5281/zenodo.20550924, https://doi.org/10.5281/zenodo.20549057, and https://doi.org/10.5281/zenodo.20550287, respectively).Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag958",
+    "date": "2026-12-26",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag958/9286534?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7487,
+    "collected_at": "2026-12-26T18:15:50.274169+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1093/bioinformatics/btag958"
+    ]
   }
 ]

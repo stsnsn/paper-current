@@ -3147,6 +3147,13 @@
     ]
   },
   {
+    "name": "EJIFCC",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "EJNMMI physics",
     "scope": [
       "genomics",
@@ -5283,6 +5290,13 @@
     ]
   },
   {
+    "name": "The Journal of applied psychology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Journal of applied toxicology : JAT",
     "scope": [
       "genomics",
@@ -5675,6 +5689,13 @@
   },
   {
     "name": "Journal of economic entomology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Journal of educational evaluation for health professions",
     "scope": [
       "genomics",
       "microbiology"
@@ -6577,6 +6598,13 @@
   },
   {
     "name": "Journal of the American Heart Association",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Journal of the American Medical Informatics Association : JAMIA",
     "scope": [
       "genomics",
       "microbiology"
@@ -8269,6 +8297,13 @@
     ]
   },
   {
+    "name": "Obesity research & clinical practice",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Obesity surgery",
     "scope": [
       "genomics",
@@ -8945,6 +8980,13 @@
   },
   {
     "name": "PLOS Computational Biology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "PLOS digital health",
     "scope": [
       "genomics",
       "microbiology"
