@@ -456525,5 +456525,281 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "根圏微生物叢を介した植物の非生物的ストレス耐性：化学的コミュニケーションから世代間ストレス記憶まで",
     "abstract_ja": "要旨非生物的ストレスは、植物の成長と発達に深刻な脅威をもたらす。有益な根圏微生物は、植物との複雑な相互作用を通じてストレスによる損傷を軽減する上で極めて重要な役割を担っている。特筆すべきは、この微生物誘導性ストレス耐性が現世代に限定されるものではなく、場合によっては植物の世代を超えて伝達され得る点である。しかしながら、双方向の化学的コミュニケーション、微生物を介した同時期のクロスストレス適応、および世代間ストレス記憶を結びつけるメカニズムの体系的な整理は、これまで十分に行われてこなかった。本総説では、まず非生物的ストレス下における双方向の化学的コミュニケーションについて検討し、植物由来のシグナル、微生物の感知機構、および有益な微生物由来の主要なシグナル伝達物質群を網羅する。次いで、これらの初期対話がクロスストレス耐性を誘発する多層的なメカニズムを、根圏環境の調節、生理学的プライミング、および中核的な分子シグナル伝達ネットワークの再配線にわたって解析する。極めて重要な点として、本総説では、これらの一過性のプライミングが、DNAメチル化、ヒストン修飾、および小分子RNA調節を通じて、いかにして持続的なエピジェネティック記憶へと移行するかを探究する。最後に、本総説では、この記憶が遺伝可能なエピジェネティック・リプログラミング、垂直方向のマイクロバイオーム伝達、および土壌レガシー効果を通じて世代を超えて伝達され得ることを強調する。以上により、本総説は、初期のシグナル交換から持続的なストレス耐性および世代間記憶に至るまで、植物と微生物の相互作用を制御する調節枠組みを解明し、マイクロバイオーム駆動型のストレス耐性アグロフォレストリーに向けた理論的指針を提示する。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag972",
+    "title": "Relation-Aware Graph–Hypergraph Networks for Antibody Sequence–Structure Co-Design",
+    "abstract": "AbstractMotivationThe design of antibody complementarity-determining regions (CDRs) is pivotal for therapeutic development, yet remains challenged by the complexity of the antibody–antigen interface. Existing methods, which largely rely on pairwise relationships, struggle to capture intrinsic multi-body interactions and global structural constraints.ResultsWe propose OrigoAb-CoDesign for the joint design of antibody CDR sequence and structure. The core of the model is a Relation-Aware Graph–Hypergraph Network that unifies graph-based pairwise modeling with biophysical hypergraphs to capture high-order cooperative effects. Its heterogeneous hypergraph uses epitope–paratope interaction patches, spatial structural clusters, and high-degree hub structures. A dual-pathway architecture integrates a Relation-Aware Equivariant Graph Network with an Equivariant Hypergraph Encoder while preserving SE(3)-equivariance. We also introduce the Structure–Sequence Decoupling Index, which balances structural reliability with sequence novelty. Experiments show that OrigoAb-CoDesign outperforms state-of-the-art baselines across standard benchmarks and affinity optimization tasks.Availability and implementationThe code will be available on https://github.com/jinzhuwei/OrigoAb-CoDesign.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag972",
+    "date": "2026-12-26",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag972/9286536?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7485,
+    "collected_at": "2026-12-26T18:15:50.274169+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1093/bioinformatics/btag972"
+    ],
+    "translation": {
+      "title": {
+        "hash": "07e18be2c7231512487b7602778f71d74289632acd11236f2b6df1f74b8769ff",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:40:59.960169+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "67c263f79523f20f1b2ada483e3b11347a3f5a430acaf21b12dce14180dca76f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:40:59.960169+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "抗体配列・構造共設計のための関係認識型グラフ・ハイパーグラフネットワーク",
+    "abstract_ja": "要旨動機抗体相補性決定領域（CDR）の設計は創薬において極めて重要であるが、抗体－抗原界面の複雑さゆえに依然として課題となっている。主にペアワイズ関係に依存する既存の手法では、本質的な多体相互作用や大域的な構造制約を捉えることが困難である。結果抗体CDRの配列と構造を統合的に設計するためのOrigoAb-CoDesignを提案する。本モデルの中核となるのは、グラフベースのペアワイズモデリングと生物物理学的ハイパーグラフを統合し、高次協調効果を捉えるRelation-Aware Graph–Hypergraph Networkである。そのヘテロジニアス・ハイパーグラフは、エピトープ－パラトープ相互作用パッチ、空間的構造クラスター、および高次ハブ構造を利用する。デュアルパスウェイアーキテクチャにより、SE(3)等変性を維持しつつ、Relation-Aware Equivariant Graph NetworkとEquivariant Hypergraph Encoderを統合した。また、構造的信頼性と配列の新規性のバランスを取るStructure–Sequence Decoupling Indexを導入する。実験の結果、OrigoAb-CoDesignは標準的なベンチマークおよび親和性最適化タスクにおいて、最先端のベースラインを上回る性能を示すことが明らかとなった。利用可能性と実装コードは https://github.com/jinzhuwei/OrigoAb-CoDesign で公開される。"
+  },
+  {
+    "id": "10.1093/femsyr/foag073",
+    "title": "Genome-enabled breeding of industrial yeasts through functional amino acid engineering",
+    "abstract": "AbstractThe completion of the Saccharomyces cerevisiae genome sequence and advances in whole-genome analysis have accelerated our understanding of yeast metabolism and enabled the rational improvement of industrial strains. Amino acid metabolism is particularly important because amino acids contribute to cellular stress tolerance, flavor formation, and the nutritional composition of fermented products and yeast-derived ingredients. Although resistance to toxic amino acid analogues has long been used to isolate amino acid-overproducing mutants, identifying causative mutations was often challenging before the genomic era. In this minireview, I summarize studies on breeding amino acid-overproducing yeasts and identifying or designing beneficial mutations through whole-genome sequencing, candidate-gene analysis, and structure-guided protein engineering. Functional analyses and structural modeling of mutant enzymes revealed mechanisms underlying the overproduction of proline, ornithine, isoleucine, valine, leucine, phenylalanine, lysine, threonine, methionine, and related compounds. In many cases, amino acid substitutions reduced sensitivity to feedback inhibition, enhancing amino acid biosynthesis. These findings led to the concept of “functional amino acid engineering,” which aims to improve fermentation performance, flavor diversity, and the nutritional composition of yeast biomass and fermented products. This minireview highlights how genome-enabled research has transformed classical yeast breeding into a more mechanistically informed approach and discusses future opportunities for food fermentation and sustainable biotechnology.",
+    "journal": "FEMS Yeast Research",
+    "doi": "10.1093/femsyr/foag073",
+    "date": "2026-12-26",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsyr/advance-article/doi/10.1093/femsyr/foag073/9286299?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces",
+        "yeast",
+        "yeasts"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7481,
+    "collected_at": "2026-12-26T18:15:50.274169+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1093/femsyr/foag073"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a8d2cdf6cc249da0bb0f229d77bb8d6d17ce2ca15723814dffa0356ebf4bb5aa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:40:59.960169+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0f039aba217e68fc3b9df659ac5c96e77aabb974bee2d7c71b21bd20e100ce4f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:40:59.960169+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "機能性アミノ酸工学による工業用酵母のゲノムイネーブルド育種",
+    "abstract_ja": "要旨Saccharomyces cerevisiaeのゲノム配列の完成と全ゲノム解析の進展により、酵母代謝に関する理解が加速し、産業株の合理的な改良が可能となった。アミノ酸代謝は、アミノ酸が細胞のストレス耐性、風味形成、および発酵産物や酵母由来成分の栄養組成に寄与するため、特に重要である。毒性アミノ酸類似体に対する耐性は、アミノ酸過剰産生変異株の単離に長らく利用されてきたが、ゲノム時代以前は、原因となる変異の同定が困難なことが多かった。本ミニレビューでは、アミノ酸過剰産生酵母の育種、および全ゲノム配列解析、候補遺伝子解析、構造ガイド型タンパク質工学による有益な変異の同定または設計に関する研究をまとめる。変異酵素の機能解析および構造モデリングにより、プロリン、オルニチン、イソロイシン、バリン、ロイシン、フェニルアラニン、リシン、トレオニン、メチオニン、および関連化合物の過剰産生の根底にあるメカニズムが明らかになった。多くの場合、アミノ酸置換によってフィードバック阻害に対する感受性が低下し、アミノ酸生合成が促進された。これらの知見は、発酵性能、風味の多様性、および酵母バイオマスや発酵産物の栄養組成の向上を目指す「機能的アミノ酸工学」という概念につながった。本ミニレビューでは、ゲノムを活用した研究がいかにして従来の酵母育種をよりメカニズムに基づいたアプローチへと変容させたかを強調し、食品発酵および持続可能なバイオテクノロジーにおける今後の展望について論じる。"
+  },
+  {
+    "id": "10.1093/femsml/uqag046",
+    "title": "Legionella pneumophila: effector protein expression and real time secretion kinetics in human cells and in Acanthamoeba castellanii",
+    "abstract": "AbstractLegionella pneumophila replicates within free-living amoebae and in lung macrophages, causing a severe form of pneumonia. With at least 330 type IV secreted proteins, L. pneumophila encodes the largest known arsenal of secreted effectors. To elucidate their function, it is important to monitor their secretion in real time, a challenging task due to their high number and sometimes high toxicity when artificially expressed. Here, we applied a dual proteomics approach to track the effector proteins in human THP-1 and A. castellanii cells at different time points during infection, showing that a general temporal pattern of effector production was observed. Indeed, effector expression followed two distinct temporal kinetics: “early effectors”, detected at 6h post-infection (pi) in A. castellanii and 3h pi in THP-1 cells, and “late effectors”, detected at 24h and 18h pi, respectively. Interestingly, we identified ten effectors expressed only in THP-1 cells, raising the possibility of human-specific effector proteins for L. pneumophila. To further assess the effector secretion kinetics and compare them with the proteomics results we used the split-NanoLuc system using either an IPTG inducible or the native promoter in either THP-1 or A. castellanii cells. Using the native promoter clearly revealed a temporal regulation of effector secretion. Taken together, we provide comprehensive insights into the temporal coordination of effector protein production and secretion during infection. Furthermore, this is the first analysis using a real time assay for effector secretion in protozoa, the natural hosts of Legionella spp. and other environmental bacteria, and promises to unlock the analyses of the temporal regulation in molecular effector biology.",
+    "journal": "microLife",
+    "doi": "10.1093/femsml/uqag046",
+    "date": "2026-12-26",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/microlife/advance-article/doi/10.1093/femsml/uqag046/9286300?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6277/advanceAccess_4060.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7483,
+    "collected_at": "2026-12-26T18:15:50.274169+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "https://academic.oup.com/rss/site_6277/advanceAccess_4060.xml"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1093/femsml/uqag046"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c010f9e2e7f9684672a47c0891d79e873f5f0016e93d58257cab65b3e94ba837",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:40:59.960169+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "60546958152635f2cd5ca88d8a130e3ba3ad42cb211002baa351b9c17d1f827b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:40:59.960169+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Legionella pneumophila：ヒト細胞およびAcanthamoeba castellaniiにおけるエフェクタータンパク質の発現とリアルタイム分泌動態",
+    "abstract_ja": "要旨Legionella pneumophilaは、自由生活性アメーバ内および肺マクロファージ内で複製し、重篤な型の肺炎を引き起こす。少なくとも330種類のIV型分泌タンパク質を有するL. pneumophilaは、既知の分泌エフェクターの中で最大規模のレパートリーを有している。これらの機能を解明するには、分泌をリアルタイムでモニタリングすることが重要であるが、その数の多さと、人工的に発現させた際に時に高い毒性を示すことから、これは困難な課題である。本研究では、デュアルプロテオミクス手法を用いて、感染の異なる時点におけるヒトTHP-1細胞およびA. castellanii細胞内のエフェクタータンパク質を追跡し、エフェクター産生の全般的な時間的パターンが観察されることを示した。実際、エフェクターの発現は2つの異なる時間的動態を示した。すなわち、A. castellaniiでは感染後6時間（pi）、THP-1細胞では3時間piに検出された「早期エフェクター」と、それぞれ24時間および18時間piに検出された「後期エフェクター」である。興味深いことに、THP-1細胞のみで発現する10種類のエフェクターを同定し、L. pneumophilaに特異的なヒト由来エフェクタータンパク質が存在する可能性が浮上した。エフェクター分泌動態をさらに評価し、プロテオミクスの結果と比較するため、THP-1またはA. castellanii細胞において、IPTG誘導性プロモーターまたは天然プロモーターを用いたスプリットNanoLucシステムを使用した。天然プロモーターを用いたところ、エフェクター分泌の時間的調節が明確に明らかになった。以上の結果を総合すると、感染過程におけるエフェクタータンパク質の産生および分泌の時間的協調に関する包括的な知見が得られる。さらに、本研究は、Legionella属菌やその他の環境細菌の自然宿主である原虫におけるエフェクター分泌のリアルタイムアッセイを用いた初の解析であり、分子エフェクター生物学における時間的調節の解析を切り拓くものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41598-026-59948-z",
+    "title": "A mixed-methods evaluation of a language model-powered breast cancer note augmentation tool for patients.",
+    "abstract": "Large language models (LLMs) have the potential to make clinical notes more understandable to patients, but tools must be tested with patients pre-deployment. We developed a patient-facing tool that uses an LLM (GPT-4-031) to generate \"augmentations\" to notes: simplified note text, defined medical terminology, frequently asked questions, extracted key information, and to-do items. We evaluated the tool with 200 healthy female participants and 8 notes. Compared to control, participants with access to augmentations had greater self-reported confidence (2.83 ± 0.05 augmentations, 2.18 ± 0.07 control, p<0.001) and scored higher on comprehension questions (0.63 ± 0.02 augmentations, 0.54 ± 0.04 control, p<0.001). We conducted interviews with 7 participants with a history of breast cancer and their own notes who described ease of use and perceived improvements in note understanding, but also reported concerns around LLMs. Three clinicians conducted an error analysis and found most errors to be minor and related to assumed context.",
+    "journal": "Scientific Reports",
+    "doi": "10.1038/s41598-026-59948-z",
+    "date": "2026-11-05",
+    "authors": "Mannhardt N, Bondi-Kelly E, Lam BD, Mozannar H, Stanwyck CO, Asiedu M, Buendia A, Urman T, Riaz IB, Ricciardi CE, Agrawal M, Ghassemi M, Sontag D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43019216",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13739728",
+    "pmid": "43019216",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "tool"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7278,
+    "collected_at": "2026-12-26T18:05:04.843311+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1038/s41598-026-59948-z"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4eab6904534270e716e6028262c1a0ac87fbf1369b704f289ebe15ab268ea0b2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:40:59.960169+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "30a7a69524e36f9b1ce8099b87802d2f8dc5d7f8d331efa1bd16af14c483e18b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:40:59.960169+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "患者向け言語モデルを活用した乳がんノート補完ツールの混合研究法による評価",
+    "abstract_ja": "大規模言語モデル（LLM）は、診療録を患者にとってより理解しやすいものにする可能性を秘めているが、ツールは導入前に患者を対象とした検証を行う必要がある。本研究では、LLM（GPT-4-031）を用いて、診療録への「拡張」――簡略化された記載文、定義済みの医学用語、よくある質問、抽出された重要情報、およびToDo項目――を生成する患者向けツールを開発した。健常な女性参加者200名と8件の診療録を用いて本ツールを評価した。対照群と比較して、拡張機能を利用できた参加者は、自己報告による自信度が高く（拡張機能あり群 2.83 ± 0.05、対照群 2.18 ± 0.07、p < 0.001）、理解度質問のスコアも高かった（拡張機能あり群 0.63 ± 0.02、対照群 0.54 ± 0.04、p < 0.001）。乳がんの既往歴があり、自身の診療録を保有する参加者7名を対象にインタビューを実施したところ、使いやすさや診療録の理解が向上したとの認識が示された一方で、LLMに関する懸念も報告された。3名の臨床医がエラー分析を行った結果、ほとんどのエラーは軽微なものであり、想定された文脈に起因することが判明した。"
   }
 ]
