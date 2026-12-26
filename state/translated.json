@@ -456801,5 +456801,285 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "患者向け言語モデルを活用した乳がんノート補完ツールの混合研究法による評価",
     "abstract_ja": "大規模言語モデル（LLM）は、診療録を患者にとってより理解しやすいものにする可能性を秘めているが、ツールは導入前に患者を対象とした検証を行う必要がある。本研究では、LLM（GPT-4-031）を用いて、診療録への「拡張」――簡略化された記載文、定義済みの医学用語、よくある質問、抽出された重要情報、およびToDo項目――を生成する患者向けツールを開発した。健常な女性参加者200名と8件の診療録を用いて本ツールを評価した。対照群と比較して、拡張機能を利用できた参加者は、自己報告による自信度が高く（拡張機能あり群 2.83 ± 0.05、対照群 2.18 ± 0.07、p < 0.001）、理解度質問のスコアも高かった（拡張機能あり群 0.63 ± 0.02、対照群 0.54 ± 0.04、p < 0.001）。乳がんの既往歴があり、自身の診療録を保有する参加者7名を対象にインタビューを実施したところ、使いやすさや診療録の理解が向上したとの認識が示された一方で、LLMに関する懸念も報告された。3名の臨床医がエラー分析を行った結果、ほとんどのエラーは軽微なものであり、想定された文脈に起因することが判明した。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag960",
+    "title": "Matcha: Multi-Stage Riemannian Flow Matching for Accurate and Physically Valid Molecular Docking",
+    "abstract": "AbstractMotivationAccurate prediction of protein-ligand binding poses is crucial for structure-based drug design, yet existing methods struggle to balance speed, accuracy, and physical plausibility.ResultsWe introduce Matcha, a molecular docking method that combines multi-stage flow matching with physically-aware post-processing. The approach consists of three sequential stages applied consecutively to progressively refine docking predictions, each implemented as a flow matching model operating on appropriate geometric spaces (ℝ3, SO(3), and SO(2)). Prediction quality is enhanced through GNINA energy minimization and unsupervised physical validity filters that eliminate unrealistic poses. The final pose is selected by ranking minimized candidates with a composite GNINA score. Compared with various approaches, Matcha demonstrates superior physical plausibility across all considered benchmarks and works approximately 28× faster than modern large-scale co-folding models.AvailabilityThe Matcha inference and evaluation code, model checkpoints, processed splits, prepared structures and benchmarking artifacts are available at https://github.com/LigandPro/Matcha.Supplementary InformationSupplementary methods, mathematical derivations and additional benchmark analyses are available online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag960",
+    "date": "2026-12-26",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag960/9286535?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7486,
+    "collected_at": "2026-12-26T18:15:50.274169+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1093/bioinformatics/btag960"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c34a625da47163cddb7e8a367987630611983f70e64f6b88ee831fd27035dc32",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:43:56.050573+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "405c033329a71df92f354556dd97952516725abddb7a23a8267789586f780126",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:43:56.050573+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "抹茶：高精度かつ物理的に妥当な分子ドッキングのための多段階リーマン流マッチング",
+    "abstract_ja": "要旨動機タンパク質-リガンド結合ポーズの高精度な予測は、構造ベース創薬において極めて重要であるが、既存の手法では速度、精度、および物理的妥当性のバランスを取ることが困難である。結果マルチステージのフローマッチングと物理的特性を考慮した後処理を組み合わせた分子ドッキング手法「Matcha」を提案する。本手法は、ドッキング予測を段階的に精緻化するために順次適用される3つのステージで構成されており、各ステージは適切な幾何学的空間（ℝ3、SO(3)、およびSO(2)）上で動作するフローマッチングモデルとして実装されている。予測品質は、GNINAエネルギーの最小化と、非現実的なポーズを排除する教師なしの物理的妥当性フィルタによって向上する。最終的なポーズは、複合GNINAスコアを用いて最小化された候補を順位付けすることで選択される。各種手法と比較して、Matchaは検討したすべてのベンチマークにおいて優れた物理的妥当性を示し、最新の大規模共フォールディングモデルよりも約28倍高速に動作する。利用可能性Matchaの推論・評価用コード、モデルチェックポイント、処理済みスプリット、構築済み構造、およびベンチマーク用アーティファクトは、https://github.com/LigandPro/Matcha で公開されている。補足情報補足手法、数学的導出、および追加のベンチマーク解析はオンラインで公開されている。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag958",
+    "title": "The Portable Microhaplotype Object and Tools",
+    "abstract": "AbstractMotivationThe rapid increase in the generation of amplicon and molecular inversion probe (MIP) targeted sequencing data offers immense potential for research, medicine, and public health, however the lack of an established standard for these data has led to disparate solutions for data storage. A widely accepted standard is essential for data sharing, reuse, and the coordinated development of interoperable analysis tools.ResultsWe propose the Portable Microhaplotype Object (PMO), a standardized format for efficiently and losslessly storing phased targeted sequencing data with defined start and end positions (microhaplotypes). PMO defines a structured schema for efficiently and losslessly representing genetic data together with relevant metadata, with JSON proposed as the default representation for data exchange and storage. The format includes few required fields and a curated set of optional fields leveraging established ontologies. To facilitate ease of use, we developed pmotools-python, an open-source package for creating, manipulating, validating, and exporting PMO data into common formats. Additionally, we provide a simple web-based app to quickly create PMO files from tabular inputs, making the format accessible to a wide variety of users. Example datasets from Plasmodium, Anopheles, Escherichia coli, and Staphylococcus aureus demonstrate the broad applicability of the approach. PMO will streamline data sharing, foster interoperability, and accelerate the development of harmonized analysis tools.AvailabilityThe Portable Microhaplotype Object (PMO) specification, software, example datasets, and tutorials, are available at https://plasmogenepi.github.io/PMO_Docs/. Versioned releases of the PMO schema, pmotools-python, and pmotools-app are archived at Zenodo (https://doi.org/10.5281/zenodo.20550924, https://doi.org/10.5281/zenodo.20549057, and https://doi.org/10.5281/zenodo.20550287, respectively).Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag958",
+    "date": "2026-12-26",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag958/9286534?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7487,
+    "collected_at": "2026-12-26T18:15:50.274169+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1093/bioinformatics/btag958"
+    ],
+    "translation": {
+      "title": {
+        "hash": "94824ff31b0186846797f2eed6d3b136a41f831155bc40d16b736d9334c338a3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:43:56.050573+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "cdff6e983bf65aa2df0c034812ee3afda7cba5a8e814ff356e133fec35730e95",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:43:56.050573+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ポータブル・マイクロハプロタイプ・オブジェクトおよびツール",
+    "abstract_ja": "要旨動機アンプリコンおよび分子反転プローブ（MIP）標的シーケンシングデータの生成が急速に増加しており、研究、医学、および公衆衛生において多大な可能性を秘めている。しかし、これらのデータに関する確立された標準が存在しないため、データ保存の手法は多岐にわたっている。データの共有、再利用、および相互運用可能な解析ツールの協調的な開発には、広く受け入れられた標準が不可欠である。結果我々は、開始位置と終了位置が定義された段階的標的シーケンシングデータ（マイクロハプロタイプ）を効率的かつロスレスに保存するための標準化フォーマットであるPortable Microhaplotype Object（PMO）を提案する。PMOは、遺伝データと関連するメタデータを効率的かつロスレスに表現するための構造化スキーマを定義しており、データ交換および保存のデフォルト表現としてJSONを提案している。本フォーマットには、必須フィールドが少なく、確立されたオントロジーを活用した厳選されたオプションフィールドセットが含まれている。使いやすさを向上させるため、PMOデータの作成、操作、検証、および共通フォーマットへのエクスポートを行うオープンソースパッケージであるpmotools-pythonを開発した。さらに、表形式の入力からPMOファイルを迅速に作成できるシンプルなウェブベースのアプリケーションを提供し、幅広いユーザーが本フォーマットを利用できるようにした。Plasmodium、Anopheles、Escherichia coli、およびStaphylococcus aureusの例示データセットにより、本アプローチの広範な適用可能性が実証された。PMOはデータ共有を効率化し、相互運用性を促進し、調和された解析ツールの開発を加速させるだろう。利用可能性Portable Microhaplotype Object（PMO）の仕様、ソフトウェア、例示データセット、およびチュートリアルは、https://plasmogenepi.github.io/PMO_Docs/ で公開されている。PMOスキーマ、pmotools-python、およびpmotools-appのバージョン付きリリースは、Zenodo（それぞれ https://doi.org/10.5281/zenodo.20550924、https://doi.org/10.5281/zenodo.20549057、および https://doi.org/10.5281/zenodo.20550287）にアーカイブされている。補足情報補足データはBioinformatics onlineで公開されている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.20944/preprints202611.0748.v1",
+    "title": "Other-Modality Evidence for Prioritizing CAR-T Target Genes: A Label Audit and Benchmark in Two Input Regimes",
+    "abstract": "Background:  Ranking genes as CAR-T cell targets is limited by the small number of validated positives (168 of 3,220 candidate genes). Antibody-drug conjugates (ADCs), bispecific antibodies and monoclonal antibodies pursue the same kind of surface antigen, so evidence that another modality already targets a gene may help prioritize it for CAR-T therapy. Results: We built an audited evidence table for 3,220 genes that combines single-cell tumor expression for five cancers, protein topology, normal-tissue expression and CAR-T labels from three trial registries, a CAR-construct library and a curated list, together with ADC, bispecific and monoclonal antibody labels. A model with four outputs, one per modality (CAR-T, ADC, bispecific, monoclonal antibody), was scored in an evidence regime and a biology-only regime under nested, gene-grouped cross-validation with fresh-split re-checks. A label-free count of other-modality evidence reached an end-to-end Matthews correlation coefficient (MCC) of 0.516, matching the best learners. Biology alone ranked curated targets well above chance (ROC-AUC 0.78; best MCC 0.283), with logistic regression and XGBoost ahead of a multilayer perceptron (0.207). A two-stage screen-then-classify design reduced class imbalance from 1:16 to between 1:3.8 and 1:8.4 and produced a tiered gene list; with evidence inputs it reached MCC 0.503 with 32 false positives, against 68 for single-stage XGBoost. Conclusions: Other-modality evidence is the strongest available signal for prioritizing CAR-T target genes, and compact, interpretable learners are sufficient with limited data. The audited evidence table and the two-regime design give a transparent basis for ranking candidate genes.",
+    "journal": "",
+    "doi": "10.20944/preprints202611.0748.v1",
+    "date": "2026-11-06",
+    "authors": "Pentyala SC.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1361509",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "benchmark",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7267,
+    "collected_at": "2026-12-26T18:05:04.843311+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.20944/preprints202611.0748.v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "886076c0837a7726d116155b44e871749922a6454a5b395e15379a1b95c74681",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:43:56.050573+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "761b718eae7d14bb67f3f36051acb6013708d54b40caea2a7634e45c29133baf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:43:56.050573+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "CAR-T標的遺伝子の優先順位付けに関する他モダリティによるエビデンス：2つのインプットレジームにおけるラベル監査とベンチマーク",
+    "abstract_ja": "背景：CAR-T細胞の標的遺伝子のランキングは、検証済みの陽性例数が少ないこと（候補遺伝子3,220個中168個）によって制限されている。抗体薬物複合体（ADC）、二重特異性抗体、およびモノクローナル抗体はいずれも同一種類の表面抗原を標的とするため、別のモダリティが既にその遺伝子を標的としているという証拠は、CAR-T療法における優先順位付けの一助となり得る。結果：我々は、5種類のがんにおける単一細胞腫瘍発現、タンパク質トポロジー、正常組織発現、および3つの試験レジストリからのCAR-Tラベル、CARコンストラクトライブラリ、キュレート済みリストに、ADC、二重特異性抗体、およびモノクローナル抗体のラベルを組み合わせた、3,220個の遺伝子を対象とした監査済みエビデンステーブルを構築した。4つの出力（各モダリティにつき1つ：CAR-T、ADC、二重特異性、モノクローナル抗体）を持つモデルを、エビデンスレジームおよび生物学のみのレジームにおいて、新規分割による再チェックを伴う入れ子型の遺伝子グループ別交差検証の下でスコアリングした。他のモダリティのエビデンスをラベルなしでカウントした結果、エンドツーエンドのMatthews相関係数（MCC）は0.516に達し、最良の学習器と同等の結果となった。生物学のみのモデルは、キュレート済み標的を偶然レベルを大幅に上回る順位付けし（ROC-AUC 0.78、最良のMCC 0.283）、ロジスティック回帰およびXGBoostは多層パーセプトロン（0.207）を上回った。2段階の「スクリーニング後に分類する」設計により、クラス不均衡は1:16から1:3.8～1:8.4の間に低減し、階層化された遺伝子リストが得られた。エビデンスを入力とした場合、MCCは0.503、偽陽性数は32件となり、単一段階のXGBoostの68件を下回った。結論：他のモダリティのエビデンスは、CAR-T標的遺伝子の優先順位付けにおいて利用可能な最も強力なシグナルであり、限られたデータ量であっても、コンパクトで解釈可能な学習器で十分である。監査済みエビデンステーブルと2段階設計は、候補遺伝子をランキングするための透明性の高い基盤を提供する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.64898/2026.11.05.26367378",
+    "title": "Agentic Pipeline for Large-Scale Clinical Data Queries in Enterprise Electronic Health Records",
+    "abstract": "Using electronic health record (EHR) data to answer clinical research questions is challenging. It requires understanding the research question, finding relevant information across different sources, and combining that information to produce meaningful results. We developed an agentic large language model (LLM) pipeline that decomposes investigator-authored requests into source-specific tasks, generates and executes SQL on EHR, integrates structured and unstructured EHR evidence, and applies study-specific clinical note adjudication. We evaluated this workflow against data analyst–identified cohorts across 50 pediatric orthopedic clinical data query requests. Of these, 43 were included in manual-review-adjusted performance analyses. The median adjusted positive predictive value, sensitivity among patients identified by either approach, and corresponding F1 score were 0.93 (95% CI, 0.88–0.98), 0.92 (95% CI, 0.90–0.95) and 0.90 (95% CI, 0.87–0.94), respectively. These findings support the feasibility of translating natural-language research intent into executable, autonomous multi-stage EHR workflows.",
+    "journal": "",
+    "doi": "10.64898/2026.11.05.26367378",
+    "date": "2026-11-06",
+    "authors": "Pawar K, Tavabi N, Kalepalli A, Kalepalli N, Blackmon M, Williamson A, Kiapour AM.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1361302",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "pipeline"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "pipeline"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7268,
+    "collected_at": "2026-12-26T18:05:04.843311+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.64898/2026.11.05.26367378"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6550d71b96535673fe02c76857d65461314de0a67708c4a03f3f42bdcfcc0410",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:43:56.050573+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9d5ac4a2cab594115a8df70498fdd3cae538b957dabc6d2cdc08dca5940116c4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:43:56.050573+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "エンタープライズ電子カルテにおける大規模臨床データクエリのためのエージェント型パイプライン",
+    "abstract_ja": "電子健康記録（EHR）データを用いて臨床研究の問いに答えることは困難である。これには、研究上の問いを理解し、異なる情報源から関連情報を抽出し、それらを組み合わせて有意義な結果を導き出すことが求められる。我々は、研究者が作成したリクエストを情報源ごとのタスクに分解し、EHR上でSQLを生成・実行し、構造化および非構造化のEHRエビデンスを統合し、さらに研究固有の臨床ノート判定を適用するエージェント型大規模言語モデル（LLM）パイプラインを開発した。このワークフローを、データアナリストが特定したコホートを対象に、50件の小児整形外科臨床データクエリリクエストを用いて評価した。このうち43件を、手動レビューによる調整済み性能解析に組み込んだ。調整済み陽性的中率、いずれかの手法で特定された患者における感度、および対応するF1スコアの中央値は、それぞれ0.93（95% CI, 0.88–0.98）、0.92（95% CI, 0.90–0.95）、0.90（95% CI, 0.87–0.94）であった。これらの知見は、自然言語による研究意図を、実行可能で自律的な多段階EHRワークフローへと変換することの実現可能性を裏付けるものである。"
   }
 ]
