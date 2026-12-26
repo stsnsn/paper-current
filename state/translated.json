@@ -453645,5 +453645,310 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "拡張ストラテジスト：経営コンサルティングおよび戦略的助言におけるエージェント型AIのための5段階成熟度フレームワーク",
     "abstract_ja": "経営コンサルティングが提供しているのは、構造化された判断――リサーチ、分析、統合、そして提言――であり、これらはジュニアアナリストとシニアパートナーがピラミッド状に組織されたチームによって、時間的制約の下で提供される。生成型およびエージェント型人工知能（AI）は、現在、このピラミッドの基盤部分――デスクリサーチ、データ分析、ベンチマーク、初稿の統合――において占める割合を拡大しており、オプション生成やシナリオ構築を含む中間部分の遂行も始めている。本概念論文では、テクノロジーがコンサルタントの支援から協働へと移行したとき、戦略的助言はどうなるのかを考察する。自動化・拡張パラドックス、AIにおける競争優位性の源泉の変化に関する研究、および伝統的な動的能力に基づき、コンサルティングおよび戦略的助言におけるエージェント型AIの5段階の成熟度フレームワークを構築する：(1) 支援型、(2) 拡張分析、(3) 生成型パートナーシップ、(4) エージェント型ワークフロー、(5) ガバナンス付き自律運用。各レベルについて、使用されるAI能力、変化する人間の役割、主要なリスク、および企業が次のレベルに進む前に必要となるガバナンスを規定する。次に、AI拡張型助言のための4つのガバナンス原則――人間の説明責任、明示的な意思決定権の階層、エビデンスおよび監査要件、ならびにオーバーライド権の保護――を提案し、実証研究のための3つの命題を導き出す。本フレームワークは、レバレッジモデルの再設計に取り組むコンサルティングファームのリーダー、AI拡張型助言の購入方法や異議申し立て方法を学ぶクライアント、そして、エントリーレベルの業務が真っ先に自動化されつつある専門職に就く卒業生を輩出するビジネススクールに向けて提示されるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11461073/v1",
+    "title": "GeneTech-30: A Provenance-Tracked, Cross-Domain Scholarly Knowledge Graph of 294,330 Entities across 30 Scientific Domains",
+    "abstract": "Abstract    We present  GeneTech-30  , a publicly accessible scholarly knowledge graph comprising  294,330 entities  (research works and resources) spanning  30 disjoint scientific domains  , with  255,392 de-duplicated DOIs  and  25,682 resolved cross-domain citation edges  . The resource is distinguished by three design commitments: (i)  cross-source entity resolution  by DOI and normalized title into 276,960 canonical identifiers; (ii) a  provable provenance and signature scheme  that records, for every assertion, its source, retrieval time, and an Ed25519 signature chain, enabling third-party recomputation; and (iii) a  transparent evaluation harness  that reports retrieval quality, a computational retrospective (Swanson-style) validation of literature-based-discovery (LBD) bridging, and a known-discovery reproduction benchmark. We report results honestly, including where our LBD bridging signal does  not  beat a random baseline (retrospective topic-specific lift = 0.30–0.35) and where overall retrieval recall is moderate (mean Recall@10 = 0.44 on a 300-query, 30-site benchmark). GeneTech-30 is released as a composable building block — not a full replacement for comprehensive indices such as OpenAlex (> 240M works, 2024) — intended for researchers studying cross-domain knowledge structure, reproducible scholarly-data engineering, and LBD tooling.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11461073/v1",
+    "date": "2026-10-23",
+    "authors": "Xing L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1348813",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "resource"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "resource"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7198,
+    "collected_at": "2026-12-26T05:50:10.384333+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.21203/rs.3.rs-11461073/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7d9df7e376c2b08c046158439204c2f0eb32a87bfbada82de2e92ebb65ee0c35",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:53:28.622084+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "746885ed40c3843763771ab80d562e6f11c476c0d70ada32de80d7ba52e44b04",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:53:28.622084+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "GeneTech-30：30の科学領域にわたる294,330エンティティの来歴追跡可能なクロスドメイン学術知識グラフ",
+    "abstract_ja": "概要    本稿では、30の独立した科学領域にわたる294,330個のエンティティ（研究論文およびリソース）で構成され、255,392件の重複排除済みDOIと25,682本の解決済みドメイン横断引用エッジを備えた、一般公開の学術ナレッジグラフ「GeneTech-30」を提案する。本リソースは、以下の3つの設計方針によって特徴づけられる。(i) DOIと正規化されたタイトルによるソース横断的なエンティティ解決（276,960個の正準識別子へ）、(ii) 各アサーションについてソース、検索時間、およびEd25519署名チェーンを記録し、第三者による再計算を可能にする、証明可能なプロベナンスおよび署名スキーム、(iii) 検索品質、文献ベース発見（LBD）ブリッジングの計算的レトロスペクティブ検証（Swanson方式）、および既知発見の再現ベンチマークを報告する透明性の高い評価フレームワーク。我々は、LBDブリッジングのシグナルがランダムベースラインを上回らない場合（レトロスペクティブなトピック別リフト = 0.30–0.35）や、全体的な検索再現率が中程度である場合（300クエリ・30サイトのベンチマークにおける平均Recall@10 = 0.44）を含め、結果を誠実に報告する。GeneTech-30は、OpenAlex（2024年時点で2億4,000万件以上の作品）のような包括的なインデックスの完全な代替ではなく、ドメイン横断的な知識構造、再現可能な学術データエンジニアリング、およびLBDツールを研究する研究者を対象とした、組み合わせ可能なビルディングブロックとして公開される。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11333768/v1",
+    "title": "A generalised Spalart-Allmaras model with blended near-wall and free-shear coefficients: multi-objective calibration in an open-source framework",
+    "abstract": "Abstract  The Spalart-Allmaras model owes its robustness and wide industrial use to a few globally constant coefficients, calibrated on equilibrium wall-bounded flows; the same uniformity limits its accuracy in separated and free-shear regions. This work explores how far the Spalart-Allmaras model can be generalised without losing that robustness. Each calibration coefficient receives a near-wall and a free-shear value, blended locally by a shielding function from hybrid Reynolds-averaged/large-eddy methods, so that one model adapts to the local flow regime without zonal switching. Both coefficient states are calibrated by multi-objective optimisation in an open-source solver, on two benchmark suites spanning attached, free-shear, separated and corner flows. Attached flows prove insensitive to the near-wall state, so the generalised model preserves their accuracy while improving where the baseline model struggles, reducing the jet objective twentyfold and the separated-hump objective by a fifth. The flows disagree mainly on the free-shear production, which sets the transferability of each calibration. The approach also separates what coefficients can fix from what is structural: no coefficient set generates the anisotropy-driven secondary flow of a square duct, and a topology-sensitive shielding only relieves the associated trade-off, whereas a calibrated quadratic constitutive relation reduces the duct objective and produces the corner vortices. On three unseen configurations the model calibrated on external flows retains the accuracy of the baseline model.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11333768/v1",
+    "date": "2026-10-23",
+    "authors": "Fabbio TD, Vallino R, Segalerba E, Rossano V, Guerrero J, Ferrero A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1348704",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7199,
+    "collected_at": "2026-12-26T05:50:10.384333+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.21203/rs.3.rs-11333768/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "87a72d3a7eaf716c9c74a7ed60e862d46285c81f2f6278b25efbc6d1d3a7c32e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:53:28.622084+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3154872a7d4fbf223384524069670a5c522449dad4eb0b7ee677688edf340229",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:53:28.622084+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "壁近傍係数と自由せん断係数を混合した一般化Spalart-Allmarasモデル：オープンソースフレームワークにおける多目的キャリブレーション",
+    "abstract_ja": "要旨　Spalart-Allmarasモデルがその頑健性と広範な産業利用を実現しているのは、平衡壁拘束流に基づいて較正された、世界的に一定の少数の係数によるものである。この同一性が、分離流領域および自由せん断領域における精度を制限する要因となっている。本研究では、当該の頑健性を損なうことなく、Spalart-Allmarasモデルをどこまで一般化できるかを検討する。各較正係数には壁近傍値と自由せん断値が割り当てられ、これらがハイブリッド・レイノルズ平均法／大渦法による遮蔽関数によって局所的に混合されることで、ゾーナルスイッチングを伴わずに単一のモデルが局所的な流れのレジームに適応する。両係数の状態は、オープンソースソルバーを用いた多目的最適化により、付着流、自由せん断流、分離流、およびコーナー流を網羅する2つのベンチマークスイートで較正される。付着流は壁近傍状態の影響を受けにくいことが示されており、一般化モデルはそれらの精度を維持しつつ、ベースラインモデルが苦戦する領域を改善し、ジェット目的関数を20分の1に、分離ハンプ目的関数を5分の1に低減させた。これらの流れが主に相違するのは自由せん断の生成であり、これが各較正の転移可能性を決定づける。また、本手法では、どの係数が修正可能で、どれが構造的なものであるかを区別する。いかなる係数セットも正方形ダクトの異方性駆動型二次流を生成できず、トポロジー依存の遮蔽は関連するトレードオフを緩和するに留まるが、較正された二次構成関係式はダクト目的関数を低減させ、コーナー渦を生成する。未検証の3つの構成において、外部流れで較正されたモデルはベースラインモデルの精度を維持した。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.64898/2026.10.16.759606",
+    "title": "Coupling demography and interactions reshapes the structural stability of ecological communities",
+    "abstract": "The assembly of ecological communities depends on both specieś demography and the interactions among them. Ecological theory assumes that both ecological processes vary independently. However, empirical evidence demonstrates otherwise. How the structural stability of ecological communities changes when species’ intrinsic growth rates and interactions are coupled remains unknown. To address this knowledge gap, we present several seemingly disconnected examples, such as the stress-gradient hypothesis, the covariance between environment and competition, higher-order interactions, and niche packing, that actually fall along a continuum of changes ranging from positive to negative interactions. Although the specific details of each scenario differ, they all share a common feature. When demography and interactions are coupled in multi-species models of population dynamics, the limits of structural stability in ecological communities shift non-linearly, and the domain of viability increases or decreases compared to a non-coupling scenario. We mathematically demonstrate that whether these changes are positive or negative depends on how the strength of intraspecific interactions shifts relative to interspecific interactions as species’ growth rates increase. These new non-linear relationships imply two important shifts of thinking. Theoretically, the definition of structural stability must be generalized and its estimation requires the use of probabilistic measures based on ecological limits. Empirically, if abiotic and biotic barriers operate simultaneously, we need to account for such non-linear processes that can significantly modify population dynamics. Otherwise, we will not make accurate predictions of how ecological communities are assembled and biodiversity is maintained. Central Question  Does the coupling between species’ demography and biotic interactions, widely observed in ecological communities, influence the opportunities for species to coexist? Contribution / Answer  We apply a theoretical and modeling approach to show that the coupling modifies the structural stability of ecological communities, either expanding or reducing the opportunities for species to coexist. We derive analytical solutions to identify the conditions under which these contrasting outcomes arise for five ecological cases along a continuum from positive to negative interactions. Taken together, we provide a generalized definition of structural stability and associated methodology to study community feasibility when species interactions are not fixed.",
+    "journal": "",
+    "doi": "10.64898/2026.10.16.759606",
+    "date": "2026-10-22",
+    "authors": "Godoy O, Calleja-Solanas V, Soler-Toscano F, Portillo JR, García-Fuentes J, Stouffer DB, Langa JA.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1348403",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7206,
+    "collected_at": "2026-12-26T05:50:10.384333+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.64898/2026.10.16.759606"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0913682d4fe058fa6eef6ad2066005a75547801564d0ccf372776a9ff6db300b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:53:28.622084+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2aa5ae3026e0063e2def88d19c2491acb3d5309dff8cdaf911fc48da2b7ba65d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:53:28.622084+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "人口動態と相互作用の連関が生態系群集の構造的安定性を変容させる",
+    "abstract_ja": "生態群集の形成は、種の個体数動態と種間相互作用の双方に依存している。生態学理論では、生態学的プロセスの双方が独立して変化すると想定されている。しかし、実証的な証拠はこれとは異なる結果を示している。種の固有成長率と相互作用が連成した際に、生態群集の構造的安定性がどのように変化するのかは依然として不明である。この知見の空白を埋めるため、本稿では、ストレス勾配仮説、環境と競争の共分散、高次相互作用、ニッチパッキングといった、一見無関係に見えるいくつかの例を提示する。これらは実際には、正の相互作用から負の相互作用に至る変化の連続体上に位置している。各シナリオの具体的な詳細はそれぞれ異なるが、すべてに共通する特徴がある。個体群動態の多種モデルにおいて個体数動態と相互作用が連成すると、生態群集における構造的安定性の限界は非線形に変化し、生存可能領域は連成のないシナリオと比較して拡大または縮小する。我々は、これらの変化が正か負かは、種の成長率が増加するにつれて、種内相互作用の強さが種間相互作用に対してどのように変化するかに依存することを数学的に示す。これらの新たな非線形関係は、2つの重要な思考の転換を示唆している。理論的には、構造的安定性の定義を一般化する必要があり、その推定には生態学的限界に基づく確率的尺度を用いる必要がある。実証的には、非生物的障壁と生物的障壁が同時に作用する場合、個体群動態を著しく変化させ得るこのような非線形プロセスを考慮する必要がある。さもなければ、生態群集がどのように形成され、生物多様性がどのように維持されるかについて、正確な予測を行うことはできない。中心的な問い：生態群集において広く観察される、種の個体数動態と生物的相互作用の連成は、種の共存機会に影響を与えるか。貢献／回答：我々は理論的およびモデリング的アプローチを適用し、連成が生態群集の構造的安定性を変化させ、種の共存機会を拡大または縮小させることを示す。正の相互作用から負の相互作用に至る連続体上の5つの生態学的ケースについて、これらの対照的な結果が生じる条件を特定するための解析解を導出する。これらを総合することで、種間相互作用が固定されていない場合の群集の実現可能性を研究するための、構造的安定性の一般化された定義と関連手法を提示する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.31234/osf.io/yk4xb_v6",
+    "title": "A novel method for detecting the onset of experimental effects in visual world eye-tracking",
+    "abstract": "Determining the onset of experimental effects in timeseries data is central to psycholinguistics, because onset timing constrains theories about when different types of linguistic information become available during language processing. Several onset detection methods have been proposed for the visual world paradigm. An increasingly adopted approach is the bootstrap-based method of Stone, Lago, and Schad (2021), but its accuracy in recovering underlying onset values has not yet been formally evaluated. We address this gap with two simulation studies and propose a novel onset detection method based on generalised additive mixed models (GAMMs) and posterior simulation. This method integrates timecourse modelling with onset estimation and supports the direct comparison of onset times across experimental conditions and participant groups. Our simulations showed that the GAMM-based method produced less biased and more accurate onset estimates than the bootstrap-based method, as well as generally better confidence interval coverage. Although both methods tended to estimate onsets later than their underlying values, the delays were smaller for the GAMM-based method. Differences in curve steepness could also produce spurious significant differences between estimated onsets, but these occurred less frequently with the GAMM-based method. We demonstrate the practical application of the GAMM-based method by reanalysing two published visual world datasets and provide a user-friendly R package to facilitate its adoption. By enabling more accurate estimation of effect timing in the visual world paradigm, our method can contribute to advancing theories of prediction and language comprehension.",
+    "journal": "",
+    "doi": "10.31234/osf.io/yk4xb_v6",
+    "date": "2026-10-22",
+    "authors": "Veríssimo J, Lago S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1348197",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method",
+        "simulation"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "method",
+          "simulation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7207,
+    "collected_at": "2026-12-26T05:50:10.384333+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.31234/osf.io/yk4xb_v6"
+    ],
+    "translation": {
+      "title": {
+        "hash": "00e2ab980dfe178014afaf636dbd7620ef585fc8dc4c1f69d7ff0acfaf2522cf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:53:28.622084+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "77d10fe6e4b2fbcfc93a1f0c68e2b863f65062f1577742b963d09a32e570fc96",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:53:28.622084+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "視覚世界アイトラッキングにおける実験効果の発現を検出する新規手法",
+    "abstract_ja": "時系列データにおける実験効果の発現タイミングの特定は、心理言語学において極めて重要である。なぜなら、発現タイミングは、言語処理の過程で異なる種類の言語情報がいつ利用可能になるかという理論を制約するからである。視覚世界パラダイムにおいては、いくつかの発現検出手法が提案されてきた。近年採用例が増えているのは、Stone, Lago, and Schad (2021) によるブートストラップ法であるが、基礎となる発現値を復元する際の精度については、まだ正式な評価が行われていない。本研究では、2つのシミュレーション研究を通じてこの空白を埋め、一般化加法混合モデル（GAMM）と事後シミュレーションに基づく新たな発現検出手法を提案する。本手法は、タイムコースモデリングと発現推定を統合したものであり、実験条件や参加者グループ間での発現時間の直接的な比較を可能にする。シミュレーションの結果、GAMMベースの手法はブートストラップ法よりもバイアスが少なく精度の高い発現推定値を算出し、一般に信頼区間の被覆率も優れていることが示された。両手法とも基礎となる値よりも遅いタイミングで発現を推定する傾向があったが、その遅延はGAMMベースの手法の方が小さかった。曲線の急峻さの違いによっても、推定された発現間に偽の有意差が生じることがあったが、GAMMベースの手法ではこうしたケースの頻度が低かった。我々は、既報の2つの視覚世界データセットを再分析することでGAMMベースの手法の実用的な適用を実証し、その導入を容易にするユーザーフレンドリーなRパッケージを提供する。視覚世界パラダイムにおける効果タイミングのより正確な推定を可能にすることで、本手法は予測および言語理解に関する理論の進展に寄与し得る。"
   }
 ]
