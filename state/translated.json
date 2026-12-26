@@ -451486,5 +451486,314 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "PhysBridge: 転移可能な電力系統インテリジェンスに向けた、物理制約付き局所補正を伴う応答教師ありグリッド事前学習",
     "abstract_ja": "現代の電力系統の運用には、最適配電、状態推定、価格予測、およびコンティンジェンシー分析のための協調的なソリューションが求められるが、これらのタスクは通常、個別にモデル化されている。本稿では、履歴ウィンドウがコンテキストを提供し、ソルバー生成の摂動応答、アクティブ制約、および局所感度が事前学習ターゲットを定義する、応答指向型の事前学習フレームワーク「PhysBridge」を提案する。PhysBridgeは、時系列グラフエンコーダと、セーフガード付きの局所精緻化を行い、転移可能なプライマル、射影双対、感度、およびヘルストークンを出力するPrimal-Dual Response Bridge (PDR-Bridge) を組み合わせている。IEEE 14-、30-、57-、118-、および300バスシステムにわたる本ベンチマークには、ソルバー生成の摂動応答ペアが2,630万組含まれている。300バス転移設定では、14-、30-、57-、および118バスのソーストポロジから得られた2,104万組のノミナルペアのみを事前学習に使用している。ラベル率10%の未学習IEEE 300バス転移における3回の実行において、PhysBridgeはOPFコストギャップ2.21±0.05%、実現可能性96.3±0.2%、1.84±0.05 $/MWh LMP MAE、およびコンティンジェンシー/故障イベントのマクロF1 91.6±0.3%を達成した。応答ターゲットやブリッジ精緻化を用いず、同一のソースコーパスで学習させたマッチング済みロールアウト専用モデルと比較して、これらの値はOPFギャップが50.8%低く、イベントF1が7.4パーセントポイント高いことに相当する。このブリッジは300バスのフォワードパスあたり12.4 msを要し、負荷の高いウィンドウの4.6%でフォールバックを有効化する。マッチング済みのソルバー生成事前学習を受けていない教師あり専用のOPFスペシャリストとの比較は、提案する事前学習レジーム下におけるタスクに関連する性能として解釈されるものであり、アーキテクチャのみの優位性を示すものではない。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1371/journal.pone.0361281",
+    "title": "On the variability of generative artificial intelligence methods in conceptual modeling: an experimental evaluation on combining causal maps.",
+    "abstract": "Large Language Models (LLMs) increasingly support time-consuming conceptual modeling tasks such as building or combining models from text. In this context, causal maps are labeled, directed graphs that represent causal relationships (edges) between selected factors (nodes) in a problem domain. Modelers control the output through the LLM's prompt and decoding parameters such as temperature, and recent studies either use a default temperature or minimize it by expecting that it supports replicability. However, evidence about this expectation remains limited, as does our understanding of how different LLMs and decoding or prompting strategies shape results. We assess the extent to which findings are an artifact of the LLM or its variability rather than a reflection of the modeler's controls. We focus on the common conceptual modeling task of combining models, exemplified through three algorithms that reflect a variety of prompting techniques. We use five LLMs (DeepSeek, Gemini, GPT, Qwen, Ministral) and different versions to account for the potential impact of the architectures. Using the Design of Experiments approach of factorial analyses (supplemented by paired tests and confidence interval checks), our results show that outcomes differ significantly across LLMs and versions. Depending on the algorithm, randomness from the LLM can be the dominating factor, responsible for up to 96% of the variation in results. This happens even if we directly control the decoding, as evidenced by our comparison of greedy, beam-search, and contrastive decoding. We find that prompt effects are systematic but metric-dependent, while decoding affects performance but there is no universally best strategy. Since our findings suggest that replicability of conceptual modeling studies using LLMs may be limited, future studies may report the distribution of performance measures alongside exact model, decoding, replication, and baseline-normalization settings.",
+    "journal": "PLOS ONE",
+    "doi": "10.1371/journal.pone.0361281",
+    "date": "2026-10-27",
+    "authors": "Flandre NY, Daumas C, Giabbanelli PJ.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42945229",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13712584",
+    "pmid": "42945229",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "method"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7165,
+    "collected_at": "2026-12-25T23:58:45.765676+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1371/journal.pone.0361281"
+    ],
+    "translation": {
+      "title": {
+        "hash": "53b7bbd7975288e6ff29a06d56d22428e6d6f9ce1a490bc4d6014d167bdb894c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:27:55.334037+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ce2bb6bc838e6e7e9c0b2c50b4fc9ad862f0cf7eb912b75eb1d7bbcb2278eea2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:27:55.334037+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "概念モデリングにおける生成型人工知能手法の変動性：因果マップの組み合わせに関する実験的評価",
+    "abstract_ja": "大規模言語モデル（LLM）は、テキストからのモデル構築や組み合わせといった、時間を要する概念モデリングタスクをますます支援するようになっている。こうした背景において、因果マップとは、問題領域における選択された因子（ノード）間の因果関係（エッジ）を表す、ラベル付きの有向グラフである。モデラーは、LLMのプロンプトや、温度などのデコーディングパラメータを通じて出力を制御する。近年の研究では、デフォルトの温度を用いるか、あるいは再現性が確保されることを期待して温度を最小限に抑える手法が採用されている。しかし、この期待に関する根拠は依然として限られており、異なるLLMやデコーディング・プロンプティング戦略が結果にどのような影響を与えるかについての理解も同様に不十分である。本研究では、得られた知見が、モデラーによる制御の反映ではなく、LLMやその変動性に起因するアーティファクトである程度を評価する。我々は、多様なプロンプティング手法を反映した3つのアルゴリズムを例に、モデルの組み合わせという一般的な概念モデリングタスクに焦点を当てる。アーキテクチャによる潜在的な影響を考慮するため、5つのLLM（DeepSeek, Gemini, GPT, Qwen, Ministral）とその異なるバージョンを用いた。実験計画法による要因分析（対応のある検定および信頼区間の検証を併用）の結果、LLMやバージョン間で結果に有意な差があることが示された。アルゴリズムによっては、LLM由来のランダム性が支配的な要因となり、結果の変動の最大96%を占める場合がある。これは、貪欲デコーディング、ビームサーチ、および対照デコーディングを比較した結果からも裏付けられており、デコーディングを直接制御した場合であっても同様である。プロンプトの影響は系統的であるものの指標に依存する一方、デコーディングは性能に影響を与えるが、普遍的に最適な戦略は存在しないことが分かった。本研究の知見は、LLMを用いた概念モデリング研究の再現性が限定的である可能性を示唆しているため、今後の研究では、正確なモデル、デコーディング、再現、およびベースライン正規化の設定とともに、性能指標の分布を報告することが考えられる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1126/sciadv.aei5257",
+    "title": "A Full-Spectrum Generative Lead Discovery (FSGLD) pipeline via DRUG-GAN: A multiscale method for drug-like/target-specific compound library generation.",
+    "abstract": "We present the Full-Spectrum Generative Lead Discovery (FSGLD), a deep learning-driven pipeline for efficient drug lead identification. FSGLD integrates generative modeling with molecular docking, molecular dynamics simulations, ligand-residue interaction profile, MM-PBSA, thermodynamic integration (TI), and experimental validation to bridge theoretical design and practical application. The core multiscale DRUG-GAN models enable generative model-guided discovery of drug-like and target-specific compounds across three scenarios: (i) generation of random drug-like compounds, (ii) generation of target-specific compounds, and (iii) generation of target-specific compound series featuring shared chemical structures. In our assessment across three pharmacologically distinct target classes, FSGLD demonstrates encouraging performance in identifying target-specific candidate compounds. In addition, a computational protocol for TI calculations was established to reduce computation time by 80 to 90% while maintaining accuracy. By integrating generative models with in silico and in vitro evaluation techniques, FSGLD reduces the cost of identifying previously uncharacterized yet viable lead compounds, offering remarkable benefits to both academic and industry.",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aei5257",
+    "date": "2026-10-28",
+    "authors": "Ji B, Brock M, Wu Y, Bian Y, He X, Liu Y, Hao Y, Tang H, Wang J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42950041",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13715712",
+    "pmid": "42950041",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method",
+        "pipeline"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "method",
+          "pipeline"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7153,
+    "collected_at": "2026-12-25T23:58:45.765676+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1126/sciadv.aei5257"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cd79ff60783a19440fc881c8101e1b114aab4ac035f8694e3d39a7275e20cbd1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:27:55.334037+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e47b14d64ae992220f326d7a8de920423e58f6851925694e49a0f2c9c2952a1b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:27:55.334037+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DRUG-GANを用いたフルスペクトラム生成型リード探索（FSGLD）パイプライン：薬物様／標的特異的化合物ライブラリ生成のためのマルチスケール手法",
+    "abstract_ja": "本研究では、効率的な創薬リード同定を実現する深層学習駆動型パイプライン「Full-Spectrum Generative Lead Discovery (FSGLD)」を提案する。FSGLDは、生成モデリングを、分子ドッキング、分子動力学シミュレーション、リガンド-残基相互作用プロファイル、MM-PBSA、熱力学的統合（TI）、および実験的検証と統合することで、理論的設計と実用的応用の橋渡しを行う。中核となるマルチスケールDRUG-GANモデルは、(i) ランダムな創薬様化合物の生成、(ii) 標的特異的化合物の生成、および(iii) 共通の化学構造を有する標的特異的化合物系列の生成という3つのシナリオにおいて、生成モデル誘導型の創薬様化合物および標的特異的化合物の探索を可能にする。薬理学的に異なる3つの標的クラスを対象とした評価において、FSGLDは標的特異的な候補化合物の同定において有望な性能を示した。さらに、精度を維持しつつ計算時間を80～90%短縮するため、TI計算のための計算プロトコルを確立した。生成モデルをin silicoおよびin vitro評価手法と統合することで、FSGLDは、これまで特性解析されていないが有望なリード化合物の同定コストを低減し、学術界と産業界の双方に顕著な利益をもたらす。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1371/journal.pone.0360512",
+    "title": "An optimization-based waypoint generation method for overcoming local minima in artificial potential field navigation.",
+    "abstract": "The Artificial Potential Field (APF) method is widely used in robot path planning due to its simplicity and computational efficiency. However, it is well known to suffer from the local minima problem, where the resultant force acting on the robot becomes zero at non-goal configurations, leading to motion stagnation in cluttered environments. This paper proposes an optimization-based waypoint generation framework to address the local minima issue in APF navigation while ensuring explicit collision avoidance. When the direct path between the robot and the target is infeasible due to obstacle interference, intermediate waypoints are generated by solving a constrained optimization problem that guides the robot along a locally defined reference direction while enforcing obstacle clearance constraints for each path segment. Unlike conventional APF modifications that rely on artificial perturbation forces or random escape strategies, the proposed method constructs collision-free intermediate waypoints through finite candidate evaluation and explicit segment-wise collision checking, enabling the robot to avoid obstacles and overcome local-minima while preserving goal-directed motion and ensuring convergence to the target. The effectiveness of the proposed approach is validated through numerical simulations on two robotic platforms, namely a point-mass robot and a wheelchair-type robotic model. The results demonstrate that the method successfully resolves local minima situations, ensures collision-free motion, and consistently guides the robots to their target locations in complex environments. Furthermore, the framework is general and can be applied to different robotic systems.",
+    "journal": "PLOS ONE",
+    "doi": "10.1371/journal.pone.0360512",
+    "date": "2026-10-21",
+    "authors": "Prasad A, Chand V, Sharma S, Sharma P, Kumar SA.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42905785",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13686478",
+    "pmid": "42905785",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "method"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7213,
+    "collected_at": "2026-12-26T05:50:10.384333+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1371/journal.pone.0360512"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7ceab0f0d0028eff10128bb2cdc81fb7319cd74f009b6d5bc76e46a324f1b4cf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:27:55.334037+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a71aba3abd021aa42bd2588d2c3249170949448388d79cbe80ce17b2ebd9587f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:27:55.334037+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "人工ポテンシャル場航法における局所最小値を克服するための最適化に基づくウェイポイント生成手法",
+    "abstract_ja": "人工ポテンシャル場（APF）法は、その簡便さと計算効率の高さから、ロボットの経路計画に広く用いられている。しかし、非目標構成においてロボットに作用する結果力がゼロとなり、障害物の多い環境下で運動が停滞するという局所最小値問題が生じることがよく知られている。本論文では、明示的な衝突回避を確保しつつ、APFナビゲーションにおける局所最小値問題に対処するための、最適化に基づくウェイポイント生成フレームワークを提案する。障害物の干渉によりロボットと目標間の直接経路が実行不能な場合、各経路セグメントに対して障害物クリアランス制約を課しつつ、局所的に定義された参照方向に沿ってロボットを誘導する制約付き最適化問題を解くことで、中間ウェイポイントを生成する。人工摂動力やランダム脱出戦略に依存する従来のAPF改変手法とは異なり、提案手法は、有限の候補評価と明示的なセグメントごとの衝突チェックを通じて衝突のない中間ウェイポイントを構築し、目標指向の運動を維持しつつ目標への収束を確保しながら、ロボットが障害物を回避し局所最小値を克服することを可能にする。提案手法の有効性は、点質量ロボットと車椅子型ロボットモデルという2つのロボットプラットフォームを用いた数値シミュレーションによって検証された。その結果、本手法が局所最小値状況を正常に解消し、衝突のない運動を確保し、複雑な環境においてもロボットを一貫して目標位置へと誘導することが示された。さらに、本フレームワークは汎用的であり、異なるロボットシステムにも適用可能である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1126/sciadv.aef2844",
+    "title": "High-throughput droplet-based enzymatic DNA methylome profiling enables single-cell resolution of epigenetic heterogeneity.",
+    "abstract": "DNA methylation is a fundamental epigenetic modification that regulates gene expression, cellular identity, and disease-associated regulatory programs. However, high-throughput single-cell DNA methylation technologies have been limited by DNA degradation, low CpG recovery, and the poor scalability of bisulfite-based methods. Here, we present scEM-seq, a droplet-based single-cell enzymatic methylome sequencing method that integrates barcode ligation within a single emulsification step, followed by postemulsion cytosine-to-uracil conversion. This design substantially reduces DNA loss and enables robust profiling of tens of thousands of single cells per experiment. scEM-seq generates high-quality single-cell methylomes with moderately improved CpG coverage and balanced read utilization compared with other droplet-based microfluidic methods. Applied to peripheral blood mononuclear cells, scEM-seq accurately resolves major immune lineages, and in prostate cancer tissues, it reveals diverse malignant cell states and patient-specific epigenetic and copy number architectures. scEM-seq enables scalable single-cell dissection of epigenetic heterogeneity across diverse biological and disease contexts, broadening the scope of DNA methylation-based studies into cellular regulation and disease.",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aef2844",
+    "date": "2026-10-23",
+    "authors": "Li G, Yang Y, Li Z, Wang Q, Wang Y, Guo B, Yang K, Tan M, Li J, Sun J, Zhang G, Xiong S, Zhang M, Zhang Z, Xie Y, Shi Y, Ma X, Ci W.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42913020",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13693690",
+    "pmid": "42913020",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "method",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7196,
+    "collected_at": "2026-12-26T05:50:10.384333+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1126/sciadv.aef2844"
+    ],
+    "translation": {
+      "title": {
+        "hash": "596ca52385bb889e10c49ed0aadd37a8152a0085a7b3766170ff22d886b0d35f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:27:55.334037+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ac23e1ec8420bec268de046c064c7b999d89fb15f1d3aea2a817654fe38ecf7c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:27:55.334037+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ハイスループットな液滴ベースの酵素的DNAメチルームプロファイリングにより、エピジェネティックな不均一性の単一細胞レベルでの解析が可能となる。",
+    "abstract_ja": "DNAメチル化は、遺伝子発現、細胞アイデンティティ、および疾患関連の調節プログラムを制御する基本的なエピジェネティック修飾である。しかし、ハイスループットな単一細胞DNAメチル化技術は、DNA分解、CpG回収率の低さ、および亜硫酸塩ベースの手法の拡張性の低さによって制限されてきた。本報では、単一の乳化工程でバーコードライゲーションを行い、続いて乳化後のシトシンからウラシルへの変換を行う、ドロップレットベースの単一細胞酵素的メチロームシーケンシング法であるscEM-seqを提案する。この設計により、DNA損失が大幅に低減され、1実験あたり数万個の単一細胞の堅牢なプロファイリングが可能となる。scEM-seqは、他のドロップレットベースのマイクロ流体法と比較して、CpGカバレッジが適度に向上し、リード利用がバランスよくなされた高品質な単一細胞メチロームを生成する。末梢血単核球に適用した場合、scEM-seqは主要な免疫系統を正確に解析し、前立腺癌組織においては、多様な悪性細胞状態および患者固有のエピジェネティックおよびコピー数構造を明らかにする。scEM-seqは、多様な生物学的・疾患的コンテキストにおけるエピジェネティック不均一性のスケーラブルな単一細胞解析を可能にし、DNAメチル化に基づく研究の範囲を細胞調節および疾患へと拡大する。"
   }
 ]
