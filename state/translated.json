@@ -451172,5 +451172,319 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "オオキヅタハマキ Lozotaenia forsterana (Fabricius, 1781) (鱗翅目:ハマキガ科) のゲノム配列",
     "abstract_ja": "Lozotaenia forsterana（オオツヅラフジ；節足動物門；昆虫綱；鱗翅目；ハマキガ科）の雄個体のゲノムアセンブリを提示する。本アセンブリには、総長657.98メガベースおよび673.95メガベースの2つのハプロタイプが含まれている。ハプロタイプ1アセンブリの大部分（99.91%）は、Z性染色体を含む30本の染色体擬似分子へとスキャフォールディングされた。ハプロタイプ2はスキャフォールドレベルでアセンブルされた。ミトコンドリアゲノムもアセンブルされており、その長さは16.11キロベースである。本アセンブリは、英国およびアイルランドに生息する真核生物種のゲノムを作製するDarwin Tree of Lifeプロジェクトの一環として作成された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1016/j.isci.2026.117980",
+    "title": "Wolf-dog hybridization: Population structure confounds genetic assignment and hybrid classification.",
+    "abstract": "Accurate hybrid detection is increasingly important for conservation, yet genetic assignment can be strongly biased when structured populations are analyzed as if they were homogeneous. This problem is especially relevant in recolonizing systems, where individuals from differentiated source populations meet and admix. We present and evaluate a monitoring-compatible framework that accounts for population structure before testing for hybridization, without relying on reference populations from outside the study area. Using four years of routine wolf monitoring in Czechia, a Central European contact zone of differentiated lineages, we show that ignoring population structure can inflate admixture and generate false signals of hybridization. Population-specific calibration combined with independent validation resolved ambiguous assignments and provided no evidence for ongoing wolf-dog introgression within the monitored wolf population. Our results demonstrate that population structure must be explicitly considered when interpreting hybridization signals and provide a practical framework for conservation monitoring in other structured wildlife populations.",
+    "journal": "iScience",
+    "doi": "10.1016/j.isci.2026.117980",
+    "date": "2026-10-23",
+    "authors": "Cetkovská E, Eliášová K, Šrutová J, Tkáčová N, Matějů P, Jelínková J, Kutal M, Vorel A, Nowak C, Hulva P, Černá Bolfíková B.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42964747",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13720622",
+    "pmid": "42964747",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "classification",
+        "gene",
+        "genetic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "classification",
+          "gene",
+          "genetic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7187,
+    "collected_at": "2026-12-26T05:50:10.384333+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1016/j.isci.2026.117980"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0e81ca0dd5d7d56e23005d64fc19985ccc6ca0272ec2b0eba382cfb35ba7c33c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:23:32.168326+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "355263bf9ad19be024ca55431f9747a2c16368ed0b7390809910a9e17747f74a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:23:32.168326+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "オオカミとイヌの交雑：個体群構造が遺伝的帰属と交雑種の分類を混乱させる。",
+    "abstract_ja": "保全において正確なハイブリッド検出の重要性はますます高まっているが、構造化された個体群を均質であるかのように解析すると、遺伝的帰属に強いバイアスが生じる可能性がある。この問題は、分化した起源個体群が遭遇し混交する再定着システムにおいて特に顕著である。本研究では、調査区域外の参照個体群に依存することなく、交雑の検定を行う前に個体群構造を考慮する、モニタリングに適したフレームワークを提示し、評価する。分化した系統の中央ヨーロッパ接触地帯であるチェコにおける4年間の定期的なオオカミモニタリングを用い、個体群構造を無視すると混交が過大評価され、交雑の偽シグナルが生じることを示す。個体群固有の較正と独立した検証を組み合わせることで、曖昧な帰属を解消し、モニタリング対象のオオカミ個体群内でオオカミとイヌの交雑が進行中であるという証拠は認められなかった。本研究の結果は、交雑シグナルを解釈する際に個体群構造を明示的に考慮する必要があることを実証しており、他の構造化された野生動物個体群における保全モニタリングのための実用的なフレームワークを提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "multicenter study",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-79102-7",
+    "title": "Impression-R1 for radiological impression generation with multicenter benchmarking and prospective evaluations.",
+    "abstract": "Radiological impressions are critical for clinical decision-making, yet expertise is unevenly distributed, and current large language models lack domain-specific reliability. We develop and evaluate Impression-R1, a domain-specialized large reasoning model for radiological impression generation, trained through an Imitation-Reasoning-Reinforcement pipeline integrating large-scale supervised learning, clinically conditioned reasoning, and radiology-aware reward optimization. Across 11,884 cases from six institutions and three public datasets spanning imaging modalities, anatomical regions, and diseases, including cross-lingual testing on English-language benchmarks, Impression-R1 outperforms or matches state-of-the-art general-purpose models. In a 200-case head-to-head evaluation, Impression-R1 shows stronger objective agreement with institution-derived reference impressions than all participating radiologists and subjective performance within the range of less-experienced radiologists under the study evaluation framework. Prospectively, radiologists rate its reasoning and clinical relevance highly. In a randomized within-reader study of 360 interpretations, AI assistance improves report quality (adjusted difference 0.28, 95% CI, 0.10-0.46) and reduces completion time by 27% (95% CI, 19.0%-33.9%); harmlessness scores are not significantly different (adjusted difference 0.08, 95% CI, -0.11-0.28). Here we show that Impression-R1 exemplifies a clinically informed framework for developing and evaluating domain-specialized reasoning models and can improve radiological reporting quality and efficiency, while requiring continued validation before broader clinical deployment.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79102-7",
+    "date": "2026-10-28",
+    "authors": "Wang R, Wang J, Yin Y, Li C, Zheng C, Zeng Y, Zhang Z, Wu L, Lv H, Li M, Hu S, Du Y, Luo S, Fan L, Liu X, Tan G, Wang Z, Zhao W, Peng S, Liu J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43099050",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13812475",
+    "pmid": "43099050",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "gene",
+        "pipeline"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "benchmark",
+          "gene",
+          "pipeline"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7149,
+    "collected_at": "2026-12-25T23:58:45.765676+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1038/s41467-026-79102-7"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9dd56c1aff00b306e490a64196864f91eaf21486b7ad4b239231dd7b4b2aa443",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:23:32.168326+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "23b4fc05bfa4f8a3f0af8a83f74ece3f12fedcaaff232bc3a7ce40f9288986af",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:23:32.168326+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "多施設間ベンチマークおよび前向き評価を用いた放射線学的印象形成のためのImpression-R1",
+    "abstract_ja": "放射線学的印象は臨床的意思決定において極めて重要であるが、専門知識の分布には偏りがあり、現在の大規模言語モデルにはドメイン固有の信頼性が欠けている。我々は、大規模教師あり学習、臨床条件付き推論、および放射線学を考慮した報酬最適化を統合したImitation-Reasoning-Reinforcementパイプラインを通じて学習させた、放射線学的印象生成のためのドメイン特化型大規模推論モデル「Impression-R1」を開発し、評価した。画像モダリティ、解剖学的領域、および疾患にわたる6施設3つの公開データセットから得られた11,884症例（英語ベンチマークを用いた言語間テストを含む）において、Impression-R1は最先端の汎用モデルを上回るか、あるいは同等の性能を示した。200症例の直接比較評価において、Impression-R1は、参加したすべての放射線科医よりも施設由来の参照印象と客観的な一致度が高く、研究評価フレームワーク下では、経験の浅い放射線科医の範囲内において主観的な性能も上回った。前向き評価において、放射線科医はその推論能力と臨床的関連性を高く評価した。360件の読影を対象とした読者内ランダム化研究では、AI支援によりレポートの品質が向上し（調整後差 0.28, 95% CI, 0.10-0.46）、完了時間が27%短縮された（95% CI, 19.0%-33.9%）。無害性スコアに有意な差は認められなかった（調整後差 0.08, 95% CI, -0.11-0.28）。本研究では、Impression-R1がドメイン特化型推論モデルの開発および評価のための臨床的知見に基づいたフレームワークの好例であり、放射線学的レポートの品質と効率を向上させ得ることを示すとともに、より広範な臨床導入の前に継続的な検証が必要であることを明らかにした。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.7717/peerj.21788",
+    "title": "COMP and CXCL10: a novel immunogenic cell death-derived gene signature for prognostic prediction in colorectal cancer.",
+    "abstract": "BackgroundColorectal cancer (CRC) continues to be a major contributor to cancer-related mortality, with advancements in immunotherapy progress impeded by suboptimal patient responses. Immunogenic cell death (ICD), a distinct process that promotes antitumor immunity, has garnered significant attention in oncological research. However, prognostic models based on ICD for CRC remain insufficiently investigated. This study aimed to analyze ICD-related genes (ICDRGs) in CRC and to develop a prognostic framework that enhances the understanding of disease mechanisms to identify potential prognostic markers.MethodsData from TCGA-CRC, GSE17536, and ICDRGs were integrated to identify differentially expressed genes (DEGs) between tumor and normal tissues. A weighted gene co-expression network analysis (WGCNA) identified modules associated with immunogenic cell death (ICD) using ssGSEA-derived ICD scores. The intersection of DEGs and module genes formed the candidate set. Prognostic determinants and risk factors were identified to develop the risk and prognostic models. Functional enrichment analyses were conducted on risk groups to elucidate CRC-related pathways. Immune infiltration patterns and MSI statuses were assessed in TCGA-CRC. Additionally, drug sensitivity was compared between high- and low-risk groups and between MSI-H and MSI-L/MSS cohorts. Finally, the expression of prognostic genes was validated in CRC and adjacent non-tumor tissues using qRT-PCR.ResultsThe overlap between 979 differentially expressed genes (DEGs) and 1,217 modular genes in TCGA-CRC identified 47 candidate genes. From this set, five genes retained in the multivariate Cox regression, GPRASP1, FAT4, MEIS2, COMP, and CXCL10, were incorporated into a risk model that showed moderate predictive accuracy in the GSE17536 validation cohort. A nomogram integrating the risk score with age and T, N, and M stages was subsequently established. An immune infiltration analysis revealed a significant association between risk score and regulatory T cells (Tregs), while CXCL10 exhibited a pronounced positive correlation with multiple immune checkpoints. Drug sensitivity assessments revealed significant disparities in responses to standard chemotherapeutic agents between high- and low-risk groups, as well as between MSI-H and MSI-L/MSS cohorts. Furthermore, a qRT-PCR analysis confirmed significant overexpression of COMP and CXCL10 in CRC tissues.ConclusionsThis study identified COMP and CXCL10 as significantly expressed prognostic genes in colorectal cancer and introduced a novel immune cell death-associated prognostic model. The model exhibited consistent predictive reliability across both training and validation datasets, providing valuable insights for prognosis assessment and therapeutic strategies in CRC.",
+    "journal": "PeerJ",
+    "doi": "10.7717/peerj.21788",
+    "date": "2026-10-20",
+    "authors": "Tang R, Li Y, Liu M, Tao X, Shen T, Wu T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42921266",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13693606",
+    "pmid": "42921266",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "prediction"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "prediction"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7226,
+    "collected_at": "2026-12-26T05:50:10.384333+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.7717/peerj.21788"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3f9883ed14a62b21fbd2245893eb46f8d2099068ac8bd63368829b03d01cedcb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:23:32.168326+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9c12098869a8144c45945342355924462fc5cad8876af5cb0227a7a762f334e9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:23:32.168326+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "COMPおよびCXCL10：大腸癌の予後予測における新規免疫原性細胞死由来遺伝子シグネチャー",
+    "abstract_ja": "Background大腸癌（CRC）は依然として癌関連死亡の主要な要因となっており、免疫療法の進展は患者の反応が不十分であるため妨げられている。抗腫瘍免疫を促進する特有のプロセスである免疫原性細胞死（ICD）は、腫瘍学研究において大きな注目を集めている。しかし、CRCにおけるICDに基づく予後モデルは十分に研究されていない。本研究では、CRCにおけるICD関連遺伝子（ICDRGs）を解析し、疾患メカニズムの理解を深めることで潜在的な予後マーカーを同定するための予後フレームワークを開発することを目的とした。MethodsTCGA-CRC、GSE17536、およびICDRGsのデータを統合し、腫瘍組織と正常組織間で発現変動する遺伝子（DEGs）を同定した。重み付き遺伝子共発現ネットワーク解析（WGCNA）により、ssGSEA由来のICDスコアを用いて免疫原性細胞死（ICD）に関連するモジュールを同定した。DEGsとモジュール遺伝子の共通部分から候補セットを構成した。リスクモデルおよび予後モデルを開発するため、予後決定因子およびリスク因子を同定した。CRC関連パスウェイを解明するため、リスク群に対して機能エンリッチメント解析を実施した。TCGA-CRCにおいて、免疫浸潤パターンおよびMSIステータスを評価した。さらに、高リスク群と低リスク群の間、およびMSI-HコホートとMSI-L/MSSコホートの間で薬剤感受性を比較した。最後に、qRT-PCRを用いて、CRCおよび隣接する非腫瘍組織における予後遺伝子の発現を検証した。ResultsTCGA-CRCにおける979個の発現変動遺伝子（DEGs）と1,217個のモジュール遺伝子の重複から、47個の候補遺伝子を同定した。このセットの中から、多変数Cox回帰に保持された5つの遺伝子（GPRASP1、FAT4、MEIS2、COMP、CXCL10）をリスクモデルに組み込んだところ、GSE17536検証コホートにおいて中程度の予測精度が示された。その後、リスクスコアを年齢およびT、N、Mステージと統合したノモグラムを構築した。免疫浸潤解析により、リスクスコアと制御性T細胞（Tregs）との間に有意な関連が認められ、CXCL10は複数の免疫チェックポイントと顕著な正の相関を示した。薬剤感受性評価では、高リスク群と低リスク群の間、およびMSI-HコホートとMSI-L/MSSコホートの間で、標準的な化学療法剤に対する反応に有意な差が認められた。さらに、qRT-PCR解析により、CRC組織においてCOMPおよびCXCL10の有意な過剰発現が確認された。Conclusions本研究では、大腸癌において有意に発現する予後遺伝子としてCOMPおよびCXCL10を同定し、新たな免疫細胞死関連予後モデルを導入した。本モデルは訓練データセットと検証データセットの両方で一貫した予測信頼性を示し、CRCにおける予後評価および治療戦略に貴重な知見を提供した。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1371/journal.pone.0359953",
+    "title": "PhysBridge: Response-supervised grid pretraining with physics-constrained local correction for transferable power-system intelligence.",
+    "abstract": "Operating modern power grids requires coordinated solutions for optimal dispatch, state estimation, price prediction, and contingency analysis, yet these tasks are usually modeled separately. We present PhysBridge, a response-oriented pretraining framework in which historical windows provide context while solver-generated perturbation responses, active constraints, and local sensitivities define the pretraining targets. PhysBridge combines a temporal-graph encoder with a Primal-Dual Response Bridge (PDR-Bridge) that performs safeguarded local refinement and outputs transferable primal, projection-dual, sensitivity, and health tokens. Across IEEE 14-, 30-, 57-, 118-, and 300-bus systems, the benchmark contains 26.3 million solver-generated perturbation-response pairs; in the 300-bus transfer setting, pretraining uses only the 21.04 million nominal pairs from the 14-, 30-, 57-, and 118-bus source topologies. Across three runs on unseen IEEE 300-bus transfer with 10% labels, PhysBridge obtains a 2.21±0.05% OPF cost gap, 96.3±0.2% feasibility, 1.84±0.05 $/MWh LMP MAE, and 91.6±0.3% contingency/fault event macro F1. Relative to a matched rollout-only model trained on the same source corpus without response targets or bridge refinement, these values correspond to a 50.8% lower OPF gap and a 7.4 percentage-point higher event F1. The bridge requires 12.4 ms per 300-bus forward pass and activates fallback on 4.6% of stressed windows. Comparisons with supervised-only OPF specialists that do not receive matched solver-generated pretraining are interpreted as task-relevant performance under the proposed pretraining regime, not as architecture-only superiority.",
+    "journal": "PLOS ONE",
+    "doi": "10.1371/journal.pone.0359953",
+    "date": "2026-10-28",
+    "authors": "Liu D, Xu S, Jin Y, Yao H, Liu Q.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42949919",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13716235",
+    "pmid": "42949919",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7154,
+    "collected_at": "2026-12-25T23:58:45.765676+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1371/journal.pone.0359953"
+    ],
+    "translation": {
+      "title": {
+        "hash": "144c39bc6fde8653bcc2f9f2e77e0ed9e0411360f33746bcb3409151ad14d6fc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:23:32.168326+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "04da018a6495a10b376e3396a5da75068ff90a39f05bac6199583b4edd1814d7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:23:32.168326+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PhysBridge: 転移可能な電力系統インテリジェンスに向けた、物理制約付き局所補正を伴う応答教師ありグリッド事前学習",
+    "abstract_ja": "現代の電力系統の運用には、最適配電、状態推定、価格予測、およびコンティンジェンシー分析のための協調的なソリューションが求められるが、これらのタスクは通常、個別にモデル化されている。本稿では、履歴ウィンドウがコンテキストを提供し、ソルバー生成の摂動応答、アクティブ制約、および局所感度が事前学習ターゲットを定義する、応答指向型の事前学習フレームワーク「PhysBridge」を提案する。PhysBridgeは、時系列グラフエンコーダと、セーフガード付きの局所精緻化を行い、転移可能なプライマル、射影双対、感度、およびヘルストークンを出力するPrimal-Dual Response Bridge (PDR-Bridge) を組み合わせている。IEEE 14-、30-、57-、118-、および300バスシステムにわたる本ベンチマークには、ソルバー生成の摂動応答ペアが2,630万組含まれている。300バス転移設定では、14-、30-、57-、および118バスのソーストポロジから得られた2,104万組のノミナルペアのみを事前学習に使用している。ラベル率10%の未学習IEEE 300バス転移における3回の実行において、PhysBridgeはOPFコストギャップ2.21±0.05%、実現可能性96.3±0.2%、1.84±0.05 $/MWh LMP MAE、およびコンティンジェンシー/故障イベントのマクロF1 91.6±0.3%を達成した。応答ターゲットやブリッジ精緻化を用いず、同一のソースコーパスで学習させたマッチング済みロールアウト専用モデルと比較して、これらの値はOPFギャップが50.8%低く、イベントF1が7.4パーセントポイント高いことに相当する。このブリッジは300バスのフォワードパスあたり12.4 msを要し、負荷の高いウィンドウの4.6%でフォールバックを有効化する。マッチング済みのソルバー生成事前学習を受けていない教師あり専用のOPFスペシャリストとの比較は、提案する事前学習レジーム下におけるタスクに関連する性能として解釈されるものであり、アーキテクチャのみの優位性を示すものではない。"
   }
 ]
