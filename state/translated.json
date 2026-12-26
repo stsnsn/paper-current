@@ -457387,5 +457387,81 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "マルチモーダル対話インタラクションの動的構造を定量化するための記号的状態空間フレームワーク",
     "abstract_ja": "要旨　人間の会話は、複数のコミュニケーションチャネルの逐次的な協調に依存している。本稿では、マルチモーダルな会話行動の動的な組織化を定量化するための汎用的な方法論的枠組みを提示する。会話行動は、対話者双方の発話、視線、バックチャネル、および笑いを組み合わせた離散的な記号的状態空間を通じた軌跡として表現される。我々は、会話構造に対するモダリティ固有の寄与を定量化するため、再帰定量化分析（RQA）、交差再帰分析、情報理論的指標（ブロックエントロピー、エントロピー率、過剰エントロピー）、マルコフ遷移要約、およびleave-one-covariate-out（LOCO）手続きという一連の動的・情報理論的解析を適用する。概念実証的な応用として、3つの会話文脈（自己紹介、協調タングラム課題、および自由討論）で記録されたダイアド会話コーパスを用い、会話軌跡が顕著な局所的変動を伴う明確な再帰構造を示すことを明らかにする。構造はタスクの要求によって系統的に調節されており、最も制約の厳しい協調タスクにおいて最も強い再帰性と最も低いエントロピーが認められた。モダリティ固有の解析により、発話と視線が構造に寄与する支配的なチャネルである一方、バックチャネルと笑いは大域的な動的組織化への寄与がわずかであることがさらに示された。本枠組みを他のマルチモーダル相互作用データセットにも適用できるよう、エンコーディング、指標、および統計的手続きについて記述する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11239201/v1",
+    "title": "A Generative Adversarial Network for Goal Oriented Subgoal Training Exploration and Rewards",
+    "abstract": "Abstract  Exploration and long-horizon credit assignment remain central challenges in continuous-control reinforcement learning, particularly as environment complexity increases. We propose a Generative Adversarial Network for Goal-oriented Subgoal Training, Exploration, and Rewards (GANGSTER), a generative subgoal framework that augments off-policy reinforcement learning with a conditional generative adversarial network trained using structured loss components capturing subgoal desirability, reachability, and diversity. GANGSTER is integrated with both Twin Delayed Deep Deterministic Policy Gradient (TD3) and Soft Actor Critic (SAC) without modifying their core update rules. Across multiple Multi-Joint dynamics with Contact (MuJoCo) environments, the approach can improve sample efficiency, post-solution stability, and final policy performance relative to baseline algorithms, with the largest gains observed in high-complexity tasks. Empirical analysis shows that performance improvements scale with environment complexity and that individual loss components play interpretable and complementary roles. In Ant-v5, GANGSTER reduces time-to-solve by approximately ~31\\% while increasing final performance by 53\\% compared to baseline TD3, and for SAC in the HalfCheetah-v5 environment, GANGSTER increases final performance by 10\\% while improving solution consistency to over 99\\%.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11239201/v1",
+    "date": "2026-11-05",
+    "authors": "Rudnisky W, Wang Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1359073",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7288,
+    "collected_at": "2026-12-26T18:05:04.843311+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.21203/rs.3.rs-11239201/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "482067755fa13d42c505e2844de46dc9e979997070689c7136876207fb7df347",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:50:03.602139+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3cd6de8e6040a0fec1d38171d663810771e71118f298ae24ffcff46fa5878f22",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T18:50:03.602139+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "目標指向型サブゴール学習の探索と報酬のための生成敵対的ネットワーク",
+    "abstract_ja": "要旨  探索および長期のクレジット割り当ては、特に環境の複雑性が増すにつれて、継続的制御強化学習における中心的な課題であり続けている。本研究では、目標指向型サブゴール学習・探索・報酬のための生成敵対的ネットワーク（GANGSTER）を提案する。これは、サブゴールの望ましさ、到達可能性、および多様性を捉える構造化損失成分を用いて学習させた条件付き生成敵対的ネットワークにより、オフポリシー強化学習を拡張する生成型サブゴールフレームワークである。GANGSTERは、Twin Delayed Deep Deterministic Policy Gradient (TD3) および Soft Actor Critic (SAC) の双方のコア更新ルールを変更することなく統合されている。Contact (MuJoCo) 環境における複数の多関節ダイナミクスにおいて、本手法はベースラインアルゴリズムと比較して、サンプル効率、解到達後の安定性、および最終的な方策性能を向上させることができ、特に高複雑性タスクにおいて最大の改善が認められた。実証分析の結果、性能向上は環境の複雑性に応じてスケールし、個々の損失成分が解釈可能かつ相補的な役割を果たすことが示された。Ant-v5において、GANGSTERはベースラインのTD3と比較して解到達時間を約31\\%短縮し、最終的な性能を53\\%向上させた。また、HalfCheetah-v5環境におけるSACでは、GANGSTERは最終的な性能を10\\%向上させるとともに、解の一貫性を99\\%超に高めた。"
   }
 ]
