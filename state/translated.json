@@ -453335,5 +453335,315 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "表層環境DNAは新興リーシュマニア症リスクを明らかにできるか？空間的リスクサーベイランスに向けた検証可能な仮説",
     "abstract_ja": "気候要因によるLeishmania infantumおよびそのフレボトミン媒介蚊の分布拡大は、欧州全域におけるリーシュマニア症の地理的様相を変容させつつある一方で、サーベイランスシステムは依然として、人手を要するトラップ設置や病原体スクリーニングに大きく依存している。我々は、サシバエの休息微小生息地から採取した地表環境DNA（eDNA）を、媒介蚊および寄生虫双方のDNAを標的とした二本鎖ドロップレットデジタルPCR（ddPCR）を用いて解析するという、仮説駆動型のフレームワークを提案する。本アプローチは、従来の昆虫学的サーベイランスに取って代わるものではなく、標的を絞ったトラップ設置や病原体調査を優先すべき地点を特定するための第一段階のトリアージツールとして機能することを目的としている。この仮説は、以下の3つの観察結果に基づいている：(i) 成虫のサシバエは予測可能な遮蔽された休息地点に集まること、(ii) 感染したサシバエは相当な量の寄生虫負荷を保持している可能性があり、個々のリーシュマニア原虫は数千個のキネトプラスト・ミニサークルコピーを含んでいること、(iii) 休息地点に堆積した生物学的残留物が、環境表面に検出可能な量の媒介蚊および寄生虫DNAを寄与し得ること。したがって、休息微小生息地への繰り返しの占有が、局所的な媒介蚊と寄生虫の共存を反映した環境DNAシグナルを生成し得るという仮説を立てる。我々は、管理された昆虫飼育施設での実験と野外調査を組み合わせた、段階的な解釈フレームワークおよび反証可能な検証経路を概説する。特に、環境中で検出された寄生虫DNAを能動的な伝播の証拠と区別すること、および信頼性の高いシグナル解釈に必要な分析的・生態学的条件を定義することに重点を置く。検証されれば、地表eDNAサーベイランスは、統合的なワンヘルス（One Health）サーベイランスシステム内で拡張可能な空間的リスクサーベイランス構成要素となり、新たに曝露された地域や調査が不十分な地域における昆虫学的調査の優先順位付けに寄与し得る。運用レベルのサーベイランスにとどまらず、本フレームワークは、顧みられない熱帯病における根強い課題、すなわち、歴史的に伝播が見逃されてきた地域における真のアウトブレイクと検出の遅れを区別するという問題の解決に寄与し得る。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.64898/2026.10.22.26365776",
+    "title": "Multimodal Prediction of Distressing and Persistent Psychotic-Like Experiences in Adolescence across Environment, Genetics, and Neuroimaging",
+    "abstract": "ABSTRACT  Adolescent psychotic-like experiences, particularly those that are distressing and persistent (dpPLEs), may elevate risk for a range of psychiatric disorders, yet the relative predictive contributions of brain structure, genetics, and environment to dpPLEs remain unknown. Using four timepoints from 7,399 children in the Adolescent Brain Cognitive Development (ABCD) Study, we developed stacked ensemble machine-learning models integrating cortical morphometry and whole-brain microstructural properties, polygenic risk scores, family psychiatric history, and childhood environmental factors to predict adolescent dpPLEs. Environmental predictors alone, driven by area deprivation index, neighborhood drug-related crime, and cumulative early adversity, were the strongest predictive domain (ROC-AUC = 0.687 ± 0.003), outperforming genetic (0.619 ± 0.020) and all imaging models (0.588-0.650). Adding genetic risk to environmental features produced the best-performing model overall (ROC-AUC = 0.697 ± 0.007), whereas adding neuroimaging yielded no further incremental gain (ROC-AUC=0.683-0.696). Beyond environmental exposures, family history of psychosis, cross-disorder polygenic risk, and both globally distributed and regionally specific imaging components contributed to prediction. Childhood environmental factors thus capture a core predictive signal preceding dpPLEs, while genetic and neuroimaging features added comparatively modest discriminative prediction value, but may offer complementary biological insights.",
+    "journal": "",
+    "doi": "10.64898/2026.10.22.26365776",
+    "date": "2026-10-26",
+    "authors": "Lal A, Karcher NR, Ahern J, Rigby A, Rai S, Cadenhead K, Linkersdörfer J, Hagler DJ, Pecheva D, Barch DM, Jernigan TL, Parekh P, Dale AM, Makowski C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1350486",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "genetic",
+        "prediction"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "genetic",
+          "prediction"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7179,
+    "collected_at": "2026-12-25T23:58:45.765676+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.64898/2026.10.22.26365776"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4f48591610ac0406f5c5a6ab72970b4885246429635e27f7acde50815450f649",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:49:19.760175+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4ee22a7b5dbc2778930eec318fa54dff8365844c7e1bb283e75f49a8e52ce15e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:49:19.760175+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "環境、遺伝学、および神経画像法に基づく思春期における苦痛を伴う持続的な精神病様体験のマルチモーダル予測",
+    "abstract_ja": "要旨　思春期の精神病様体験、特に苦痛を伴い持続的なもの（dpPLEs）は、さまざまな精神疾患のリスクを高める可能性があるが、dpPLEsに対する脳構造、遺伝、および環境の相対的な予測寄与度は依然として不明である。Adolescent Brain Cognitive Development (ABCD) 研究の児童7,399名を対象とした4つの時点データを用い、皮質形態計測および全脳微細構造特性、多遺伝子リスクスコア、家族の精神疾患歴、および小児期の環境要因を統合したスタック型アンサンブル機械学習モデルを構築し、思春期のdpPLEsの予測に用いた。領域欠乏指数、近隣の薬物関連犯罪、および累積的な早期逆境に基づく環境予測因子のみが、最も強力な予測領域であり（ROC-AUC = 0.687 ± 0.003）、遺伝的因子（0.619 ± 0.020）およびすべての画像解析モデル（0.588-0.650）を上回った。環境特徴量に遺伝的リスクを加えたモデルが全体として最高の性能を示し（ROC-AUC = 0.697 ± 0.007）、一方で神経画像解析を加えてもさらなる向上は見られなかった（ROC-AUC = 0.683-0.696）。環境曝露に加え、精神病の家族歴、疾患横断的な多遺伝子リスク、および大域的に分布する画像構成要素と地域特異的な画像構成要素の双方が予測に寄与した。したがって、小児期の環境要因はdpPLEsに先立つ中核的な予測シグナルを捉えており、遺伝的および神経画像的特徴は相対的に限定的な識別予測価値を持つものの、相補的な生物学的知見を提供し得る。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11294676/v1",
+    "title": "Automated Test Case Generation for Airborne Software Using a VAE–Transformer Model",
+    "abstract": "Abstract  Airborne software is safety-critical and typically features strict input formats and complex operational states. A central testing challenge is to achieve adequate coverage of deep state-dependent execution paths. Conventional coverage-guided fuzzing relies on random byte-level mutations, which can corrupt input structures and fail to capture state dependencies in event sequences, making it difficult to generate high-quality test cases that reach deep execution paths. To address these limitations, this paper proposes a VAE--Transformer-based method for automated test case generation for airborne software. First, a structured representation is developed for airborne state-machine inputs: fixed-length byte sequences are represented as an m × n event--field matrix. Based on an analysis of flight-control state transitions, key state attributes, including system mode, arming state, and failsafe level, are explicitly encoded into an s-dimensional operational-state semantic vector, enabling the joint representation of input structure and state context. Second, a variational autoencoder learns the latent distribution of high-value test cases subject to state-semantic constraints, and reparameterized sampling provides diverse candidates under the same conditioning vector. An event-aware gated fusion mechanism adaptively balances the contributions of the conditioning semantic vector and the stochastic latent variable. A Transformer encoder then models bidirectional dependencies in the event sequence and generates diverse, complete test cases in parallel to explore additional execution paths. Experiments on several representative airborne software targets show that the proposed method outperforms the comparison methods. For the representative flight-control command program commander, edge, line, and branch coverage improve by approximately 4.9, 5.1, and 4.6 percentage points, respectively, over the AFL++ baseline , while the execution budget required to reach the target coverage decreases by approximately 9.6%. The average execution budget across six target programs decreases by approximately 9.4%. These results indicate that the proposed method improves both coverage and efficiency in airborne software fuzzing and offers a feasible approach to automated testing of high-assurance software.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11294676/v1",
+    "date": "2026-10-26",
+    "authors": "Xie W, Zeng X, Bai J, Wang K, Yang K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1350292",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "software"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "software"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7180,
+    "collected_at": "2026-12-25T23:58:45.765676+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.21203/rs.3.rs-11294676/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "967c1cd1bf22ef2ad2f5e40bb26e4fb331d69395b920b6456a56b8166b4fe202",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:49:19.760175+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "57f60534cf23afbcae3c089aa79c75826de4ef14ad7b3a8f6ec28fefff0733ea",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:49:19.760175+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "VAE–Transformerモデルを用いた組み込みソフトウェア向け自動テストケース生成",
+    "abstract_ja": "要旨  航空搭載ソフトウェアは安全性が極めて重要であり、通常、厳格な入力形式と複雑な動作状態を有する。中心的なテスト上の課題は、深い状態依存の実行パスに対して十分なカバレッジを実現することである。従来のカバレッジ誘導型ファジングは、ランダムなバイトレベルの変異に依存しており、これにより入力構造が破損したり、イベントシーケンスにおける状態依存関係を捉えきれなかったりするため、深い実行パスに到達する高品質なテストケースを生成することが困難である。これらの限界に対処するため、本論文では航空搭載ソフトウェア向けの自動テストケース生成のためのVAE--Transformerベースの手法を提案する。まず、航空搭載ステートマシンの入力に対する構造化表現を開発する。固定長のバイトシーケンスをm × nのイベントフィールド行列として表現する。飛行制御状態遷移の解析に基づき、システムモード、アームング状態、フェイルセーフレベルを含む主要な状態属性をs次元の動作状態意味ベクトルに明示的にエンコードすることで、入力構造と状態コンテキストの同時表現を可能にする。次に、変分オートエンコーダを用いて、状態意味的制約下における高価値テストケースの潜在分布を学習し、再パラメータ化サンプリングにより、同一の条件付けベクトルの下で多様な候補を提示する。イベント認識型ゲート付き融合メカニズムが、条件付け意味ベクトルと確率的潜在変数の寄与を適応的にバランスさせる。その後、Transformerエンコーダがイベントシーケンスにおける双方向依存関係をモデル化し、多様な完全なテストケースを並列に生成することで、追加の実行パスを探索する。いくつかの代表的な航空搭載ソフトウェアターゲットを用いた実験により、提案手法が比較手法を上回る性能を示すことが明らかになった。代表的な飛行制御コマンドプログラムであるcommanderにおいて、エッジ、ライン、およびブランチのカバレッジは、AFL++ベースラインと比較してそれぞれ約4.9、5.1、4.6パーセントポイント向上し、一方でターゲットカバレッジに到達するために必要な実行予算は約9.6%減少した。6つのターゲットプログラムにわたる平均実行予算は約9.4%減少した。これらの結果は、提案手法が航空搭載ソフトウェアのファジングにおけるカバレッジと効率の両方を向上させ、高保証ソフトウェアの自動テストに対する実現可能なアプローチを提供することを示している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.20944/preprints202610.2313.v1",
+    "title": "Cross-Domain Generalization in Trimodal Self-Supervised Learning for Volcano-Tectonic and Long-Period Seismic Signal Classification",
+    "abstract": "Reliable discrimination of Volcano-Tectonic (VT) and Long-Period (LP) seismic signals is central to volcanic surveillance, yet operational deployment is hindered by pronounced inter-volcano domain shift, scarce annotated catalogues, and heterogeneous acquisition instrumentation. We present a self-supervised trimodal deep learning framework that jointly encodes spectrograms, raw one-dimensional waveforms, and physical tabular features, and we evaluate its capacity for cross-domain generaliza-tion across three leave-one-volcano-out transfer settings among Galeras, Cumbal, and Chiles-Cerro Negro (Colombia). Beyond classification accuracy, we systematically characterise the geometry of the learned latent space using class- and domain-separability landscapes projected into two dimensions, quantifying silhouette coefficients, Davies–Bouldin indices, separation indices, and decision-boundary alignment for every ablation variant. The trimodal framework (SSL Trimodal) attains the highest bootstrap balanced accuracy on the Galeras+Cumbal→Chiles-Cerro Negro transfer (0.9080±0.0072) and the most favourable class-separation index (Sep-Idx2D = 2.06) among all eight evaluated variants in that scenario. It further achieves the best class-separation index (1.72) even on the most divergent transfer setting, Galeras+Chiles-Cerro Negro→Cumbal, despite not attaining the highest accuracy there. This dissociation between point accuracy and embedding quality is, we argue, the more in-formative signal for assessing cross-domain robustness than accuracy alone. We report this result alongside its limitations transparently: the CORAL covariance-alignment baseline outperforms the trimodal framework on two transfer settings with comparable mean accuracies ( 0.81), underscoring that discriminative contrastive pretraining and second-order domain alignment address complemen-tary, rather than redundant, failure modes. To our knowledge, this is the first trimodal self-supervised framework reported for cross-domain generalization in seismo-volcanic signal classification.",
+    "journal": "",
+    "doi": "10.20944/preprints202610.2313.v1",
+    "date": "2026-10-23",
+    "authors": "Mora-Arroyo JE, Erazo-De-La-Cruz OF, Oña-Rocha OR, Jojoa-Gómez PE, Cadena-Ibarra OE, Astudillo-Trujillo CA, Peluffo-Ordóñez DH.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1349826",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "classification",
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "classification",
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7190,
+    "collected_at": "2026-12-26T05:50:10.384333+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.20944/preprints202610.2313.v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "63a4dd384bfbcd12d582142e7ee62b7cbdeba2251ab408b184c9024c42dec88a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:49:19.760175+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a51e42e11457e45122a757850d1aa7f6893fa3fc3481ad4590a3e773f9165941",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:49:19.760175+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "火山・テクトニクスおよび長周期地震信号分類のための三相自己教師あり学習におけるドメイン横断的汎化",
+    "abstract_ja": "火山テクトニクス（VT）信号と長周期（LP）地震信号の信頼性の高い識別は、火山監視の中核をなすが、顕著な火山間ドメインシフト、アノテーション済みカタログの不足、および取得機器の不均一性により、運用上の展開が妨げられている。本研究では、スペクトログラム、生の1次元波形、および物理的なテーブル形式の特徴量を統合的にエンコードする自己教師ありトリモーダル深層学習フレームワークを提案し、Galeras、Cumbal、およびChiles-Cerro Negro（コロンビア）における3つのleave-one-volcano-out転移設定を用いて、ドメイン横断的な汎化能力を評価する。分類精度に加え、2次元に投影したクラスおよびドメイン分離可能性ランドスケープを用いて学習された潜在空間の幾何学的構造を体系的に特性評価し、各アブレーションバリアントについてシルエット係数、Davies–Bouldin指数、分離指数、および決定境界アライメントを定量化する。このトリモーダルフレームワーク（SSL Trimodal）は、Galeras+Cumbal→Chiles-Cerro Negroの転移において、評価した全8バリアントの中で最高のブートストラップ均衡精度（0.9080±0.0072）と、最も良好なクラス分離指数（Sep-Idx2D = 2.06）を達成した。さらに、最も乖離した転移設定であるGaleras+Chiles-Cerro Negro→Cumbalにおいても、最高精度には至らなかったものの、最良のクラス分離指数（1.72）を達成した。点精度と埋め込み品質のこうした乖離こそが、単なる精度よりもドメイン横断的な頑健性を評価する上でより示唆に富むシグナルであると我々は主張する。この結果と併せて、その限界についても透明性をもって報告する。すなわち、CORAL共分散アライメントベースラインは、2つの転移設定においてトリモーダルフレームワークを上回り、同等の平均精度（0.81）を示した。このことは、識別的な対照事前学習と2次ドメインアライメントが、冗長な失敗モードではなく、相補的な失敗モードに対処していることを裏付けている。我々の知る限り、地震火山信号分類におけるドメイン横断的な汎化に関して報告された初のトリモーダル自己教師ありフレームワークである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.20944/preprints202610.2375.v1",
+    "title": "The Augmented Strategist: A Five-Level Maturity Framework for Agentic AI in Management Consulting and Strategic Advice",
+    "abstract": "Management consulting sells structured judgment: research, analysis, synthesis and recommendation, delivered under time pressure by teams organised as a pyramid of junior analysts and senior partners. Generative and agentic artificial intelligence (AI) now performs a growing share of the pyramid's base — desk research, data analysis, benchmarking, first-draft synthesis — and is beginning to perform parts of its middle, including option generation and scenario construction. This conceptual paper asks what happens to strategic advice when the technology moves from assisting consultants to acting alongside them. Drawing on the automation–augmentation paradox, research on the changing sources of competitive advantage in AI, and the dynamic capabilities tradition, we develop a five-level maturity framework for agentic AI in consulting and strategic advice: (1) Assisted, (2) Augmented Analysis, (3) Generative Partnership, (4) Agentic Workflows, and (5) Governed Autonomous Operations. For each level we specify the AI capabilities in use, the changing human role, the principal risks, and the governance required before a firm should advance to the next level. We then propose four governance principles for AI-augmented advice — named human accountability, an explicit decision-rights ladder, evidence and audit requirements, and a protected right to override — and derive three propositions for empirical research. The framework is addressed to consulting firm leaders redesigning their leverage model, to clients learning how to buy and challenge AI-augmented advice, and to business schools whose graduates will enter a profession whose entry-level tasks are being automated first.",
+    "journal": "",
+    "doi": "10.20944/preprints202610.2375.v1",
+    "date": "2026-10-23",
+    "authors": "Gautam L, Das Majumder A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1349760",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene",
+          "workflow"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7191,
+    "collected_at": "2026-12-26T05:50:10.384333+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.20944/preprints202610.2375.v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7cf9c4f41dee23f02d9eff05899993ff3860d19092953a3148938769dc74ed0e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:49:19.760175+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bd4b2838293857517f9182cedb9815c1ee1d4e5381508aa7bcc90a72ac91a8c2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:49:19.760175+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "拡張ストラテジスト：経営コンサルティングおよび戦略的助言におけるエージェント型AIのための5段階成熟度フレームワーク",
+    "abstract_ja": "経営コンサルティングが提供しているのは、構造化された判断――リサーチ、分析、統合、そして提言――であり、これらはジュニアアナリストとシニアパートナーがピラミッド状に組織されたチームによって、時間的制約の下で提供される。生成型およびエージェント型人工知能（AI）は、現在、このピラミッドの基盤部分――デスクリサーチ、データ分析、ベンチマーク、初稿の統合――において占める割合を拡大しており、オプション生成やシナリオ構築を含む中間部分の遂行も始めている。本概念論文では、テクノロジーがコンサルタントの支援から協働へと移行したとき、戦略的助言はどうなるのかを考察する。自動化・拡張パラドックス、AIにおける競争優位性の源泉の変化に関する研究、および伝統的な動的能力に基づき、コンサルティングおよび戦略的助言におけるエージェント型AIの5段階の成熟度フレームワークを構築する：(1) 支援型、(2) 拡張分析、(3) 生成型パートナーシップ、(4) エージェント型ワークフロー、(5) ガバナンス付き自律運用。各レベルについて、使用されるAI能力、変化する人間の役割、主要なリスク、および企業が次のレベルに進む前に必要となるガバナンスを規定する。次に、AI拡張型助言のための4つのガバナンス原則――人間の説明責任、明示的な意思決定権の階層、エビデンスおよび監査要件、ならびにオーバーライド権の保護――を提案し、実証研究のための3つの命題を導き出す。本フレームワークは、レバレッジモデルの再設計に取り組むコンサルティングファームのリーダー、AI拡張型助言の購入方法や異議申し立て方法を学ぶクライアント、そして、エントリーレベルの業務が真っ先に自動化されつつある専門職に就く卒業生を輩出するビジネススクールに向けて提示されるものである。"
   }
 ]
