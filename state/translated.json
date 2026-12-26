@@ -455781,5 +455781,313 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "タンパク質－タンパク質および薬物－標的相互作用予測における負例：学習戦略と評価手法に関する批判的検討",
     "abstract_ja": "要旨　タンパク質間および薬物－標的相互作用の予測モデルは、実験的に裏付けられた非相互作用の事例が乏しいため、通常、構築されたネガティブ例に依存している。未観測のペアは、ランダムにサンプリングされるか、生物学的ルールによってフィルタリングされるか、あるいは不活性と想定されるデコイに置き換えられる。これらの選択は、モデルが学習するパターンや、評価に用いられるベンチマークの難易度に影響を与える。本批判的レビューでは、相互作用予測、バーチャルスクリーニング、およびポジティブ・アンラベルド学習から得られた知見を集約し、ネガティブ例の構築がモデル評価にどのような影響を及ぼすかを検討する。我々は、ネガティブラベルを支持する根拠と、ペアの選択に用いられるルールを区別し、一般的な選択戦略の理論的根拠、実証的根拠、および限界を比較する。これらの研究において、より確信度の高いネガティブラベルが、必ずしもより情報量の多いテストをもたらすとは限らない。選択によってネガティブ例の識別が容易になったり、程度に関連するショートカットが増幅されたり、あるいはデコイバイアスが生じたりする場合がある。学習と評価の区別は、一見矛盾するように見えるいくつかの知見を説明する一助となる。学習を支援するサンプリングルールが、同時にテストセットを定義している場合、誤解を招く性能推定値を与える可能性がある。我々はこの区別を用いて、ネガティブ例の選択、データ分割の選定、およびクラス比率とベースライン結果の報告に関する条件付き推奨事項を策定する。また、報告用チェックリストにより、実験グループが不活性な測定値を再利用可能な状態にするために保持すべき情報を特定する。さらに、これらの知見を、リンク予測、推薦、およびナレッジグラフ補完におけるネガティブサンプリングに関連付ける。報告された性能向上を解釈し、それが意図した生物学的応用にどの程度関連しているかを評価するためには、学習用およびテスト用のネガティブ例の両方に関する明示的な記述が必要である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/wellcomeopenres.28031.1",
+    "title": "The genome sequence of Hare’s-tail Cottongrass, Eriophorum vaginatum L. (Poales: Cyperaceae)",
+    "abstract": "We present a genome assembly of  Eriophorum vaginatum (Hare’s-tail Cottongrass; Streptophyta; Magnoliopsida; Poales; Cyperaceae). The assembly consists of two haplotypes with total lengths of 398.68 megabases and 384.02 megabases. The haplotype 1 assembly and the haplotype 2 assembly each contain 29 chromosomal pseudomolecules; these account for 93.98% and 95.9% of their respective sequences. The mitochondrial genome assembly has a length of 1852.19 kilobases and the plastid genome assembly has a length of 214.46 kilobases. This assembly was generated as part of the Darwin Tree of Life project, which produces reference genomes for eukaryotic species found in Britain and Ireland.",
+    "journal": "",
+    "doi": "10.12688/wellcomeopenres.28031.1",
+    "date": "2026-10-20",
+    "authors": "Ruhsam M, Hollingsworth PM, Royal Botanic Garden Edinburgh Genome Acquisition Lab, Plant Genome Sizing Collective, Darwin Tree of Life Barcoding collective, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Darwin Tree of Life Consortium.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1345472",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7232,
+    "collected_at": "2026-12-26T12:58:48.577930+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.12688/wellcomeopenres.28031.1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6cf595cf845f354aa9454961a1d1978c9e5a18418e3d255fb825b149bc1ce499",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:44:40.579957+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b89653a70a8fc445f2c801db26b1a6e382271d8dadd5dcc5d6a3f5db5a439277",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:44:40.579957+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ハレーテイルワタスゲ Eriophorum vaginatum L. (Poales: Cyperaceae) のゲノム配列",
+    "abstract_ja": "本研究では、Eriophorum vaginatum（ヘアズテール・コットングラス；ストレプトフィタ門；マグノリオプシダ綱；イネ目；カヤツリグサ科）のゲノムアセンブリを提示する。このアセンブリは、総長398.68メガベースおよび384.02メガベースの2つのハプロタイプから構成される。ハプロタイプ1およびハプロタイプ2のアセンブリには、それぞれ29個の染色体擬似分子が含まれており、これらはそれぞれの配列の93.98%および95.9%を占めている。ミトコンドリアゲノムアセンブリの全長は1852.19キロベース、プラスチドゲノムアセンブリの全長は214.46キロベースである。本アセンブリは、英国およびアイルランドに分布する真核生物種のリファレンスゲノムを構築するDarwin Tree of Lifeプロジェクトの一環として作成された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/wellcomeopenres.28034.1",
+    "title": "The genome sequence of Net-leaved Willow, Salix reticulata L. (Malpighiales: Salicaceae)",
+    "abstract": "We present a genome assembly of  Salix reticulata (Net-leaved Willow; Streptophyta; Magnoliopsida; Malpighiales; Salicaceae). The assembly consists of two haplotypes with total lengths of 396.19 megabases and 393.95 megabases. Most of the haplotype 1 assembly (89.89%) was scaffolded into 19 chromosomal pseudomolecules. Haplotype 2 was assembled to scaffold level. The mitochondrial genome assembly has a length of 643.14 kilobases and the plastid genome assembly has a length of 155.5 kilobases. This assembly was generated as part of the Darwin Tree of Life project, which produces reference genomes for eukaryotic species found in Britain and Ireland.",
+    "journal": "",
+    "doi": "10.12688/wellcomeopenres.28034.1",
+    "date": "2026-10-20",
+    "authors": "Ruhsam M, Hollingsworth PM, Royal Botanic Garden Edinburgh Genome Acquisition Lab, Plant Genome Sizing Collective, Darwin Tree of Life Barcoding collective, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Darwin Tree of Life Consortium.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1345471",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7233,
+    "collected_at": "2026-12-26T12:58:48.577930+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.12688/wellcomeopenres.28034.1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "76beb6e42647d4aa7422b7c53f901ba28ffec67e40c50dcdfcbbfabb1a24dc1e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:44:40.579957+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0f53fe51d4deb8c2c148059197af10879dc7d60a54a6ee2b55c925c10c83baf9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:44:40.579957+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヤナギラン Salix reticulata L. (Malpighiales: Salicaceae) のゲノム配列",
+    "abstract_ja": "Salix reticulata（網葉ヤナギ；ストレプト藻門；マグノリオプシダ綱；アオイ目；ヤナギ科）のゲノムアセンブリを提示する。本アセンブリは、総長396.19メガベースおよび393.95メガベースの2つのハプロタイプから構成される。ハプロタイプ1アセンブリの大部分（89.89%）は、19個の染色体擬似分子へとスキャフォールディングされた。ハプロタイプ2はスキャフォールドレベルでアセンブルされた。ミトコンドリアゲノムアセンブリの全長は643.14キロベース、プラスチドゲノムアセンブリの全長は155.5キロベースである。本アセンブリは、英国およびアイルランドに生息する真核生物種のリファレンスゲノムを構築するDarwin Tree of Lifeプロジェクトの一環として作成された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/wellcomeopenres.27986.1",
+    "title": "The genome sequence of a weevil, Magdalis barbicornis (Latreille, 1804) (Coleoptera: Curculionidae)",
+    "abstract": "We present a genome assembly from an individual female  Magdalis barbicornis (weevil; Arthropoda; Insecta; Coleoptera; Curculionidae). The assembly contains two haplotypes with total lengths of 1,457.47 megabases and 1,399.10 megabases. Most of the haplotype 1 assembly (89.76%) was scaffolded into 21 chromosomal pseudomolecules, including the X sex chromosome. Haplotype 2 was assembled to scaffold level. The mitochondrial genome has also been assembled, with a length of 23.36 kilobases. This assembly was generated as part of the Darwin Tree of Life project, which produces genomes for eukaryotic species found in Britain and Ireland.",
+    "journal": "",
+    "doi": "10.12688/wellcomeopenres.27986.1",
+    "date": "2026-10-20",
+    "authors": "Barclay MV, Turner CR, Natural History Museum Genome Acquisition Lab, Darwin Tree of Life Barcoding Collective, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Darwin Tree of Life Consortium.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1345470",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7234,
+    "collected_at": "2026-12-26T12:58:48.577930+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.12688/wellcomeopenres.27986.1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "30dfa09a91955d7376db361751c050d98587c91f9015b31cc31e207694a70011",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:44:40.579957+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "043e8d4b377db383d8a6d9d23698b83d3a9eda2f58b3ed46aa534607fd7c5302",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:44:40.579957+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ゾウムシの一種 Magdalis barbicornis (Latreille, 1804) (Coleoptera: Curculionidae) のゲノム配列",
+    "abstract_ja": "本研究では、Magdalis barbicornis（ゾウムシ；節足動物門；昆虫綱；鞘翅目；ゾウムシ科）の雌個体から得られたゲノムアセンブリを提示する。このアセンブリには、総長1,457.47メガベースおよび1,399.10メガベースの2つのハプロタイプが含まれている。ハプロタイプ1のアセンブリの大部分（89.76%）は、X性染色体を含む21本の染色体擬似分子へとスキャフォールディングされた。ハプロタイプ2はスキャフォールドレベルでアセンブルされた。また、ミトコンドリアゲノムもアセンブルされており、その長さは23.36キロベースである。このアセンブリは、英国およびアイルランドに生息する真核生物種のゲノムを作製する「ダーウィン・ツリー・オブ・ライフ」プロジェクトの一環として作成されたものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/wellcomeopenres.27985.1",
+    "title": "The genome sequence of the Ling Runner, Scythris empetrella Karsholt & Nielsen, 1976 (Lepidoptera: Scythrididae)",
+    "abstract": "We present a genome assembly from an individual female  Scythris empetrella (Ling Runner; Arthropoda; Insecta; Lepidoptera; Scythrididae). The assembly contains two haplotypes with total lengths of 553.36 megabases and 488.82 megabases. Most of the haplotype 1 assembly (98.89%) was scaffolded into 31 chromosomal pseudomolecules, including the W and Z sex chromosomes. Haplotype 2 was assembled to scaffold level. The mitochondrial genome has also been assembled, with a length of 15.27 kilobases. This assembly was generated as part of the Darwin Tree of Life project, which produces genomes for eukaryotic species found in Britain and Ireland.",
+    "journal": "",
+    "doi": "10.12688/wellcomeopenres.27985.1",
+    "date": "2026-10-20",
+    "authors": "Hammond JE, University of Oxford and Wytham Woods Genome Acquisition Lab, Darwin Tree of Life Barcoding Collective, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Darwin Tree of Life Consortium.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1345469",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7235,
+    "collected_at": "2026-12-26T12:58:48.577930+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.12688/wellcomeopenres.27985.1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bf74742effc1b0f987de41ff486846a6d5bd82e35b78b469e05ec91d014074a4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:44:40.579957+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2a926ae5e6669118b2af0271c5a04624d1f5b19171c23b803882296bdc626241",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:44:40.579957+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Ling Runner, Scythris empetrella Karsholt & Nielsen, 1976 (鱗翅目: スカトリス科) のゲノム配列",
+    "abstract_ja": "雌のScythris empetrella（Ling Runner; Arthropoda; Insecta; Lepidoptera; Scythrididae）のゲノムアセンブリを提示する。本アセンブリには、総長553.36メガベースおよび488.82メガベースの2つのハプロタイプが含まれている。ハプロタイプ1アセンブリの大部分（98.89%）は、WおよびZ性染色体を含む31本の染色体擬似分子へとスキャフォールディングされた。ハプロタイプ2はスキャフォールドレベルでアセンブルされた。ミトコンドリアゲノムもアセンブルされており、その長さは15.27キロベースである。本アセンブリは、英国およびアイルランドに生息する真核生物種のゲノムを作製するDarwin Tree of Lifeプロジェクトの一環として作成された。"
   }
 ]
