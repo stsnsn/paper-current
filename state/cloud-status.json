@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T06:40:10.516287+00:00",
+  "updated_at": "2026-12-26T06:44:06.894131+00:00",
   "phase": "translating",
   "last_batch": {
     "translated": 4,
@@ -9,5 +9,5 @@
     "skipped": 0,
     "requests": 8
   },
-  "pending": 20
+  "pending": 16
 }

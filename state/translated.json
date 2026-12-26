@@ -453030,5 +453030,310 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "トリプルックス・マウナー Dolerus triplicatus (Klug, 1818) (膜翅目: テンスレディン科) のゲノム配列",
     "abstract_ja": "要旨 本研究では、雌のDolerus triplicatus（Triplex Mourner; Arthropoda; Insecta; Hymenoptera; Tenthredinidae）のゲノムアセンブリを提示する。このアセンブリには、総長243.49メガベースおよび217.89メガベースの2つのハプロタイプが含まれている。ハプロタイプ1のアセンブリおよびハプロタイプ2のアセンブリには、それぞれ8つの染色体擬似分子が含まれており、これらはそれぞれの配列の98.24%および92.58%を占めている。ミトコンドリアゲノムもアセンブルされており、その長さは22.98キロベースである。本アセンブリは、英国およびアイルランドに生息する真核生物種のゲノムを作製するDarwin Tree of Lifeプロジェクトの一環として作成された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11085266/v1",
+    "title": "AI-Assisted Design Optimization of Modular Robotic Arm Structures Using Genetic- Algorithm-Trained Neural Surrogates",
+    "abstract": "Abstract  Modular robotic arms are increasingly adopted in manufacturing and service robotics because interchangeable link and joint modules shorten redesign cycles and improve part commonality across product families. Sizing each module, however, still normally requires repeated finite-element analysis (FEA), which becomes computationally prohibitive once it is embedded inside a population-based search such as a genetic algorithm (GA). This paper presents a genetic-algorithm-trained neural-surrogate framework that replaces the great majority of these expensive structural evaluations with a fast, learned approximation. A two-module shoulder-to-elbow and elbow-to-wrist link chain is parameterized by six design variables covering outer diameter, wall thickness, and material selection per module. A Latin-Hypercube-sampled dataset of 1,500 configurations is labelled using a one-dimensional Euler-Bernoulli finite-element beam model that returns structural mass, tip deflection, root and step-section von Mises stress, and first natural frequency. A feed-forward neural network trained on this dataset attains coefficients of determination between 0.984 and 0.997 on an independent test set. The trained surrogate is then embedded as the fitness evaluator inside a constrained non-dominated sorting genetic algorithm (NSGA-II) that searches for Pareto-optimal trade-offs between mass and tip deflection subject to stress, frequency, and buckling constraints. The surrogate-assisted optimizer converges to the same optimum as a direct finite-element-in-the-loop genetic algorithm while consuming roughly one-eighth of the high-fidelity structural evaluations, and 98.8% of its Pareto-optimal candidates remain feasible under independent re-validation. The best surrogate-optimized configuration reduces structural mass by 19.9% relative to a representative baseline while satisfying every specified constraint, demonstrating a reproducible and computationally economical route to modular robotic-arm structural design.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11085266/v1",
+    "date": "2026-10-27",
+    "authors": "Akande TO.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1351313",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "algorithm",
+        "gene",
+        "genetic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "algorithm",
+          "gene",
+          "genetic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7168,
+    "collected_at": "2026-12-25T23:58:45.765676+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.21203/rs.3.rs-11085266/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "501b2e80b81a240a3eafefd1acc1871312f4a6941890943d49f0fb895006bb02",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:44:57.980186+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e2372c2924ed10d588e4a991363ee556276fba67b5fc3532f6c9a5b1aa781d17",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:44:57.980186+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "遺伝的アルゴリズムで学習させたニューラルサロゲートを用いたモジュール式ロボットアーム構造のAI支援設計最適化",
+    "abstract_ja": "要旨　モジュール式ロボットアームは、交換可能なリンクおよび関節モジュールによって再設計サイクルが短縮され、製品ファミリー間での部品共通性が向上するため、製造業やサービスロボティクスにおいて採用が進んでいる。しかし、各モジュールの寸法決定には通常、繰り返しの有限要素解析（FEA）が必要であり、これが遺伝的アルゴリズム（GA）のような個体群ベースの探索手法に組み込まれると、計算コストが極めて高くなる。本論文では、こうしたコストのかかる構造評価の大部分を、高速な学習型近似に置き換える、遺伝的アルゴリズムで学習させたニューラルサロゲートフレームワークを提案する。2モジュール構成の肩部－肘部および肘部－手首リンクチェーンは、モジュールごとの外径、壁厚、および材料選定を網羅する6つの設計変数によってパラメータ化される。1,500通りの構成からなるラテン超立方体サンプリングデータセットは、構造質量、先端たわみ、根部および継手部のフォン・ミーゼス応力、および第一固有振動数を算出する1次元オイラー・ベルヌーイ有限要素梁モデルを用いてラベル付けされる。このデータセットで学習させたフィードフォワードニューラルネットワークは、独立したテストセットにおいて0.984から0.997の決定係数を達成した。学習済みサロゲートは、その後、応力、周波数、および座屈の制約条件下で質量と先端たわみのパレート最適トレードオフを探索する制約付き非支配型ソート遺伝的アルゴリズム（NSGA-II）の適合度評価器として組み込まれる。このサロゲート支援型オプティマイザは、直接的な有限要素インザループ遺伝的アルゴリズムと同じ最適解に収束しつつ、高忠実度な構造評価の約8分の1のコストで済み、パレート最適候補の98.8%が独立した再検証においても実現可能なままであった。最良のサロゲート最適化構成は、指定されたすべての制約を満たしつつ、代表的なベースラインと比較して構造質量を19.9%削減しており、モジュール式ロボットアームの構造設計における再現性が高く計算効率に優れた手法を実証している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11503453/v1",
+    "title": "PyPI API Drift: A Release-Level Record of Public API Changes in 1,872 Popular Python Libraries, with a Checker and a Benchmark for Version-Aware Code Generation",
+    "abstract": "Abstract  Ask a code assistant to append a row to a pandas DataFrame and it may write df.append(row), a method removed in pandas 2.0. Models trained on code from many releases can not tell which API exists in the version a user has installed, and benchmarks of this problem are small and frozen. We present PyPI API Drift, a release-level record of the public APIs of the 1,872 most-downloaded Python libraries: up to 80 recent final releases each (55,565 releases, 2021–October 2026), with signatures, 15,258,652 release-to-release changes and 210,535 deduplicated breaking changes. Extraction is static and import-free, reads only the needed bytes of each wheel, separates names that were truly removed from names that merely left the documented API, and marks with confi dence labels and a coverage layer where static analysis cannot see. It is a high-precision, low-recall record: in AI-agent runtime audits of libraries never used for tuning, 91.9% of high-confidence breaking changes were confirmed, while re call over all runtime-visible changes is limited (16 of 99). On top of it we release an offline checker, lookup tools with an MCP server for coding agents, and VersionProbe, a bench mark of 10,958 valid/invalid snippet pairs. In a preregistered code-repair experiment, repeated across 4 models from one model family, API history from the dataset raised the share of API-compatible, intent-preserving migrations (under our evaluation protocol) to 68.5%–69.9% for every model, from 7.0%–56.6%unaidedand46.2%–62.2%withthenewrelease’s documentation. 13.4% of patch releases contain at least one breaking change.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11503453/v1",
+    "date": "2026-10-27",
+    "authors": "Gopalakrishna PD.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1351101",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "benchmark",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7169,
+    "collected_at": "2026-12-25T23:58:45.765676+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.21203/rs.3.rs-11503453/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "884d152623ed75f08c72f2ef6ca777f3950e8c9fdc5e8a7e25af927e797c8672",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:44:57.980186+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7b830ab12084743f471839a0398097b4fb81865c9a91efa27a30b3ed267e75f9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:44:57.980186+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PyPI API Drift: 人気Pythonライブラリ1,872件における公開API変更のリリースレベル記録、バージョン認識型コード生成のためのチェッカーおよびベンチマーク",
+    "abstract_ja": "概要  コードアシスタントにpandasのDataFrameに行を追加するよう指示すると、pandas 2.0で削除されたメソッドであるdf.append(row)が書き込まれる可能性がある。多くのリリースのコードを用いて学習させたモデルは、ユーザーがインストールしたバージョンにどのAPIが存在するかを判別できず、この問題に関するベンチマークは小規模で凍結されたままである。本稿では、最もダウンロード数の多い1,872個のPythonライブラリの公開APIを記録したリリースレベルのレコード「PyPI API Drift」を提案する。各ライブラリにつき最大80件の直近の最終リリース（2021年〜2026年10月までの55,565リリース）を収録し、シグネチャ、15,258,652件のリリース間変更、および210,535件の重複を排除した破壊的変更をカバーしている。抽出は静的かつインポート不要であり、各ホイールの必要なバイト列のみを読み出し、実際に削除された名称と、単にドキュメント上のAPIから外れた名称を区別し、静的解析では検知できない信頼ラベルとカバレッジレイヤーを付与している。これは高精度・低再現率のレコードである。チューニングに一度も使用されていないライブラリのAIエージェントによるランタイム監査では、信頼度の高い破壊的変更の91.9%が確認された一方、ランタイムで可視な変更全体への呼び出しは限定的であった（99件中16件）。さらに、オフラインチェッカー、コーディングエージェント向けのMCPサーバーを備えたルックアップツール、および10,958組の有効な/無効なスニペットペアのベンチマークであるVersionProbeを公開する。あるモデルファミリーの4つのモデルで繰り返し実施した事前登録済みのコード修復実験において、データセットのAPI履歴を用いることで、（我々の評価プロトコル下での）API互換性と意図保持を備えた移行の割合は、支援なしのモデルでは7.0%〜56.6%、新リリースのドキュメントを用いたモデルでは46.2%〜62.2%となり、すべてのモデルで68.5%〜69.9%まで上昇した。パッチリリースの13.4%に、少なくとも1つの破壊的変更が含まれている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-10792192/v1",
+    "title": "Recontextualizing Netanyahu’s 2023 UN General Assembly Address: A Multimodal Critical Discourse Analysis of the Speech and Six English-Language News Reports",
+    "abstract": "Abstract  This article examines how Benjamin Netanyahu’s address to the 78th Session of the United Nations General Assembly, delivered on 22 September 2023, was recontextualized in six English-language news reports published during 22–23 September news cycle. Addressing media's role in shaping public understanding of armed conflict and peaceful society, it combines Van Leeuwen’s framework of social actor representation and legitimation with framing and source-to-news recontextualization, while treating verbal, visual-spatial, embodied-performative, and journalistic anchoring resources as analytically distinct but related. The corpus consists of the official audiovisual record, the released speech transcript, and reports from Al Jazeera, Fox News, Reuters, the Associated Press, The Times of Israel, and The Jerusalem Post. The comparison shows an uneven distribution of agency and authority. Israel is largely activated as an agent of regional transformation; American and Saudi leaders are individualized as enabling authorities; Palestinians are mostly collectivized and positioned as conditional participants or possible impediments; and Iran is constructed as the principal antagonist. The paired maps add a visual trajectory from regional isolation to connectivity, but they do not politically differentiate the West Bank and Gaza within the highlighted territorial field. Across the six reports, divergent meanings “rise less from wholly different facts than from differences in selection, quotation, contextual addition, source hierarchy, and resemiotization. Three recurrent patterns capture these shifts: preservation, qualification, and reversal. The article therefore offers a transparent small-case account of how one diplomatic performance acquired competing meanings as it moved through its first cycle of news reporting.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-10792192/v1",
+    "date": "2026-10-27",
+    "authors": "Nusrat A, Ahmed K, Kanwal F, Shahzad AK, Ashraf RS, Nik WSW, Thingnam A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1351083",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7170,
+    "collected_at": "2026-12-25T23:58:45.765676+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.21203/rs.3.rs-10792192/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c47e9cf6a691baac87b0917e1b1c027c80e178af506a38e15c46d02ed1e1f45c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:44:57.980186+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "93f90a120623cae9de5bdb40109c406d0259fe252c4e7faf3d60a80158fe7880",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:44:57.980186+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ネタニヤフ氏の2023年国連総会演説の再文脈化：演説と6本の英語ニュース報道に関するマルチモーダル批判的言説分析",
+    "abstract_ja": "要旨　本稿では、2023年9月22日に行われたベンヤミン・ネタニヤフによる第78回国連総会演説が、9月22日から23日にかけてのニュースサイクル中に公開された6本の英語ニュース報道において、いかに再文脈化されたかを考察する。武力紛争と平和社会に対する公衆の認識形成におけるメディアの役割に着目し、ヴァン・リーウェンの社会的アクターの表象と正当化の枠組みを、フレーミングおよび情報源からニュースへの再文脈化と組み合わせる。その際、言語的、視覚・空間的、身体化されたパフォーマンス的、およびジャーナリスティックなアンカリング・リソースを、分析上は区別されつつも相互に関連するものとして扱う。コーパスは、公式の視聴覚記録、公開された演説の書き起こし、およびアルジャジーラ、フォックス・ニュース、ロイター、AP通信、タイムズ・オブ・イスラエル、エルサレム・ポストの各報道で構成される。比較の結果、主体性と権威の分布に偏りがあることが示される。イスラエルは主に地域変革の主体として位置づけられ、米国およびサウジアラビアの指導者は実現を可能にする権威として個別化されている。パレスチナ人は主に集団化され、条件付きの参加者あるいは潜在的な障害として位置づけられ、イランは主要な敵対者として構築されている。対になった地図は、地域的な孤立から接続性へと至る視覚的な軌跡を示しているが、強調された領土領域内において、ヨルダン川西岸地区とガザ地区を政治的に区別してはいない。6本の報道全体を通じて、異なる意味の付与は、「全く異なる事実から生じたというよりも、選択、引用、文脈上の付加、情報源の階層構造、および再記号化の相違から生じたものである。こうした転換を捉える3つの反復的なパターンとして、『保存』、『限定』、『逆転』が挙げられる。したがって本稿は、ある外交的パフォーマンスが、最初のニュース報道サイクルを経て、いかにして競合する意味を獲得していったかについて、透明性の高い小規模事例研究を提示するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.20944/preprints202610.2548.v1",
+    "title": "Can Surface Environmental DNA Reveal Emerging Leishmaniasis Risk? A Testable Hypothesis for Spatial Risk Surveillance",
+    "abstract": "Climate-driven expansion of Leishmania infantum and its phlebotomine vectors is reshaping the geography of leishmaniasis across Europe, while surveillance systems remain largely dependent on labour-intensive trapping and pathogen screening. We propose a hypothesis-driven framework in which surface environmental DNA (eDNA) collected from sand fly resting microhabitats is analysed using duplex droplet digital PCR (ddPCR) targeting both vector and parasite DNA. The approach is not intended to replace conventional entomological surveillance but to function as a first-tier triage tool for identifying locations where targeted trapping and pathogen investigations should be prioritised.The hypothesis is based on three observations: (i) adult sand flies aggregate at predictable sheltered resting sites; (ii) infected sand flies may harbour substantial parasite burdens, with each Leishmania parasite containing thousands of kinetoplast minicircle copies; and (iii) biological residues deposited at resting sites may contribute detectable quantities of vector and parasite DNA to environmental surfaces. We therefore hypothesise that repeated occupation of resting microhabitats could generate environmental DNA signals reflecting local vector–parasite co-occurrence.We outline a tiered interpretation framework and a falsifiable validation pathway combining controlled insectarium experiments and field investigations. Particular emphasis is placed on distinguishing environmental detection of parasite DNA from evidence of active transmission and on defining the analytical and ecological conditions required for reliable signal interpretation.If validated, surface eDNA surveillance could provide a scalable spatial risk surveillance component within integrated One Health surveillance systems, helping to prioritise entomological investigations in newly exposed or under-surveyed regions. Beyond operational surveillance, this framework may contribute to addressing a recurrent challenge in neglected tropical diseases: distinguishing true emergence from delayed detection in areas where transmission has historically been overlooked.",
+    "journal": "",
+    "doi": "10.20944/preprints202610.2548.v1",
+    "date": "2026-10-26",
+    "authors": "Sereno D, Becquart P, Dvorak V, Akhoundi M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1350671",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "framework"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7174,
+    "collected_at": "2026-12-25T23:58:45.765676+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.20944/preprints202610.2548.v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e46ffc467bd43c6ef860036b0b6915436ea47e0da644f4867dc781c06c441b29",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:44:57.980186+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5a2d2de57a4ef9d2fc4e0cb138bdd9977d57a8fa4e6a70f95dfd926361518b70",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T06:44:57.980186+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "表層環境DNAは新興リーシュマニア症リスクを明らかにできるか？空間的リスクサーベイランスに向けた検証可能な仮説",
+    "abstract_ja": "気候要因によるLeishmania infantumおよびそのフレボトミン媒介蚊の分布拡大は、欧州全域におけるリーシュマニア症の地理的様相を変容させつつある一方で、サーベイランスシステムは依然として、人手を要するトラップ設置や病原体スクリーニングに大きく依存している。我々は、サシバエの休息微小生息地から採取した地表環境DNA（eDNA）を、媒介蚊および寄生虫双方のDNAを標的とした二本鎖ドロップレットデジタルPCR（ddPCR）を用いて解析するという、仮説駆動型のフレームワークを提案する。本アプローチは、従来の昆虫学的サーベイランスに取って代わるものではなく、標的を絞ったトラップ設置や病原体調査を優先すべき地点を特定するための第一段階のトリアージツールとして機能することを目的としている。この仮説は、以下の3つの観察結果に基づいている：(i) 成虫のサシバエは予測可能な遮蔽された休息地点に集まること、(ii) 感染したサシバエは相当な量の寄生虫負荷を保持している可能性があり、個々のリーシュマニア原虫は数千個のキネトプラスト・ミニサークルコピーを含んでいること、(iii) 休息地点に堆積した生物学的残留物が、環境表面に検出可能な量の媒介蚊および寄生虫DNAを寄与し得ること。したがって、休息微小生息地への繰り返しの占有が、局所的な媒介蚊と寄生虫の共存を反映した環境DNAシグナルを生成し得るという仮説を立てる。我々は、管理された昆虫飼育施設での実験と野外調査を組み合わせた、段階的な解釈フレームワークおよび反証可能な検証経路を概説する。特に、環境中で検出された寄生虫DNAを能動的な伝播の証拠と区別すること、および信頼性の高いシグナル解釈に必要な分析的・生態学的条件を定義することに重点を置く。検証されれば、地表eDNAサーベイランスは、統合的なワンヘルス（One Health）サーベイランスシステム内で拡張可能な空間的リスクサーベイランス構成要素となり、新たに曝露された地域や調査が不十分な地域における昆虫学的調査の優先順位付けに寄与し得る。運用レベルのサーベイランスにとどまらず、本フレームワークは、顧みられない熱帯病における根強い課題、すなわち、歴史的に伝播が見逃されてきた地域における真のアウトブレイクと検出の遅れを区別するという問題の解決に寄与し得る。"
   }
 ]
