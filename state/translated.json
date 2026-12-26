@@ -454870,5 +454870,306 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "細菌表現型予測への最新の浅層学習および表形式基盤モデルの応用",
     "abstract_ja": "機械学習（ML）は、未見の分離株の表現型予測と、それらを引き起こし得る遺伝的変異の同定という2つの目的で、細菌ゲノムに適用されている。細菌データセットは、分離株間に強い集団構造が存在し、変異の数がサンプル数を大幅に上回っているため、標準的なMLの仮定を満たさない。また、現代のテーブル型モデルが真の因果的遺伝子座を復元できるかどうかについても、ほとんど検証されていない。本研究では、細菌ゲノムデータを用いて勾配ブースティング決定木（CatBoost、XGBoost、LightGBM）、深層テーブル型モデル（TabNet）、およびテーブル型基盤モデル（TabPFN、TabICL）を学習させるコマンドラインツール「bac-nortia」を提案する。本ツールは、変異のフィルタリングとクラスタリングを行い、データを集団クラスターごとに分割し、特徴量を重要度順にランク付けする。10種の生物から選定した15のデータセットにおいて、bac-nortiaの勾配ブースティングモデルおよびテーブル型基盤モデルは、既存の微生物MLツールを上回る性能を示した。CatBoostは、集団構造が依然として学習に影響を与えていたものの、二値および連続型の表現型の双方において最も強力なモデルであった。二値k-mer行列の代わりにゲノム言語モデルによる遺伝子埋め込みを入力として用いることで、特徴量の数が大幅に削減され、ほとんどのデータセットで同等の精度が得られた。最後に、特徴量の重要度を用いて、モデルが実験的に検証された因果的遺伝子座を復元できるかを検証し、既存のMLツールおよび線形混合モデルを用いたゲノムワイド関連解析（GWAS）手法と比較した。その結果、MLモデルが単一変異GWASと同等に因果的変異を復元できることが示された。bac-nortiaは、最先端のMLモデルを細菌ゲノムデータセットに適用するための統一的なパイプラインを提供する。"
+  },
+  {
+    "id": "10.64898/2026.12.23.776547",
+    "title": "Assessing Groundwater microbiomes from the northeast karst aquifer in the Yucatan Peninsula, Mexico",
+    "abstract": "Groundwater microbiomes from karst aquifers are often less studied than those from other aquatic environments, despite the well-known importance of understanding the biological complexity of groundwater resources, especially in vulnerable karst aquifers. The primary objective of this study was to analyze the composition and structure of microbial communities in groundwater from the northeast karst aquifer in Quintana Roo, Mexico. During the rainy season, five water samples were collected from a wetland (YB04), three sinkholes (YB05, YB08, YB13), and one doline lake (YB09). Total DNA was isolated, and the 16S rRNA gene was sequenced through an Illumina platform. A total of 350 530 highquality reads were obtained, and 1 669 Amplicon Sequence Variants (ASVs) were identified. All samples exhibited Actinobacteriota and Proteobacteria as the dominant phyla (16-25%), except for the doline lake, where Cyanobacteria was the most abundant (29%). Alpha diversity measured by the Shannon index ranged from 3.7 at the doline lake (YB09) to 5.4 at the sinkhole site (YB05). Bray-Curtis dissimilarity analysis revealed that the doline lake (YB09) harbored the bacterial community with the most divergent structure, whereas the two sinkhole sites (YB05 and YB08) showed the greatest structural similarity. This study expands knowledge of the diversity and structure of groundwater bacterial communities in a karst aquifer in Mexico, providing baseline data for future monitoring and conservation of these vulnerable ecosystems.",
+    "journal": "",
+    "doi": "10.64898/2026.12.23.776547",
+    "date": "2026-12-25",
+    "authors": "Hernandez-Zepeda, C., Carrillo-Jovel, H., Rosiles-Gonzalez, G., Carrillo-Diaz De Leon, M., Steichen, S., Moreno-Valenzuela, O., Brown, J., Garcia-Maldonado, J. Q.",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776547v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "cyanobacteria",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [
+          "aquatic",
+          "lake"
+        ],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7476,
+    "collected_at": "2026-12-26T13:09:27.288086+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.64898/2026.12.23.776547"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f8a0818703399af2a02743f62e812df2ad7194e1c8f0b1d03276cac73b3fb095",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:35:33.580265+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "cb2de1b6acad773930289003e234bcb0f7d4964dae98433e81fdf62bc1f5fd9e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:35:33.580265+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "メキシコ・ユカタン半島北東部カルスト帯水層における地下水微生物叢の評価",
+    "abstract_ja": "カルスト帯水層の地下水微生物叢は、特に脆弱なカルスト帯水層における地下水資源の生物学的複雑性を理解することの重要性が広く知られているにもかかわらず、他の水圏環境の微生物叢に比べて研究が進んでいないことが多い。本研究の主な目的は、メキシコ・キンタナ・ロー州の北東部カルスト帯水層の地下水における微生物群集の組成と構造を解析することであった。雨季に、湿地（YB04）、3か所のシンクホール（YB05、YB08、YB13）、および1か所のドリーネ湖（YB09）から5つの水試料を採取した。全DNAを単離し、Illuminaプラットフォームを用いて16S rRNA遺伝子のシーケンシングを行った。計350,530件の高品質なリードが得られ、1,669個のアンプリコン配列変異（ASV）が同定された。すべての試料において、Actinobacteriota属とProteobacteria属が優占的な門（16～25%）として認められたが、ドリーネ湖ではシアノバクテリア属が最も豊富であった（29%）。シャノン指数で測定したアルファ多様性は、ドリーネ湖（YB09）の3.7からシンクホール地点（YB05）の5.4の範囲であった。ブレイ・カーティス非類似度解析の結果、ドリーネ湖（YB09）は最も構造的に分化した細菌群集を有していた一方、2つのシンクホール地点（YB05およびYB08）は最大の構造的類似性を示した。本研究は、メキシコのカルスト帯水層における地下水細菌群集の多様性と構造に関する知見を広げるものであり、これらの脆弱な生態系の今後のモニタリングおよび保全のための基礎データを提供するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.19.775461",
+    "title": "A Model for Energetic Metabolism in Ammonia-Oxidizing Archaea",
+    "abstract": "Ammonia-oxidizing archaea (AOA) are a rare example of archaea that have spread to a wide variety of oxic and moderate environments. In addition to this unusual ubiquity, they play a key role in the nitrogen cycle which has consequently made them a highly environmentally relevant topic, particularly in the context of nitrogen management in agricultural soils. Even so, very little is known regarding how AOA harness the energy gained from their primary metabolism and use it to fuel both growth and carbon fixation. To address many of these open questions, complexome results from native protein gel electrophoresis of the two distantly related AOA species, Nitrososphaera viennensis and Nitrosocaldus cavascurensis, were integrated with comparative genomics from 43 well-studied and near complete genomes to identify a set of core membrane complexes that would facilitate the transfer of electrons into the cell. Functional genomic data from various studies and observations from pure cultures, including high abundance of F420 identified through autofluorescence, were then used to identify abundant and/or conserved electron carriers to complete the model. The results illustrate a highly conserved pathway utilizing blue copper proteins in the pseudo-periplasm, intercellular ferredoxins, a novel and conserved membrane complex, and the use of highly abundant intracellular F420 as a reservoir for balancing reducing equivalents. A comparison of the final model with what is known in ammonia-oxidizing bacteria (AOB) clearly illustrates how each clade is shaped by the fundamental differences in the two domains of life in which this energetic metabolism arose.",
+    "journal": "",
+    "doi": "10.64898/2026.12.19.775461",
+    "date": "2026-12-25",
+    "authors": "Hodgskiss, L. H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.19.775461v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Nitrososphaera",
+        "archaea",
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7477,
+    "collected_at": "2026-12-26T13:09:27.288086+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.64898/2026.12.19.775461"
+    ],
+    "translation": {
+      "title": {
+        "hash": "543258b1b1de8c2fc094295546e57ec83c0e58b40164e2585e93c8180d4cd490",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:35:33.580265+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a75b018bd06e485d05135322905c2e5e02bf87c083e10e2f2d6764ddb3a3a1b1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:35:33.580265+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アンモニア酸化古細菌における活発な代謝のモデル",
+    "abstract_ja": "アンモニア酸化古細菌（AOA）は、多種多様な好気性および中程度の環境に分布する稀な古細菌の一例である。この異例な遍在性に加え、AOAは窒素循環において重要な役割を担っており、その結果、特に農業土壌における窒素管理の文脈において、環境的に極めて重要な研究対象となっている。しかしながら、AOAが一次代謝によって得たエネルギーをどのように利用し、増殖と炭素固定の双方の原動力としているかについては、ほとんど解明されていない。これらの未解決課題の多くに取り組むため、遠縁関係にある2種のAOA、Nitrososphaera viennensisおよびNitrosocaldus cavascurensisの天然タンパク質ゲル電気泳動による複合体（コンプレックス）の解析結果を、十分に研究されほぼ完全なゲノムを持つ43種のゲノムの比較ゲノミクスと統合し、細胞内への電子伝達を促進する一連のコア膜複合体を同定した。次いで、さまざまな研究から得られた機能ゲノミクスデータと、自家蛍光によって同定された多量のF420を含む純粋培養物からの観察結果を用いて、モデルを完成させるための豊富に存在する、あるいは保存された電子キャリアを同定した。得られた結果は、擬似ペリプラズムにおける青色銅タンパク質、細胞間フェレドキシン、新規かつ保存された膜複合体、および還元当量のバランスを保つためのリザーバーとしての豊富に存在する細胞内F420の利用という、高度に保存された経路を例証している。最終的なモデルをアンモニア酸化細菌（AOB）で知られているものと比較することで、このエネルギー代謝が生じた2つの生命領域における根本的な相違が、各系統群をどのように形作っているかが明確に示される。"
+  },
+  {
+    "id": "10.64898/2026.12.23.776195",
+    "title": "Prebiotic substrate prioritization in Segatella copri, a therapeutic target for gut microbiome repair in undernourished Bangladeshi children",
+    "abstract": "Segatella copri is a target of a recently developed microbiota-directed complementary food formulation (MDCF-2) that, in randomized controlled clinical trials of 12-18-month-old Bangladeshi children with moderate acute malnutrition, produced significantly better ponderal and linear growth than a calorically less dense, commonly employed ready-to-use supplementary food. S. copri strains harbor polysaccharide utilization loci (PULs) encoding carbohydrate-active enzymes (CAZymes) that enable the breakdown of complex carbohydrates. S. copri BgF5_2 is an isolate with high genomic similarity to S. copri strains (metagenome-assembled genomes, MAGs) whose abundances correlate positively with ponderal growth responses to MDCF-2 and whose PUL responses were used to identify bioactive glycan structures in MDCF-2. These findings provided a rationale for examining the effects of different glycans on the growth and expression of CAZymes in this strain. Here, we examine the effects of various MDCF-2-related pectic poly- and oligosaccharides and hemicellulosic structural elements, on growth and transcriptional responses of S. copri BgF5_2 PULs and their associated CAZymes. Comparative analyses of PUL gene composition and expression plus transcription factor (TF) regulons support a model where CAZymes from different PULs plus non-PUL associated CAZymes, carbohydrate transporters and intracellular catabolic enzymes coordinate degradation of various pectin structures (including methylated homogalacturonan and xylogalacturonan) in S. copri. These findings enhance our understanding of carbohydrate structures that selectively activate PULs in S. copri and provide insights that should help guide design of pectin-containing prebiotics targeting the microbiomes of children with undernutrition.",
+    "journal": "",
+    "doi": "10.64898/2026.12.23.776195",
+    "date": "2026-12-25",
+    "authors": "Kiehn, E., Hibberd, M. C., Henrissat, S., Chen, Y., Holck, J., Pfaff, L., Rodionov, D., Barratt, M. J., Meyer, A. S., Henrissat, B., Gordon, J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776195v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenome",
+        "microbiome",
+        "microbiomes",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7478,
+    "collected_at": "2026-12-26T13:09:27.288086+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.64898/2026.12.23.776195"
+    ],
+    "translation": {
+      "title": {
+        "hash": "06f22e45a57fe0c2064dc15e62854fbe290f5a63779a510322dda827c6027c32",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:35:33.580265+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bf64375886451818985d40f9a17ed9fee062aa3d771bf86ce1d87cc13f91f3a0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:35:33.580265+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "栄養不足のバングラデシュの小児における腸内細菌叢修復の治療標的、Segatella copriにおけるプレバイオティクス基質の優先性",
+    "abstract_ja": "Segatella copriは、近年開発された微生物叢指向型補完食製剤（MDCF-2）の標的菌であり、中等度の急性栄養不良を呈する12～18か月齢のバングラデシュ人小児を対象としたランダム化比較臨床試験において、カロリー密度が低く一般的に用いられている即食性補助食品よりも、体重増加および線形成長において有意に優れた結果を示した。S. copri株は、複合炭水化物の分解を可能にする糖質活性酵素（CAZymes）をコードする多糖類利用遺伝子座（PULs）を保有している。S. copri BgF5_2は、S. copri株とゲノム類似性が高い分離株（メタゲノムアセンブルゲノム、MAGs）であり、その存在量はMDCF-2に対する体重増加反応と正の相関を示し、またそのPUL反応はMDCF-2中の生物活性糖鎖構造の同定に利用された。これらの知見は、本株における異なる糖鎖がCAZymesの増殖および発現に及ぼす影響を検討する根拠となった。本研究では、MDCF-2に関連する各種ペクチン多糖類・オリゴ糖およびヘミセルロース構造要素が、S. copri BgF5_2のPULおよびそれらに関連するCAZymesの増殖および転写応答に及ぼす影響を検討する。PULの遺伝子組成および発現、ならびに転写因子（TF）調節遺伝子群の比較解析により、異なるPUL由来のCAZymesに、非PUL関連のCAZymes、炭水化物輸送体、および細胞内異化酵素が加わって、S. copriにおける様々なペクチン構造（メチル化ホモガラクツロナンおよびキシログラクツロナンを含む）の分解が協調的に制御されるというモデルが支持された。これらの知見は、S. copriにおいてPULを選択的に活性化する炭水化物構造への理解を深めるとともに、低栄養状態にある小児のマイクロバイオームを標的としたペクチン含有プレバイオティクスの設計指針となる知見を提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11367715/v1",
+    "title": "A Multimodal Framework Using Red Teaming Prompt Engineering and Retrieval Augmented Generation to Mitigate Large Language Model Hallucinations",
+    "abstract": "Abstract  Large Language Models (LLMs) have significantly advanced various domains such as healthcare, cybersecurity, and natural language processing. However, their practical deployment is often hindered by hallucinations-instances where the models produce inaccurate or misleading outputs. This study presents a robust CNN-based multimodal framework that integrates Red Teaming for adversarial testing, Prompt Engineering for refined input guidance, and Retrieval-Augmented Generation (RAG) to enhance factual accuracy through real-time information retrieval. The framework processes diverse data modalities including text, audio, and images, leveraging convolutional neural networks for effective feature extraction and alignment. Experimental validation on a synthesized multimodal dataset demonstrates a test accuracy of 75% after 50 training epochs, with notable performance metrics such as a ROC-AUC of 0.93 on neuroimaging data, an F1-score of 0.85 for mobile sensing, and a BLEU score of 0.94 for multilingual translation tasks. These results affirm the framework’s capability in reducing hallucinations across varied modalities and noisy, imbalanced datasets. The proposed approach paves the way for more dependable LLM applications in real-world settings, though future work will focus on integrating transformer architectures and expanding domain-specific datasets to further enhance scalability and precision.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11367715/v1",
+    "date": "2026-11-10",
+    "authors": "Boyineni S, Srinivasulu A, Prakash PS.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1363198",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7244,
+    "collected_at": "2026-12-26T12:58:48.577930+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.21203/rs.3.rs-11367715/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "41662d47a48eccec522337a51166f2dd5ae88f2de04be0e8c72a774f5bda0774",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:35:33.580265+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "74905e9dc45c7f0d5273c9fc1c7913f613b274b5db620f9d4fb100fc7e7d3b65",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:35:33.580265+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "レッドチーミング・プロンプトエンジニアリングと検索拡張生成を用いた大規模言語モデルのハルシネーション軽減のためのマルチモーダルフレームワーク",
+    "abstract_ja": "要旨  大規模言語モデル（LLM）は、ヘルスケア、サイバーセキュリティ、自然言語処理といった多様な領域において著しい進展を遂げてきた。しかし、その実用的な展開は、モデルが不正確または誤解を招く出力を生成する「ハルシネーション」事例によって妨げられることが多い。本研究では、敵対的テストのためのレッドチーミング、精緻な入力ガイダンスのためのプロンプトエンジニアリング、およびリアルタイム情報検索を通じて事実精度を向上させる検索拡張生成（RAG）を統合した、堅牢なCNNベースのマルチモーダルフレームワークを提案する。本フレームワークは、テキスト、音声、画像を含む多様なデータモダリティを処理し、畳み込みニューラルネットワークを活用して効果的な特徴量抽出とアライメントを行う。合成マルチモーダルデータセットを用いた実験的検証により、50エポックの学習後に75%のテスト精度が実証され、神経画像データにおけるROC-AUC 0.93、モバイルセンシングにおけるF1スコア 0.85、多言語翻訳タスクにおけるBLEUスコア 0.94といった顕著な性能指標が得られた。これらの結果は、多様なモダリティやノイズを含む不均衡なデータセットにおいて、ハルシネーションを低減する本フレームワークの能力を裏付けるものである。提案手法は、実世界の環境におけるより信頼性の高いLLMアプリケーションへの道を切り拓くものであり、今後の研究では、スケーラビリティと精度をさらに向上させるため、Transformerアーキテクチャの統合やドメイン特化型データセットの拡充に注力する。"
   }
 ]
