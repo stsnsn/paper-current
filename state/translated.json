@@ -455171,5 +455171,309 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "レッドチーミング・プロンプトエンジニアリングと検索拡張生成を用いた大規模言語モデルのハルシネーション軽減のためのマルチモーダルフレームワーク",
     "abstract_ja": "要旨  大規模言語モデル（LLM）は、ヘルスケア、サイバーセキュリティ、自然言語処理といった多様な領域において著しい進展を遂げてきた。しかし、その実用的な展開は、モデルが不正確または誤解を招く出力を生成する「ハルシネーション」事例によって妨げられることが多い。本研究では、敵対的テストのためのレッドチーミング、精緻な入力ガイダンスのためのプロンプトエンジニアリング、およびリアルタイム情報検索を通じて事実精度を向上させる検索拡張生成（RAG）を統合した、堅牢なCNNベースのマルチモーダルフレームワークを提案する。本フレームワークは、テキスト、音声、画像を含む多様なデータモダリティを処理し、畳み込みニューラルネットワークを活用して効果的な特徴量抽出とアライメントを行う。合成マルチモーダルデータセットを用いた実験的検証により、50エポックの学習後に75%のテスト精度が実証され、神経画像データにおけるROC-AUC 0.93、モバイルセンシングにおけるF1スコア 0.85、多言語翻訳タスクにおけるBLEUスコア 0.94といった顕著な性能指標が得られた。これらの結果は、多様なモダリティやノイズを含む不均衡なデータセットにおいて、ハルシネーションを低減する本フレームワークの能力を裏付けるものである。提案手法は、実世界の環境におけるより信頼性の高いLLMアプリケーションへの道を切り拓くものであり、今後の研究では、スケーラビリティと精度をさらに向上させるため、Transformerアーキテクチャの統合やドメイン特化型データセットの拡充に注力する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11186227/v1",
+    "title": "Dynamic Knowledge Grounding for Retrieval-Augmented Generation: Uncertainty-Aware Evidence Fusion with Adaptive Retrieval Control",
+    "abstract": "Abstract  Despite the success of Retrieval-Augmented Generation (RAG) as a paradigm to provide grounding of LLM output in external knowledge, current RAG approaches have three core limitations: (1) uniform retrieval for every query, which wastes computation and adds irrelevant noise; (2) evidence fusion via shallow combination, failing to model differential relevance and reliability among retrieved passages; and (3) no explicit grounding verification to prevent hallucination from propagating despite retrieval augmentation. We present FORGE (Factually-Optimized Retrieval for Grounded gEneration), a principled framework that addresses all three limitations through three tightly integrated modules: the Adaptive Retrieval Controller (ARC), which learns an uncertainty-driven policy for when, what, and how much to retrieve; the Evidence Fusion Network (EFN), which performs multi-granularity cross-attention fusion with passage-level reliability weighting; and the Grounding Verification Module (GVM), which provides token-level factual consistency checking with calibrated confidence scores. We provide rigorous theoretical analysis establishing: (i) \\(\\:\\mathcal{O}\\left(\\sqrt{T\\text{l}\\text{o}\\text{g}K}\\right)\\) retrieval regret bounds for the adaptive policy; (ii) information-theoretic optimality guarantees for evidence fusion under the rate-distortion framework; (iii) PAC-Bayes generalization bounds for grounding verification; and (iv) end-to-end hallucination rate reduction guarantees. Extensive experiments on eight benchmarks (Natural Questions, TriviaQA, HotpotQA, FEVER, ASQA, ELI5, PopQA, TruthfulQA) demonstrate that FORGE achieves state-of-the-art performance with 2.1–4.8 point improvements over the best baselines while reducing hallucination rates by 38.7% and retrieval costs by 42.3%.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11186227/v1",
+    "date": "2026-11-10",
+    "authors": "Satpute B, Jadhav C, Bharati R, Kshirsagar D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1363045",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7245,
+    "collected_at": "2026-12-26T12:58:48.577930+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.21203/rs.3.rs-11186227/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cf0ece66950878ce65cf33dd927e1355916d2928edff4366e5be4182a1a6cbe0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:38:38.783178+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "91b7ac398fbe6272039f2d1f384de517ccd2176f622a5f0a8c62a22deeedd303",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:38:38.783178+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "検索拡張生成のための動的知識グラウンディング：適応的検索制御による不確実性を考慮したエビデンス融合",
+    "abstract_ja": "要旨  外部知識によるLLM出力のグラウンディングを実現するパラダイムとして検索拡張生成（RAG）が成功を収めている一方で、現在のRAG手法には3つの根本的な限界がある。(1) すべてのクエリに対して一律の検索を行うため、計算コストが増大し、無関係なノイズが混入すること。(2) 浅い組み合わせによるエビデンス融合では、検索されたパッセージ間の関連性や信頼性の差異をモデル化できないこと。(3) 検索拡張を行っても、ハルシネーションの伝播を防ぐための明示的なグラウンディング検証が存在しないこと。本稿では、これら3つの限界すべてに対処する原理に基づいたフレームワークであるFORGE（Factually-Optimized Retrieval for Grounded gEneration）を提案する。本フレームワークは、密接に統合された3つのモジュールで構成される。すなわち、「いつ」「何を」「どれだけ」検索するかを不確実性駆動型のポリシーで学習する適応型検索コントローラ（ARC）、パッセージレベルの信頼性重み付けを伴う多粒度クロスアテンション融合を行うエビデンス融合ネットワーク（EFN）、そして較正済みの信頼度スコアを用いてトークンレベルの事実整合性チェックを行うグラウンディング検証モジュール（GVM）である。我々は、以下の事項を立証する厳密な理論的解析を行う。(i) 適応型ポリシーにおける\\(\\:\\mathcal{O}\\left(\\sqrt{T\\text{l}\\text{o}\\text{g}K}\\right)\\)の検索リグレット境界、(ii) レート・ディストーション・フレームワーク下におけるエビデンス融合の情報理論的な最適性保証、(iii) グラウンディング検証におけるPAC-Bayes一般化境界、および(iv) エンドツーエンドのハルシネーション率低減保証。8つのベンチマーク（Natural Questions, TriviaQA, HotpotQA, FEVER, ASQA, ELI5, PopQA, TruthfulQA）を用いた広範な実験により、FORGEが最良のベースラインを2.1～4.8ポイント上回る最先端の性能を達成し、同時にハルシネーション率を38.7%、検索コストを42.3%削減することが実証された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/wellcomeopenres.28189.1",
+    "title": "The genome sequence of the Golden Horsefly, Atylotus fulvus (Meigen, 1804) (Diptera: Tabanidae)",
+    "abstract": "We present a genome assembly from an individual female  Atylotus fulvus (Golden Horsefly; Arthropoda; Insecta; Diptera; Tabanidae). The assembly contains two haplotypes with total lengths of 1,587.34 megabases and 1,415.12 megabases. The haplotype 1 assembly and the haplotype 2 assembly each contain 9 chromosomal pseudomolecules; these account for 87.37% and 93.19% of their respective sequences. The mitochondrial genome has also been assembled, with a length of 16.21 kilobases.",
+    "journal": "",
+    "doi": "10.12688/wellcomeopenres.28189.1",
+    "date": "2026-11-10",
+    "authors": "Pohjoismäki J, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Blaxter ML.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1362626",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7246,
+    "collected_at": "2026-12-26T12:58:48.577930+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.12688/wellcomeopenres.28189.1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8889b1f562697c1c9bda228d76057ac93089f265485bd364b71bf24aec18a8de",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:38:38.783178+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f2eca4634115e68a08d863419216b0d2f00ef5351572784ec1c649e3e6f73fa8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:38:38.783178+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "キンイロアブ Atylotus fulvus (Meigen, 1804) (Diptera: Tabanidae) のゲノム配列",
+    "abstract_ja": "Atylotus fulvus（ゴールデンホースフライ；節足動物門；昆虫綱；双翅目；アブ科）の雌個体のゲノムアセンブリを提示する。本アセンブリには、総長1,587.34メガベースおよび1,415.12メガベースの2つのハプロタイプが含まれる。ハプロタイプ1のアセンブリおよびハプロタイプ2のアセンブリには、それぞれ9つの染色体擬似分子が含まれており、これらはそれぞれの配列の87.37%および93.19%を占める。ミトコンドリアゲノムもアセンブルされており、その長さは16.21キロベースである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.64898/2026.10.29.762926",
+    "title": "THiRST: Computer Vision Empowered Three-Dimensional High-Resolution Spatial Transcriptomics Analytics",
+    "abstract": "ABSTRACT  High-resolution spatial transcriptomics (ST) preserves gene expression within tissue architecture but remains limited to individual two-dimensional (2D) sections, restricting analysis of continuous three-dimensional (3D) structures and cross-section consistency. We present THiRST, a computational framework for reconstructing multi-resolution 3D spatial transcriptomic representations from serial sections. THiRST combines coarse-to-fine morphology-guided registration, spatial matching of ST units, cross-section association of segmented structures, and integration of Visium V2 and high-definition ST. In serial kidney sections, patch-level refinement increased the same-cluster proportions of matched units at adjacent offsets from 63.8% and 65.6% to 70.7% and 70.0%, respectively, while improving expression concordance. The reconstructed correspondences enabled 3D glomerular and object-level expression analysis, with 54.1% of differential genes detected only in 3D. Cross-platform integration further aligned V2 and high-definition measurements in a shared expression space. THiRST demonstrates the feasibility of object-level 3D ST analysis from serial 2D sections and underscores the importance of accurate local registration.",
+    "journal": "",
+    "doi": "10.64898/2026.10.29.762926",
+    "date": "2026-11-09",
+    "authors": "Zhu J, Wang Y, Lu Z, Qu C, Zhu Y, Yang Y, Zhao S, Yang H, Huo Y, Deng R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1366265",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7248,
+    "collected_at": "2026-12-26T12:58:48.577930+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.64898/2026.10.29.762926"
+    ],
+    "translation": {
+      "title": {
+        "hash": "dd648fa83dab4325c8958bf1145b807b55215003fb5846374a68944d3821d328",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:38:38.783178+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6131733f0a6caa09778ffc2f2b5b621bdb9fc3495e06dfccd3110b5a488aa574",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:38:38.783178+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "THiRST: コンピュータビジョンを活用した3次元高解像度空間トランスクリプトミクス解析",
+    "abstract_ja": "要旨　高解像度空間トランスクリプトミクス（ST）は、組織構造内での遺伝子発現を保持するが、依然として個々の二次元（2D）切片に限定されており、連続的な三次元（3D）構造の解析や断面間の一貫性の確保に制約がある。本研究では、連続切片からマルチ解像度の3D空間トランスクリプトーム表現を再構築するための計算フレームワーク「THiRST」を提案する。THiRSTは、粗から精への形態ガイド付きレジストレーション、STユニットの空間マッチング、セグメント化された構造の断面間関連付け、およびVisium V2と高精細STの統合を組み合わせる。腎組織の連続切片において、パッチレベルの精緻化により、隣接するオフセット位置にある一致ユニットの同一クラスター比率が63.8%および65.6%からそれぞれ70.7%および70.0%に向上し、発現の一致性も改善した。再構築された対応関係により、糸球体およびオブジェクトレベルの3D発現解析が可能となり、発現変動遺伝子の54.1%が3Dでのみ検出された。クロスプラットフォーム統合により、V2と高精細測定値を共通の発現空間でさらに整合させた。THiRSTは、連続2D切片からのオブジェクトレベル3D ST解析の実現可能性を実証し、正確な局所レジストレーションの重要性を強調するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.64898/2026.11.05.764762",
+    "title": "Cell cycling throttles epithelial--mesenchymal transition",
+    "abstract": "Cell cycle phase is an understudied source of variation in gene expression. EMT is a case in point: this cell state transition that drives metastasis has been studied widely across tissue, stimulus, and microenvironmental conditions, yet cell cycle effects are routinely regressed out of single-cell EMT analyses. Here, we compare EMT between G1 and cycling (S/G2/M) cell states in two independent scRNA-seq datasets of TGF-β-stimulated MCF10A mammary epithelial cells (varying dose and timepoint). G1 cells consistently show higher expression of EMT genes and upregulated RNA velocities than cycling cells, with the strongest upregulation in G1 EMT intermediate states. Consistent with the go-or-grow hypothesis, EMT and cell cycle programs inversely correlate; moreover, this anticorrelation extends to RNA velocity and strengthens with TGF-β dose. We identify a 77-gene G1-specific EMT signature enriched for actin cytoskeletal and extracellular matrix genes that would otherwise be lost by regressing out cell cycle effects. This gene set prompts the hypothesis that, unconstrained by the cytoskeletal demands of mitosis, G1 cells have greater capacity to execute EMT. Further, we developed an EMT gene regulatory model coupled with a cell cycle module, and found through simulation that the model recapitulated this inverse EMT--cell cycle relationship. Using this model, we predict that cycle-selective chemotherapy enriches for the G1 intermediate state, which has high metastatic potential. Cell cycle phase thus ought not be regressed out of EMT states, given its influence on EMT.",
+    "journal": "",
+    "doi": "10.64898/2026.11.05.764762",
+    "date": "2026-11-09",
+    "authors": "McDermott M, Dey A, Mehta R, MacLean AL.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1362557",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "simulation"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "simulation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7254,
+    "collected_at": "2026-12-26T12:58:48.577930+00:00",
+    "collected_date": "2026-12-26",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.64898/2026.11.05.764762"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1ac5f006cb58f2b9964bc02220cb237761da43eeefaee39a36881ae602a2bfe0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:38:38.783178+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "62f9feb20b2b5ce039e1d94a60e0d14d6de87b9770b9c085234fb23879f44eed",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-26T13:38:38.783178+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "細胞周期は上皮間葉転換を抑制する",
+    "abstract_ja": "細胞周期相は、遺伝子発現の変動要因として十分に研究されていない。EMTはその好例である。転移を駆動するこの細胞状態遷移は、組織、刺激、および微小環境条件にわたって広く研究されてきたが、細胞周期の影響は単一細胞EMT解析において通常、回帰解析によって除外されている。本研究では、TGF-β刺激下のMCF10A乳腺上皮細胞（用量および時点を変化させた）の2つの独立したscRNA-seqデータセットを用い、G1状態と細胞周期相（S/G2/M）におけるEMTを比較した。G1細胞は細胞周期相の細胞と比較して、一貫してEMT遺伝子の発現が高く、RNA速度も亢進しており、特にG1のEMT中間状態において最も強い亢進が認められた。go-or-grow仮説と一致して、EMTと細胞周期プログラムは逆相関しており、さらにこの反相関はRNA速度にも及び、TGF-β用量とともに強まる。我々は、アクチン細胞骨格および細胞外マトリックス遺伝子に富み、細胞周期の影響を回帰解析で除外すると失われてしまう77遺伝子からなるG1特異的EMTシグネチャーを同定した。この遺伝子セットは、有糸分裂の細胞骨格上の要求に縛られないG1細胞が、EMTを実行するより高い能力を有するという仮説を示唆している。さらに、細胞周期モジュールと結合したEMT遺伝子調節モデルを開発し、シミュレーションを通じて、このモデルがこのEMTと細胞周期の逆相関関係を再現することを見出した。このモデルを用いて、細胞周期選択的化学療法は、転移能の高いG1中間状態を濃縮させると予測される。したがって、EMTへの影響を考慮すると、細胞周期相はEMT状態から除外されるべきではない。"
   }
 ]
