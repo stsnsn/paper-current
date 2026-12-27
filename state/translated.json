@@ -458083,5 +458083,314 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ヒゲバエ Lecanipa bicincta (Meigen, 1824) (Diptera: Tachinidae) のゲノム配列",
     "abstract_ja": "雌のLecanipa bicincta（ヒゲナガバエ；節足動物門；昆虫綱；双翅目；タチン科）個体のゲノムアセンブリを提示する。本アセンブリには、総長956.07メガベースおよび959.49メガベースの2つのハプロタイプが含まれている。ハプロタイプ1アセンブリの大部分（99.86%）は、6つの染色体擬似分子へとスキャフォールディングされた。ハプロタイプ2はスキャフォールドレベルでアセンブルされた。ミトコンドリアゲノムもアセンブルされており、その長さは28.48キロベースである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.64898/2026.10.21.26365949",
+    "title": "Image-Based Dietary Assessment Using Multimodal Large Language Models: Performance, Limitations, and Clinical Applicability in Diabetes",
+    "abstract": "Background  Image-based dietary assessment is valuable for precision diabetes care. Multimodal large language models (mLLMs) may substantially facilitate dietary self-monitoring. However, comprehensive evaluation of their real-world accuracy remains limited. Methods  We developed SeeFood, an open-source benchmark, and evaluated eight commercial and open-source mLLMs on 80 real-world meal photographs from the SNAPMe dataset for nutrient and energy estimation (calories, carbohydrates, protein, fat, fiber), food-item identification, and day-level diet quality (Healthy Eating Index, HEI-2020). Three finalists were evaluated on the complete dataset (1680 photographs, 275 participant-days), and the best model was analyzed by meal type, portion size, sizing-marker use, ingredient visibility and meal complexity. Results  GPT-4o mini achieved the lowest errors, with a significant advantage for carbohydrates; the three finalists performed similarly on other outcomes and on HEI-2020. Mean absolute percentage errors (MAPE) remained high (52%–90%), and the direction of bias was model-specific. The carbohydrate mean absolute error was 13.3 g (95% CI 12.4–14.3), and only 57% of meals were within ±10 g, a clinically relevant threshold for insulin dosing in type 1 diabetes. Calorie errors for lunch and dinner were in the range reported for human estimation on other images (∼55% MAPE), whereas drink-only images had the highest relative errors (312% MAPE) because of dissolved sugars. Food items were reliably identified when fully visible (Dice = 0.74), and HEI-2020 estimates showed moderate agreement with reference values (RMSE = 12.5 points; r = 0.61). Larger portions were increasingly underestimated, and sizing references did not improve accuracy. Newer or larger models and chain-of-thought prompting did not consistently improve performance. Conclusions  Current mLLMs can extract meaningful dietary information from real-world meal photographs, but substantial errors in nutrient quantification and portion-size estimation limit their use for precision diabetes management. Integrating visual assessment with additional contextual information may enable more reliable, lower-burden dietary monitoring.",
+    "journal": "",
+    "doi": "10.64898/2026.10.21.26365949",
+    "date": "2026-10-24",
+    "authors": "Gravellier L, Zhang C, Wu Y, Parameswaran V, Scheideman A, Shao M, Zhang E, Perelman D, Gardner C, Klonoff DC, Ræder H, Snyder MP, Wang T.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1349416",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "method",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "benchmark",
+          "method",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7465,
+    "collected_at": "2026-12-27T20:40:28.145914+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-27",
+    "related_dois": [
+      "10.64898/2026.10.21.26365949"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c36cfab2f751612cdfa54268cdc1f6cfa9262a2201fdc14e443ee370dd43a74f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:16:50.692918+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f3aca6ba8cf0466d3b6a1255ba9ac7c3dab0e80d916df97507f5654fffa72834",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:16:50.692918+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マルチモーダル大規模言語モデルを用いた画像ベースの食事評価：糖尿病における性能、限界、および臨床応用可能性",
+    "abstract_ja": "背景  画像に基づく食事評価は、精密糖尿病管理において有用である。マルチモーダル大規模言語モデル（mLLM）は、食事の自己モニタリングを大幅に促進する可能性がある。しかし、実環境における精度の包括的な評価は依然として限定的である。方法  我々はオープンソースのベンチマークであるSeeFoodを開発し、SNAPMeデータセットの実環境における食事写真80枚を用いて、8つの商用およびオープンソースmLLMを、栄養素およびエネルギー量の推定（カロリー、炭水化物、タンパク質、脂質、食物繊維）、食品項目の識別、および日単位の食事品質（Healthy Eating Index, HEI-2020）について評価した。最終候補3モデルを全データセット（写真1,680枚、参加者日数275日）で評価し、最良のモデルについて、食事の種類、分量、サイズマーカーの使用状況、食材の視認性、および食事の複雑性の観点から分析を行った。結果  GPT-4o miniが最小の誤差を達成し、特に炭水化物において顕著な優位性を示した。他の評価項目およびHEI-2020においても、最終候補3モデルは同様の性能を示した。平均絶対百分率誤差（MAPE）は高い水準（52%～90%）に留まり、バイアスの方向性はモデルごとに異なっていた。炭水化物の平均絶対誤差は13.3 g（95% CI 12.4～14.3）であり、1型糖尿病におけるインスリン投与の臨床的に重要な閾値である±10 g以内に収まった食事はわずか57%であった。昼食および夕食のカロリー誤差は、他の画像におけるヒトによる推定で報告されている範囲内（MAPE ∼55%）であったが、飲料のみの画像では溶解糖の影響で相対誤差が最も大きかった（MAPE 312%）。食品項目は完全に視認可能な場合に確実に識別され（Dice = 0.74）、HEI-2020の推定値は基準値と中程度の一致を示した（RMSE = 12.5ポイント; r = 0.61）。分量が大きいほど過小評価される傾向があり、サイズ基準を用いても精度は向上しなかった。より新しいモデルや大規模なモデル、およびChain-of-Thoughtプロンプティングを用いても、一貫して性能が向上することはなかった。結論  現在のmLLMは、実環境の食事写真から有意義な食事情報を抽出できるが、栄養素の定量化および分量推定における著しい誤差が、精密糖尿病管理への利用を制限している。視覚的評価にさらなる文脈情報を組み合わせることで、より信頼性が高く、負担の少ない食事モニタリングが可能になると考えられる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/wellcomeopenres.28183.1",
+    "title": "The genome sequence of a bee fly, Villa occulta (Wiedemann, 1820) (Diptera: Bombyliidae)",
+    "abstract": "We present a genome assembly from an individual female  Villa occulta (bee fly; Arthropoda; Insecta; Diptera; Bombyliidae). The assembly contains two haplotypes with total lengths of 427.08 megabases and 424.53 megabases. Most of the haplotype 1 assembly (99.71%) was scaffolded into eight chromosomal pseudomolecules. Haplotype 2 was assembled to scaffold level. The mitochondrial genome has also been assembled, with a length of 32.12 kilobases.",
+    "journal": "",
+    "doi": "10.12688/wellcomeopenres.28183.1",
+    "date": "2026-10-23",
+    "authors": "Pohjoismäki J, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Blaxter ML.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1394705",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7467,
+    "collected_at": "2026-12-27T20:40:28.145914+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-27",
+    "related_dois": [
+      "10.12688/wellcomeopenres.28183.1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "eabb9e6affdbc267dc812c6197a71f2b54f714f7feade09998e51cc35eec03a2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:16:50.692918+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "30e115d1939e2f5689dec9915912de16bc49818558ab3d74eb7515ecf4b20dba",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:16:50.692918+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ハナアブ Villa occulta (Wiedemann, 1820) (Diptera: Bombyliidae) のゲノム配列",
+    "abstract_ja": "Villa occulta（ハナアブ；節足動物門；昆虫綱；双翅目；クロバエ科）の雌個体のゲノムアセンブリを提示する。本アセンブリには、総長427.08メガベースおよび424.53メガベースの2つのハプロタイプが含まれている。ハプロタイプ1アセンブリの大部分（99.71%）は、8つの染色体擬似分子へとスキャフォールディングされた。ハプロタイプ2はスキャフォールドレベルでアセンブルされた。ミトコンドリアゲノムもアセンブルされており、その長さは32.12キロベースである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/wellcomeopenres.28182.1",
+    "title": "The genome sequence of a bee fly, Systoechus ctenopterus (Mikan, 1796) (Diptera: Bombyliidae)",
+    "abstract": "We present a genome assembly from an individual male  Systoechus ctenopterus (bee fly; Arthropoda; Insecta; Diptera; Bombyliidae). The primary assembly has a total length of 352.56 megabases. Most of the primary assembly (98.44%) is scaffolded into 5 chromosomal pseudomolecules, including the X sex chromosome. The mitochondrial genome has also been assembled, with a length of 20.05 kilobases.",
+    "journal": "",
+    "doi": "10.12688/wellcomeopenres.28182.1",
+    "date": "2026-10-23",
+    "authors": "Pohjoismäki J, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Blaxter ML.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1394704",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7468,
+    "collected_at": "2026-12-27T20:40:28.145914+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-27",
+    "related_dois": [
+      "10.12688/wellcomeopenres.28182.1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2eb3306990720b08c9d08e05cd725f37dcb30496c838284829e8cd1927c08827",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:16:50.692918+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b746f3a4d8955ec88efa5a2b603e07b29dd19aef3758e9a09c033941b6aacffe",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:16:50.692918+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ハナアブ Systoechus ctenopterus (Mikan, 1796) (Diptera: Bombyliidae) のゲノム配列",
+    "abstract_ja": "Systoechus ctenopterus（ハナアブ；節足動物門；昆虫綱；双翅目；クロバエ科）の雄個体のゲノムアセンブリを提示する。一次アセンブリの全長は352.56メガベースである。一次アセンブリの大部分（98.44%）は、X性染色体を含む5つの染色体擬似分子に足場化されている。ミトコンドリアゲノムについてもアセンブリが行われており、その全長は20.05キロベースである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/wellcomeopenres.28181.1",
+    "title": "The genome sequence of the Pied-winged Robberfly, Pamponerus germanicus (Linnaeus, 1758) (Diptera: Asilidae)",
+    "abstract": "We present a genome assembly from an individual male  Pamponerus germanicus (Pied-winged Robberfly; Arthropoda; Insecta; Diptera; Asilidae). The assembly contains two haplotypes with total lengths of 317.02 megabases and 304.78 megabases. Most of the haplotype 1 assembly (99.13%) was scaffolded into seven chromosomal pseudomolecules, including the X sex chromosome. Haplotype 2 was assembled to scaffold level. The mitochondrial genome has also been assembled, with a length of 17.05 kilobases.",
+    "journal": "",
+    "doi": "10.12688/wellcomeopenres.28181.1",
+    "date": "2026-10-23",
+    "authors": "Pohjoismäki J, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Blaxter ML.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1394703",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7469,
+    "collected_at": "2026-12-27T20:40:28.145914+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-27",
+    "related_dois": [
+      "10.12688/wellcomeopenres.28181.1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "efe2d9ecb67bcf05bc5a6f6172072fbc9e83ffbb1722d030d236f9d43e7bce17",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:16:50.692918+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4068bfd7668a3834fb74b531ebd52320709b1334c45d39f5d3e88503c3f1af74",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:16:50.692918+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "クロバネクロバエ Pamponerus germanicus (Linnaeus, 1758) (Diptera: Asilidae) のゲノム配列",
+    "abstract_ja": "本研究では、Pamponerus germanicus（クロバネアシナガアブ；節足動物門；昆虫綱；双翅目；アシナガアブ科）の雄個体から得られたゲノムアセンブリを提示する。このアセンブリには、総長317.02メガベースおよび304.78メガベースの2つのハプロタイプが含まれている。ハプロタイプ1アセンブリの大部分（99.13%）は、X性染色体を含む7つの染色体擬似分子へとスキャフォールディングされた。ハプロタイプ2はスキャフォールドレベルでアセンブルされた。また、ミトコンドリアゲノムもアセンブルされており、その長さは17.05キロベースである。"
   }
 ]
