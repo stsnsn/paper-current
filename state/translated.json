@@ -457390,5 +457390,311 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "AlphaFold 3を用いた配列からのT細胞受容体抗原特異性の汎用的予測",
     "abstract_ja": "主要組織適合性複合体（MHC）：ペプチド：T細胞受容体（TCR）複合体は、自然界で知られている中で最も多様な三分子界面であり、獲得免疫の重要なトリガーである。現在、TCRは日常的に大規模にシーケンシングされているが、抗原に対する特異性の解読は依然としてボトルネックとなっている。in silicoアプローチは著しく進展しているものの、「未知の」エピトープに対する予測を可能にするものはなく、その適用範囲はごく一部の症例に限定されている。本研究では、AlphaFold 3（AF3）がMHC：ペプチド：TCR三量体の構造を前例のない精度で予測することを示す。70種類以上のMHCクラスI/IIアレルによって制限される1,000種類以上の固有のエピトープにマッピングされた9,000種類以上のTCRにAF3を適用することで、コグネイト三量体をコントロールから区別する特徴を同定した。得られたモデルは、AF3が未認識の検証用三量体または特徴選択時の検証において、曲線下面積の中央値が0.81～0.92を達成した。我々の結果は、配列からのTCR特異性の汎用的な予測が可能であり、免疫応答の解読を大幅に加速させる可能性があることを明らかにしている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1073/pnas.2617783123",
+    "title": "Modeling a continuum of drug-induced persistence during targeted cancer therapy.",
+    "abstract": "We introduce a general phenomenological framework for understanding how phenotypic plasticity gives rise to drug persisters. These persisters, often quiescent but which sometimes return to cycling, survive in the presence of targeted therapy and eventually can lead to mutants with true resistance. Our framework builds on recent experimental observations regarding variations between and among single-cell clones and the possible role of the drug itself in enhancing the survival strategy. Predictions of our approach include the existence of an optimum drug concentration as well as an optimum drug holiday schedule to minimize the persistence-based threat.",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2617783123",
+    "date": "2026-10-27",
+    "authors": "Park JT, Levine H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42945243",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42945243",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7441,
+    "collected_at": "2026-12-27T16:09:19.866528+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-27",
+    "related_dois": [
+      "10.1073/pnas.2617783123"
+    ],
+    "translation": {
+      "title": {
+        "hash": "eef5d7e837d3b269573beaf9f3503fa86b3e926c6cba13b74fcdb20ebde44537",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T16:42:52.111376+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a4ca3ac636c27137cf03495c0c1b5dbefa6d2decc59cda2e1f48353bbc53efe7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T16:42:52.111376+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "標的がん治療における薬剤誘発性持続性の連続体のモデリング",
+    "abstract_ja": "本研究では、表現型可塑性がいかにして薬剤持続性株を生じさせるかを理解するための、一般的な現象論的枠組みを提示する。これらの持続性株は、多くの場合不活性であるが、時に再びサイクルに戻ることがあり、標的療法の存在下でも生存し、最終的には真の耐性を持つ変異株へとつながり得る。本枠組みは、単一細胞クローン間およびクローン間の変異に関する近年の実験的観察結果と、生存戦略を強化する薬剤自体の潜在的な役割に基づいている。本アプローチによる予測には、持続性に起因する脅威を最小限に抑えるための、最適な薬剤濃度および最適な薬剤休薬スケジュールの存在が含まれる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11469316/v1",
+    "title": "Recoverable temporal and spectral information in public human macrophage imaging",
+    "abstract": "Abstract  Reusing microscopy images to relate an earlier cellular state to later function requires interpretable measurement axes and individual correspondence. We performed a purposive, exploratory audit of four public human macrophage videos and one fixed-cell hyperspectral stimulated Raman scattering (SRS) field from three studies. Source metadata and file checksums supported reproducible analyses of decoded frames, rendered channels and spectral blocks. One video contained 45 byte-distinct complete frames, yet a fixed interior crop contained six distinct images: 39 of 44 adjacent crop pairs were pixel-identical. Five large full-frame transitions were separated from the remaining changes by a 208-fold gap. The six interior images were consistent with the source description, without certifying acquisition timestamps. Three video renderings replicated greyscale values across RGB channels. The SRS field contained 153 planes in three spectral blocks; at the shared nominal setting of 2950 cm⁻¹, raw field means differed by 15.5% between adjacent blocks. These results change which stored elements can be counted as distinct content and which intensities can be compared without additional assumptions. A task-specific evidence matrix distinguishes established, conditional, unestablished and structurally absent information. The audit supports reuse of the examined representations while leaving individual correspondence and the added value of spectra for tracking unevaluated. Its contribution is a reproducible set of resource-specific findings, without population generalisation or claims of a new tracking method.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11469316/v1",
+    "date": "2026-10-27",
+    "authors": "Quiroz EN.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1351296",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method",
+        "resource"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "method",
+          "resource"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7442,
+    "collected_at": "2026-12-27T16:09:19.866528+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-27",
+    "related_dois": [
+      "10.21203/rs.3.rs-11469316/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8424d6f59c11b471a5e2ab18de6d23f4ddf2f0e0579cb1c8709d480fccf5a9a0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T16:42:52.111376+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b920f6a3904e14c69dc927fa4a1fe7378371e622d32bc51e4fdbe74cc0cd1841",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T16:42:52.111376+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヒトマクロファージの公開イメージングにおける復元可能な時間的・スペクトル的情報",
+    "abstract_ja": "要旨　顕微鏡画像を再利用して初期の細胞状態とその後の機能を関連付けるには、解釈可能な測定軸と個々の対応関係が必要である。本研究では、公開されているヒトマクロファージの動画4本と、3つの研究から得られた固定細胞ハイパースペクトル刺激ラマン散乱（SRS）フィールド1件を対象に、目的を持った探索的な監査を実施した。ソースメタデータとファイルチェックサムにより、デコードされたフレーム、レンダリングされたチャネル、およびスペクトルブロックの再現可能な解析が可能となった。ある動画には45個のバイト識別可能な完全なフレームが含まれていたが、固定された内部クロップには6枚の異なる画像が含まれており、隣接する44組のクロップペアのうち39組がピクセル単位で同一であった。5つの大きなフルフレーム遷移は、残りの変化から208倍のギャップによって隔てられていた。これら6枚の内部画像はソースの記述と一致していたが、取得タイムスタンプの証明はなされていなかった。3つの動画レンダリングでは、RGBチャネル間でグレースケール値が再現されていた。SRSフィールドは3つのスペクトルブロックに153個の平面を含んでおり、共通の公称設定である2950 cm⁻¹において、隣接するブロック間の生フィールド平均値には15.5%の差が認められた。これらの結果により、どの保存要素を個別のコンテンツとしてカウントでき、どの強度を追加的な仮定なしに比較できるかが明確になった。タスク固有のエビデンスマトリクスにより、確定済み、条件付き、未確定、および構造的に欠落している情報が区別される。本監査は、個々の対応関係や、未評価の追跡におけるスペクトルの付加価値を維持しつつ、検証した表現の再利用を支持するものである。本研究の貢献は、集団への一般化や新しい追跡手法の主張を行うことなく、リソース固有の再現可能な知見セットを提示した点にある。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-6900829/v1",
+    "title": "DuoKGQA: A Novel Dual-Module Framework for Cypher Query Generation in Knowledge Graph Question Answering",
+    "abstract": "Abstract  The exponential growth of digital information and the complexity of academic inquiries demand advanced question answering systems capable of interpreting diverse natural language queries. This paper introduces DuoKGQA, a dual-module Knowledge Graph Question Answering (KGQA) system for generating precise Cypher queries in the academic domain. DuoKGQA leverages state-of-the-art natural language processing techniques, including transformer-based models, sentence embeddings, and deep learning architectures, to enhance query understanding and accuracy. The system comprises two key modules: the Question Type Classification Module, which uses RoBERTa embeddings and an ensemble of BiGRU and CNN-BiGRU models with weighted majority voting for precise query classification, and the Program Name Identification Module, which employs MiniLM embeddings and cosine similarity to resolve program names in Cypher templates. These modules integrate seamlessly to form executable Cypher queries processed on a Neo4j knowledge graph. Experimental evaluations demonstrate DuoKGQA's effectiveness, achieving 0.946 accuracy in question type classification and 0.890 exact match score for overall query generation. DuoKGQA provides a robust solution for academic question answering and establishes a foundation for future advancements in KGQA systems.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-6900829/v1",
+    "date": "2026-10-27",
+    "authors": "Chong YL, Lee CP, Lim KM.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1351264",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7443,
+    "collected_at": "2026-12-27T16:09:19.866528+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-27",
+    "related_dois": [
+      "10.21203/rs.3.rs-6900829/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5a9cfb7c8393cfd5ca12df5795607ad4b85093b2ef3124afb96155139241e712",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T16:42:52.111376+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d9305fbab635941f183dbe59043f2b53adbba820d3609947b71bada19508afa9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T16:42:52.111376+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DuoKGQA: 知識グラフ質問応答におけるサイファークエリ生成のための新規デュアルモジュールフレームワーク",
+    "abstract_ja": "要旨　デジタル情報の指数関数的な増加と学術的探究の複雑化に伴い、多様な自然言語クエリを解釈可能な高度な質問応答システムが求められている。本論文では、学術領域において精緻なCypherクエリを生成するためのデュアルモジュール型ナレッジグラフ質問応答（KGQA）システム「DuoKGQA」を提案する。DuoKGQAは、Transformerベースのモデル、文埋め込み、および深層学習アーキテクチャを含む最先端の自然言語処理技術を活用し、クエリの理解力と精度を向上させている。本システムは2つの主要モジュールで構成される。一つは、RoBERTa埋め込みと、重み付き多数決を用いたBiGRUおよびCNN-BiGRUモデルのアンサンブルにより精緻なクエリ分類を行う「質問タイプ分類モジュール」であり、もう一つは、MiniLM埋め込みとコサイン類似度を用いてCypherテンプレート内のプログラム名を特定する「プログラム名識別モジュール」である。これらのモジュールはシームレスに統合され、Neo4jナレッジグラフ上で処理される実行可能なCypherクエリを形成する。実験的評価により、DuoKGQAの有効性が実証され、質問タイプ分類において0.946の精度を、全体的なクエリ生成において0.890の完全一致スコアを達成した。DuoKGQAは、学術的な質問応答のための堅牢なソリューションを提供し、今後のKGQAシステムの発展に向けた基盤を築くものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.20944/preprints202610.2446.v1",
+    "title": "Mechanistic Interpretability of LLM Behavior: A Survey",
+    "abstract": "Mechanistic interpretability seeks to explain how internal computations produce large language model behaviors, yet findings remain fragmented across methods and behavioral domains. We survey 229 papers across five behavior families: epistemic, linguistic, reasoning, safety, and social behaviors. We introduce a framework distinguishing five levels of mechanistic evidence, from decodability to generalization. Our cross-behavior synthesis reveals recurring mechanisms, distinctions between representation and causal control, and limitations of existing explanations. We conclude by identifying gaps in understanding computational roles, behavioral interactions, and generalization to interactive and agentic settings.",
+    "journal": "",
+    "doi": "10.20944/preprints202610.2446.v1",
+    "date": "2026-10-26",
+    "authors": "Pitre P, Hou J, Yao Z, Ramakrishnan N, Wang X.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1350773",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7449,
+    "collected_at": "2026-12-27T16:09:19.866528+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-27",
+    "related_dois": [
+      "10.20944/preprints202610.2446.v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "53dc87b351417e5d933361af1f4c22c3e21020773f6bebbb77414503c8e5fb12",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T16:42:52.111376+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "791f367ed9a7ab7a6523f089c13d85f6581982bb83aa09514d41e58fcbf2f78d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T16:42:52.111376+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "LLMの挙動のメカニズム的解釈可能性：サーベイ",
+    "abstract_ja": "メカニズム的解釈可能性は、内部計算がいかにして大規模言語モデルの挙動を生み出すかを解明しようとするものであるが、手法や行動領域によって知見は依然として断片的である。本稿では、認識論的、言語的、推論的、安全性、および社会的行動という5つの行動ファミリーにわたる229本の論文を概観する。また、復号可能性から汎化に至るまで、メカニズム的根拠の5つのレベルを区別するフレームワークを提案する。行動横断的な統合により、繰り返し現れるメカニズム、表現と因果的制御の相違、および既存の説明の限界が明らかになる。最後に、計算論的役割、行動間相互作用、およびインタラクティブかつエージェント的な設定への汎化に関する理解の空白を指摘して締めくくる。"
   }
 ]
