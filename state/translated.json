@@ -457772,5 +457772,316 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "迅速血液培養パネル耐性標的は、検査室感受性をどの程度予測できるか？NCBI Pathogen Detectionにおける米国臨床分離株のオープンな遺伝子別一致性ベンチマーク",
     "abstract_ja": "迅速血液培養同定パネルは、増殖ベースの薬剤感受性試験（AST）が完了する数時間から数日前に耐性遺伝子（mecA/mecC、vanA/vanB、KPC、NDM、OXA-48-like、VIM、IMP、CTX-M）を報告し、検査機関や処方医はその早期結果に基づいて対応を行う。我々は、公開データのみを用いて、各パネルターゲットがその後のAST結果をどの程度の頻度で予測できるかを測定する、オープンでバージョン管理された分離株レベルのベンチマークを構築した。Staphylococcus aureus、Enterococcus faecalis、Enterococcus faecium、およびEnterobacteralesの提出済み抗生物質感受性試験結果を含む26,886件のNCBI BioSampleレコードから、NCBI Pathogen DetectionのAMRFinderPlus遺伝子コールを統合し、米国のヒト臨床分離株を保持し、NCBIのReference Gene Hierarchyを通じて遺伝子をパネルターゲットにマッピングし、さらに19,741件の分離株-薬剤MICおよびゾーン径をCLSI M100（第35版）のブレイクポイントに照らして再解釈した。このベンチマークには5,168株の分離株（うち731株は血液またはその他の無菌部位由来）が含まれている。mecAはS. aureus 220株中215株でオキサシリンまたはセフォキシチン耐性を予測し（陽性予測値 PPV 97.7%、95% CI 94.8%–99.0%）、その欠如は330株中329株で感受性を予測した（NPV 99.7%）。パネル内のいずれかのカルバペネマーゼがEnterobacterales 278株中272株で少なくとも1種類のカルバペネム系薬剤への耐性を予測したが（PPV 97.8%）、メロペネムへの耐性を予測したのは275株中241株のみであった（PPV 87.6%）。OXA-48-likeおよびIMP酵素は、最も頻繁にメロペネム感受性を維持していた。CTX-MはEnterobacterales全体でPPV 97.7%でセフトリアキソン耐性を予測したが、E. coli以外の菌種ではCTX-M陰性の結果は感受性の弱い予測因子であった（E. coliでNPV 94.2%、K. pneumoniae complexで37.3%、染色体AmpC種で10%未満）。二次解析において、CTX-M-1群酵素はE. coliの64.2%でセフタジジム耐性を付与したが、CTX-M-9群酵素では14.5%であった。vanAはエンテロコッカス属29株中26株でバンコマイシン耐性を予測し、vanBまたはmecCは検出されなかった。不一致となった970組の分離株-ターゲットペアはすべて、ルールに基づいた推定原因とともに公開されている。遺伝子陰性の耐性分離株の多くは、パネル外のESBLまたはAmpC、パネル内カルバペネマーゼを保有していたか、あるいは染色体AmpC種に属していた。データ、遺伝子-ターゲット・クロスウォーク、不一致コレクション、コード、および公開ルックアップページは、再利用および年次更新のためにオープンに公開されている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78492-y",
+    "title": "One-shot synthesis of rare gastrointestinal lesions improves diagnostic accuracy and clinical training.",
+    "abstract": "Rare gastrointestinal lesions are infrequently encountered in routine endoscopy, limiting data for developing reliable artificial intelligence (AI) models and training novice clinicians. Here we present EndoRare, a one-shot, retraining-free generative framework that synthesizes diverse lesion exemplars from a single reference image. Using language-guided concept disentanglement, EndoRare separates pathognomonic lesion features from non-diagnostic attributes, encoding the former into a learnable prototype embedding while varying the latter to ensure diversity. We validate EndoRare across four rare pathologies: calcifying fibrous tumor, juvenile polyposis syndrome, familial adenomatous polyposis, and Peutz-Jeghers syndrome. Experts judge the synthetic images clinically plausible, and data augmentation significantly improves downstream AI classifiers, increasing true positive rates at low false-positive rates. In an exploratory reader study, exposure to EndoRare-generated cases is associated with improved image-level recognition by novice endoscopists. These findings support the potential use of EndoRare as a data-efficient tool for rare-lesion education and motivate prospective controlled validation.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78492-y",
+    "date": "2026-10-25",
+    "authors": "Yu J, Zhu Y, Fu P, Chen T, Wang Z, Wu F, Li Q, Zhou P, Wang S, Yang X.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43073275",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13793275",
+    "pmid": "43073275",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7458,
+    "collected_at": "2026-12-27T20:40:28.145914+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-27",
+    "related_dois": [
+      "10.1038/s41467-026-78492-y"
+    ],
+    "translation": {
+      "title": {
+        "hash": "abe7ab6e59cc11b979fae173573ddd3c020190a4b04c1fcd45113ade16692dfd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:13:33.177867+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "dd1e29e0f39978dadfeff46ea7fddbcbb4c85be1ebbbedc7dc2702fd57efd448",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:13:33.177867+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "稀な消化管病変のワンショット合成は、診断精度と臨床研修を向上させる。",
+    "abstract_ja": "稀な消化管病変は通常内視鏡検査において遭遇頻度が低く、信頼性の高い人工知能（AI）モデルの開発や新人臨床医のトレーニングに活用できるデータが限られている。本研究では、単一の参照画像から多様な病変例を合成する、ワンショットかつ再学習不要の生成フレームワーク「EndoRare」を提案する。言語誘導型の概念分離を用いることで、EndoRareは病理学的に特徴的な病変属性と非診断的属性を分離し、前者を学習可能なプロトタイプ埋め込みにエンコードする一方、後者を変化させることで多様性を確保する。我々は、石灰化線維性腫瘍、若年性ポリポーシス症候群、家族性腺腫様ポリポーシス、およびポイツ・ジェガース症候群という4つの稀な病態を対象にEndoRareの検証を行った。専門家は合成画像を臨床的に妥当であると評価し、データ拡張によってダウンストリームのAI分類器が大幅に改善され、偽陽性率を低く抑えつつ真陽性率が向上した。探索的な読者調査では、EndoRareで生成された症例に接することで、新人内視鏡医による画像レベルの認識精度が向上することが示された。これらの知見は、稀な病変の教育におけるデータ効率の高いツールとしてEndoRareを活用できる可能性を支持するものであり、今後の対照検証を促すものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-78600-y",
+    "title": "Spin-adapted neural network wavefunctions in real space.",
+    "abstract": "Spin plays a fundamental role in understanding electronic structure, yet many real-space wavefunction methods fail to adequately consider it. We introduce the spin-adapted antisymmetrization method, a general procedure that enforces exact total spin symmetry for antisymmetric many-electron wavefunctions in real space. In the context of neural network-based quantum Monte Carlo, our method leverages the expressiveness of deep neural networks to capture electron correlation while enforcing exact spin adaptation via group representation theory. This framework provides a principled route to embed physical priors into otherwise black-box neural network wavefunctions, yielding a compact representation of correlated systems with neural network orbitals. To demonstrate its effectiveness, we study the spin ladder of iron-sulfur clusters, a long-standing challenge for many-body methods due to their dense spectrum of nearly degenerate spin states. Our results reveal accurate resolution of low-lying spin states and spin gaps in [Fe2S2] and [Fe4S4] clusters, offering insights into their electronic structures. In sum, these findings establish our framework as a practical route toward spin-adapted neural network-based quantum Monte Carlo for strongly correlated systems.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78600-y",
+    "date": "2026-10-24",
+    "authors": "Li R, Liu Y, Jiang D, Chen Y, Wen X, Li W, He D, Wang L, Chen J, Ren W.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43069213",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13789893",
+    "pmid": "43069213",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "method"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7460,
+    "collected_at": "2026-12-27T20:40:28.145914+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-27",
+    "related_dois": [
+      "10.1038/s41467-026-78600-y"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3283ca3131a96ac964e23c0f0798200c0d420d7103aa7aa384b0b14cfe9d56e5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:13:33.177867+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "43b260df86d0842a6e203e4596129865d6590d89359da998ca7d2fda5eadcd0b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:13:33.177867+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "実空間におけるスピン適応型ニューラルネットワーク波動関数。",
+    "abstract_ja": "スピンは電子構造の理解において根本的な役割を果たすが、実空間波動関数法の多くはこれを十分に考慮できていない。本研究では、実空間における反対称多電子波動関数に対して厳密な全スピン対称性を強制する汎用的な手法である、スピン適応型反対称化法を提案する。ニューラルネットワークに基づく量子モンテカルロ法の枠組みにおいて、本手法は深層ニューラルネットワークの表現力を活用して電子相関を捉えつつ、群表現論を通じて厳密なスピン適応を強制する。このフレームワークは、本来ブラックボックスであるニューラルネットワーク波動関数に物理的事前分布を組み込むための原理的な道筋を提供し、ニューラルネットワーク軌道による相関系のコンパクトな表現を実現する。その有効性を実証するため、ほぼ縮退したスピン状態が高密度に分布しており、多体手法にとって長年の課題となってきた鉄硫黄クラスターのスピンラダーについて検討した。その結果、[Fe2S2]および[Fe4S4]クラスターにおける低エネルギースピン状態とスピンギャップの正確な分解能が明らかとなり、それらの電子構造に関する知見が得られた。総じて、これらの知見は、強相関系に対するスピン適応型ニューラルネットワークベースの量子モンテカルロ法への実用的な道筋として、本フレームワークを確立するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.64898/2026.10.21.26366142",
+    "title": "Patient-specific finite element modeling of image-derived shell morphoelastic growth: A general framework and application to stented aortic dissection",
+    "abstract": "Vascular pathology often manifests in complex shape evolution visualized by longitudinal computed tomography (CT) imaging. Growth and remodeling (G&R) frameworks have been integrated into finite element (FE) modeling to probe the mechanics underlying this progression, extending into patient-specific approaches. Their scalability and translatability, however, are limited by the computational burden associated with heterogeneous, anisotropic growth fields and through-thickness meshing. While existing shell growth formulations can mitigate this burden, they require nontrivial FE implementation especially in commercial softwares (e.g., Abaqus) and their efficacy in patient-specific geometries under complex loading is unclear. In this work, we present a general computational framework to implement shell morphoelastic growth computed directly from registered patient-specific CT images. This shell implementation is validated against solid 3D formulations, allows thickness tunability, and increases compatibility with CT surfaces. We demonstrate the robustness of this formulation through modeling post-operative growth in a patient-specific aortic dissection under stent-based loading. Results first show that complex stent-based loading can deform the shell dissection flap to reproduce post-operative geometry. The outer aortic wall is then given a growth field calculated from registration of 1-month and 5-year post-operative CT images, which is implemented along with stent-based loading and pressurization. Results from this model capture the trends in total and lumen morphological evolution observed at intermediate timepoints. These findings establish a general framework, validated with a patient-specific case study of aortic dissection, with the potential to expand to other complex systems, scale to larger patient populations, and apply G&R to clinical translation.",
+    "journal": "",
+    "doi": "10.64898/2026.10.21.26366142",
+    "date": "2026-10-24",
+    "authors": "Gaffney AD, Dhara S, Davis C, Singh S, Donik Ž, Pocivavsek L, Nguyen N.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1349459",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 7464,
+    "collected_at": "2026-12-27T20:40:28.145914+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-27",
+    "related_dois": [
+      "10.64898/2026.10.21.26366142"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2675ca433dff0deddf4d505e2e882187b71c0e24a0c18347aa35fd1fafda2887",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:13:33.177867+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "08c2d6f69a408a9bf5db4558fc8fbeb458443a7f0e5d126ea7d760af8e21451b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:13:33.177867+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "画像由来のシェル形態弾性成長に関する患者個別有限要素モデリング：汎用的枠組みとステント留置大動脈解離への応用",
+    "abstract_ja": "血管病理は、縦断的コンピュータ断層撮影（CT）画像で可視化される複雑な形状変化として現れることが多い。この進展の根底にある力学を解析するため、成長・再構築（G&R）フレームワークが有限要素（FE）モデリングに組み込まれており、患者個別のアプローチへと拡張されている。しかし、その拡張性と適用可能性は、不均一かつ異方性の成長場および厚方向メッシュに伴う計算負荷によって制限されている。既存のシェル成長定式化はこの負荷を軽減できるが、特に商用ソフトウェア（例：Abaqus）においては非自明なFE実装を必要とし、複雑な荷重条件下における患者個別の幾何学形状に対する有効性は不明である。本研究では、レジストレーション済みの患者個別CT画像から直接算出する、シェルの形態弾性成長を実装するための汎用的な計算フレームワークを提案する。このシェル実装は、ソリッド3D定式化を用いて検証されており、厚さの調整が可能であるとともに、CT表面との互換性が向上している。我々は、ステントベースの荷重条件下における患者個別の大動脈解離の術後成長をモデリングすることで、本定式化の頑健性を実証した。結果からまず、複雑なステントベースの荷重がシェル解離弁を変形させ、術後の幾何学形状を再現できることが示された。次いで、術後1か月および5年のCT画像のレジストレーションから算出された成長場を大動脈外壁に付与し、これをステントベースの荷重および加圧とともに実装した。このモデルによる結果は、中間時点において観察された全容および管腔の形態学的変化の傾向を捉えている。これらの知見は、大動脈解離の患者個別ケーススタディによって検証された汎用的なフレームワークを確立するものであり、他の複雑な系への拡張、より大規模な患者集団へのスケールアップ、およびG&Rの臨床応用への適用の可能性を有している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/wellcomeopenres.28178.1",
+    "title": "The genome sequence of a bristle fly, Lecanipa bicincta (Meigen, 1824) (Diptera: Tachinidae)",
+    "abstract": "We present a genome assembly from an individual female  Lecanipa bicincta (bristle fly; Arthropoda; Insecta; Diptera; Tachinidae). The assembly contains two haplotypes with total lengths of 956.07 megabases and 959.49 megabases. Most of the haplotype 1 assembly (99.86%) was scaffolded into six chromosomal pseudomolecules. Haplotype 2 was assembled to scaffold level. The mitochondrial genome has also been assembled, with a length of 28.48 kilobases.",
+    "journal": "Wellcome open research",
+    "doi": "10.12688/wellcomeopenres.28178.1",
+    "date": "2026-10-23",
+    "authors": "Pohjoismäki J, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Blaxter ML.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1394700",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7466,
+    "collected_at": "2026-12-27T20:40:28.145914+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-27",
+    "related_dois": [
+      "10.12688/wellcomeopenres.28178.1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cecc23986745a8e329676f20f951292d6cbf9d285413890ccf767d088c115c43",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:13:33.177867+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f9fd95c6cb937ffdbb7538e9de3e5bcc02e0ede2ae727c83971b1e11b2f970c6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:13:33.177867+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヒゲバエ Lecanipa bicincta (Meigen, 1824) (Diptera: Tachinidae) のゲノム配列",
+    "abstract_ja": "雌のLecanipa bicincta（ヒゲナガバエ；節足動物門；昆虫綱；双翅目；タチン科）個体のゲノムアセンブリを提示する。本アセンブリには、総長956.07メガベースおよび959.49メガベースの2つのハプロタイプが含まれている。ハプロタイプ1アセンブリの大部分（99.86%）は、6つの染色体擬似分子へとスキャフォールディングされた。ハプロタイプ2はスキャフォールドレベルでアセンブルされた。ミトコンドリアゲノムもアセンブルされており、その長さは28.48キロベースである。"
   }
 ]
