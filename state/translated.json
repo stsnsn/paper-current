@@ -457463,5 +457463,317 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "目標指向型サブゴール学習の探索と報酬のための生成敵対的ネットワーク",
     "abstract_ja": "要旨  探索および長期のクレジット割り当ては、特に環境の複雑性が増すにつれて、継続的制御強化学習における中心的な課題であり続けている。本研究では、目標指向型サブゴール学習・探索・報酬のための生成敵対的ネットワーク（GANGSTER）を提案する。これは、サブゴールの望ましさ、到達可能性、および多様性を捉える構造化損失成分を用いて学習させた条件付き生成敵対的ネットワークにより、オフポリシー強化学習を拡張する生成型サブゴールフレームワークである。GANGSTERは、Twin Delayed Deep Deterministic Policy Gradient (TD3) および Soft Actor Critic (SAC) の双方のコア更新ルールを変更することなく統合されている。Contact (MuJoCo) 環境における複数の多関節ダイナミクスにおいて、本手法はベースラインアルゴリズムと比較して、サンプル効率、解到達後の安定性、および最終的な方策性能を向上させることができ、特に高複雑性タスクにおいて最大の改善が認められた。実証分析の結果、性能向上は環境の複雑性に応じてスケールし、個々の損失成分が解釈可能かつ相補的な役割を果たすことが示された。Ant-v5において、GANGSTERはベースラインのTD3と比較して解到達時間を約31\\%短縮し、最終的な性能を53\\%向上させた。また、HalfCheetah-v5環境におけるSACでは、GANGSTERは最終的な性能を10\\%向上させるとともに、解の一貫性を99\\%超に高めた。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag697",
+    "title": "DeepCTS-B: transformer-based deep learning for prioritizing candidate sites associated with influenza B antigenic cluster transitions.",
+    "abstract": "Antigenic drift in seasonal influenza B virus (IBV) reduces vaccine effectiveness, yet sequence-based models provide limited residue-level interpretation of antigenic cluster transitions. We developed DeepCTS-B (deep learning for antigenic cluster transition sites in influenza B viruses), an interpretable framework combining evolutionary scale modeling 2 (ESM-2) representations with physicochemical features for B/Victoria to predict hemagglutination inhibition (HI)-defined pairwise antigenic relationships and prioritize transition-associated candidate sites. Residue-level attention (A), Shannon entropy (H), and information gain (IG) were integrated into an antigenicity score. Annual retrospective tests showed competitive performance with variation across years in both lineages. Top-K site masking in DeepCTS-B and complementary convolutional neural network (CNN) analyses compared A, H, IG, and their combinations. A + H + IG achieved the best mean masking rank in B/Victoria and the highest aggregate CNN performance among evaluated configurations in both lineages, supporting integrated prioritization of candidate sites. The primary per-transition Top-5 rule identified 22 B/Victoria and eight B/Yamagata candidate sites, including 13 and 3 in canonical antigenic regions, respectively. Some candidate-site substitutions, including N165K and N197D, have published experimental or serological support. Candidate-site-prior CNNs achieved higher cross-year area under the receiver operating characteristic curve (AUROC) and area under the precision-recall curve (AUPRC) than CNNs using canonical-site priors or no positional priors. In no-prior CNNs, SHapley Additive exPlanations and joint masking supported candidate-site predictive contributions. Masking-induced AUROC reductions exceeded random controls at Benjamini-Hochberg (BH)-adjusted q < 0.05 in 6/10 B/Victoria and 4/7 B/Yamagata years. A retrospective prevalence rule matched the cluster containing the World Health Organization-recommended B/Victoria vaccine strain at 13 of 15 decision points during 2018-25. DeepCTS-B generates testable hypotheses about IBV antigenic evolution and supports auxiliary retrospective vaccine-strain assessment, providing a foundation for future prospective evaluation and functional validation.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag697",
+    "date": "2026-11-01",
+    "authors": "Xie W, Liu J, Wang C, Zhang Z, Wang J, Peng Y, Ning K, Meng J, Jiang T.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43222542",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13892984",
+    "pmid": "43222542",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 7326,
+    "collected_at": "2026-12-27T01:29:33.852281+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-27",
+    "related_dois": [
+      "10.1093/bib/bbag697"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9013e006e1ee911be32f2eb8546917198bbdf609a52b76ce53ad9bbca4f435e0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T02:01:54.288515+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4b7956683d5ba408c1b247865725dd10c7b235ac9911ee5bb1015da9c9dcb974",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T02:01:54.288515+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DeepCTS-B: インフルエンザB型抗原クラスター遷移に関連する候補部位の優先順位付けのためのTransformerベースの深層学習",
+    "abstract_ja": "季節性インフルエンザB型ウイルス（IBV）における抗原ドリフトはワクチンの有効性を低下させるが、配列に基づくモデルでは抗原クラスター遷移の残基レベルの解釈が限定的である。我々は、進化スケールモデリング2（ESM-2）表現とB/Victoriaの物理化学的特徴を組み合わせた解釈可能なフレームワークであるDeepCTS-B（インフルエンザB型ウイルスの抗原クラスター遷移部位向け深層学習）を開発し、赤血球凝集抑制（HI）によって定義されるペアワイズな抗原関係の予測および遷移関連候補部位の優先順位付けを行った。残基レベルのアテンション（A）、シャノンエントロピー（H）、および情報利得（IG）を抗原性スコアに統合した。年次の後方視的検定により、両系統において年をまたいだ変動を伴う競争力のある性能が示された。DeepCTS-Bおよび補完的な畳み込みニューラルネットワーク（CNN）解析におけるTop-K部位マスキングにより、A、H、IG、およびそれらの組み合わせを比較した。A + H + IGは、両系統の評価構成において、B/Victoriaで最高の平均マスキングランクを、最高の集約CNN性能を達成し、候補部位の統合的な優先順位付けを支持した。遷移ごとの主要なTop-5ルールにより、B/Victoriaで22箇所、B/Yamagataで8箇所の候補部位が特定され、そのうち正準抗原領域にはそれぞれ13箇所と3箇所が含まれていた。N165KやN197Dを含む一部の候補部位置換は、実験的または血清学的な裏付けが報告されている。候補部位事前分布を用いたCNNは、正準部位事前分布を用いるCNNや位置事前分布を用いないCNNよりも、年をまたいだ受信者動作特性曲線下面積（AUROC）および適合率-再現率曲線下面積（AUPRC）において高い値を示した。事前分布を用いないCNNでは、Shapley加法exPlanationsおよび共同マスキングが候補部位の予測寄与を支持した。マスキングによるAUROCの低下は、Benjamini-Hochberg（BH）補正済みq < 0.05において、B/Victoriaの10年中6年、B/Yamagataの7年中4年でランダム対照群を上回った。後方視的な有病率ルールは、2018年から25年にかけての15の判定点のうち13点において、世界保健機関（WHO）が推奨するB/Victoriaワクチン株を含むクラスターと一致した。DeepCTS-Bは、IBVの抗原進化に関する検証可能な仮説を生成し、補助的な後方視的ワクチン株評価を支援することで、将来の前向き評価および機能的検証の基盤を提供する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.7554/elife.110877",
+    "title": "Class-wide sequence, structural, and docking-profile diversity of insect odorant receptors and structural specialization of Orco.",
+    "abstract": "Insect olfaction is facilitated by a heterotetrameric odorant receptor-odorant receptor co-receptor (OR-Orco) complex. However, extensive sequence divergence and lineage-specific expansion have complicated large-scale comparisons of OR repertoires across insects. Here, we integrated sequence similarity, structural similarity, and molecular docking to analyze ORs from 115 insect species. OR repertoire size was associated with adult diet, larval diet, and habitat, but not with circadian rhythm. We developed a 'trunk-branch' network framework to classify ORs according to sequence and structural similarity and used large-scale molecular docking to derive comparative docking profiles. Despite marked differences in sequence- and structural-community composition, almost all sampled orders contained ORs assigned to all six docking-profile communities. Holometabolous insects showed higher OR sequence-community diversity than non-holometabolous insects, and docking-profile composition differed between extant lineages whose order-level origins predate or postdate the end-Permian mass extinction. Most notably, we identified a highly conserved extracellular β-sheet in Orco that restricts ligand access to the binding pocket and may contribute to its reduced capacity to bind natural odorants. The emergence of Orco represents a key evolutionary transition from homomeric receptors to heteromeric OR-Orco complexes, and our results suggest that this transition may have been accompanied by pronounced specialization of the extracellular domain and binding pocket. Together, these analyses provide a class-wide framework for comparing insect OR diversity and generate testable hypotheses for future experimental and evolutionary studies.",
+    "journal": "eLife",
+    "doi": "10.7554/elife.110877",
+    "date": "2026-11-03",
+    "authors": "Zhang T, Yang X, Fu Y, Xue W, Zhang Y, Duan S, Yin Y, Guo Y, Gao C, Liu Y, Li G, Xu C, Lu H.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42974913",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13730524",
+    "pmid": "42974913",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 7310,
+    "collected_at": "2026-12-26T21:47:34.289420+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.7554/elife.110877"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a404810e54045976eee509195bf7f7693448c792d650f52043b7e4bbb146fbdd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T02:01:54.288515+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1576f68fb4b5a1d5b22d433dc35778792d477a1824cc18f8980ab28ccb2adb97",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T02:01:54.288515+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "昆虫の嗅覚受容体におけるクラス全体の配列・構造・ドッキングプロファイルの多様性と、Orcoの構造的特殊化",
+    "abstract_ja": "昆虫の嗅覚は、ヘテロ四量体の匂い受容体-匂い受容体共受容体（OR-Orco）複合体によって促進される。しかし、広範な配列の分岐と系統特異的な拡張により、昆虫間におけるORレパートリーの大規模な比較は困難であった。本研究では、配列類似性、構造類似性、および分子ドッキングを統合し、115種の昆虫のORを解析した。ORレパートリーのサイズは、成虫の食性、幼虫の食性、および生息環境と関連していたが、概日リズムとは関連していなかった。我々は、配列および構造類似性に基づいてORを分類するための「トランク・ブランチ」ネットワークフレームワークを開発し、大規模な分子ドッキングを用いて比較ドッキングプロファイルを導出した。配列および構造コミュニティの組成に顕著な差異があったものの、サンプリングしたほぼすべての目に、6つのドッキングプロファイルコミュニティすべてに割り当てられるORが含まれていた。完全変態昆虫は、非完全変態昆虫よりもORの配列コミュニティ多様性が高く、ドッキングプロファイルの組成は、目レベルの起源がペルム紀末の大量絶滅より前または後である現生系統間で異なっていた。特に注目すべきは、Orcoにおいて高度に保存された細胞外βシートを同定したことであり、これはリガンドの結合ポケットへのアクセスを制限し、天然の匂い物質に対する結合能の低下に寄与している可能性がある。Orcoの出現は、ホモマー型受容体からヘテロマー型OR-Orco複合体への重要な進化的移行を表しており、我々の結果は、この移行に細胞外ドメインおよび結合ポケットの顕著な特化が伴った可能性を示唆している。これらの解析を総合すると、昆虫のOR多様性を比較するためのクラス全体のフレームワークが提供され、今後の実験的および進化的研究に向けた検証可能な仮説が導き出される。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article",
+      "research support, n.i.h., extramural"
+    ],
+    "id": "10.1093/nar/gkag1187",
+    "title": "Double combinatorial selection of trans-splicing group I intron ribozymes.",
+    "abstract": "Trans-splicing group I introns are catalytic RNAs (ribozymes) that are based on naturally self-splicing group I introns. They can be designed to splice and reprogram RNAs indicating a disease status, which is of therapeutic interest. A critical factor for trans-splicing efficiency is the sequence of the extended guide sequence (EGS) appended to the Tetrahymena ribozyme 5'-terminus. However, no high-throughput screening methods are available where optimal EGS sequences can be identified from EGS libraries because successful EGSs are not incorporated into the splice products. Here, we introduce Random Barcode Assignment for Double Combinatorial Selection (RABADOCS), a double combinatorial selection strategy that indirectly identifies successful EGSs from a library containing tens of millions of unique randomized EGSs. To demonstrate this method, we optimized the EGS of trans-splicing ribozymes targeting the mutation site G1849U in JAK2-V617F messenger RNA, which is the most common cancer driver mutation in classical BCR-ABL1-negative myeloproliferative neoplasms. The RABADOCS procedure identified 23 candidate EGSs, of which seven showed high in vitro splicing activity, and nine had intermediate activity. In contrast, six randomly chosen EGSs showed no detectable splicing activity. These results confirm RABADOCS' ability to identify EGSs mediating improved trans-splicing activity. We expect that RABADOCS-based optimization will significantly expand the utilization of trans-splicing ribozymes for therapeutic purposes.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1187",
+    "date": "2026-11-01",
+    "authors": "Sarkar D, Leier A, Müller UF.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43073180",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13792846",
+    "pmid": "43073180",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 7348,
+    "collected_at": "2026-12-27T01:29:33.852281+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-27",
+    "related_dois": [
+      "10.1093/nar/gkag1187"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bd70f680078c1f4afd7bd88c39d23b006c83b089d1a4419a9e1d5fb3605b3227",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T02:01:54.288515+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b9ce660a624353239276b1ff3d2c78fdf78b243717b66b6339f4108390100106",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T02:01:54.288515+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "トランススプライシンググループIイントロンリボザイムの二重組合せ選択",
+    "abstract_ja": "トランススプライシング第I群イントロンは、天然の自己スプライシング第I群イントロンを基盤とする触媒性RNA（リボザイム）である。これらは、疾患状態を示すRNAをスプライシングおよびリプログラミングするように設計することが可能であり、治療上の意義を有する。トランススプライシング効率における決定的な要因は、テトラヒメナリボザイムの5'末端に付加される拡張ガイド配列（EGS）の配列である。しかし、成功したEGSはスプライス産物に組み込まれないため、EGSライブラリから最適なEGS配列を同定できるハイスループットスクリーニング法は存在しない。本研究では、数千万個の固有のランダム化EGSを含むライブラリから、成功したEGSを間接的に同定する二重組合せ選択戦略「Random Barcode Assignment for Double Combinatorial Selection（RABADOCS）」を提案する。本手法を実証するため、古典的なBCR-ABL1陰性骨髄増殖性腫瘍において最も一般的ながんドライバー変異であるJAK2-V617FメッセンジャーRNAの変異部位G1849Uを標的としたトランススプライシングリボザイムのEGSを最適化した。RABADOCSの手順により23個の候補EGSが同定され、そのうち7個は高いin vitroスプライシング活性を示し、9個は中程度の活性を示した。対照的に、ランダムに選択した6個のEGSでは検出可能なスプライシング活性は認められなかった。これらの結果は、トランススプライシング活性の向上を媒介するEGSを同定するRABADOCSの能力を裏付けるものである。RABADOCSに基づく最適化により、治療目的におけるトランススプライシングリボザイムの利用が大幅に拡大することが期待される。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1371/journal.pone.0344222",
+    "title": "Weekly sales forecasting using time series decomposition with irregular seasonality: A case study of Sony TV sales in the United States.",
+    "abstract": "In the practice of sales forecasting, alongside high accuracy, simplicity and interpretability are desirable qualities in a predictive model. Here, we use time series decomposition to construct a simple and interpretable forecasting method for weekly sales, taking as a case study the total weekly sales of Sony TV units in the United States. The main challenge is to properly address irregular seasonality arising from the way a year is divided into weeks and from floating holidays and events. As a solution, we propose the concept of 'analogous weeks', a general framework for grouping weeks that are similar according to some criteria, which encodes seasonality and already accounts for calendar effects. By incorporating this notion into the time series decomposition and forecasting, we achieved yearly average percentage errors of less than 10% for the 1-week-ahead forecast and less than 15% for forecast horizons of up to 26 weeks, accuracy levels comparable to or better than those of other established seasonal models, namely Prophet and SARIMAX, particularly at longer forecast horizons.",
+    "journal": "PLOS ONE",
+    "doi": "10.1371/journal.pone.0344222",
+    "date": "2026-11-03",
+    "authors": "Yamashita Rios de Sousa AM, Ando D, Ozaki J, Shida Y, Wu Q, Zheng YY, Zhong Z, Maskawa R, Jiang JJ, Nagayama K, Takayasu H, Takayasu M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42976188",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13730381",
+    "pmid": "42976188",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7306,
+    "collected_at": "2026-12-26T21:47:34.289420+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.1371/journal.pone.0344222"
+    ],
+    "translation": {
+      "title": {
+        "hash": "388ccf592e9488835b35c0f0dd0ce1b5374fccd861433186b9bec3f647f7f34f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T02:01:54.288515+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "df257b09d3c054150abadbe57dca240bbdb0b8292f429f6a53f17fe01b5fc35d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T02:01:54.288515+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "不規則な季節性を伴う時系列分解を用いた週次売上予測：米国におけるソニー製テレビ販売の事例研究",
+    "abstract_ja": "売上予測の実務において、予測モデルに求められる望ましい特性として、高い精度に加え、簡便性と解釈可能性が挙げられる。本稿では、時系列分解を用いて、米国におけるソニー製テレビの週間総販売台数をケーススタディとし、シンプルで解釈しやすい週間売上予測手法を構築する。主な課題は、1年を週単位で区分する方法や、変動する祝日・イベントに起因する不規則な季節性に適切に対処することである。解決策として、ある基準に基づいて類似した週をグループ化する汎用的なフレームワークである「アナロガス・ウィーク（analogous weeks）」という概念を提案する。これは季節性を符号化し、暦の影響をあらかじめ考慮したものである。この概念を時系列分解および予測に組み込むことで、1週間先の予測における年平均誤差率を10%未満に、最大26週間の予測期間における誤差率を15%未満に抑えることに成功した。精度水準は、特に長期の予測期間において、他の確立された季節性モデルであるProphetやSARIMAXと同等、あるいはそれを上回る結果となった。"
   }
 ]
