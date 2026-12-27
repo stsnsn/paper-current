@@ -457696,5 +457696,81 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "LLMの挙動のメカニズム的解釈可能性：サーベイ",
     "abstract_ja": "メカニズム的解釈可能性は、内部計算がいかにして大規模言語モデルの挙動を生み出すかを解明しようとするものであるが、手法や行動領域によって知見は依然として断片的である。本稿では、認識論的、言語的、推論的、安全性、および社会的行動という5つの行動ファミリーにわたる229本の論文を概観する。また、復号可能性から汎化に至るまで、メカニズム的根拠の5つのレベルを区別するフレームワークを提案する。行動横断的な統合により、繰り返し現れるメカニズム、表現と因果的制御の相違、および既存の説明の限界が明らかになる。最後に、計算論的役割、行動間相互作用、およびインタラクティブかつエージェント的な設定への汎化に関する理解の空白を指摘して締めくくる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.20944/preprints202610.2484.v1",
+    "title": "How Well Do Rapid Blood Culture Panel Resistance Targets Predict Laboratory Susceptibility? An Open, Gene-by-Gene Concordance Benchmark of U.S. Clinical Isolates in NCBI Pathogen Detection",
+    "abstract": "Rapid blood culture identification panels report resistance genes (mecA/mecC, vanA/vanB, KPC, NDM, OXA-48-like, VIM, IMP and CTX-M) hours to days before growth-based antimicrobial susceptibility testing (AST) is complete, and laboratories and prescribers act on that early result. We built an open, versioned, isolate-level benchmark that measures how often each panel target predicts the AST result that follows, using public data only. From 26,886 NCBI BioSample records carrying a submitted antibiogram for Staphylococcus aureus, Enterococcus faecalis, Enterococcus faecium and the Enterobacterales, we joined AMRFinderPlus gene calls from NCBI Pathogen Detection, kept U.S. human clinical isolates, mapped genes to panel targets through NCBI’s Reference Gene Hierarchy, and reinterpreted 19,741 isolate-drug MICs and zone diameters against CLSI M100 (35th edition) breakpoints. The benchmark contains 5,168 isolates (731 from blood or other sterile sites). mecA predicted oxacillin or cefoxitin resistance in 215/220 S. aureus (positive predictive value, PPV, 97.7%; 95% CI 94.8%–99.0%), and its absence predicted susceptibility in 329/330 (NPV 99.7%). Any panel carbapenemase predicted resistance to at least one carbapenem in 272/278 Enterobacterales (PPV 97.8%) but to meropenem in only 241/275 (PPV 87.6%), with OXA-48-like and IMP enzymes most often leaving meropenem susceptible. CTX-M predicted ceftriaxone resistance with PPV 97.7% across Enterobacterales, but a CTX-M-negative result was a weak predictor of susceptibility outside E. coli (NPV 94.2% in E. coli, 37.3% in K. pneumoniae complex, and below 10% in chromosomal AmpC species). In a secondary analysis, CTX-M-1-group enzymes conferred ceftazidime resistance in 64.2% of E. coli versus 14.5% for CTX-M-9-group enzymes. vanA predicted vancomycin resistance in 26/29 enterococci; no vanB or mecC was present. All 970 discordant isolate-target pairs are released with a rule-based likely cause; most gene-negative resistant isolates carried a non-panel ESBL or AmpC, a panel carbapenemase, or belonged to a chromosomal AmpC species. The data, gene-to-target crosswalk, discordance collection, code and a public lookup page are openly released for reuse and annual update.",
+    "journal": "",
+    "doi": "10.20944/preprints202610.2484.v1",
+    "date": "2026-10-26",
+    "authors": "Abdulwahab F.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1350740",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "benchmark",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7450,
+    "collected_at": "2026-12-27T16:09:19.866528+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-27",
+    "related_dois": [
+      "10.20944/preprints202610.2484.v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "186522726fc3eab770b2ad18c2f8f75e779083d8a0902716e891151891c0189c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T16:46:14.014415+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "74d8e9d1c7ab4fc1c5e4e6c1b91b1f3a40f48a0d30c3d853a67679129006179d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T16:46:14.014415+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "迅速血液培養パネル耐性標的は、検査室感受性をどの程度予測できるか？NCBI Pathogen Detectionにおける米国臨床分離株のオープンな遺伝子別一致性ベンチマーク",
+    "abstract_ja": "迅速血液培養同定パネルは、増殖ベースの薬剤感受性試験（AST）が完了する数時間から数日前に耐性遺伝子（mecA/mecC、vanA/vanB、KPC、NDM、OXA-48-like、VIM、IMP、CTX-M）を報告し、検査機関や処方医はその早期結果に基づいて対応を行う。我々は、公開データのみを用いて、各パネルターゲットがその後のAST結果をどの程度の頻度で予測できるかを測定する、オープンでバージョン管理された分離株レベルのベンチマークを構築した。Staphylococcus aureus、Enterococcus faecalis、Enterococcus faecium、およびEnterobacteralesの提出済み抗生物質感受性試験結果を含む26,886件のNCBI BioSampleレコードから、NCBI Pathogen DetectionのAMRFinderPlus遺伝子コールを統合し、米国のヒト臨床分離株を保持し、NCBIのReference Gene Hierarchyを通じて遺伝子をパネルターゲットにマッピングし、さらに19,741件の分離株-薬剤MICおよびゾーン径をCLSI M100（第35版）のブレイクポイントに照らして再解釈した。このベンチマークには5,168株の分離株（うち731株は血液またはその他の無菌部位由来）が含まれている。mecAはS. aureus 220株中215株でオキサシリンまたはセフォキシチン耐性を予測し（陽性予測値 PPV 97.7%、95% CI 94.8%–99.0%）、その欠如は330株中329株で感受性を予測した（NPV 99.7%）。パネル内のいずれかのカルバペネマーゼがEnterobacterales 278株中272株で少なくとも1種類のカルバペネム系薬剤への耐性を予測したが（PPV 97.8%）、メロペネムへの耐性を予測したのは275株中241株のみであった（PPV 87.6%）。OXA-48-likeおよびIMP酵素は、最も頻繁にメロペネム感受性を維持していた。CTX-MはEnterobacterales全体でPPV 97.7%でセフトリアキソン耐性を予測したが、E. coli以外の菌種ではCTX-M陰性の結果は感受性の弱い予測因子であった（E. coliでNPV 94.2%、K. pneumoniae complexで37.3%、染色体AmpC種で10%未満）。二次解析において、CTX-M-1群酵素はE. coliの64.2%でセフタジジム耐性を付与したが、CTX-M-9群酵素では14.5%であった。vanAはエンテロコッカス属29株中26株でバンコマイシン耐性を予測し、vanBまたはmecCは検出されなかった。不一致となった970組の分離株-ターゲットペアはすべて、ルールに基づいた推定原因とともに公開されている。遺伝子陰性の耐性分離株の多くは、パネル外のESBLまたはAmpC、パネル内カルバペネマーゼを保有していたか、あるいは染色体AmpC種に属していた。データ、遺伝子-ターゲット・クロスウォーク、不一致コレクション、コード、および公開ルックアップページは、再利用および年次更新のためにオープンに公開されている。"
   }
 ]
