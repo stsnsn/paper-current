@@ -458086,5 +458086,238 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ロバストな特徴学習を備えたドメイン一般化マルチスケールアテンション残差ネットワークによる環境横断的WiFi CSIジェスチャー認識",
     "abstract_ja": "要旨  WiFiチャネル状態情報（CSI）は、手や身体の動きによって誘発される無線信号の変化を記録するものであり、実用的かつ非接触なジェスチャー認識手法を提供する。環境変化、マルチパス伝搬、および信号状況がCSIパターンに影響を及ぼす可能性があり、多様な屋内環境において一貫した検出を実現することは困難である。本論文では、頑健な特徴学習型ドメイン汎用マルチスケールアテンション残差ネットワークを用いることで、あらゆる環境で動作するWiFi CSIジェスチャー認識フレームワークを提案する。本フレームワークは、時間およびサブキャリアにわたるCSI振幅の変動を利用して、さまざまな動作に関連する有意なパターンを識別する。Stable Field マルチスケール畳み込みを用いてジェスチャーの多様な解像度を捕捉し、チャネルアテンションおよび空間アテンションを用いて、最も重要な特徴に集中するようにネットワークを学習させる。残差接続により、安定したモデル学習と効果的な特徴学習の双方がサポートされる。学習済みおよび未知の状況の両方で性能を評価し、本実験では5つのジェスチャークラスを考慮した。頑健なドメインにおける検証および学習結果は、一貫した認識性能と連続的な収束を示している。Stable Field 未見のテスト環境における本フレームワークの認識精度は86%であり、2つの学習ドメインではそれぞれ94%および91%であった。t-SNE画像はさらにジェスチャークラス間の顕著な差異を浮き彫りにしており、学習された特徴が異なる環境にさらされてもその独自性を維持することを示唆している。Stable Field アブレーション研究によれば、各構成要素が全体的な精度向上に寄与している。例えば、マルチスケール畳み込みの使用により精度は72%から79%に向上し、チャネル/空間アテンションにより82%に向上し、フレームワーク全体では86%に向上した。Stable Field これらの知見は、屋内環境が絶えず変化する場合であっても、提案手法がWiFi CSIに基づいてジェスチャーを信頼性高く、かつ頑健に認識できることを示している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11140378/v1",
+    "title": "Medical students’ attitudes towards the use of video consultations in clinical genetics: A mixed-method study",
+    "abstract": "Abstract  Background  Video consultations are increasingly used across medical specialties, including clinical genetics. However, little is known about medical students’ attitudes towards video consultations in this setting. This study aimed to explore medical students’ attitudes towards video consultations in clinical genetics and whether these attitudes changed following participation in a video consultation. Methods  A mixed-methods study was conducted among sixth-semester medical students at the University of Copenhagen participating in a voluntary course in telemedicine. The course consisted of pre-reading and observation of a real-life video consultation in clinical genetics. Study participants completed questionnaires before and after the course. Qualitative data were collected through focus group interviews and analyzed using systematic text condensation, while quantitative data were analyzed descriptively. Results  A total of 11 medical students participated in the study. Prior to the intervention, attitudes towards video consultations were generally neutral to moderately positive. Following participation, students reported high satisfaction with the video consultation and generally positive experiences. Only minor changes were observed between pre- and post-intervention questionnaire responses. Qualitative analysis identified five themes relating to students’ experiences of video consultations, including overall impressions, technological aspects, patient-related advantages, competencies required for effective video consultations, and the implications of digitalization for future medical practice. Conclusions  Medical students generally viewed video consultations in clinical genetics positively, although participation in a single consultation appeared to have limited impact on their overall attitudes. The findings suggest that video consultations may provide a relevant educational experience and highlight the importance of exposing medical students to telemedicine as part of their medical education.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11140378/v1",
+    "date": "2026-11-03",
+    "authors": "Agha AT, Diness BR, Ostergaard E.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1356083",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "genetic",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "genetic",
+          "method"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7313,
+    "collected_at": "2026-12-26T21:47:34.289420+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.21203/rs.3.rs-11140378/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1e7f23c144cfc7aacb88f251d47d869f9e4cc268f984989e6255bac32217a4c1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T02:08:22.485952+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ccd0fb5b8198ed6c27c07ac8b8409577bdb1f9cf0aca68efd71d362801997f97",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T02:08:22.485952+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "臨床遺伝学におけるビデオ診療の利用に対する医学生の意識：混合研究法による検討",
+    "abstract_ja": "要旨  背景  ビデオ診療は、臨床遺伝学を含むさまざまな診療科でますます活用されるようになっている。しかし、このような環境におけるビデオ診療に対する医学生の意識については、ほとんど明らかになっていない。本研究は、臨床遺伝学におけるビデオ診療に対する医学生の意識を調査し、ビデオ診療への参加によってその意識が変化するかどうかを検証することを目的とした。方法  コペンハーゲン大学の第6セメスターの医学生を対象に、遠隔医療の任意受講コースにおいて混合研究法を実施した。本コースは、事前読本と、臨床遺伝学における実際のビデオ診療の観察で構成されていた。研究参加者は、コースの前後でアンケートに回答した。質的データはフォーカスグループインタビューを通じて収集し、系統的テキスト凝縮法を用いて分析し、量的データは記述的に分析した。結果  計11名の医学生が本研究に参加した。介入前、ビデオ診療に対する意識は概ね中立的から中程度に肯定的であった。参加後、学生はビデオ診療に高い満足度を示し、概ね肯定的な経験をしたと報告した。介入前後のアンケート回答において、わずかな変化しか認められなかった。質的分析により、学生のビデオ診療体験に関する5つのテーマが特定された。それらには、全体的な印象、技術的側面、患者に関連する利点、効果的なビデオ診療に必要な能力、および今後の医療実践におけるデジタル化の影響が含まれていた。結論  医学生は一般的に、臨床遺伝学におけるビデオ診療を肯定的に捉えていたが、1回の診療への参加が全体的な意識に与えた影響は限定的であったようである。本知見は、ビデオ診療が有意義な教育的体験となり得ることを示唆しており、医学教育の一環として医学生に遠隔医療に触れさせることの重要性を浮き彫りにしている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11528642/v1",
+    "title": "A computational method based on Bicubic spline Interpolation for (2+1) dimensional Sobolev and generalize BBMB models",
+    "abstract": "Abstract  This paper presents a computational study of the two-dimensional Sobolev and nonlinear generalized Benjamin-Bona-Mahony-Burgers (NGBBMB) equations, which arise in fluid-flow and wave-propagation models. An efficient numerical method based on bicubic spline interpolation is proposed to approximate their solutions. Becouse of two spatial and time variables, first we descritize temporal part using finite difference approche while spatial part is approximated by bicu-bic spline technique. With this strategy, two-dimensional PDEs are transformed into systems of algebraic equations, and a collocation approach is employed to determine the spline coefficients. The numerical results demonstrate that the (1+2) dimensional bicubic spline method is robust and efficient for solving two-dimensional linear and nonlinear PDEs. The L2 and L∞ norms are computed to validate the proposed scheme, confirming its accuracy and effectiveness. The graphical solution profiles demonstrate close agreement between the exact and approximate solutions for all considered problems. MSC Classification: 65D07 , 65M06 , 35G20",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11528642/v1",
+    "date": "2026-11-02",
+    "authors": "Arifeen SU.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1355484",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "method"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7321,
+    "collected_at": "2026-12-26T21:47:34.289420+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.21203/rs.3.rs-11528642/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ba508dff1b75d1cec8677b15c219e1fbd3b0f99c52e9cf207fdd900621db5c00",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T02:08:22.485952+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2968e6f485ecb4075acbc33c6798ecc0978d355259d2ecb2ce90ca768c1c44e5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T02:08:22.485952+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "(2+1)次元ソボレフおよび一般化BBMBモデルに対するBicubicスプライン補間に基づく計算手法",
+    "abstract_ja": "要旨  本論文では、流体流動および波動伝播モデルにおいて現れる2次元ソボレフ方程式および非線形一般化ベンジャミン・ボナ・マホーニー・バーガーズ（NGBBMB）方程式に関する計算的研究を行う。これらの解を近似するため、双3次スプライン補間に基づく効率的な数値手法を提案する。空間変数と時間変数が2つあるため、まず時間部分を有限差分法を用いて記述し、空間部分は双3次スプライン法によって近似する。この戦略により、2次元偏微分方程式は代数方程式系へと変換され、スプライン係数の決定にはコロケーション法が採用される。数値結果から、(1+2)次元双3次スプライン法が、2次元線形および非線形偏微分方程式の解法として頑健かつ効率的であることが示された。提案手法の妥当性を検証するためにL2およびL∞ノルムを算出し、その精度と有効性を確認した。グラフによる解プロファイルからは、検討したすべての問題において、厳密解と近似解が密接に一致していることが示された。MSC分類：65D07 , 65M06 , 35G20"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11231752/v1",
+    "title": "New Exact Solutions of a Variable-Coefficient (2+1)-Dimensional Kadomtsev- Petviashvili Equation Using a Combination of Lie Symmetry Analysis and the Generalized Expansion Method",
+    "abstract": "Abstract  In this paper, we apply the variable-coefficient (2 + 1)-dimensional Kadomtsev-Petviashvili (vcKP) equation by using a combination of Lie symmetry analysis and the generalized expansion method. First, by using the method of Lie symmetry analysis, three similarity transformations associated with three Lie symmetry generators are obtained, which reduce the original equation into three different (1 + 1)-dimensional nonlinear evolution equations. These reduced equations are then solved analytically by the Generalized Expansion Method (GEM). During the solution process, different admissible classes of the variable coefficients are obtained in a natural way without any a priori assumptions about their forms. The resulting classification establishes the correspondence between the chosen Lie symmetry generators, their similarity transformations, and the corresponding classes of variable coefficients. Based on this classification, several families of exact solutions are derived, including bright solitons, dark solitons, kink-like solitary waves, double-dark solitons, M-shaped bright solitons, and singular periodic solitons. The influence of the variable coefficients on the wave structures is analyzed, and the dynamical behavior of the obtained solutions is illustrated through two-dimensional, three-dimensional, and contour plots.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11231752/v1",
+    "date": "2026-11-02",
+    "authors": "Abo-Eleneen AS, El-Kalla IL, El-Shazly ES.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1355245",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 7322,
+    "collected_at": "2026-12-26T21:47:34.289420+00:00",
+    "collected_date": "2026-12-27",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-26",
+    "related_dois": [
+      "10.21203/rs.3.rs-11231752/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "402bf9ba335865ad92087c73db1216c1fde441325efd33f38229272d63e88fcd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T02:08:22.485952+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "80f21fb182e703aa0b4c4211b7bca874dccb467f33c03e72344d337504eda125",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T02:08:22.485952+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "リー対称性解析と一般化展開法の組み合わせを用いた可変係数(2+1)次元カドムツェフ＝ペトヴィアシュヴィリ方程式の新たな厳密解",
+    "abstract_ja": "要旨  本論文では、リー対称性解析と一般化展開法を組み合わせて、可変係数（2 + 1）次元のカドムツェフ＝ペトヴィアシュヴィリ（vcKP）方程式を適用する。まず、リー対称性解析法を用いて、3つのリー対称性生成元に対応する3つの相似変換を導出し、元の方程式を3つの異なる（1 + 1）次元非線形発展方程式へと簡約する。これらの簡約方程式を、一般化展開法（GEM）によって解析的に解く。解法の過程において、変数係数の形式に関する事前の仮定を一切設けることなく、異なる許容類を自然な形で得る。得られた分類により、選択したリー対称性生成元、その相似変換、および対応する変数係数の類との対応関係が確立される。この分類に基づき、ブライトソリトン、ダークソリトン、キンク様孤立波、ダブルダークソリトン、M字型ブライトソリトン、および特異周期ソリトンを含む、いくつかの厳密解族を導出する。変数係数が波動構造に及ぼす影響を解析し、得られた解の力学的挙動を2次元、3次元、および等値線図を用いて示す。"
   }
 ]
