@@ -459003,5 +459003,157 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "急性脳卒中における血中尿素窒素／アルブミン比およびC反応性蛋白／アルブミン比の予後的価値：確立された臨床的・放射線学的予測因子との比較：単一施設後方視的コホート研究",
     "abstract_ja": "要旨  背景  血中尿素窒素／アルブミン比（BAR）およびC反応性蛋白／アルブミン比（CAR）は、急性脳卒中における簡便に利用可能な予後バイオマーカーである。本研究では、虚血性および出血性脳卒中におけるこれらと院内死亡率との関連を評価し、確立された臨床的・放射線学的予測因子との判別能を比較した。方法  本単施設後方視的研究には、2020年1月から2025年1月までに急性脳卒中を発症した成人736例（虚血性脳卒中582例、出血性脳卒中154例）が組み入れられた。入院時のBARおよびCARは、ルーチンの臨床検査値から算出した。院内死亡率の予後性能は、受信者動作特性解析、DeLong検定、および多変数ロジスティック回帰を用いて評価した。内部検証には1,000件のブートストラップ再標本を用いた。感度解析により、脳卒中型別および主要併存疾患による調整後の相互作用を評価した。結果  全体として、148例（20.1%）が入院中に死亡した。CARは、全体コホート（AUC 0.598）および虚血性脳卒中サブグループ（AUC 0.648）において中程度の判別能を示した一方、BARは出血性脳卒中においてAUC 0.631であった。確立された予測因子はより強い判別能を示し、これには病変体積（全体AUC 0.890、出血性脳卒中AUC 0.895）、米国国立衛生研究所脳卒中スケール（NIHSS）スコア（全体AUC 0.856）、および脳内出血（ICH）スコア（出血性脳卒中AUC 0.881）が含まれていた。CARは、全体コホート（OR 1.03; 95% CI 1.00–1.05; p = 0.032）および虚血性脳卒中サブグループ（OR 1.03; 95% CI 1.00–1.06; p = 0.047）において死亡率と中程度の関連が認められたが、BARは死亡率と独立した関連を示さなかった。主要モデルの楽観度補正後AUCは、全体で0.909、虚血性脳卒中で0.884、出血性脳卒中で0.931であった。バイオマーカーと脳卒中型との相互作用は有意ではなく、より複雑な感度モデルを用いても判別能は向上しなかった。結論  BARおよびCARは、確立された神経学的重症度スコアや画像ベースの予測因子と比較して、単独の判別能は限定的であった。CARは院内死亡率と独立した中程度の関連を維持したが、BARは多変数調整後も有意性を維持しなかった。これらのバイオマーカーは、代替的なものではなく、相補的な予後情報を提供し得る。ルーチンの臨床利用に先立ち、外部検証が必要である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.64898/2026.10.20.26366028",
+    "title": "Non-generative readout with few-label calibration versus LoRA fine-tuning of a large language model for ASA physical status classification: accuracy, speed, cost and label efficiency in three data sources",
+    "abstract": "Background  The American Society of Anesthesiologists Physical Status (ASA-PS) class underpins perioperative risk communication, but its assignment is subjective. Generative large language models (LLMs) are slow and costly, and LoRA fine-tuning needs site-specific labels and a separately maintained adapter for every site. Non-generative decision models return option probabilities in one forward pass, but their comparison with LoRA in anesthesia, and the number of local labels they need, is unstudied. Objective  To compare, on one open base model, generative zero-shot prompting, a non-generative readout, the readout with cutpoint calibration on a few local labels, and task LoRA for four-class ASA-PS (I, II, III, IV–V) in accuracy, speed and label requirement. Methods  Retrospective study, not preregistered. MOVER (57,473 operations) was the development source, the local hospital’s 2025–2026 operations (n = 2,753) the temporally external validation set, and VitalDB (n = 6,242) a second site. The base model was Qwen3.5-9B; input was preoperative structured variables (T1) or T1 plus diagnosis text (T2). The primary metric was quadratic-weighted κ against each site’s recorded ASA class, with patient-level cluster-bootstrap intervals; the non-inferiority margin was 0.05. Cost means tokens and GPU time. Results  In the local validation set the readout reached κ = 0.460 versus 0.227 for generative zero-shot prompting with a requested rationale (difference +0.234, 95 Conclusions  The non-generative readout needs no training and ran about 64 times faster than generative prompting with a rationale. A few hundred local labels bring it close to LoRA in κ without training and storing a per-site adapter, although κ of 0.52–0.58 is not evidence of human-level performance. LoRA keeps a higher κ once several hundred or more labels are available, and higher exact agreement. Non-inferiority holds for the prespecified analyses and sits at the margin in stricter sensitivity analyses, so it should be read as conditional.",
+    "journal": "",
+    "doi": "10.64898/2026.10.20.26366028",
+    "date": "2026-10-22",
+    "authors": "Shi Y, Wang Y, Simayi A, Qu L, Xu G.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1348372",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "classification",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "classification",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7495,
+    "collected_at": "2026-12-27T20:40:28.145914+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-27",
+    "related_dois": [
+      "10.64898/2026.10.20.26366028"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6bd12653d8989f497125b5510e20328a46d1867f193562216639e4b96c39b021",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:27:07.834447+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "cb8ae3967b94d917d2ffda0330f13f16b48e5bddfde42dc2f66318cce9675690",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:27:07.834447+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ASA身体状態分類における、少数ラベル較正を用いた非生成型リードアウトと大規模言語モデルのLoRAファインチューニングの比較：3つのデータソースにおける精度、速度、コスト、およびラベル効率",
+    "abstract_ja": "背景  米国麻酔科学会の身体状態（ASA-PS）クラスは周術期のリスクコミュニケーションの基盤となっているが、その判定は主観的である。生成型大規模言語モデル（LLM）は処理速度が遅くコストも高く、またLoRAのファインチューニングには施設固有のラベルと、施設ごとに個別に管理するアダプターが必要となる。非生成型の意思決定モデルは、1回のフォワードパスで選択肢の確率を返すが、麻酔におけるLoRAとの比較や、必要となるローカルラベルの数については研究されていない。目的  単一のオープンベースモデルを用い、生成型ゼロショットプロンプティング、非生成型リードアウト、少数のローカルラベルを用いたカットポイント較正付きリードアウト、およびタスクLoRAを、4クラスのASA-PS（I, II, III, IV–V）について、精度、速度、およびラベル要件の観点から比較することである。方法  事前登録なしの回顧的研究。MOVER（57,473例）を開発ソースとし、当該病院の2025–2026年の手術例（n = 2,753）を時間的に外部の検証セットとし、VitalDB（n = 6,242）を第2の施設とした。ベースモデルはQwen3.5-9Bとし、入力には術前の構造化変数（T1）またはT1と診断テキストの組み合わせ（T2）を用いた。主要評価指標は、各施設で記録されたASAクラスに対する二次重み付きκであり、患者レベルのクラスターブートストラップ区間を併記した。非劣性マージンは0.05とした。コストはトークン数とGPU時間とした。結果  ローカル検証セットにおいて、リードアウトのκは0.460に達したのに対し、根拠を求めた生成型ゼロショットプロンプティングでは0.227であった（差 +0.234, 95）。結論  非生成型リードアウトは学習を必要とせず、根拠を伴う生成型プロンプティングよりも約64倍高速に動作した。数百個のローカルラベルがあれば、学習や施設ごとのアダプターの保存なしにκにおいてLoRAに近い水準に達するが、κが0.52–0.58であることは人間レベルの性能を示す証拠ではない。数百個以上のラベルが利用可能になると、LoRAはより高いκを維持し、より高い厳密な一致率を示す。事前に規定した解析では非劣性が維持されており、より厳格な感度分析では境界域にあるため、本結果は条件付きとして解釈されるべきである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11446615/v1",
+    "title": "FORGE: A Framework for Orchestrated Role-based Generation in Education",
+    "abstract": "Abstract  Research on generative AI in higher education has concentrated on students as users, while how instructors collaborate with AI on course materials remains underexamined. Without a framework for that collaboration, workflows remain improvised and prompting habits rarely transfer between instructors or deliverables. We introduce the Framework for Orchestrated Role-based Generation in Education (FORGE). FORGE specifies which roles to orchestrate, how those roles change as a material moves from requirements capture through generation to verification, and which interaction parameters vary with the material. It defines seven dimensions and four roles: Reader, Writer, Critic, and Orchestrator. Developed under design science research and grounded in distributed cognition and systems engineering process models, FORGE was evaluated through two retrospective case studies, a convergent exam and a divergent term project specification, in one undergraduate information systems engineering course. All 142 instructor prompts, 95 for the exam and 47 for the term project, were classified on four measures, including what each requested and how it was framed, whether to seek judgment or direct execution. That framing, which FORGE calls interaction style, is a parameter rarely examined. Under the same architecture, the cases produced different collaboration profiles: 26\\% of term project prompts sought judgment and 23\\% requested new content, compared to 4\\% and 6\\% of exam prompts. In each case, the instructor directed the AI, and the AI asked questions in return. Seven guidelines drawn from both cases turn improvised collaboration into practice an instructor can describe and carry to the next deliverable.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11446615/v1",
+    "date": "2026-10-22",
+    "authors": "Gonzalez E, Grogan PT.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1348035",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7496,
+    "collected_at": "2026-12-27T20:40:28.145914+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-27",
+    "related_dois": [
+      "10.21203/rs.3.rs-11446615/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e48d2511bfb9bfb99cf649de3076626db461357e46e57f4250a3e604d2deb188",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:27:07.834447+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "91721a450c465e051a0cca912c2d2cd25c9fb1b34443f75095eda438a583c280",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:27:07.834447+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "FORGE: 教育におけるオーケストレーション型ロールベース生成のためのフレームワーク",
+    "abstract_ja": "要旨　高等教育における生成AI研究は、利用者としての学生に焦点を当ててきた一方で、教員がコース教材においてどのようにAIと連携するかについては十分に検討されてこなかった。こうした連携のためのフレームワークが存在しないため、ワークフローは場当たり的なままであり、教員間や成果物間でプロンプトの習慣が引き継がれることは稀である。本稿では、「教育におけるオーケストレーション型ロールベース生成フレームワーク（Framework for Orchestrated Role-based Generation in Education: FORGE）」を提案する。FORGEは、どのロールをオーケストレーションすべきか、教材が要件定義から生成、検証へと進む過程でそれらのロールがどのように変化するか、そして教材に応じてどのインタラクション・パラメータが変化するかを規定する。また、「読者（Reader）」「執筆者（Writer）」「批評家（Critic）」「オーケストレーター（Orchestrator）」という7つの次元と4つのロールを定義する。デザインサイエンス研究の下で開発され、分散認知およびシステムエンジニアリングのプロセスモデルに根ざしたFORGEは、学部レベルの情報システム工学の1コースにおいて、2つの回顧的ケーススタディ（収束型試験と発散型学期プロジェクト仕様）を通じて評価された。全142件の教員プロンプト（試験用95件、学期プロジェクト用47件）は、それぞれ何を求めているかとそのフレーミング、および判断を求めるか直接的な実行を求めるかという4つの指標に基づいて分類された。FORGEが「インタラクション・スタイル」と呼ぶこのフレーミングは、滅多に検討されることのないパラメータである。同一のアーキテクチャの下で、ケースによって異なる連携プロファイルが得られた。学期プロジェクトのプロンプトでは26\\%が判断を求め、23\\%が新規コンテンツを要求したのに対し、試験のプロンプトではそれぞれ4\\%と6\\%であった。いずれのケースにおいても、教員がAIを指示し、AIがそれに応答して質問を行った。両ケースから導き出された7つのガイドラインは、場当たり的な連携を、教員が記述し、次の成果物へと引き継げる実践へと変えるものである。"
   }
 ]
