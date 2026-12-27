@@ -6,79 +6,6 @@ window.PAPER_DATA = {
     "addition_tracking_since": "2026-11-08T16:41:37.586944+09:00",
     "addition_history": [
       {
-        "at": "2026-12-25T15:47:00.009908+09:00",
-        "papers": [
-          {
-            "id": "10.64898/2026.12.22.776200",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/bioinformatics/btag959",
-            "preprint": false
-          },
-          {
-            "id": "10.12688/wellcomeopenres.28324.1",
-            "preprint": true
-          },
-          {
-            "id": "10.1038/s41467-026-78948-1",
-            "preprint": false
-          },
-          {
-            "id": "10.1038/s41467-026-79316-9",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.22.775581",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/bioinformatics/btag964",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.22.776216",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.17.774737",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/bioinformatics/btag963",
-            "preprint": false
-          },
-          {
-            "id": "10.1038/s41467-026-78559-w",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.22.776304",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.21.775964",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/bioinformatics/btag955",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bioinformatics/btag947",
-            "preprint": false
-          },
-          {
-            "id": "10.64898/2026.12.22.776276",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/bioinformatics/btag957",
-            "preprint": false
-          }
-        ]
-      },
-      {
         "at": "2026-12-25T23:18:51.548840+09:00",
         "papers": [
           {
@@ -507,25 +434,39 @@ window.PAPER_DATA = {
             "preprint": true
           }
         ]
+      },
+      {
+        "at": "2026-12-27T18:24:57.324907+09:00",
+        "papers": [
+          {
+            "id": "10.1126/sciadv.aef5674",
+            "preprint": false
+          },
+          {
+            "id": "10.1073/pnas.2617950123",
+            "preprint": false
+          },
+          {
+            "id": "10.1016/j.isci.2026.118032",
+            "preprint": false
+          },
+          {
+            "id": "10.1038/s42003-026-11038-6",
+            "preprint": false
+          }
+        ]
       }
     ],
     "date": "2026-12-21",
     "publication_mode": "daily",
-    "updated_at": "2026-12-27T11:10:52.912829+09:00",
-    "daily_updated_at": "2026-12-27T11:10:52.912829+09:00",
+    "updated_at": "2026-12-27T18:24:57.324907+09:00",
+    "daily_updated_at": "2026-12-27T18:24:57.324907+09:00",
     "week_ends_at": "2026-12-28T00:00:00+09:00",
     "added_ids": [
-      "10.1093/bib/bbag664",
-      "10.21203/rs.3.rs-11140378/v1",
-      "10.21203/rs.3.rs-11571996/v1",
-      "10.21203/rs.3.rs-11231752/v1",
-      "10.1093/nar/gkag1187",
-      "10.21203/rs.3.rs-11206695/v1",
-      "10.1073/pnas.2612667123",
-      "10.7554/elife.110877",
-      "10.1371/journal.pone.0344222",
-      "10.1093/bib/bbag697",
-      "10.21203/rs.3.rs-11528642/v1"
+      "10.1126/sciadv.aef5674",
+      "10.1073/pnas.2617950123",
+      "10.1016/j.isci.2026.118032",
+      "10.1038/s42003-026-11038-6"
     ],
     "added_date": "2026-12-27"
   },
@@ -26803,6 +26744,349 @@ window.PAPER_DATA = {
         "Seizure",
         "FEMS Microbiology Reviews"
       ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC bioinformatics",
+          "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1126/sciadv.aef5674",
+      "title": "General prediction of T cell receptor antigen specificity from sequence using AlphaFold 3.",
+      "abstract": "The major histocompatibility complex (MHC):peptide:T cell receptor (TCR) complex is the most diverse trimolecular interface known in nature and a key trigger for adaptive immunity. TCRs are now routinely sequenced at scale; however, decoding their specificity for antigens remains a bottleneck. While in silico approaches have advanced considerably, none enables prediction against \"unseen\" epitopes, limiting their applicability to a tiny fraction of cases. Here, we show that AlphaFold 3 (AF3) predicts the structures of MHC:peptide:TCR triads with unprecedented accuracy. By applying AF3 to >9000 TCRs mapped to >1000 distinct epitopes restricted by >70 MHC class I/II alleles, we identify features that distinguish cognate triads from controls. The resulting model achieves median areas under the curve of 0.81 to 0.92 on validation triads unseen by AF3 or during feature selection. Our results reveal that generalized prediction of TCR specificity from sequence is possible, with the potential to greatly accelerate the decoding of immune responses.",
+      "journal": "Science Advances",
+      "doi": "10.1126/sciadv.aef5674",
+      "date": "2026-10-30",
+      "authors": "Woods LJ, Neff B, Lahouel K, Goursaud A, Mulazimoglu M, Bates K, Tomasetti C, Altin JA.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/MED/42962028",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13721978",
+      "pmid": "42962028",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "gene",
+          "prediction",
+          "sequence"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "gene",
+            "prediction",
+            "sequence"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 7413,
+      "collected_at": "2026-12-27T08:48:03.048416+00:00",
+      "collected_date": "2026-12-27",
+      "sources": [
+        "Europe PMC bioinformatics"
+      ],
+      "first_seen": "2026-12-27",
+      "related_dois": [
+        "10.1126/sciadv.aef5674"
+      ],
+      "translation": {
+        "title": {
+          "hash": "cf6ef04d0f1e7e5511fb0d5465441e041995357fc985c3c210b3bfd3503039b4",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-27T09:21:29.769434+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "9e7047584ed3ed369b99e3e13d37e38cc86f505382d7e8a4908f2c9615d20161",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-27T09:21:29.769434+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "AlphaFold 3を用いた配列からのT細胞受容体抗原特異性の汎用的予測",
+      "abstract_ja": "主要組織適合性複合体（MHC）：ペプチド：T細胞受容体（TCR）複合体は、自然界で知られている中で最も多様な三分子界面であり、獲得免疫の重要なトリガーである。現在、TCRは日常的に大規模にシーケンシングされているが、抗原に対する特異性の解読は依然としてボトルネックとなっている。in silicoアプローチは著しく進展しているものの、「未知の」エピトープに対する予測を可能にするものはなく、その適用範囲はごく一部の症例に限定されている。本研究では、AlphaFold 3（AF3）がMHC：ペプチド：TCR三量体の構造を前例のない精度で予測することを示す。70種類以上のMHCクラスI/IIアレルによって制限される1,000種類以上の固有のエピトープにマッピングされた9,000種類以上のTCRにAF3を適用することで、コグネイト三量体をコントロールから区別する特徴を同定した。得られたモデルは、AF3が未認識の検証用三量体または特徴選択時の検証において、曲線下面積の中央値が0.81～0.92を達成した。我々の結果は、配列からのTCR特異性の汎用的な予測が可能であり、免疫応答の解読を大幅に加速させる可能性があることを明らかにしている。",
+      "answer_journal": "Science Advances",
+      "question_type": "published",
+      "options": [
+        "Journal of the Formosan Medical Association = Taiwan yi zhi",
+        "Science Advances",
+        "Physical chemistry chemical physics : PCCP",
+        "Trends in immunology"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC bioinformatics",
+          "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1073/pnas.2617950123",
+      "title": "Multiscale Brownian dynamics simulations reveal effects of macromolecular crowding on protein-ligand association.",
+      "abstract": "Macromolecular crowding is known to influence the diffusive, binding, kinetic, and equilibrium properties of proteins in a range of environments such as occur inside biological cells or in highly concentrated solutions of protein therapeutics. However a quantitative understanding of the effects of macromolecular crowding on the rates of protein-small molecule binding is lacking. Here, we present an adaptive model to simulate the association of two solutes in a macromolecularly crowded environment using Brownian dynamics and to compute the corresponding bimolecular association rate constant. The adaptive model represents interactions with atomistic detail for short-range crowder-noncrowder interactions, while using a coarse-grained approach for long-range crowder-noncrowder interactions and all crowder-crowder interactions. This multiscale approach is integrated in the Simulation of Diffusional Association (SDA) software for Brownian dynamics simulation of biomolecular diffusion. We applied this model to compute the rates of association for two contrasting protein-small molecule inhibitor complexes in environments varying in macromolecular crowder type and density, and we used Markov State modeling of the encounter trajectories to analyze the binding pathways. The results reveal competing effects: While the presence of the crowders can hinder ligand binding by reducing the translational diffusion rates of the solutes and obstructing the protein binding sites, crowders can also enhance the bimolecular association rate by other mechanisms, including channeling and the caging effect.",
+      "journal": "PNAS",
+      "doi": "10.1073/pnas.2617950123",
+      "date": "2026-10-30",
+      "authors": "Beccaria R, Muñiz-Chicharro A, Wade RC.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/MED/42961935",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13732080",
+      "pmid": "42961935",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "protein",
+          "simulation"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "protein",
+            "simulation"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 7414,
+      "collected_at": "2026-12-27T08:48:03.048416+00:00",
+      "collected_date": "2026-12-27",
+      "sources": [
+        "Europe PMC bioinformatics"
+      ],
+      "first_seen": "2026-12-27",
+      "related_dois": [
+        "10.1073/pnas.2617950123"
+      ],
+      "translation": {
+        "title": {
+          "hash": "ce579fc99c90ae67d1d28634f10dc674c7efcac5b260e67d4c3b9040028c0e34",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-27T09:21:29.769434+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "38499b10eba89fe841dba9edfd91a5f4fc461b8b50d174b3484e1e8fd0e0c4e5",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-27T09:21:29.769434+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "マルチスケールブラウン動力学シミュレーションにより、高分子のクラウディングがタンパク質－リガンド会合に及ぼす影響が明らかになった。",
+      "abstract_ja": "高分子クラウディングは、生細胞内やタンパク質治療薬の高濃度溶液など、さまざまな環境において、タンパク質の拡散特性、結合特性、速度論的特性、および平衡特性に影響を及ぼすことが知られている。しかし、高分子クラウディングがタンパク質と低分子の結合速度に及ぼす影響について、定量的な理解は不十分である。本研究では、ブラウン動力学を用いて高分子クラウディング環境における2つの溶質の会合をシミュレートし、対応する二分子会合速度定数を算出するための適応型モデルを提案する。この適応型モデルは、短距離のクラウダー・非クラウダー間相互作用については原子レベルの詳細さで相互作用を表現する一方、長距離のクラウダー・非クラウダー間相互作用およびすべてのクラウダー・クラウダー間相互作用については粗視化アプローチを採用する。このマルチスケールアプローチは、生体分子拡散のブラウン動力学シミュレーションを行うSimulation of Diffusional Association (SDA) ソフトウェアに組み込まれている。本モデルを適用し、高分子クラウダーの種類および密度が異なる環境における、対照的な2つのタンパク質・低分子阻害剤複合体の会合速度を算出するとともに、遭遇軌跡のマルコフ状態モデリングを用いて結合経路を解析した。その結果、相反する効果が明らかになった。すなわち、クラウダーの存在は、溶質の並進拡散速度を低下させタンパク質結合部位を閉塞させることでリガンド結合を妨げる一方で、チャネリングやケージング効果を含む他のメカニズムによって、二分子会合速度を増大させることもある。",
+      "answer_journal": "PNAS",
+      "question_type": "published",
+      "options": [
+        "Molecular & cellular proteomics : MCP",
+        "Medical and veterinary entomology",
+        "Plant diversity",
+        "PNAS"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC bioinformatics",
+          "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "journal article"
+      ],
+      "id": "10.1016/j.isci.2026.118032",
+      "title": "Extending digital biology: Bacterial survival and morphological heterogeneity under antibiotic stress.",
+      "abstract": "Bacterial morphology is modified by antibiotic stress depending on the antibiotic mechanism of action, while changes in morphology can contribute to cell survival. Here we present a workflow that generates morphological signatures for the progeny of individual bacterial cells across 168 antibiotic conditions. The workflow uses stationary microfluidic droplets to encapsulate and grow bacteria and confocal microscopy to image the droplet content. A custom image analysis pipeline labels morphologies in a subset of images to train a neural network. The network yields multidimensional morphological signatures from 82,000 droplets, showing the co-existence of different morphologies even for the progeny of individual cells. The signatures differ with antibiotic type and concentration, providing a way to distinguish antibiotics by their mode of action. Combined with digital detection of bacterial survival within droplets, this workflow provides a quantitative platform to investigate antibiotic resistance and identify the antimicrobial activity of unknown compounds.",
+      "journal": "iScience",
+      "doi": "10.1016/j.isci.2026.118032",
+      "date": "2026-10-31",
+      "authors": "Maikranz E, Aristov A, Le Quellec L, Baroud CN.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43001219",
+      "preprint": false,
+      "review": false,
+      "pmcid": "",
+      "pmid": "43001219",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "bacterial",
+          "gene",
+          "workflow"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "gene",
+            "workflow"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 7406,
+      "collected_at": "2026-12-27T08:48:03.048416+00:00",
+      "collected_date": "2026-12-27",
+      "sources": [
+        "Europe PMC bioinformatics"
+      ],
+      "first_seen": "2026-12-27",
+      "related_dois": [
+        "10.1016/j.isci.2026.118032"
+      ],
+      "translation": {
+        "title": {
+          "hash": "1c28404734c161fcf49a08b65e6f58c55344b1d6038985f279efe07f94a8c087",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-27T09:21:29.769434+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "fca087d4b92849c1344c593a0ea551f340f031cd96e2abb3e974a9f2036dbfc5",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-27T09:21:29.769434+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "デジタル生物学の展開：抗生物質ストレス下における細菌の生存と形態的不均一性",
+      "abstract_ja": "細菌の形態は、抗生物質の作用機序に応じて抗生物質ストレスにより変化し、形態の変化は細胞の生存に寄与し得る。本報では、168種類の抗生物質条件下において、個々の細菌細胞の子孫の形態学的シグネチャーを生成するワークフローを提案する。本ワークフローでは、定置型マイクロ流体ドロップレットを用いて細菌を封入・培養し、共焦点顕微鏡法によりドロップレット内容物を撮像する。独自の画像解析パイプラインを用いて、画像の一部の形態にラベルを付与し、ニューラルネットワークを学習させる。このネットワークは82,000個のドロップレットから多次元的な形態学的シグネチャーを算出し、個々の細胞の子孫においてさえ異なる形態が共存していることを示す。これらのシグネチャーは抗生物質の種類および濃度によって異なり、作用機序に基づいて抗生物質を判別する手法となる。ドロップレット内における細菌生存のデジタル検出と組み合わせることで、本ワークフローは抗生物質耐性を調査し、未知化合物の抗菌活性を同定するための定量的プラットフォームを提供する。",
+      "answer_journal": "iScience",
+      "question_type": "published",
+      "options": [
+        "iScience",
+        "EMBO reports",
+        "Journal of veterinary internal medicine",
+        "Access microbiology"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC bioinformatics",
+          "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1038/s42003-026-11038-6",
+      "title": "Analysis of 515 human proteomes defines plasma extracellular vesicle core composition, corona and coisolated networks.",
+      "abstract": "Plasma extracellular vesicles (EVs) are promising liquid biopsy biomarkers, yet their proteomic profiling remains confounded by massive co-isolation. Here, we resolve this heterogeneity through a meta-analysis of 515 human plasma EV proteomes. We demonstrate that the reproducible core proteome is overwhelmingly governed by predictable, surface-charge-driven mass-action that dynamically mirrors synthetic nanoparticle corona formation. By quantitatively decomposing the core isolate against pan-synthetic coronas and agonist-induced platelet EVs, we trace the core isolate to three main mechanistic origins: an electrostatic plasma corona, ex vivo platelet vesiculation and biological macromolecular co-isolates. Crucially, the residual vesicular cargo strongly correlates with thrombin-induced platelet degranulation, indicating that phlebotomy-induced trauma contribute to the bulk signal. We provide a modular atlas that mathematically distinguishes biophysical coronas from these cellular co-isolates, establishing a new framework for interpreting biological origin in plasma EV proteomics.",
+      "journal": "Communications Biology",
+      "doi": "10.1038/s42003-026-11038-6",
+      "date": "2026-10-30",
+      "authors": "Carvalho AS, Falcón-Pérez JM, Beck HC, Matthiesen R.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/MED/42963372",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13722686",
+      "pmid": "42963372",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "framework",
+          "proteomic"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "framework",
+            "proteomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 7412,
+      "collected_at": "2026-12-27T08:48:03.048416+00:00",
+      "collected_date": "2026-12-27",
+      "sources": [
+        "Europe PMC bioinformatics"
+      ],
+      "first_seen": "2026-12-27",
+      "related_dois": [
+        "10.1038/s42003-026-11038-6"
+      ],
+      "translation": {
+        "title": {
+          "hash": "5865a120072a539a9f5ed41a2be583e4147883e62f3fd154bb4a25570562815f",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-27T09:21:29.769434+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "a7d136091439fbed303e476343904d8ffa5e1563463fa5c4a360dc856f5390f7",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-27T09:21:29.769434+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "515種類のヒトプロテオームの解析により、血漿細胞外小胞のコア組成、コロナ、および共単離ネットワークが解明された。",
+      "abstract_ja": "血漿細胞外小胞（EV）は有望なリキッドバイオプシーバイオマーカーであるが、そのプロテオームプロファイリングは大規模な共単離によって依然として困難となっている。本研究では、515種類のヒト血漿EVプロテオームのメタ解析を通じて、この不均一性を解消する。我々は、再現性のあるコアプロテオームが、合成ナノ粒子コロナ形成を動的に反映する、予測可能な表面電荷駆動型の質量作用によって圧倒的に支配されていることを実証する。コア単離物を汎合成コロナおよびアゴニスト誘導性血小板EVに対して定量的に分解することで、コア単離物を、静電的血漿コロナ、ex vivo血小板小胞形成、および生物学的高分子共単離体という3つの主要な機序的起源へと辿る。極めて重要な点として、残存する小胞状カーゴはトロンビン誘導性血小板脱顆粒と強く相関しており、採血誘発性の外傷がバルクシグナルに寄与していることが示される。我々は、生物物理学的コロナとこれらの細胞共単離物を数学的に区別するモジュール式アトラスを提供し、血漿EVプロテオミクスにおける生物学的起源を解釈するための新たな枠組みを構築する。",
+      "answer_journal": "Communications Biology",
+      "question_type": "published",
+      "options": [
+        "International microbiology : the official journal of the Spanish Society for Microbiology",
+        "Communications Biology",
+        "Bioorganic chemistry",
+        "BMC Bioinformatics"
+      ]
     }
   ],
   "journal_catalog": [
@@ -27624,6 +27908,13 @@ window.PAPER_DATA = {
       "name": "Applied microbiology and biotechnology",
       "scope": [
         "ecology",
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Applied optics",
+      "scope": [
         "genomics",
         "microbiology"
       ]
@@ -28528,6 +28819,13 @@ window.PAPER_DATA = {
     },
     {
       "name": "The British journal of dermatology",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "The British journal of general practice : the journal of the Royal College of General Practitioners",
       "scope": [
         "genomics",
         "microbiology"
@@ -29888,6 +30186,13 @@ window.PAPER_DATA = {
       ]
     },
     {
+      "name": "Drug delivery",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
       "name": "Drug delivery and translational research",
       "scope": [
         "genomics",
@@ -30716,6 +31021,13 @@ window.PAPER_DATA = {
     },
     {
       "name": "Forensic science international. Genetics",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Forensic science international. Synergy",
       "scope": [
         "genomics",
         "microbiology"
@@ -34897,6 +35209,13 @@ window.PAPER_DATA = {
       "name": "Nature Reviews Microbiology",
       "scope": [
         "ecology",
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Nature reviews. Molecular cell biology",
+      "scope": [
         "genomics",
         "microbiology"
       ]
