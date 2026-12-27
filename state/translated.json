@@ -458392,5 +458392,312 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "クロバネクロバエ Pamponerus germanicus (Linnaeus, 1758) (Diptera: Asilidae) のゲノム配列",
     "abstract_ja": "本研究では、Pamponerus germanicus（クロバネアシナガアブ；節足動物門；昆虫綱；双翅目；アシナガアブ科）の雄個体から得られたゲノムアセンブリを提示する。このアセンブリには、総長317.02メガベースおよび304.78メガベースの2つのハプロタイプが含まれている。ハプロタイプ1アセンブリの大部分（99.13%）は、X性染色体を含む7つの染色体擬似分子へとスキャフォールディングされた。ハプロタイプ2はスキャフォールドレベルでアセンブルされた。また、ミトコンドリアゲノムもアセンブルされており、その長さは17.05キロベースである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/wellcomeopenres.28180.1",
+    "title": "The genome sequence of the Scarce Awl Robberfly, Neoitamus cothurnatus (Meigen, 1820) (Diptera: Asilidae)",
+    "abstract": "We present a genome assembly from an individual male  Neoitamus cothurnatus (Scarce Awl Robberfly; Arthropoda; Insecta; Diptera; Asilidae). The assembly contains two haplotypes with total lengths of 603.58 megabases and 573.53 megabases. Most of the haplotype 1 assembly (98.44%) was scaffolded into seven chromosomal pseudomolecules, including the X sex chromosome. Haplotype 2 was assembled to scaffold level. The mitochondrial genome has also been assembled, with a length of 16.98 kilobases.",
+    "journal": "",
+    "doi": "10.12688/wellcomeopenres.28180.1",
+    "date": "2026-10-23",
+    "authors": "Pohjoismäki J, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Blaxter ML.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1394702",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7470,
+    "collected_at": "2026-12-27T20:40:28.145914+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-27",
+    "related_dois": [
+      "10.12688/wellcomeopenres.28180.1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "37171362c76325cd761fa229b6d687f0dea887a1dbd7fc6284aa53b1ef9f5cc6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:20:15.051904+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6090aec7f1b74e716a90bb34d492517ee8d4b730d206d31a2a66fc4d7ffea2ef",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:20:15.051904+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Scarce Awl Robberfly, Neoitamus cothurnatus (Meigen, 1820) (Diptera: Asilidae) のゲノム配列",
+    "abstract_ja": "Neoitamus cothurnatus（スカース・アウルロバーフライ；節足動物門；昆虫綱；双翅目；アシナガバエ科）の雄個体から得られたゲノムアセンブリを提示する。本アセンブリには、総長603.58メガベースおよび573.53メガベースの2つのハプロタイプが含まれている。ハプロタイプ1アセンブリの大部分（98.44%）は、X性染色体を含む7つの染色体擬似分子へとスキャフォールディングされた。ハプロタイプ2はスキャフォールドレベルでアセンブルされた。ミトコンドリアゲノムもアセンブルされており、その長さは16.98キロベースである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/wellcomeopenres.28179.1",
+    "title": "The genome sequence of the Variegated Spring Beegrabber, Myopa buccata (Linnaeus, 1758) (Diptera: Conopidae)",
+    "abstract": "We present a genome assembly from an individual female  Myopa buccata (Variegated Spring Beegrabber; Arthropoda; Insecta; Diptera; Conopidae). The assembly contains two haplotypes with total lengths of 322.85 megabases and 327.65 megabases. Most of the haplotype 1 assembly (98.12%) was scaffolded into six chromosomal pseudomolecules. Haplotype 2 was assembled to scaffold level. The mitochondrial genome has also been assembled, with a length of 22.45 kilobases.",
+    "journal": "",
+    "doi": "10.12688/wellcomeopenres.28179.1",
+    "date": "2026-10-23",
+    "authors": "Pohjoismäki J, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Blaxter ML.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1394701",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7471,
+    "collected_at": "2026-12-27T20:40:28.145914+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-27",
+    "related_dois": [
+      "10.12688/wellcomeopenres.28179.1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9296a60db7f1baa253606db0984af7d110a3e38f4230f0a03cf638c3ebb9c142",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:20:15.051904+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f58e61613cb90ec0df41ae3356cb1d1e4d4c22f037be14946304c9e1514b17de",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:20:15.051904+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "モンシロチョウ Myopa buccata (Linnaeus, 1758) (Diptera: Conopidae) のゲノム配列",
+    "abstract_ja": "雌のMyopa buccata（Variegated Spring Beegrabber; Arthropoda; Insecta; Diptera; Conopidae）のゲノムアセンブリを提示する。本アセンブリには、総長322.85メガベースおよび327.65メガベースの2つのハプロタイプが含まれている。ハプロタイプ1アセンブリの大部分（98.12%）は、6つの染色体擬似分子へとスキャフォールディングされた。ハプロタイプ2はスキャフォールドレベルでアセンブルされた。ミトコンドリアゲノムもアセンブルされており、その長さは22.45キロベースである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/wellcomeopenres.28177.1",
+    "title": "The genome sequence of a tachinid fly, Demoticus plebejus (Fallen, 1810) (Diptera: Tachinidae)",
+    "abstract": "We present a genome assembly from an individual female  Demoticus plebejus (Arthropoda; Insecta; Diptera; Tachinidae). The assembly contains two haplotypes with total lengths of 770.33 megabases and 760.89 megabases. Most of the haplotype 1 assembly (97.41%) was scaffolded into six chromosomal pseudomolecules. Haplotype 2 was assembled to scaffold level. The mitochondrial genome has also been assembled, with a length of 16.61 kilobases.",
+    "journal": "",
+    "doi": "10.12688/wellcomeopenres.28177.1",
+    "date": "2026-10-23",
+    "authors": "Pohjoismäki J, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, Tree of Life Core Informatics collective, Blaxter ML.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1394699",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7472,
+    "collected_at": "2026-12-27T20:40:28.145914+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-27",
+    "related_dois": [
+      "10.12688/wellcomeopenres.28177.1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7a5deeec4853c4ef748bbf1a4d8ca61fa2f0ad1321f82f6c2e50788d553beb83",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:20:15.051904+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c4a8b23d720d1167c4e059be3e85077c3810f8b4af86d5401213325a5390f850",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:20:15.051904+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "タチンバエ Demoticus plebejus (Fallen, 1810) (Diptera: Tachinidae) のゲノム配列",
+    "abstract_ja": "Demoticus plebejus（節足動物門；昆虫綱；双翅目；タチン科）の雌個体から得られたゲノムアセンブリを提示する。本アセンブリには、総長770.33メガベースおよび760.89メガベースの2つのハプロタイプが含まれている。ハプロタイプ1アセンブリの大部分（97.41%）は、6つの染色体擬似分子へとスキャフォールディングされた。ハプロタイプ2はスキャフォールドレベルでアセンブルされた。ミトコンドリアゲノムもアセンブルされており、その長さは16.61キロベースである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.20944/preprints202610.2341.v1",
+    "title": "An Adaptive, Generative Framework for Continuous Multimodal Avatar Authentication in the Metaverse",
+    "abstract": "Metaverse technologies let users interact inside virtual environments, where each user is represented by an avatar that carries their digital identity. These environments now attract many application domains, and these domains do not all need the same level of security. Conventional authentication methods do not fit them well. They ignore the continuity of user activity during a session and do not exploit the metaverse's rich set of interaction modalities, far broader than in 2D systems, through which an avatar continuously produces voice, head movement, gaze, and others. Moreover, they cannot adjust to different security levels within the same environment. Therefore, continuous, non-intrusive and adaptive authentication is needed. We first review existing avatar authentication approaches, organize them into three categories, and draw out the limitations a solution must address. Building on this, we propose an AI-driven continuous multimodal authentication framework for the metaverse. The framework reads behavioral biometrics from several interaction modalities and authenticates the user through their avatar without breaking immersion. The security level is continuously adjusted to the context of the session, using an adaptive control mechanism that weighs scene sensitivity, risk, and trust. A generative AI component builds context-aware authentication scenarios that adjust to the required security level and to the sensitivity of the scene. We evaluate the framework in two ways: a comparison against existing work, and a scenario-based analysis. The comparison shows that our framework integrates capabilities that previous approaches generally address separately, while the scenario-based analysis illustrates its intended operation and its internal consistency with respect to adaptivity and context-awareness.",
+    "journal": "",
+    "doi": "10.20944/preprints202610.2341.v1",
+    "date": "2026-10-23",
+    "authors": "Berrima M, Ayeb F, Morsy H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1349796",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7478,
+    "collected_at": "2026-12-27T20:40:28.145914+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-27",
+    "related_dois": [
+      "10.20944/preprints202610.2341.v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7fcbbb10197498cf48e430f6dd6bf3fd404d72a7cad11160f358e559ce0d22ac",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:20:15.051904+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f06db86954d608546f7d942d2d4d85f5038d5c988bba5d253e0c6316ec5856a8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:20:15.051904+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "メタバースにおける連続的マルチモーダルアバター認証のための適応型生成フレームワーク",
+    "abstract_ja": "メタバース技術により、ユーザーは仮想環境内で相互作用することが可能となり、各ユーザーは自身のデジタルアイデンティティを担うアバターによって表現される。こうした環境には現在、多くのアプリケーション領域が展開されており、それらすべてが同一レベルのセキュリティを必要とするわけではない。従来の認証手法は、こうした環境にうまく適合しない。これらの手法は、セッション中のユーザー活動の連続性を無視しており、また、アバターが音声、頭部動作、視線などを絶えず生成するという、2Dシステムよりもはるかに広範なメタバース特有の豊かなインタラクション形態を活用できていない。さらに、同一環境内における異なるセキュリティレベルに適応することもできない。したがって、継続的かつ非侵入的で適応的な認証が必要となる。本稿では、まず既存のアバター認証手法を概観し、それらを3つのカテゴリに分類した上で、ソリューションが対処すべき課題を抽出する。これを踏まえ、メタバース向けのAI駆動型継続的マルチモーダル認証フレームワークを提案する。本フレームワークは、複数のインタラクション形態から行動バイオメトリクスを読み取り、没入感を損なうことなくアバターを通じてユーザーを認証する。セキュリティレベルは、シーンの感度、リスク、および信頼の度合いを考慮した適応制御メカニズムを用いて、セッションのコンテキストに応じて継続的に調整される。生成AIコンポーネントが、要求されるセキュリティレベルとシーンの感度に適応する、コンテキスト認識型の認証シナリオを構築する。本フレームワークの評価は、既存研究との比較とシナリオベースの分析という2つの手法で行う。比較の結果、本フレームワークは、従来の手法では一般的に個別に対処されていた機能を統合していることが示された。また、シナリオベースの分析により、その意図した動作と、適応性とコンテキスト認識に関する内部的な一貫性が実証された。"
   }
 ]
