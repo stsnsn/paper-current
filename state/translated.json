@@ -458699,5 +458699,309 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "メタバースにおける連続的マルチモーダルアバター認証のための適応型生成フレームワーク",
     "abstract_ja": "メタバース技術により、ユーザーは仮想環境内で相互作用することが可能となり、各ユーザーは自身のデジタルアイデンティティを担うアバターによって表現される。こうした環境には現在、多くのアプリケーション領域が展開されており、それらすべてが同一レベルのセキュリティを必要とするわけではない。従来の認証手法は、こうした環境にうまく適合しない。これらの手法は、セッション中のユーザー活動の連続性を無視しており、また、アバターが音声、頭部動作、視線などを絶えず生成するという、2Dシステムよりもはるかに広範なメタバース特有の豊かなインタラクション形態を活用できていない。さらに、同一環境内における異なるセキュリティレベルに適応することもできない。したがって、継続的かつ非侵入的で適応的な認証が必要となる。本稿では、まず既存のアバター認証手法を概観し、それらを3つのカテゴリに分類した上で、ソリューションが対処すべき課題を抽出する。これを踏まえ、メタバース向けのAI駆動型継続的マルチモーダル認証フレームワークを提案する。本フレームワークは、複数のインタラクション形態から行動バイオメトリクスを読み取り、没入感を損なうことなくアバターを通じてユーザーを認証する。セキュリティレベルは、シーンの感度、リスク、および信頼の度合いを考慮した適応制御メカニズムを用いて、セッションのコンテキストに応じて継続的に調整される。生成AIコンポーネントが、要求されるセキュリティレベルとシーンの感度に適応する、コンテキスト認識型の認証シナリオを構築する。本フレームワークの評価は、既存研究との比較とシナリオベースの分析という2つの手法で行う。比較の結果、本フレームワークは、従来の手法では一般的に個別に対処されていた機能を統合していることが示された。また、シナリオベースの分析により、その意図した動作と、適応性とコンテキスト認識に関する内部的な一貫性が実証された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.20944/preprints202610.2348.v1",
+    "title": "Inferences on Generalized Qi’s Estimators",
+    "abstract": "Assuming that all observations are available for analysis, we consider block-type estimators, which are presented as some function of generalized Qi statistics, for a positive extreme value index. Weak consistency and asymptotic normality of the estimators under consideration are proved. Also, we compare theoretically the considered estimators with corresponding peaks-over-threshold-type estimators, i.e., which are the same function of generalized Hill statistics. We prove that these estimators do not dominate each other. The practical validation of asymptotic comparison results for finite samples is done by means of Monte-Carlo simulation for several heavy-tailed models.",
+    "journal": "",
+    "doi": "10.20944/preprints202610.2348.v1",
+    "date": "2026-10-23",
+    "authors": "Vaičiulis M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1349786",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "inference"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "inference"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7479,
+    "collected_at": "2026-12-27T20:40:28.145914+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-27",
+    "related_dois": [
+      "10.20944/preprints202610.2348.v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f890cc304649e01d2826815904f72911d238a6d24852d1ad9a8068175dcb3f10",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:23:18.146579+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f5845696d6368e66f043c911fbf3dd464e418adbc8aeaa3f53e2fa3a3c8777dd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:23:18.146579+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "一般化Qi推定量に関する考察",
+    "abstract_ja": "すべての観測値が解析に利用可能であると仮定し、正の極値指数に対して、一般化Qi統計量の関数として表現されるブロック型推定量を検討する。検討対象とする推定量の弱一致性と漸近正規性を証明する。また、検討した推定量を、対応するピークオーバー閾値型推定量、すなわち一般化Hill統計量の関数である推定量と理論的に比較する。これらの推定量が互いに優越しないことを証明する。有限標本における漸近比較結果の実践的な検証は、いくつかの重裾モデルに対するモンテカルロシミュレーションを用いて行う。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11237647/v1",
+    "title": "A Multi-Caption Fusion Approach for Enhanced Image Captioning",
+    "abstract": "Abstract  Generating diverse captions for an image enriches descriptions and fosters creative expressions, accommodating varied interpretations that can be performed through various methods. Leveraging the plentiful semantic information in these diverse descriptions for an image could be useful for producing a richer and more interpretable ultimate description of the image. To harness this abundance of information, we propose a two-phased, transparent multi-caption fusion approach with an encoder to bolster the image captioning network, offering an innovative method for enhanced caption generation. In the initial phase, multiple captions are generated for each image using the Image-Number Vectors (INVs). The second phase involves an extra encoder processing generated captions from the first phase, alongside a decoder to produce the final caption for further performance enhancement. The resulting caption vectors, combined with attended visual features, are utilized to generate a comprehensive caption describing the entire image. By exploiting the semantic information within the generated sentences from phase one, the image captioning model's ability to generate high-quality captions is improved while providing a more interpretable fusion process. Experimental evaluations on the MS-COCO dataset demonstrate the potential improvement in image captioning models through our novel approach. Our framework performs competitively with state-of-the-art image captioning models, highlighting its effectiveness for responsible and explainable multimodal fusion.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11237647/v1",
+    "date": "2026-10-23",
+    "authors": "Thobhani A, Junfeng Y, Hael MA, Abdussalam A, Asim M, Ali G, Shah S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1348875",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "method"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7485,
+    "collected_at": "2026-12-27T20:40:28.145914+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-27",
+    "related_dois": [
+      "10.21203/rs.3.rs-11237647/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "67a95f45f07d862731bc65d271fd68b8e520d287ffac1b6f4de0bd86c1e571c7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:23:18.146579+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b11d921ce3e71dd8cd0cff109fc76c99079677b025d127c967aa4df75da4df98",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:23:18.146579+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "画像キャプショニングの高度化に向けたマルチキャプション融合手法",
+    "abstract_ja": "要旨　画像に対して多様なキャプションを生成することは、記述を豊かにし、創造的な表現を促進するとともに、さまざまな手法で可能な多様な解釈に対応する。こうした多様な画像記述に含まれる豊富な意味情報を活用することは、より豊かで解釈性の高い最終的な画像記述を生成する上で有用となり得る。この豊富な情報を活用するため、本研究では、画像キャプショニングネットワークを強化するエンコーダを備えた2段階の透過型マルチキャプション融合手法を提案し、キャプション生成を向上させる革新的な手法を提示する。第1段階では、画像番号ベクトル（INVs）を用いて、各画像に対して複数のキャプションを生成する。第2段階では、第1段階で生成されたキャプションを処理する追加のエンコーダと、さらなる性能向上のための最終キャプションを生成するデコーダを用いる。得られたキャプションベクトルをアテンテッド視覚特徴量と組み合わせることで、画像全体を記述する包括的なキャプションを生成する。第1段階で生成された文に含まれる意味情報を活用することで、画像キャプショニングモデルの高品質なキャプション生成能力が向上するとともに、より解釈性の高い融合プロセスが実現する。MS-COCOデータセットを用いた実験的評価により、本手法による画像キャプショニングモデルの潜在的な改善効果が実証された。本フレームワークは最先端の画像キャプショニングモデルと同等の性能を発揮し、責任ある説明可能なマルチモーダル融合における有効性を実証している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11322575/v1",
+    "title": "Fortifying Distribution Networks Against Node-Based Disruptions",
+    "abstract": "Abstract  We consider an acyclic distribution network for delivering a natural resource or physical good to a set of nodes, each of which serves a set of customers, in which flow disruptions may occur at one or more nodes. Each node receives flow along a path from a source node, implying that a node’s ability to provide service depends on flow from upstream nodes. Nodes are subject to disruptions of uncertain magnitude that may vary across the network. We study how to fortify network nodes under a limited budget against disruptions of uncertain severity that can disrupt the flow at individual nodes and at their downstream nodes. We formulate this problem as a continuous, nonlinear multiplicative programming problem, and although we show that the problem on a general tree is NP-Hard, we characterize properties of optimal solutions that enable solving the problem for two-level systems in polynomial time under uniformly distributed disruptions. For general trees where disruption severity follows a number of broadly applicable S-shaped distributions, we develop a heuristic solution method that is computationally shown to provide near-optimal solutions quickly.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11322575/v1",
+    "date": "2026-10-23",
+    "authors": "Kesrit P, Cavdar B, Geunes J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1348871",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "method"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7486,
+    "collected_at": "2026-12-27T20:40:28.145914+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-27",
+    "related_dois": [
+      "10.21203/rs.3.rs-11322575/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "59e00e10934a71cea55dcbc37459fba82bdf05237c25865cd7b3900fc543e537",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:23:18.146579+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "137f2cb538ffa71d16a6ec91e307b02b53cec83b422595c61b2b2108a5987845",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:23:18.146579+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ノードベースの障害に対する流通ネットワークの強化",
+    "abstract_ja": "要旨  本研究では、自然資源または現物財を、それぞれが顧客群にサービスを提供するノード集合へと配送する非巡回配送ネットワークを対象とする。このネットワークでは、1つまたは複数のノードにおいてフローの中断が発生し得る。各ノードは供給源ノードからの経路に沿ってフローを受け取るため、ノードのサービス提供能力は上流ノードからのフローに依存する。ノードは、ネットワーク全体で変動し得る不確定な規模の中断に見舞われる。本稿では、限られた予算の下で、個々のノードおよびその下流ノードのフローを中断させ得る不確定な深刻度の中断に対し、ネットワークノードをいかに強化するかを検討する。本問題を連続非線形乗算計画問題として定式化し、一般的な木構造における本問題がNP困難であることを示すとともに、一様に分布する中断条件下において、2レベルシステムの最適解を多項式時間で解くことを可能にする最適解の特性を明らかにする。中断の深刻度が広範に適用可能なS字型分布の数々に従う一般的な木構造について、計算量的に準最適解を迅速に提供することが示されたヒューリスティック解法を開発する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-10997012/v1",
+    "title": "Prognostic value of blood urea nitrogen-to-albumin and C-reactive protein-to-albumin ratios in acute stroke compared with established clinical and radiological predictors: a single-center retrospective cohort study",
+    "abstract": "Abstract  Background  Blood urea nitrogen-to-albumin ratio (BAR) and C-reactive protein-to-albumin ratio (CAR) are readily available prognostic biomarkers in acute stroke. This study evaluated their associations with in-hospital mortality and compared their discriminatory performance with established clinical and radiological predictors in ischemic and hemorrhagic stroke. Methods  This single-center retrospective study included 736 adults with acute stroke between January 2020 and January 2025: 582 with ischemic stroke and 154 with hemorrhagic stroke. Admission BAR and CAR were calculated from routine laboratory measurements. Prognostic performance for in-hospital mortality was assessed using receiver operating characteristic analyses, DeLong tests, and multivariable logistic regression. Internal validation used 1,000 bootstrap resamples. Sensitivity analyses assessed interactions by stroke type and adjustment for major comorbidities. Results  Overall, 148 patients (20.1%) died during hospitalization. CAR showed modest discrimination in the overall cohort (AUC, 0.598) and ischemic stroke subgroup (AUC, 0.648), whereas BAR yielded an AUC of 0.631 in hemorrhagic stroke. Established predictors showed stronger discrimination, including lesion volume (AUC, 0.890 overall and 0.895 in hemorrhagic stroke), National Institutes of Health Stroke Scale (NIHSS) score (AUC, 0.856 overall), and Intracerebral Hemorrhage (ICH) score (AUC, 0.881 in hemorrhagic stroke). CAR remained modestly associated with mortality in the overall cohort (OR, 1.03; 95% CI, 1.00–1.05; p = 0.032) and ischemic stroke subgroup (OR, 1.03; 95% CI, 1.00–1.06; p = 0.047), whereas BAR was not independently associated with mortality. Optimism-corrected AUCs of the primary models were 0.909 overall, 0.884 for ischemic stroke, and 0.931 for hemorrhagic stroke. Biomarker-by-stroke-type interactions were not significant, and more complex sensitivity models did not improve discrimination. Conclusions  BAR and CAR had limited standalone discriminatory performance compared with established neurological severity scores and imaging-based predictors. CAR retained a modest independent association with in-hospital mortality, whereas BAR did not remain significant after multivariable adjustment. These biomarkers may provide complementary rather than substitutive prognostic information. External validation is required before routine clinical use.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-10997012/v1",
+    "date": "2026-10-23",
+    "authors": "Özer MR, Bilen İB, Bayındır E, Küçükceran K, Ataman S, Kır HH, Altaş M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1348741",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "predictor",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "predictor",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7487,
+    "collected_at": "2026-12-27T20:40:28.145914+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-27",
+    "related_dois": [
+      "10.21203/rs.3.rs-10997012/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f85f009dbabd802cea7c1221d4a290f26a0e8ea855f294a8035cf4fcf36ff448",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:23:18.146579+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "39266c4e1a260df2a1f3557c1fc536159ece9383e52a7467ecd1c5a28810ca8c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-27T21:23:18.146579+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "急性脳卒中における血中尿素窒素／アルブミン比およびC反応性蛋白／アルブミン比の予後的価値：確立された臨床的・放射線学的予測因子との比較：単一施設後方視的コホート研究",
+    "abstract_ja": "要旨  背景  血中尿素窒素／アルブミン比（BAR）およびC反応性蛋白／アルブミン比（CAR）は、急性脳卒中における簡便に利用可能な予後バイオマーカーである。本研究では、虚血性および出血性脳卒中におけるこれらと院内死亡率との関連を評価し、確立された臨床的・放射線学的予測因子との判別能を比較した。方法  本単施設後方視的研究には、2020年1月から2025年1月までに急性脳卒中を発症した成人736例（虚血性脳卒中582例、出血性脳卒中154例）が組み入れられた。入院時のBARおよびCARは、ルーチンの臨床検査値から算出した。院内死亡率の予後性能は、受信者動作特性解析、DeLong検定、および多変数ロジスティック回帰を用いて評価した。内部検証には1,000件のブートストラップ再標本を用いた。感度解析により、脳卒中型別および主要併存疾患による調整後の相互作用を評価した。結果  全体として、148例（20.1%）が入院中に死亡した。CARは、全体コホート（AUC 0.598）および虚血性脳卒中サブグループ（AUC 0.648）において中程度の判別能を示した一方、BARは出血性脳卒中においてAUC 0.631であった。確立された予測因子はより強い判別能を示し、これには病変体積（全体AUC 0.890、出血性脳卒中AUC 0.895）、米国国立衛生研究所脳卒中スケール（NIHSS）スコア（全体AUC 0.856）、および脳内出血（ICH）スコア（出血性脳卒中AUC 0.881）が含まれていた。CARは、全体コホート（OR 1.03; 95% CI 1.00–1.05; p = 0.032）および虚血性脳卒中サブグループ（OR 1.03; 95% CI 1.00–1.06; p = 0.047）において死亡率と中程度の関連が認められたが、BARは死亡率と独立した関連を示さなかった。主要モデルの楽観度補正後AUCは、全体で0.909、虚血性脳卒中で0.884、出血性脳卒中で0.931であった。バイオマーカーと脳卒中型との相互作用は有意ではなく、より複雑な感度モデルを用いても判別能は向上しなかった。結論  BARおよびCARは、確立された神経学的重症度スコアや画像ベースの予測因子と比較して、単独の判別能は限定的であった。CARは院内死亡率と独立した中程度の関連を維持したが、BARは多変数調整後も有意性を維持しなかった。これらのバイオマーカーは、代替的なものではなく、相補的な予後情報を提供し得る。ルーチンの臨床利用に先立ち、外部検証が必要である。"
   }
 ]
