@@ -2142,6 +2142,13 @@
     ]
   },
   {
+    "name": "Chemical research in toxicology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Chemical science",
     "scope": [
       "genomics",
@@ -4356,6 +4363,13 @@
     ]
   },
   {
+    "name": "HLA",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Huan jing ke xue= Huanjing kexue",
     "scope": [
       "ecology",
@@ -4476,6 +4490,13 @@
   },
   {
     "name": "IEEE transactions on pattern analysis and machine intelligence",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "IEEE transactions on visualization and computer graphics",
     "scope": [
       "genomics",
       "microbiology"
@@ -6238,6 +6259,13 @@
     ]
   },
   {
+    "name": "Journal of microscopy",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Journal of molecular and cellular cardiology plus",
     "scope": [
       "genomics",
@@ -6862,6 +6890,13 @@
     "name": "Lab on a chip",
     "scope": [
       "ecology",
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "The lancet. Healthy longevity",
+    "scope": [
       "genomics",
       "microbiology"
     ]
@@ -8641,6 +8676,13 @@
     ]
   },
   {
+    "name": "Pediatrics",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Pediatric transplantation",
     "scope": [
       "genomics",
@@ -8754,6 +8796,13 @@
     "name": "Philosophical transactions of the Royal Society of London. Series B, Biological sciences",
     "scope": [
       "ecology",
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Philosophical transactions. Series A, Mathematical, physical, and engineering sciences",
+    "scope": [
       "genomics",
       "microbiology"
     ]
@@ -9322,6 +9371,13 @@
     "name": "Reports (MDPI)",
     "scope": [
       "ecology",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Reports of practical oncology and radiotherapy : journal of Greatpoland Cancer Center in Poznan and Polish Society of Radiation Oncology",
+    "scope": [
+      "genomics",
       "microbiology"
     ]
   },
