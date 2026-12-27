@@ -822,6 +822,13 @@
     ]
   },
   {
+    "name": "Applied optics",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Applied radiation and isotopes : including data, instrumentation and methods for use in agriculture, industry and medicine",
     "scope": [
       "genomics",
@@ -1721,6 +1728,13 @@
   },
   {
     "name": "The British journal of dermatology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "The British journal of general practice : the journal of the Royal College of General Practitioners",
     "scope": [
       "genomics",
       "microbiology"
@@ -3081,6 +3095,13 @@
     ]
   },
   {
+    "name": "Drug delivery",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Drug delivery and translational research",
     "scope": [
       "genomics",
@@ -3909,6 +3930,13 @@
   },
   {
     "name": "Forensic science international. Genetics",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Forensic science international. Synergy",
     "scope": [
       "genomics",
       "microbiology"
@@ -8090,6 +8118,13 @@
     "name": "Nature Reviews Microbiology",
     "scope": [
       "ecology",
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Nature reviews. Molecular cell biology",
+    "scope": [
       "genomics",
       "microbiology"
     ]
