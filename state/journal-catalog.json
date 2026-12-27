@@ -785,6 +785,13 @@
     ]
   },
   {
+    "name": "APL bioengineering",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "APMIS : acta pathologica, microbiologica, et immunologica Scandinavica",
     "scope": [
       "genomics",
@@ -2892,6 +2899,13 @@
   },
   {
     "name": "Current topics in medicinal chemistry",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Current treatment options in oncology",
     "scope": [
       "genomics",
       "microbiology"
@@ -5011,6 +5025,13 @@
     "name": "International microbiology : the official journal of the Spanish Society for Microbiology",
     "scope": [
       "ecology",
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "International ophthalmology",
+    "scope": [
       "genomics",
       "microbiology"
     ]
@@ -7832,6 +7853,13 @@
     ]
   },
   {
+    "name": "Molecules and cells",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Molecules (Basel, Switzerland)",
     "scope": [
       "ecology",
@@ -8194,6 +8222,13 @@
   },
   {
     "name": "Neurochemical research",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "NeuroImmune pharmacology and therapeutics",
     "scope": [
       "genomics",
       "microbiology"
@@ -9488,6 +9523,13 @@
   },
   {
     "name": "Research (Washington, D.C.)",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Respiratory medicine",
     "scope": [
       "genomics",
       "microbiology"
