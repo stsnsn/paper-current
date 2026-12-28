@@ -304,6 +304,13 @@
     ]
   },
   {
+    "name": "AJR. American journal of roentgenology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Alcohol, clinical & experimental research",
     "scope": [
       "genomics",
@@ -714,6 +721,13 @@
     "name": "Annual review of pathology",
     "scope": [
       "ecology",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Annual review of psychology",
+    "scope": [
+      "genomics",
       "microbiology"
     ]
   },
@@ -4993,6 +5007,13 @@
     ]
   },
   {
+    "name": "International journal of pediatric otorhinolaryngology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "International journal of pharmaceutics",
     "scope": [
       "genomics",
@@ -6547,6 +6568,13 @@
   },
   {
     "name": "Journal of pharmaceutical and biomedical analysis",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Journal of pharmaceutical sciences",
     "scope": [
       "genomics",
       "microbiology"
@@ -8670,6 +8698,13 @@
     ]
   },
   {
+    "name": "Pancreatology : official journal of the International Association of Pancreatology (IAP) ... [et al.]",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Parasites, hosts and diseases",
     "scope": [
       "genomics",
@@ -9579,6 +9614,13 @@
   },
   {
     "name": "Respirology case reports",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Reviews in cardiovascular medicine",
     "scope": [
       "genomics",
       "microbiology"

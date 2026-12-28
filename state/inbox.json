@@ -639557,7 +639557,7 @@
     "abstract": "First evidence of SARS‐CoV‐2 BA.5.1 and XBB.1.5 sublineages in the faecal samples of Mediterranean sperm whales.\n\nZoonotic parasites Giardia duodenalis Assemblage A and Cryptosporidium parvum subtype IIa are shared between human and wildlife as a proxy of human and environmental health.\n\nOmics approach for systematic monitoring of microbial agents in marine environments to mitigate risk for environment and human health.\n\n\n\n\n\n\n\n\n\n\nABSTRACT\nEnvironmental degradation and the release of agricultural, animal and human waste into marine ecosystems have been proposed as potential contributors to the dissemination of infectious agents, with possible implications for marine wildlife and human health. Despite evidence of coronavirus susceptibility in marine mammals, data on SARS‐CoV‐2 occurrence in free‐ranging cetaceans remain extremely limited. In this study, we report the detection of the virus in faecal samples collected from endangered wild sperm whales (Physeter macrocephalus) as part of a long‐term ecological research program conducted by the Tethys Research Institute in the Pelagos Sanctuary. Molecular screening using PCR‐based assays identified SARS‐CoV‐2 RNA in two specimens, which were subsequently characterised by Illumina whole‐genome sequencing and assigned to Omicron BA.5.1 and XBB.1.5 sublineages. In both positive samples, zoonotic Giardia duodenalis Assemblage A and Cryptosporidium parvum subtype IIa were also detected. Although the limited sample size and number of positive detections, these findings indicate the presence of SARS‐CoV‐2 genetic material in the marine environment and its detectability in sperm whale faeces. The study highlights existing knowledge gaps concerning the occurrence and ecological relevance of human‐associated pathogens in marine megafauna and underscores the need for systematic surveillance to better assess potential environmental and public health implications.\n\n\n\nFirst evidence of SARS-CoV-2 BA.5.1 and XBB.1.5 sublineages in the faecal samples of Mediterranean sperm whales.\n\nZoonotic parasites Giardia duodenalis Assemblage A and Cryptosporidium parvum subtype IIa are shared between human and wildlife as a proxy of human and environmental health.\n\nOmics approach for systematic monitoring of microbial agents in marine environments to mitigate risk for environment and human health.\n\n\nABSTRACT\nEnvironmental degradation and the release of agricultural, animal and human waste into marine ecosystems have been proposed as potential contributors to the dissemination of infectious agents, with possible implications for marine wildlife and human health. Despite evidence of coronavirus susceptibility in marine mammals, data on SARS-CoV-2 occurrence in free-ranging cetaceans remain extremely limited. In this study, we report the detection of the virus in faecal samples collected from endangered wild sperm whales (Physeter macrocephalus) as part of a long-term ecological research program conducted by the Tethys Research Institute in the Pelagos Sanctuary. Molecular screening using PCR-based assays identified SARS-CoV-2 RNA in two specimens, which were subsequently characterised by Illumina whole-genome sequencing and assigned to Omicron BA.5.1 and XBB.1.5 sublineages. In both positive samples, zoonotic Giardia duodenalis Assemblage A and Cryptosporidium parvum subtype IIa were also detected. Although the limited sample size and number of positive detections, these findings indicate the presence of SARS-CoV-2 genetic material in the marine environment and its detectability in sperm whale faeces. The study highlights existing knowledge gaps concerning the occurrence and ecological relevance of human-associated pathogens in marine megafauna and underscores the need for systematic surveillance to better assess potential environmental and public health implications.",
     "journal": "Environmental Microbiology Reports",
     "doi": "10.1111/1758-2229.70442",
-    "date": "2026-12-18",
+    "date": "2026-12-17",
     "authors": "Marianna Marangi, \nSonia Boughattas, \nCaterina Lanfredi, \nSabina Airoldi",
     "tags": [
       "微生物ゲノミクス",
@@ -686524,6 +686524,327 @@
     "first_seen": "2026-12-28",
     "related_dois": [
       "10.1016/j.xphs.2026.104594"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.17.774932",
+    "title": "Population-level analyses of clinical Coccidioides species from New Mexico causing coccidioidomycosis",
+    "abstract": "Coccidioidomycosis is an emerging fungal disease in the Southwestern United States, Mexico, and arid regions of South and Central America, yet genomic characterization of Coccidioides populations in traditionally low-endemic regions remains limited. Here, we sequenced and analyzed eight Coccidioides clinical isolates from New Mexico, providing the first genomic analysis of Coccidioides from the state. The majority of the isolates were identified as C. posadasii and clustered into the proposed Texas/New Mexico/Mexico/South America (TX/NM/MX/SA) clade. Principal component analysis and ancestry coefficient analysis (LEA package) of 81 C. posadasii isolates revealed genetic diversity among New Mexico isolates. Both MAT idiomorphs were represented among the New Mexico isolates, indicating the potential for sexual reproduction within the regional population. Notably, New Mexico isolates were genetically distinct from neighboring Arizona populations, suggesting that observed population structure may reflect historical dispersal and biogeographic processes that do not correspond simply to geographic proximity. One C. immitis isolate from the Four Corners region highlights the need for additional genomic sampling to determine whether C. immitis occurs regionally in New Mexico versus this isolate representing a travel-acquired infection. Together, these findings demonstrate substantial genetic diversity among New Mexico Coccidioides and suggest that historical dispersal patterns extend beyond modern geopolitical boundaries. Expanded genomic surveillance across low-endemic regions will be critical for resolving the historical and contemporary processes shaping Coccidioides population structure and distribution.",
+    "journal": "",
+    "doi": "10.64898/2026.12.17.774932",
+    "date": "2026-12-26",
+    "authors": "Salazar-Hamm, P. S., Guerra Tenorio, B., Mead, H. L., Romualdo Alarcao Bernardes, J. P., de Melo Teixeira, M., Natvig, D. O., Barker, B. M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774932v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7527,
+    "collected_at": "2026-12-28T01:14:16.645661+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.64898/2026.12.17.774932"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag924",
+    "title": "Correction to: Assessing citation integrity in biomedical publications: corpus annotation and NLP models",
+    "abstract": "This is a correction to: Maria Janina Sarol, Shufan Ming, Shruthan Radhakrishna, Degaulle Dai, Jodi Schneider, Halil Kilicoglu, Assessing citation integrity in biomedical publications: corpus annotation and NLP models, Bioinformatics, Volume 40, Issue 7, July 2024, btae420, https://doi.org/10.1093/bioinformatics/btae420",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag924",
+    "date": "2026-12-19",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/article/doi/10.1093/bioinformatics/btag924/9261338?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7528,
+    "collected_at": "2026-12-28T01:14:16.645661+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/3001.xml"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1093/bioinformatics/btag924"
+    ]
+  },
+  {
+    "id": "10.1111/1758-2229.70500",
+    "title": "Genome Analysis of Kocuria alainensis sp. nov. Reveals Adaptation Strategies for a Seed Endophytic Lifestyle in Desert Environments",
+    "abstract": "A novel endophyte isolated from desert melon seeds in the United Arab Emirates was identified as Kocuria alainensis based on phenotypic, genomic and comparative analyses. Genomic characterization identified essential survival traits that plausibly facilitate adaptation to arid environments as a seed endophytic lifestyle.\n\nABSTRACT\nIn this study, a polyphasic approach was employed to assign taxonomy to the novel bacterium Kocuria alainensis strain U4B sp. nov., isolated from seeds of Citrullus colocynthis (desert melon) in the United Arab Emirates. The genome size of K. alainensis was determined to be 4.00 Mb with a G + C content of 72.83%, consistent with Kocuria genus members, which exhibit genome sizes ranging from 2.6 to 4.5 Mb and G + C content of 63% to 74%. Functional annotation of 3974 putative protein‐coding genes in strain U4B identified several genes linked to stress response, desiccation tolerance, nutrient acquisition, chemotaxis, adhesion and colonization, suggesting a genomic potential that may contribute to a seed endophytic lifestyle in desert conditions. Pan‐genome analysis indicates that the pan‐genome of strain U4B is open, comprising 50 core genes, 6921 dispensable genes and 474 unique genes. The identified core gene sets are primarily associated with housekeeping functions, maintaining evolutionary stability, whereas dispensable gene sets in K. alainensis are associated with evolutionary divergence and adaptation as seed endophytes in desert environments. To our knowledge, our study is the first to contribute to the understanding of the genomic features of K. alainensis contributing to an endophytic lifestyle under arid conditions.\n\nA novel endophyte isolated from desert melon seeds in the United Arab Emirates was identified as Kocuria alainensis based on phenotypic, genomic and comparative analyses. Genomic characterization identified essential survival traits that plausibly facilitate adaptation to arid environments as a seed endophytic lifestyle.\n\nABSTRACT\nIn this study, a polyphasic approach was employed to assign taxonomy to the novel bacterium Kocuria alainensis strain U4B sp. nov., isolated from seeds of Citrullus colocynthis (desert melon) in the United Arab Emirates. The genome size of K. alainensis was determined to be 4.00 Mb with a G + C content of 72.83%, consistent with Kocuria genus members, which exhibit genome sizes ranging from 2.6 to 4.5 Mb and G + C content of 63% to 74%. Functional annotation of 3974 putative protein-coding genes in strain U4B identified several genes linked to stress response, desiccation tolerance, nutrient acquisition, chemotaxis, adhesion and colonization, suggesting a genomic potential that may contribute to a seed endophytic lifestyle in desert conditions. Pan-genome analysis indicates that the pan-genome of strain U4B is open, comprising 50 core genes, 6921 dispensable genes and 474 unique genes. The identified core gene sets are primarily associated with housekeeping functions, maintaining evolutionary stability, whereas dispensable gene sets in K. alainensis are associated with evolutionary divergence and adaptation as seed endophytes in desert environments. To our knowledge, our study is the first to contribute to the understanding of the genomic features of K. alainensis contributing to an endophytic lifestyle under arid conditions.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70500",
+    "date": "2026-12-21",
+    "authors": "Beenish Sarfraz, \nVishnu Sukumari Nath, \nRekha Agrawal, \nYusra Al Dhaheri, \nAjay Kumar Mishra, \nKhaled Amiri",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70500?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacterium"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7529,
+    "collected_at": "2026-12-28T01:14:16.645661+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1111/1758-2229.70500"
+    ]
+  },
+  {
+    "id": "10.1111/1758-2229.70498",
+    "title": "Effects of Sulphide on the Activity of the Ammonia‐Oxidizing Archaeon Nitrosopumilus maritimus SCM1",
+    "abstract": "We investigated how sulphide affects the activity of Nitrosopumilus maritimus SCM1. When oxygen was present, lower‐micromolar sulphide concentrations temporarily inhibited ammonia oxidation, resuming after sulphide depletion, whereas 90 μM completely inhibited activity. Under oxygen depletion with 20 μM sulphide, we found no evidence for NO‐dismutation.\n\nABSTRACT\nAmmonia‐oxidizing archaea (AOA) are frequently found in oxygen‐depleted marine environments with permanent or temporal presence of sulphide (HS−). However, it remains unexplored how sulphide affects the activity of AOA. We studied the capability of Nitrosopumilus maritimus SCM1 to oxidize ammonia when exposed to HS−. Ammonia oxidation resumed after sulphidic spikes in the lower micromolar range were depleted, albeit at reduced rates compared to the absence of HS−. However, 90 μM HS− completely inhibited ammonia oxidation. We found no evidence of nitric oxide (NO) dismutation under oxygen depletion in the presence of HS− (20 μM): the formation of O2, N2O, and N2 did not occur. All in all, we confirmed ammonia oxidation in N. maritimus SCM1 under oxic conditions after sulphiide additions, but no evidence of NO‐dismutation under sulphidic conditions. Our findings suggest that AOA can recover ammonia‐oxidation activity after oxygen re‐exposure in regions with periodic sulphide accumulation. However, in permanently sulphidic areas, ammonia oxidation recovery seems unlikely, as NO‐dismutation does not appear to be a viable mechanism.\n\nWe investigated how sulphide affects the activity of Nitrosopumilus maritimus SCM1. When oxygen was present, lower-micromolar sulphide concentrations temporarily inhibited ammonia oxidation, resuming after sulphide depletion, whereas 90 μM completely inhibited activity. Under oxygen depletion with 20 μM sulphide, we found no evidence for NO-dismutation.\n\nABSTRACT\nAmmonia-oxidizing archaea (AOA) are frequently found in oxygen-depleted marine environments with permanent or temporal presence of sulphide (HS−). However, it remains unexplored how sulphide affects the activity of AOA. We studied the capability of Nitrosopumilus maritimus SCM1 to oxidize ammonia when exposed to HS−. Ammonia oxidation resumed after sulphidic spikes in the lower micromolar range were depleted, albeit at reduced rates compared to the absence of HS−. However, 90 μM HS− completely inhibited ammonia oxidation. We found no evidence of nitric oxide (NO) dismutation under oxygen depletion in the presence of HS− (20 μM): the formation of O2, N2O, and N2 did not occur. All in all, we confirmed ammonia oxidation in N. maritimus SCM1 under oxic conditions after sulphiide additions, but no evidence of NO-dismutation under sulphidic conditions. Our findings suggest that AOA can recover ammonia-oxidation activity after oxygen re-exposure in regions with periodic sulphide accumulation. However, in permanently sulphidic areas, ammonia oxidation recovery seems unlikely, as NO-dismutation does not appear to be a viable mechanism.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70498",
+    "date": "2026-12-20",
+    "authors": "Paula García‐Otero, \nBeate Kraft",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70498?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Nitrosopumilus",
+        "archaea",
+        "archaeon"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7530,
+    "collected_at": "2026-12-28T01:14:16.645661+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1111/1758-2229.70498"
+    ]
+  },
+  {
+    "id": "10.1111/1758-2229.70499",
+    "title": "Mobile Oxazolidinone Resistance Genes and Putative Phage‐Associated ARGs in Integrated Poultry–Fish Farms of Bangladesh",
+    "abstract": "We analysed published shotgun metagenomes of pooled chicken gut, chicken droppings and pond sediment from integrated poultry–aquaculture farms in Bangladesh to examine how often antibiotic resistance genes (ARGs) are associated with viral sequences. After assembly, viral contigs were predicted with VirSorter2 and geNomad and quality‐checked with CheckV, and ARGs were annotated with explicit identity and coverage thresholds and quantified by normalised read mapping. Chicken droppings carried most of the normalised resistome, which was dominated by macrolide–lincosamide–streptogramin, aminoglycoside and tetracycline resistance genes, and mobile oxazolidinone resistance genes occurred in all compartments. Eighteen of 337 ARG loci lay on contigs predicted as viral by VirSorter2, mostly macrolide and tetracycline resistance genes; these putative associations were not supported by geNomad or CheckV, whereas 27% of ARG loci were on plasmid‐predicted contigs. The candidate associations and the phage‐rich droppings compartment provide targets for future virion‐based studies of phage‐mediated transfer.\n\nABSTRACT\nBacteriophages have been proposed as vehicles of antibiotic resistance genes (ARGs), but the evidence depends on how viral sequences and ARGs are identified. We reanalysed published shotgun metagenomes (BioProject PRJNA1165771) of pooled chicken gut, droppings and pond sediment from three integrated poultry–aquaculture farms in Jashore, Bangladesh, to estimate how often ARGs are associated with viral contigs. Each compartment was assembled separately, viral contigs were predicted with VirSorter2, CheckV and geNomad, and ARGs were annotated against MEGARes v3.00 at ≥ 90% identity and ≥ 80% reference coverage, excluding mutation‐dependent models. Read‐based abundance was normalised for gene length and sequencing depth. Droppings carried most of the normalised resistome (87.6%), followed by sediment (11.1%) and gut (1.3%). Macrolide–lincosamide–streptogramin, aminoglycoside and tetracycline resistance genes dominated all compartments, and mobile oxazolidinone resistance genes (cfr variants, optrA and poxtA) were detected at 94%–100% amino‐acid identity. Of 337 ARG loci on contigs ≥ 1 kb, 18 (5.3%) lay on VirSorter2 viral contigs, mainly macrolide and tetracycline genes; these were not supported by geNomad or CheckV and carried bacterial taxonomic signals, whereas 27.0% of loci lay on plasmid‐predicted contigs. Plasmids therefore appear the more prominent genetic context of ARGs here; the candidate ARG–virus associations warrant virion‐enriched and experimental follow‐up.\n\nWe analysed published shotgun metagenomes of pooled chicken gut, chicken droppings and pond sediment from integrated poultry–aquaculture farms in Bangladesh to examine how often antibiotic resistance genes (ARGs) are associated with viral sequences. After assembly, viral contigs were predicted with VirSorter2 and geNomad and quality-checked with CheckV, and ARGs were annotated with explicit identity and coverage thresholds and quantified by normalised read mapping. Chicken droppings carried most of the normalised resistome, which was dominated by macrolide–lincosamide–streptogramin, aminoglycoside and tetracycline resistance genes, and mobile oxazolidinone resistance genes occurred in all compartments. Eighteen of 337 ARG loci lay on contigs predicted as viral by VirSorter2, mostly macrolide and tetracycline resistance genes; these putative associations were not supported by geNomad or CheckV, whereas 27% of ARG loci were on plasmid-predicted contigs. The candidate associations and the phage-rich droppings compartment provide targets for future virion-based studies of phage-mediated transfer.\n\nABSTRACT\nBacteriophages have been proposed as vehicles of antibiotic resistance genes (ARGs), but the evidence depends on how viral sequences and ARGs are identified. We reanalysed published shotgun metagenomes (BioProject PRJNA1165771) of pooled chicken gut, droppings and pond sediment from three integrated poultry–aquaculture farms in Jashore, Bangladesh, to estimate how often ARGs are associated with viral contigs. Each compartment was assembled separately, viral contigs were predicted with VirSorter2, CheckV and geNomad, and ARGs were annotated against MEGARes v3.00 at ≥ 90% identity and ≥ 80% reference coverage, excluding mutation-dependent models. Read-based abundance was normalised for gene length and sequencing depth. Droppings carried most of the normalised resistome (87.6%), followed by sediment (11.1%) and gut (1.3%). Macrolide–lincosamide–streptogramin, aminoglycoside and tetracycline resistance genes dominated all compartments, and mobile oxazolidinone resistance genes (cfr variants, optrA and poxtA) were detected at 94%–100% amino-acid identity. Of 337 ARG loci on contigs ≥ 1 kb, 18 (5.3%) lay on VirSorter2 viral contigs, mainly macrolide and tetracycline genes; these were not supported by geNomad or CheckV and carried bacterial taxonomic signals, whereas 27.0% of loci lay on plasmid-predicted contigs. Plasmids therefore appear the more prominent genetic context of ARGs here; the candidate ARG–virus associations warrant virion-enriched and experimental follow-up.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70499",
+    "date": "2026-12-20",
+    "authors": "Samiran Das, \nS. M. Kador, \nTanay Chakrovarty, \nOvinu Kibria Islam, \nMd. Tanvir Islam",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70499?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "bacteriophages",
+        "metagenom",
+        "metagenomes",
+        "phage",
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7531,
+    "collected_at": "2026-12-28T01:14:16.645661+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1111/1758-2229.70499"
+    ]
+  },
+  {
+    "id": "10.1111/1758-2229.70507",
+    "title": "Exploring the Diversity and Community Structure of the Testudines Faecal Mycobiome",
+    "abstract": "Faecal mycobiome of both omnivorous and herbivorous turtles harbour Neocallimastigomycota. Deterministic selection shaped community assembly in the host family Testudinidae, compared to a more stochastic process in other host families. Distinct community structure was driven by differences in identity of the Neocallimastigomycota when comparing Testudinidae to other host families.\n\nABSTRACT\nWe assessed fungal diversity in the gastrointestinal tract of the reptilian order Testudines (turtles and tortoises) using samples from 6 families, 19 genera and 27 species. A highly diverse community affiliated with 17 phyla and 157 orders was encountered, with four phyla (Neocallimastigomycota, Chytridiomycota, Ascomycota, and Basidiomycota) representing 89.13% of the community. Neocallimastigomycota was identified in all host families, with higher relative abundances in Testudinidae (40.18% ± 37.97%) compared to all other families combined (2.71% ± 4.04%). Neocallimastigomycota sequences were mostly affiliated with family Testudinimycetaceae in the host family Testudinidae and order Neocallimastigales in other host families. Chytridiomycota was identified in all host families but was more ubiquitous and abundant in Kinosternidiae (45.17% ± 34.12%) and exhibited a high level of variability across samples. Dikarya communities were highly diverse (108 orders identified) and exhibited a highly stochastic distribution pattern. Representatives of multiple yet‐uncultured phyla were identified, as well as eight novel orders in Chytridiomycota and Rozellomycota. Deterministic selection shaped community assembly in the host family Testudinidae. Distinct community structure was driven by differences in abundance and identity of the Neocallimastigomycota when comparing Testudinidae to other host families. Our results describe a diverse and dynamic gut fungal community shaped by the co‐occurrence of autochthonous and allochthonous members.\n\nFaecal mycobiome of both omnivorous and herbivorous turtles harbour Neocallimastigomycota. Deterministic selection shaped community assembly in the host family Testudinidae, compared to a more stochastic process in other host families. Distinct community structure was driven by differences in identity of the Neocallimastigomycota when comparing Testudinidae to other host families.\n\nABSTRACT\nWe assessed fungal diversity in the gastrointestinal tract of the reptilian order Testudines (turtles and tortoises) using samples from 6 families, 19 genera and 27 species. A highly diverse community affiliated with 17 phyla and 157 orders was encountered, with four phyla (Neocallimastigomycota, Chytridiomycota, Ascomycota, and Basidiomycota) representing 89.13% of the community. Neocallimastigomycota was identified in all host families, with higher relative abundances in Testudinidae (40.18% ± 37.97%) compared to all other families combined (2.71% ± 4.04%). Neocallimastigomycota sequences were mostly affiliated with family Testudinimycetaceae in the host family Testudinidae and order Neocallimastigales in other host families. Chytridiomycota was identified in all host families but was more ubiquitous and abundant in Kinosternidiae (45.17% ± 34.12%) and exhibited a high level of variability across samples. Dikarya communities were highly diverse (108 orders identified) and exhibited a highly stochastic distribution pattern. Representatives of multiple yet-uncultured phyla were identified, as well as eight novel orders in Chytridiomycota and Rozellomycota. Deterministic selection shaped community assembly in the host family Testudinidae. Distinct community structure was driven by differences in abundance and identity of the Neocallimastigomycota when comparing Testudinidae to other host families. Our results describe a diverse and dynamic gut fungal community shaped by the co-occurrence of autochthonous and allochthonous members.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70507",
+    "date": "2026-12-20",
+    "authors": "Taylor Mills, \nJulia M. Vinzelj, \nEmma R. Cook, \nEmma Mills, \nAlexander J. Rurik, \nJason W. Dallas, \nDonald M. Walker, \nPaul A. Stone, \nCameron D. Siler, \nMostafa S. Elshahed, \nNoha H. Youssef",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70507?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7532,
+    "collected_at": "2026-12-28T01:14:16.645661+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1111/1758-2229.70507"
     ]
   }
 ]
