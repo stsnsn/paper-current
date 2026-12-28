@@ -6,187 +6,6 @@ window.PAPER_DATA = {
     "addition_tracking_since": "2026-11-08T16:41:37.586944+09:00",
     "addition_history": [
       {
-        "at": "2026-12-26T16:04:21.333060+09:00",
-        "papers": [
-          {
-            "id": "10.12688/wellcomeopenres.27672.1",
-            "preprint": true
-          },
-          {
-            "id": "10.21203/rs.3.rs-11239594/v1",
-            "preprint": true
-          },
-          {
-            "id": "10.21203/rs.3.rs-11168741/v1",
-            "preprint": true
-          },
-          {
-            "id": "10.21203/rs.3.rs-11085266/v1",
-            "preprint": true
-          },
-          {
-            "id": "10.12688/wellcomeopenres.28096.1",
-            "preprint": true
-          },
-          {
-            "id": "10.21203/rs.3.rs-10756052/v1",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.16.759606",
-            "preprint": true
-          },
-          {
-            "id": "10.7717/peerj.21788",
-            "preprint": false
-          },
-          {
-            "id": "10.12688/wellcomeopenres.28232.1",
-            "preprint": true
-          },
-          {
-            "id": "10.12688/wellcomeopenres.28237.1",
-            "preprint": true
-          },
-          {
-            "id": "10.1371/journal.pone.0361281",
-            "preprint": false
-          },
-          {
-            "id": "10.21203/rs.3.rs-11047430/v1",
-            "preprint": true
-          },
-          {
-            "id": "10.21203/rs.3.rs-11461073/v1",
-            "preprint": true
-          },
-          {
-            "id": "10.12688/wellcomeopenres.28231.1",
-            "preprint": true
-          },
-          {
-            "id": "10.21203/rs.3.rs-11274651/v1",
-            "preprint": true
-          },
-          {
-            "id": "10.12688/wellcomeopenres.28032.1",
-            "preprint": true
-          },
-          {
-            "id": "10.31234/osf.io/yk4xb_v6",
-            "preprint": true
-          },
-          {
-            "id": "10.1126/sciadv.aei5257",
-            "preprint": false
-          },
-          {
-            "id": "10.20944/preprints202610.2548.v1",
-            "preprint": true
-          },
-          {
-            "id": "10.12688/wellcomeopenres.27649.1",
-            "preprint": true
-          },
-          {
-            "id": "10.12688/wellcomeopenres.28175.1",
-            "preprint": true
-          },
-          {
-            "id": "10.1016/j.isci.2026.117980",
-            "preprint": false
-          },
-          {
-            "id": "10.12688/wellcomeopenres.28172.1",
-            "preprint": true
-          },
-          {
-            "id": "10.21203/rs.3.rs-11265019/v1",
-            "preprint": true
-          },
-          {
-            "id": "10.20944/preprints202610.2313.v1",
-            "preprint": true
-          },
-          {
-            "id": "10.12688/wellcomeopenres.28238.1",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.22.26365776",
-            "preprint": true
-          },
-          {
-            "id": "10.21203/rs.3.rs-11503453/v1",
-            "preprint": true
-          },
-          {
-            "id": "10.12688/wellcomeopenres.27946.1",
-            "preprint": true
-          },
-          {
-            "id": "10.1371/journal.pone.0359953",
-            "preprint": false
-          },
-          {
-            "id": "10.21203/rs.3.rs-11294676/v1",
-            "preprint": true
-          },
-          {
-            "id": "10.12688/wellcomeopenres.27944.1",
-            "preprint": true
-          },
-          {
-            "id": "10.21203/rs.3.rs-10792192/v1",
-            "preprint": true
-          },
-          {
-            "id": "10.20944/preprints202610.2051.v1",
-            "preprint": true
-          },
-          {
-            "id": "10.12688/wellcomeopenres.28229.1",
-            "preprint": true
-          },
-          {
-            "id": "10.20944/preprints202610.2375.v1",
-            "preprint": true
-          },
-          {
-            "id": "10.21203/rs.3.rs-11333768/v1",
-            "preprint": true
-          },
-          {
-            "id": "10.12688/wellcomeopenres.28235.1",
-            "preprint": true
-          },
-          {
-            "id": "10.12688/wellcomeopenres.28242.1",
-            "preprint": true
-          },
-          {
-            "id": "10.12688/wellcomeopenres.28239.1",
-            "preprint": true
-          },
-          {
-            "id": "10.1126/sciadv.aef2844",
-            "preprint": false
-          },
-          {
-            "id": "10.12688/wellcomeopenres.28165.1",
-            "preprint": true
-          },
-          {
-            "id": "10.1371/journal.pone.0360512",
-            "preprint": false
-          },
-          {
-            "id": "10.1038/s41467-026-79102-7",
-            "preprint": false
-          }
-        ]
-      },
-      {
         "at": "2026-12-26T22:48:58.777232+09:00",
         "papers": [
           {
@@ -576,26 +395,69 @@ window.PAPER_DATA = {
             "preprint": true
           }
         ]
+      },
+      {
+        "at": "2026-12-28T17:44:43.366390+09:00",
+        "papers": [
+          {
+            "id": "10.3389/fmars.2026.2034788",
+            "preprint": false
+          },
+          {
+            "id": "10.21203/rs.3.rs-11326779/v1",
+            "preprint": true
+          },
+          {
+            "id": "10.3389/fmicb.2026.2037366",
+            "preprint": false
+          },
+          {
+            "id": "10.31234/osf.io/79fza_v2",
+            "preprint": true
+          },
+          {
+            "id": "10.31234/osf.io/79fza",
+            "preprint": true
+          },
+          {
+            "id": "10.20944/preprints202611.0784.v1",
+            "preprint": true
+          },
+          {
+            "id": "10.3389/fmicb.2026.2057395",
+            "preprint": false
+          },
+          {
+            "id": "10.21203/rs.3.rs-11219594/v1",
+            "preprint": true
+          },
+          {
+            "id": "10.1128/iai.00557-26",
+            "preprint": false
+          },
+          {
+            "id": "10.3389/fmicb.2026.1974362",
+            "preprint": false
+          }
+        ]
       }
     ],
     "date": "2026-12-28",
     "publication_mode": "daily",
-    "updated_at": "2026-12-28T10:46:58.979841+09:00",
-    "daily_updated_at": "2026-12-28T10:46:58.979841+09:00",
+    "updated_at": "2026-12-28T17:44:43.366390+09:00",
+    "daily_updated_at": "2026-12-28T17:44:43.366390+09:00",
     "week_ends_at": "2027-01-04T00:00:00+09:00",
     "added_ids": [
-      "10.1111/1758-2229.70498",
-      "10.20944/preprints202610.1802.v1",
-      "10.64898/2026.12.17.774932",
-      "10.12688/f1000research.187908.2",
-      "10.1111/1758-2229.70507",
-      "10.12688/wellcomeopenres.28023.1",
-      "10.1111/1758-2229.70499",
-      "10.21203/rs.3.rs-11105581/v1",
-      "10.1093/bioinformatics/btag924",
-      "10.21203/rs.3.rs-10972189/v1",
-      "10.1111/1758-2229.70500",
-      "10.21203/rs.3.rs-11274228/v1"
+      "10.3389/fmars.2026.2034788",
+      "10.21203/rs.3.rs-11326779/v1",
+      "10.3389/fmicb.2026.2037366",
+      "10.31234/osf.io/79fza_v2",
+      "10.31234/osf.io/79fza",
+      "10.20944/preprints202611.0784.v1",
+      "10.3389/fmicb.2026.2057395",
+      "10.21203/rs.3.rs-11219594/v1",
+      "10.1128/iai.00557-26",
+      "10.3389/fmicb.2026.1974362"
     ],
     "added_date": "2026-12-28"
   },
@@ -3524,6 +3386,833 @@ window.PAPER_DATA = {
         "ACS synthetic biology",
         "Zoonoses and public health",
         "Genetics, selection, evolution : GSE"
+      ]
+    },
+    {
+      "id": "10.3389/fmars.2026.2034788",
+      "title": "Genome-resolved metagenomics of the sea-surface microlayer reveals compositional variation in resistance gene homolog density",
+      "abstract": "In environmental bacteria, sequences that match curated antibiotic-resistance databases are often homologs of unknown function. Community-level counts of such sequences cannot separate how many taxa are present from how many homologs each genome carries. We therefore treated resistance gene homologs (RGHs) as a genomic trait and asked whether their density in marine bacteria is set more by host taxonomy or by the local environment. We recovered near-complete genomes of 371 genomic operational taxonomic units (gOTUs) from metagenomes of the North Sea, the Baltic Sea, and West Greenland. The homologs were distant from characterized references (median 58.4% amino-acid identity), but nearly all carried their expected protein domain. Gammaproteobacteria made up 23% of the gOTUs and carried 65% of the RGHs, and RGH density was structured by phylogeny (Pagel’s λ = 0.90) and conserved to about the family level, a depth that rested largely on clades of a single gOTU. After accounting for taxonomic class, Baltic Sea gOTUs carried 1.9 times as many RGHs per Mbp as North Sea gOTUs (95% CI 1.3–2.8), an excess carried almost entirely by Gammaproteobacteria. It was not significant when whole classes were resampled or only the 59 homologs close to characterized references were counted, and it fell from +113% to +64% when class composition was estimated from reads. Within the genera shared between regions, which held 18 of the 80 Baltic gOTUs, this excess was not detectable. It came largely from four RGH-dense Gammaproteobacteria genera found only in the Baltic Sea and abundant in a surface slick. Within regions, the North Sea microlayer and underlying water were equivalent in RGH density, by abundance (−0.1%) and per gOTU (−8.4%, interval reaching 86% of the margin), whereas deep-water communities off West Greenland and particle-associated communities in the North Sea were dominated by gOTUs with fewer RGHs. Because each gOTU has a fixed RGH density, differences in community RGH content within regions arose by design from which taxa were present, and the regional difference also followed lineage composition. Separating community assembly from environmental effects on such traits requires comparisons within lineages at the depth to which the trait is conserved.",
+      "journal": "Frontiers in Marine Science",
+      "doi": "10.3389/fmars.2026.2034788",
+      "date": "2026-12-28",
+      "authors": "Thomas Reinthaler",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化",
+        "海洋微生物"
+      ],
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2034788",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "metagenom",
+          "metagenomes",
+          "metagenomics"
+        ],
+        "context": {
+          "marine": [
+            "marine"
+          ],
+          "genomics": [
+            "assembly",
+            "genom",
+            "genome",
+            "genomic",
+            "metagenom",
+            "metagenome",
+            "metagenomic",
+            "phylogen",
+            "phylogeny"
+          ],
+          "evolution": [
+            "phylogeny"
+          ]
+        },
+        "tags": [
+          "海洋微生物",
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.frontiersin.org/journals/marine-science/rss",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 7548,
+      "collected_at": "2026-12-28T08:15:44.705380+00:00",
+      "collected_date": "2026-12-28",
+      "sources": [
+        "https://www.frontiersin.org/journals/marine-science/rss"
+      ],
+      "first_seen": "2026-12-28",
+      "related_dois": [
+        "10.3389/fmars.2026.2034788"
+      ],
+      "translation": {
+        "title": {
+          "hash": "2756608303569371060ebb2f69247e5f9f540556b9c86b5c87e3f566c0995622",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-28T08:37:29.949786+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "d0d04acb231fb7bab7c552325565d90507bb5fe1bc0123cceed014d6dd64e274",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-28T08:37:29.949786+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "海面微小層のゲノム分解能メタゲノミクスが明かす耐性遺伝子ホモログ密度の組成変動",
+      "abstract_ja": "環境細菌において、キュレートされた抗生物質耐性データベースに一致する配列は、しばしば機能未知のホモログである。このような配列の群集レベルのカウントでは、どれだけの分類群が存在するかと、各ゲノムがいくつのホモログを保持しているかを区別することはできない。そこで我々は、耐性遺伝子ホモログ（RGH）をゲノム形質として扱い、海洋細菌におけるその密度が、宿主の分類体系と局所環境のどちらによって決定されるのかを検討した。北海、バルト海、および西グリーンランドのメタゲノムから、371個のゲノム運用分類単位（gOTU）のほぼ完全なゲノムを回収した。ホモログは特性解析済みのリファレンスから遠かったが（アミノ酸同一性の中央値 58.4%）、ほぼすべてが期待されるタンパク質ドメインを保持していた。ガンマプロテオバクテリアはgOTUの23%を占め、RGHの65%を保持しており、RGH密度は系統によって構造化され（Pagel’s λ = 0.90）、ファミリーレベルまで保存されていた。この深度は主に単一gOTUのクレードに基づいていた。分類階級を考慮すると、バルト海のgOTUは北海のgOTUに比べて1 Mbpあたり1.9倍多くのRGHを保持しており（95% CI 1.3–2.8）、この過剰分はほぼすべてガンマプロテオバクテリアによるものであった。階級全体を再サンプリングした場合や、特性解析済みリファレンスに近い59個のホモログのみをカウントした場合は有意ではなく、リードから階級組成を推定した場合は+113%から+64%へと低下した。バルト海のgOTU 80個のうち18個を保持していた地域間で共有される属内では、この過剰分は検出されなかった。これは主に、バルト海にのみ存在し、表層スリックに豊富に含まれる、RGH密度の高い4つのガンマプロテオバクテリア属に起因していた。地域内では、北海のマイクロレイヤーとその下層水は、存在量（−0.1%）およびgOTUあたり（−8.4%、区間はマージンの86%に達する）においてRGH密度が同等であった一方、西グリーンランド沖の深海域群集および北海の粒子関連群集は、RGHの少ないgOTUが支配的であった。各gOTUは固定されたRGH密度を持つため、地域内での群集RGH含有量の差異は、どの分類群が存在するかによって設計上生じており、地域差もまた系統組成に従っていた。群集の形成をこのような形質への環境影響から分離するには、その形質が保存されている深度における系統内の比較が必要である。",
+      "answer_journal": "Frontiers in Marine Science",
+      "question_type": "published",
+      "options": [
+        "Pharmaceuticals (Basel, Switzerland)",
+        "Frontiers in Marine Science",
+        "Functional plant biology : FPB",
+        "Alcohol, clinical & experimental research"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC bioinformatics",
+          "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "preprint"
+      ],
+      "id": "10.21203/rs.3.rs-11326779/v1",
+      "title": "Career Readiness through Generation Z Narratives: A Framework on Knowledge-to- Capability Translation",
+      "abstract": "Abstract  Management education faces increased pressure to prepare students for workplaces characterised by technological disruption, changing skill requirements, and heightened expectations of immediate job readiness. While existing research has examined Generation Z's employability, digital competencies, and expectations from higher education, less is known about how management students themselves perceive the process through which classroom knowledge becomes career-relevant capability. This study explores how Generation Z postgraduate management students conceptualise career readiness, identify perceived gaps between management education and workplace expectations, and describe the learning experiences they believe facilitate the transition from knowing to doing. Guided by an interpretivist paradigm, the study adopts a participatory netnographic design to explore how Generation Z postgraduate management students construct meanings of career readiness through online community interactions. Data is collected through student discussions, reflective posts, polls, and researcher-facilitated conversations within a dedicated digital community and analysed using reflexive thematic analysis. The study aims to develop a Knowledge-to-Capability Translation Framework that explains how students perceive the movement from conceptual learning to workplace readiness through experiential learning, digital competence, AI literacy, professional confidence, and capability development.",
+      "journal": "",
+      "doi": "10.21203/rs.3.rs-11326779/v1",
+      "date": "2026-11-06",
+      "authors": "V J, U P.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/PPR/PPR1360455",
+      "preprint": true,
+      "review": false,
+      "pmcid": "",
+      "pmid": "",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "framework",
+          "gene"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "framework",
+            "gene"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 7544,
+      "collected_at": "2026-12-28T08:05:06.759395+00:00",
+      "collected_date": "2026-12-28",
+      "sources": [
+        "Europe PMC bioinformatics"
+      ],
+      "first_seen": "2026-12-28",
+      "related_dois": [
+        "10.21203/rs.3.rs-11326779/v1"
+      ],
+      "translation": {
+        "title": {
+          "hash": "a56adef95c33b7a01ce25bed2b225f5ca99987878439f7697c896e8954d2dd20",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-28T08:42:58.043040+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "0192fead0c42330d6f780c51964e286b6d5f2be73e439423e056390b0b5d980b",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-28T08:42:58.043040+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "Z世代のナラティブを通じたキャリア準備：知識から能力への翻訳に関するフレームワーク",
+      "abstract_ja": "要旨　経営学教育は、技術的破壊、スキル要件の変化、および即戦力としての期待の高まりを特徴とする職場環境に学生を適応させるという、増大する圧力に直面している。既存の研究では、Z世代の就業能力、デジタルコンピテンシー、および高等教育への期待について検討されてきたが、経営学を学ぶ学生自身が、教室で得た知識がキャリアに直結する能力へと転換されるプロセスをどのように捉えているかについては、あまり知られていない。本研究では、Z世代の経営学大学院学生が、キャリア準備をどのように概念化しているかを探り、経営学教育と職場の期待との間に認識されているギャップを特定し、「知ること」から「実践すること」への移行を促進すると考える学習経験について記述する。解釈主義的パラダイムに基づき、本研究では参加型ネットノグラフィー・デザインを採用し、Z世代の経営学大学院学生がオンラインコミュニティでの相互作用を通じて、キャリア準備の意味をどのように構築しているかを探究する。データは、専用のデジタルコミュニティ内における学生同士のディスカッション、リフレクティブ・ポスト、アンケート、および研究者がファシリテートする対話を通じて収集され、リフレクシブなテーマ分析を用いて分析される。本研究は、体験学習、デジタルコンピテンシー、AIリテラシー、職業的自信、および能力開発を通じて、学生が概念的な学習から職場の準備へと移行する過程をどのように捉えているかを説明する「知識から能力への翻訳フレームワーク（Knowledge-to-Capability Translation Framework）」の開発を目指している。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Carbohydrate research",
+        "Biomedical chromatography : BMC",
+        "Biology direct",
+        "Frontiers in Marine Science"
+      ]
+    },
+    {
+      "id": "10.3389/fmicb.2026.2037366",
+      "title": "LacLM governs lactose utilization in Lactiplantibacillus plantarum and influences host–microbiota interactions during sweet whey utilization",
+      "abstract": "Lactose metabolism by lactic acid bacteria is important for dairy fermentation and may influence interactions with the intestinal host. However, the relative contributions of the β-galactosidases LacLM and LacA to lactose utilization in Lactiplantibacillus plantarum remain incompletely defined. Here, the roles of LacLM and LacA in L. plantarum Ne2 were investigated using targeted gene deletion and plasmid-based complementation, β-galactosidase assays, carbohydrate-utilization profiling, transcriptomic analysis, and a murine colonization model. Deletion of lacLM markedly impaired growth on lactose and selected β-galactoside substrates and abolished detectable cellular β-galactosidase activity, whereas the ΔlacA mutant retained substantial activity and growth capacity. In mice, lacLM-deficient strains showed reduced fecal recovery and were associated with increased plasma fluorescein isothiocyanate (FITC)-dextran concentrations, indicating greater intestinal permeability, as well as altered circulating neutrophil gelatinase-associated lipocalin (NGAL) responses. Gut microbiota profiles differed among the bacterial genotype and dietary substrate groups, with weighted UniFrac PERMANOVA indicating an overall difference in microbial community composition (R2 = 0.485, P = 0.001). These findings identify LacLM as a major contributor to lactose utilization in L. plantarum Ne2. The animal findings reveal associations between bacterial genotype and dietary substrate and fecal recovery, intestinal permeability, circulating NGAL, and gut microbial community composition. However, they do not establish a direct metabolic mechanism linking LacLM activity to host or microbiota outcomes. Further metabolomic and mechanistic studies are needed to clarify the pathways underlying these associations.",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.2037366",
+      "date": "2026-12-28",
+      "authors": "Xinglin Zhang",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2037366",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "bacterial",
+          "microbial",
+          "microbiota"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.frontiersin.org/journals/microbiology/rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7545,
+      "collected_at": "2026-12-28T08:15:44.705380+00:00",
+      "collected_date": "2026-12-28",
+      "sources": [
+        "https://www.frontiersin.org/journals/microbiology/rss"
+      ],
+      "first_seen": "2026-12-28",
+      "related_dois": [
+        "10.3389/fmicb.2026.2037366"
+      ],
+      "translation": {
+        "title": {
+          "hash": "52ce5c8eb165b542bd593ece16430aa955d244384a8ca517b9e1844ccf4b7d46",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-28T08:37:29.949786+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "7c7efec817fb16524ef106e657f9666cd2d01f1ea91c4dd5534eaf1670edd791",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-28T08:37:29.949786+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "LacLMはLactiplantibacillus plantarumにおけるラクトース利用を制御し、甘味ホエイ利用時の宿主－微生物叢間の相互作用に影響を及ぼす。",
+      "abstract_ja": "乳酸菌による乳糖代謝は、乳製品の発酵において重要であり、腸管宿主との相互作用に影響を及ぼす可能性がある。しかし、Lactiplantibacillus plantarumにおける乳糖利用に対するβ-ガラクトシダーゼLacLMおよびLacAの相対的な寄与については、未だ十分に解明されていない。本研究では、標的遺伝子欠失およびプラスミドベースの相補導入、β-ガラクトシダーゼアッセイ、炭水化物利用プロファイリング、トランスクリプトーム解析、およびマウス定着モデルを用いて、L. plantarum Ne2におけるLacLMおよびLacAの役割を検討した。lacLMの欠失は、乳糖および特定のβ-ガラクトシド基質に対する増殖を著しく阻害し、検出可能な細胞内β-ガラクトシダーゼ活性を消失させたが、ΔlacA変異体は相当な活性と増殖能を保持していた。マウスにおいて、lacLM欠損株は糞便回収量の減少を示し、血漿中フルオレセインイソチオシアネート（FITC）-デキストラン濃度の上昇（腸管透過性の亢進を示す）および循環好中球ゼラチン化関連リポカリン（NGAL）応答の変化が認められた。腸内細菌叢プロファイルは細菌遺伝子型および食事基質群間で異なり、重み付きUniFrac PERMANOVAは微生物群集組成に全体的な差異があることを示した（R2 = 0.485, P = 0.001）。これらの知見は、LacLMがL. plantarum Ne2における乳糖利用の主要な寄与因子であることを明らかにしている。動物実験の結果は、細菌遺伝子型および食事基質と、糞便回収量、腸管透過性、循環NGAL、および腸内微生物群集組成との関連性を示している。しかし、LacLM活性と宿主または微生物叢の結果を結びつける直接的な代謝機構は確立されていない。これらの関連性の根底にある経路を解明するためには、さらなるメタボローム解析および機序研究が必要である。",
+      "answer_journal": "Frontiers in Microbiology",
+      "question_type": "published",
+      "options": [
+        "Frontiers in Microbiology",
+        "Military medicine",
+        "Wiley interdisciplinary reviews. RNA",
+        "Biotechnology advances"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC bioinformatics",
+          "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "preprint"
+      ],
+      "id": "10.31234/osf.io/79fza_v2",
+      "title": "Cognitive Offloading to Generative AI: A Theoretical Framework for Memory, Metacognition, and Consumer Decision-Making",
+      "abstract": "As generative artificial intelligence (Gen-AI) increasingly mediates product search, evaluation, and choice, consumer cognition is becoming distributed across human–AI systems. This shift challenges a largely unexamined assumption in advertising theory: that persuasion operates through cognitive elaboration within the individual consumer. Drawing on cognitive offloading research from cognitive psychology, we develop the CogOffload framework to explain when consumers delegate cognitive work to Gen-AI and what consequences follow. A seven-stage delegation continuum maps increasing levels of offloading, and a value-based cost-benefit framework identifies its antecedents and the moderators that shape how consumers weigh them. We propose three clusters of outcomes. First, offloading weakens memory for brands and product attributes while strengthening memory for AI-generated summaries. Second, it inflates metacognitive self-esteem and decision confidence, producing AI-induced overconfidence that reduces further information-seeking. Third, effects on decision quality depend on AI reliability: when AI is unreliable, verifying AI recommendations imposes cognitive and emotional costs but can restore impaired memory and recalibrate inflated confidence. Seven propositions and three long-term conjectures extend these effects to consumer autonomy, competence erosion, and brand loyalty. Together, the CogOffload framework positions advertising in the era of Gen-AI as operating within a distributed system of human and artificial cognition.",
+      "journal": "",
+      "doi": "10.31234/osf.io/79fza_v2",
+      "date": "2026-11-06",
+      "authors": "Chen C, Hamilton K, Fisher JT.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/PPR/PPR1360649",
+      "preprint": true,
+      "review": false,
+      "pmcid": "",
+      "pmid": "",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "framework",
+          "gene"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "framework",
+            "gene"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 7542,
+      "collected_at": "2026-12-28T08:05:06.759395+00:00",
+      "collected_date": "2026-12-28",
+      "sources": [
+        "Europe PMC bioinformatics"
+      ],
+      "first_seen": "2026-12-28",
+      "related_dois": [
+        "10.31234/osf.io/79fza_v2"
+      ],
+      "translation": {
+        "title": {
+          "hash": "483f6697f33225377c4cd1ba9d89109a24950faec2fa815d7e092338333b6492",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-28T08:40:15.991578+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "34d8e9dfc2c1a895be112ee6edf93f2c8488834f928c959e54d4669c766d5fae",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-28T08:40:15.991578+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "生成AIへの認知的オフロード：記憶・メタ認知・消費者意思決定に関する理論的枠組み",
+      "abstract_ja": "生成人工知能（Gen-AI）が製品の検索、評価、選択を媒介するようになるにつれ、消費者の認知は人間とAIのシステム間に分散しつつある。この転換は、広告理論における、ほとんど検証されてこなかった前提――すなわち、説得は個々の消費者内部での認知的精緻化を通じて機能するという点――に疑問を投げかけるものである。認知心理学における認知オフローディングの研究に基づき、本稿では、消費者がいつ認知的作業をGen-AIに委ね、どのような結果が生じるのかを説明するための「CogOffload」フレームワークを構築する。7段階の委譲連続体によってオフローディングのレベル上昇をマッピングし、価値ベースの費用便益フレームワークを用いて、その前駆要因と、消費者がそれらをどのように評価するかを規定する調整要因を特定する。我々は、3つのアウトカム・クラスターを提案する。第一に、オフローディングはブランドや製品属性に関する記憶を弱める一方で、AIが生成した要約に関する記憶を強化する。第二に、メタ認知的な自尊心と意思決定への自信を増幅させ、AIによる過信を生じさせることで、さらなる情報探索を減少させる。第三に、意思決定の質への影響はAIの信頼性に依存する。AIが信頼できない場合、AIの推奨事項を検証することは認知的・感情的なコストを伴うが、損なわれた記憶を回復させ、増幅した自信を再調整させることができる。7つの命題と3つの長期的仮説により、これらの効果を消費者の自律性、能力の浸食、およびブランド・ロイヤルティへと拡張する。総じて、CogOffloadフレームワークは、Gen-AI時代における広告を、人間と人工知能の認知が分散したシステム内で機能するものとして位置づける。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Zhonghua yu fang yi xue za zhi [Chinese journal of preventive medicine]",
+        "Omics : a journal of integrative biology",
+        "PLoS neglected tropical diseases",
+        "Journal of Intelligence"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC bioinformatics",
+          "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "preprint"
+      ],
+      "id": "10.31234/osf.io/79fza",
+      "title": "Cognitive Offloading to Generative AI: A Theoretical Framework for Memory, Metacognition, and Consumer Decision-Making",
+      "abstract": "As generative artificial intelligence (Gen-AI) increasingly mediates product search, evaluation, and choice, consumer cognition is becoming distributed across human–AI systems. This shift challenges a largely unexamined assumption in advertising theory: that persuasion operates through cognitive elaboration within the individual consumer. Drawing on cognitive offloading research from cognitive psychology, we develop the CogOffload framework to explain when consumers delegate cognitive work to Gen-AI and what consequences follow. A seven-stage delegation continuum maps increasing levels of offloading, and a value-based cost-benefit framework identifies its antecedents and the moderators that shape how consumers weigh them. We propose three clusters of outcomes. First, offloading weakens memory for brands and product attributes while strengthening memory for AI-generated summaries. Second, it inflates metacognitive self-esteem and decision confidence, producing AI-induced overconfidence that reduces further information-seeking. Third, effects on decision quality depend on AI reliability: when AI is unreliable, verifying AI recommendations imposes cognitive and emotional costs but can restore impaired memory and recalibrate inflated confidence. Seven propositions and three long-term conjectures extend these effects to consumer autonomy, competence erosion, and brand loyalty. Together, the CogOffload framework positions advertising in the era of Gen-AI as operating within a distributed system of human and artificial cognition.",
+      "journal": "",
+      "doi": "10.31234/osf.io/79fza",
+      "date": "2026-11-06",
+      "authors": "Chen C, Hamilton K, Fisher JT.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/PPR/PPR1360648",
+      "preprint": true,
+      "review": false,
+      "pmcid": "",
+      "pmid": "",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "framework",
+          "gene"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "framework",
+            "gene"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 7543,
+      "collected_at": "2026-12-28T08:05:06.759395+00:00",
+      "collected_date": "2026-12-28",
+      "sources": [
+        "Europe PMC bioinformatics"
+      ],
+      "first_seen": "2026-12-28",
+      "related_dois": [
+        "10.31234/osf.io/79fza"
+      ],
+      "translation": {
+        "title": {
+          "hash": "483f6697f33225377c4cd1ba9d89109a24950faec2fa815d7e092338333b6492",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-28T08:42:58.043040+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "34d8e9dfc2c1a895be112ee6edf93f2c8488834f928c959e54d4669c766d5fae",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-28T08:42:58.043040+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "生成AIへの認知的オフロード：記憶・メタ認知・消費者意思決定に関する理論的枠組み",
+      "abstract_ja": "生成人工知能（Gen-AI）が製品の検索、評価、選択をますます媒介するようになるにつれ、消費者の認知は人間とAIのシステムに分散しつつある。この転換は、広告理論における、ほとんど検証されてこなかった前提――すなわち、説得は個々の消費者内部での認知的精緻化を通じて機能するという点――に疑問を投げかけるものである。認知心理学における認知オフローディングの研究に基づき、本稿では、消費者がいつ認知的作業をGen-AIに委ね、どのような結果が生じるのかを説明するための「CogOffload」フレームワークを構築する。7段階の委譲連続体によってオフローディングのレベル上昇をマッピングし、価値ベースの費用便益フレームワークによって、その前駆要因と、消費者がそれらをどのように評価するかを規定する調整要因を特定する。我々は、3つのアウトカム・クラスターを提案する。第一に、オフローディングはブランドや製品属性に関する記憶を弱める一方で、AIが生成した要約に関する記憶を強化する。第二に、メタ認知的な自尊心と意思決定への自信を増幅させ、AIによる過信を生じさせることで、さらなる情報探索を減少させる。第三に、意思決定の質への影響はAIの信頼性に依存する。AIが信頼できない場合、AIの推奨事項を検証することは認知的・感情的なコストを伴うが、損なわれた記憶を回復させ、増幅した自信を再調整させることができる。7つの命題と3つの長期的仮説により、これらの効果を消費者の自律性、能力の浸食、およびブランド・ロイヤルティへと拡張する。総じて、CogOffloadフレームワークは、Gen-AI時代における広告を、人間と人工知能の認知が分散したシステム内で機能するものとして位置づける。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Current sleep medicine reports",
+        "Molecular Phylogenetics and Evolution",
+        "Experimental neurology",
+        "Journal of environmental management"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC bioinformatics",
+          "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "preprint"
+      ],
+      "id": "10.20944/preprints202611.0784.v1",
+      "title": "Six Colors for Generalized Sierpiński Graphs Over C5 and a Sharp Classification of Path Products",
+      "abstract": "We prove that the packing chromatic number of the generalized Sierpiński graph over the five-cycle is six in every dimension at least two. Together with the known values for the other cycle bases of length at least four, this completes their classification. Two explicit 125-vertex templates and twenty oriented profile states provide the construction. Each state admits two independently selectable productions, yielding at least 20 · 2^((5^(n−3)−1)/4) optimal labelled colorings in dimension n ≥ 3; their normalized base-two logarithmic count has a limit of at least 1/500. For Sierpiński path products, we determine the maximum packing chromatic number throughout the previously unresolved range m ≥ 12, n ≥ 3: it is seven exactly when m ≥ 20, n ≥ 5, and six otherwise. The proof gives two sharp structural guarantees for trees with at most two pendant paths at each spine vertex: nineteen spine vertices, or sixteen vertices bearing two arms of length at least two, suffice for six colors. Explicit examples show both guarantees are sharp. The finite computations have standalone certificates; the unbounded claims follow from the stated constructions, closure arguments, and induction.",
+      "journal": "",
+      "doi": "10.20944/preprints202611.0784.v1",
+      "date": "2026-11-09",
+      "authors": "Xu X.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/PPR/PPR1361467",
+      "preprint": true,
+      "review": false,
+      "pmcid": "",
+      "pmid": "",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "classification",
+          "gene"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "classification",
+            "gene"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 7536,
+      "collected_at": "2026-12-28T08:05:06.759395+00:00",
+      "collected_date": "2026-12-28",
+      "sources": [
+        "Europe PMC bioinformatics"
+      ],
+      "first_seen": "2026-12-28",
+      "related_dois": [
+        "10.20944/preprints202611.0784.v1"
+      ],
+      "translation": {
+        "title": {
+          "hash": "86bf0a237ed1ff0a1bf5e5f50ef18064cf738f77e872285d6600bfc12c805a84",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-28T08:40:15.991578+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "3a0a333b5f7b8b00fd3d53e25b40f5b96e2c939b28840d824dc4d93bc8fec3e7",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-28T08:40:15.991578+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "C5上の一般化シェルピンスキーグラフにおける6色とパス積の鋭い分類",
+      "abstract_ja": "5-サイクル上の一般化シエルピニスキグラフのパッキング彩色数が、少なくとも2つの次元において6であることを証明する。長さ4以上の他のサイクル基底について既知の値と合わせることで、これらの分類が完了する。2つの明示的な125頂点テンプレートと20個の有向プロファイル状態を用いて構成を行う。各状態は独立して選択可能な2つの生成を許容し、これにより次元 n ≥ 3 において少なくとも 20 · 2^((5^(n−3)−1)/4) 通りの最適ラベル付き彩色が得られる。これらの正規化された2進対数カウントの極限は少なくとも 1/500 となる。シエルピニスキパス積については、これまで未解決であった範囲 m ≥ 12, n ≥ 3 全体にわたって最大パッキング彩色数を決定する。m ≥ 20, n ≥ 5 のときちょうど7であり、それ以外の場合は6となる。この証明により、各スパイン頂点に高々2本のペンダントパスを持つ木に対して、2つの鋭い構造的保証が得られる。19個のスパイン頂点、あるいは長さ2以上の腕を2本持つ16個の頂点があれば、6色で十分である。明示的な例により、両保証が鋭いことが示される。有限計算については独立した証明があり、非有界な主張は、述べた構成、閉包論法、および帰納法から導かれる。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Pediatric nephrology (Berlin, Germany)",
+        "BMC microbiology",
+        "Microbial pathogenesis",
+        "The oncologist"
+      ]
+    },
+    {
+      "id": "10.3389/fmicb.2026.2057395",
+      "title": "Resistance to fluxapyroxad and pyraclostrobin in Botrytis cinerea isolates from greenhouse tomatoes in Hebei Province, China: target-site mutations, fitness trade-offs, and a possible salinity-linked compensatory role of the SdhB P225F mutation",
+      "abstract": "Resistance to succinate dehydrogenase inhibitor (SDHI) and quinone outside inhibitor (QoI) fungicides in Botrytis cinerea is an escalating concern in greenhouse tomato cultivation in Hebei Province, China, where secondary soil salinization may provide selective advantages to particular resistance mutations. This study evaluated resistance to fluxapyroxad and pyraclostrobin, identified target-site mutations and fitness costs, analyzed cross-resistance, and explored whether the SdhB P225F mutation is associated with a possible compensatory effect under salinity stress. Among 193 field isolates from seven regions (2024–2025), resistance frequencies were 94.8% to fluxapyroxad and 93.3% to pyraclostrobin, with 90.2% exhibiting dual resistance. Among 30 sequenced fluxapyroxad-resistant isolates, SdhB P225F (33.3%) and N230I (26.7%) were most frequent; all 30 pyraclostrobin-resistant isolates harbored cytb G143A. The cytb G143A single mutation incurred no significant fitness cost (CFI = 0.997), whereas single SdhB/SdhC mutations reduced CFI to 0.705–0.755 and multi-mutation genotypes to 0.531–0.607. Despite the lowest CFI under non-stress conditions (0.705), P225F isolates showed significantly reduced growth inhibition under 80 g·L−1 NaCl (osmotic stress) and, separately, under 200 μg·mL−1 Congo red (cell-wall stress), consistent across single- and multi-mutation backgrounds. Under NaCl stress, P225F isolates exhibited elevated BcSak1 and BcBos1 transcripts and increased intracellular glycerol accumulation. Cross-resistance assays showed that both SDHI- and QoI-resistant isolates remained sensitive to fludioxonil, pyrisoxazole and iprodione, with no consistent positive cross-resistance between the two phenotypes (fluxapyroxad and pyraclostrobin: r = 0.196, p = 0.422). These findings indicate that the SdhB P225F mutation is associated with enhanced salinity tolerance and suggest, but do not establish, a possible compensatory role under specific environmental stressors; rotation or combination strategies involving fludioxonil, pyrisoxazole, or iprodione warrant field validation.",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.2057395",
+      "date": "2026-12-28",
+      "authors": "Jianjiang Zhao",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2057395",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "fungi"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.frontiersin.org/journals/microbiology/rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7547,
+      "collected_at": "2026-12-28T08:15:44.705380+00:00",
+      "collected_date": "2026-12-28",
+      "sources": [
+        "https://www.frontiersin.org/journals/microbiology/rss"
+      ],
+      "first_seen": "2026-12-28",
+      "related_dois": [
+        "10.3389/fmicb.2026.2057395"
+      ],
+      "translation": {
+        "title": {
+          "hash": "6a1dd9c620b0c41632f6b0fd39c0315eccd27e2f5ed46388a8ec32b7c555e730",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-28T08:40:15.991578+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "68b95972ff6945b51b128e4b8cbb2fb5f112651d9c42761c66da866ef3a7d4d7",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-28T08:40:15.991578+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "中国河北省の温室トマト由来Botrytis cinerea分離株におけるfluxapyroxadおよびpyraclostrobinへの抵抗性：標的部位の変異、適応度のトレードオフ、およびSdhB P225F変異の塩類濃度に関連した補償的役割の可能性",
+      "abstract_ja": "中国河北省の温室トマト栽培において、Botrytis cinereaに対するサクシネート脱水素酵素阻害剤（SDHI）およびキノン系外阻害剤（QoI）系殺菌剤への抵抗性が懸念事項となっており、土壌の二次塩類化が特定の抵抗性変異に選択的優位性をもたらす可能性がある。本研究では、フルクサピロキサドおよびピラクロストロビンに対する抵抗性を評価し、標的部位の変異と適応度コストを同定し、交差抵抗性を解析するとともに、SdhB P225F変異が塩類ストレス下での代償効果に関連している可能性を検討した。7地域から得られた193株の圃場分離株（2024–2025年）において、抵抗性頻度はフルクサピロキサドに対して94.8%、ピラクロストロビンに対して93.3%であり、90.2%が二重抵抗性を示した。配列解析を行ったフルクサピロキサド抵抗性分離株30株のうち、SdhB P225F（33.3%）とN230I（26.7%）が最も頻度が高く、ピラクロストロビン抵抗性分離株30株すべてがcytb G143Aを保持していた。cytb G143Aの単一変異による適応度コスト（CFI = 0.997）は有意ではなかったが、SdhB/SdhCの単一変異ではCFIが0.705–0.755に、多変異遺伝子型では0.531–0.607に低下した。非ストレス条件下では最低のCFI（0.705）であったにもかかわらず、P225F分離株は80 g·L−1 NaCl（浸透圧ストレス）および別途200 μg·mL−1 コンゴレッド（細胞壁ストレス）下で成長阻害が有意に軽減しており、これは単一変異および多変異の背景の双方で一貫していた。NaClストレス下において、P225F分離株はBcSak1およびBcBos1の転写産物の増加と、細胞内グリセロール蓄積の増大を示した。交差抵抗性試験の結果、SDHI抵抗性およびQoI抵抗性の両分離株はフルジオキソニル、ピリゾキサゾール、およびイプロジオンに対して感受性を維持しており、2つの表現型間で一貫した正の交差抵抗性は認められなかった（フルクサピロキサドとピラクロストロビン：r = 0.196, p = 0.422）。これらの知見は、SdhB P225F変異が塩類耐性の向上に関連していることを示しており、特定の環境ストレス下での代償的な役割の可能性を示唆するが、確定的なものではない。フルジオキソニル、ピリゾキサゾール、またはイプロジオンを用いた輪作または併用戦略については、圃場での検証が必要である。",
+      "answer_journal": "Frontiers in Microbiology",
+      "question_type": "published",
+      "options": [
+        "Integrative zoology",
+        "Frontiers in Microbiology",
+        "Bulletin of the World Health Organization",
+        "Optics express"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC bioinformatics",
+          "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "preprint"
+      ],
+      "id": "10.21203/rs.3.rs-11219594/v1",
+      "title": "Extracting the anyon charge from shot noise in complex fractional quantum Hall edges",
+      "abstract": "Abstract  Shot-noise measurements with a quantum point contact provide a direct probe of the quasiparticle charge in Laughlin fractional quantum Hall (FQH) states. However, the interpretation of such measurements becomes more subtle for multichannel edges, where the point-contact tunneling noise coexists with noise generated by intermode equilibration and heating. We develop a general framework that incorporates both these contributions and apply it to the paradigmatic $\\nu=2/3$ FQH edge. We derive expressions for the drain auto- and cross-correlations in a four-terminal QPC geometry and show that equilibration-induced heating affects the auto- and cross-correlations in parametrically different way than the intrinsic partition noise. This distinction permits us to propose a specific combination of the two correlations which strongly suppresses the heating contribution and fully recovers the tunneling quasiparticle charge. Our results thereby provide a systematic framework for interpreting shot-noise measurements in complex FQH edges and can be further extended to more general counterpropagating edge structures.",
+      "journal": "",
+      "doi": "10.21203/rs.3.rs-11219594/v1",
+      "date": "2026-11-09",
+      "authors": "Jinhong P, Spånslätt C.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/PPR/PPR1361796",
+      "preprint": true,
+      "review": false,
+      "pmcid": "",
+      "pmid": "",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "framework",
+          "gene"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "framework",
+            "gene"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 7535,
+      "collected_at": "2026-12-28T08:05:06.759395+00:00",
+      "collected_date": "2026-12-28",
+      "sources": [
+        "Europe PMC bioinformatics"
+      ],
+      "first_seen": "2026-12-28",
+      "related_dois": [
+        "10.21203/rs.3.rs-11219594/v1"
+      ],
+      "translation": {
+        "title": {
+          "hash": "63f8db1a5e4961ab0acd5038f58220ed1f88187755085f3c8850417c444f36c5",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-28T08:40:15.991578+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "d5127e6f96de0d1c2e1e4610ec9f53d88a56ecd91ad8d18863070c0bb502d2a0",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-28T08:40:15.991578+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "複雑な分数量子ホールエッジにおけるショットノイズからのエニオン電荷の抽出",
+      "abstract_ja": "要旨  量子点接触を用いたショットノイズ測定は、ラフリン分数量子ホール（FQH）状態における準粒子電荷の直接的なプローブとなる。しかし、点接触トンネルノイズがモード間平衡化および加熱によって生じるノイズと共存する多チャネルエッジにおいては、こうした測定の解釈はより複雑になる。本研究では、これら双方の寄与を組み込んだ汎用的な枠組みを構築し、それを典型的な$\\nu=2/3$ FQHエッジに適用する。4端子QPC構造におけるドレインの自己相関および相互相関の式を導出し、平衡化誘起加熱が、固有の分配ノイズとは異なるパラメトリックな方法で自己相関および相互相関に影響を及ぼすことを示す。この相違により、加熱の寄与を強く抑制し、トンネル準粒子電荷を完全に復元する、これら2つの相関の特定の組み合わせを提案することが可能となる。以上の結果は、複雑なFQHエッジにおけるショットノイズ測定を解釈するための体系的な枠組みを提供するものであり、さらに一般的な逆伝搬エッジ構造へと拡張することが可能である。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Clinical lymphoma, myeloma & leukemia",
+        "European journal of internal medicine",
+        "Nano letters",
+        "Journal of proteomics"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC bioinformatics",
+          "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1128/iai.00557-26",
+      "title": "Strain-level variation in <i>Proteus mirabilis</i> chondroitin sulfate degradation kinetics and regulation by urea.",
+      "abstract": "To establish infection, uropathogens must overcome several host defenses, including the glycosaminoglycan (GAG) layer coating the apical surface of the bladder urothelium. GAGs are thought to protect against urinary tract infections (UTIs) by acting as a barrier to uropathogen adherence. However, the ability of uropathogens to degrade and utilize GAGs, and the contribution of these activities toward UTI progression, are largely unknown. We previously discovered that Proteus mirabilis, a common cause of catheter-associated UTI (CAUTI), degrades the GAG chondroitin sulfate (CS). In this study, we sought to define the kinetics and regulation of CS degradation by diverse urinary P. mirabilis strains. We found variation in CS degradation kinetics between P. mirabilis strains and media types. CS degradation in one isolate, Pm123, was repressed by urea, and this repression was dependent on P. mirabilis urease activity. Complementation of the Pm123 endolyase into urea-insensitive HI4320 resulted in a urea-sensitive CS degradation phenotype, suggesting functional differences between the Pm123 and HI4320 endolyases. Sequence alignment and structural modeling identified two unique mutations within the Pm123 endolyase that may contribute to urea sensitivity. Finally, unlike urea-insensitive P. mirabilis strains, loss of CS lyase activity had no effect on Pm123 virulence in a mouse CAUTI model. Our results suggest that the kinetics and regulation of CS degradation differ between P. mirabilis strains, and regulation by urea in some strains may reduce the contribution of CS degradation to urovirulence during murine CAUTI.",
+      "journal": "Infection and Immunity",
+      "doi": "10.1128/iai.00557-26",
+      "date": "2026-11-10",
+      "authors": "Shipman BM, Zhou S, Hunt B, Salaudeen I, Brix V, Evers AN, Amarasinghe N, Learman BS, Dillon NA, Zimmern PE, Armbruster CE, De Nisco NJ.",
+      "tags": [
+        "微生物学"
+      ],
+      "source_url": "https://europepmc.org/article/MED/43006996",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13846634",
+      "pmid": "43006996",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [],
+        "context": {
+          "marine": [],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "微生物学"
+        ]
+      },
+      "collection_order": 7527,
+      "collected_at": "2026-12-28T08:05:06.759395+00:00",
+      "collected_date": "2026-12-28",
+      "sources": [
+        "Europe PMC bioinformatics"
+      ],
+      "first_seen": "2026-12-28",
+      "related_dois": [
+        "10.1128/iai.00557-26"
+      ],
+      "translation": {
+        "title": {
+          "hash": "4be8ddb3f86d630402d8d759b96d63cf8944a0586fb15deef331cde8622e5839",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-28T08:37:29.949786+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "af92517e3f628f0389eb77d1544657cdd7c26ff614ae4243f3d3d1ca6d2e5ccd",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-28T08:37:29.949786+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "<i>Proteus mirabilis</i>におけるコンドロイチン硫酸分解速度論の菌株間変動と尿素による調節",
+      "abstract_ja": "感染が成立するためには、尿路病原体は、膀胱尿路上皮の頂端面を覆うグリコサミノグリカン（GAG）層を含む、いくつかの宿主防御機構を克服しなければならない。GAGは、尿路病原体の付着に対する障壁として機能することで、尿路感染症（UTI）から保護すると考えられている。しかし、尿路病原体がGAGを分解・利用する能力や、これらの活性がUTIの進行に果たす寄与については、大部分が不明である。我々は以前、カテーテル関連UTI（CAUTI）の一般的な原因であるProteus mirabilisが、GAGであるコンドロイチン硫酸（CS）を分解することを発見した。本研究では、多様な尿中P. mirabilis株によるCS分解の速度論と調節を明らかにすることを目的とした。その結果、P. mirabilis株間および培地タイプ間でCS分解の速度論に差異があることが判明した。ある分離株Pm123におけるCS分解は尿素によって抑制され、この抑制はP. mirabilisのウレアーゼ活性に依存していた。Pm123のエンドリアーゼを尿素非感受性のHI4320に相補的に導入したところ、尿素感受性のCS分解表現型が得られ、Pm123とHI4320のエンドリアーゼ間に機能的な差異があることが示唆された。配列アライメントと構造モデリングにより、Pm123エンドリアーゼ内に、尿素感受性に寄与している可能性のある2つの固有の変異が同定された。最後に、尿素非感受性のP. mirabilis株とは異なり、尿素リガーゼ活性の喪失は、マウスCAUTIモデルにおけるPm123の病原性に影響を及ぼさなかった。我々の結果は、CS分解の速度論と調節がP. mirabilis株間で異なり、一部の株における尿素による調節が、マウスCAUTIにおける尿路病原性へのCS分解の寄与を低下させる可能性があることを示唆している。",
+      "answer_journal": "Infection and Immunity",
+      "question_type": "published",
+      "options": [
+        "Cancer immunology, immunotherapy : CII",
+        "Global change biology",
+        "Infection and Immunity",
+        "Journal of cosmetic dermatology"
+      ]
+    },
+    {
+      "id": "10.3389/fmicb.2026.1974362",
+      "title": "Treasure-hunt for novel antimicrobial peptides from metagenomes using AI and deep learning",
+      "abstract": "The increasing prevalence of antimicrobial resistance (AMR) has created an urgent need for novel antibiotics. Antimicrobial peptides (AMPs) have emerged as promising candidates due to their short length, broad-spectrum activity, multiple mechanisms of action, and slower development of resistance than conventional antibiotics. Artificial intelligence (AI) and deep learning (DL) now enable the mining of genomes and metagenomes, including smORF-encoded and cryptic peptides, at a previously unattainable scale, producing millions of predicted AMP candidates. Yet prediction is not “discovery” since most tools classify sequences as AMP-like, few quantify potency, and almost none address translational viability. In this Perspective, we argue that the central challenge is no longer generating candidates but trusting them. We distinguish four computational problems (prediction, activity assessment, translational drug discovery, and design) and show that current tools concentrate on the first. We then examine why reported performance often fails to hold on real metagenomes, including non-homology-controlled benchmarks, length- and structure-driven class imbalance, distribution shift between curated databases and metagenomic data, unreliable negative labels, and heterogeneous assay-derived labels. Finally, we outline a computational-experimental framework to turn predictions into clinically meaningful antibiotics.",
+      "journal": "Frontiers in Microbiology",
+      "doi": "10.3389/fmicb.2026.1974362",
+      "date": "2026-12-28",
+      "authors": "Piyush Agrawal",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1974362",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "metagenom",
+          "metagenomes",
+          "metagenomic"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome",
+            "metagenom",
+            "metagenome",
+            "metagenomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.frontiersin.org/journals/microbiology/rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7546,
+      "collected_at": "2026-12-28T08:15:44.705380+00:00",
+      "collected_date": "2026-12-28",
+      "sources": [
+        "https://www.frontiersin.org/journals/microbiology/rss"
+      ],
+      "first_seen": "2026-12-28",
+      "related_dois": [
+        "10.3389/fmicb.2026.1974362"
+      ],
+      "translation": {
+        "title": {
+          "hash": "d008ef6d78fe9c5cab0d3bdcfcbb834081838d0d7e190c828d7d97384b2d7cd0",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-28T08:37:29.949786+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "a4a85d105525e26ed76041778523b19cc6ae7775ab848c9d45abc6129d48ec16",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-28T08:37:29.949786+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "AIと深層学習を用いたメタゲノムからの新規抗菌ペプチドの探索",
+      "abstract_ja": "薬剤耐性（AMR）の蔓延が進む中、新規抗生物質への切実なニーズが生じている。抗菌ペプチド（AMP）は、全長が短く、広範な活性域を持ち、多様な作用機序を有し、さらに従来の抗生物質よりも耐性の獲得速度が遅いことから、有望な候補として注目されている。人工知能（AI）と深層学習（DL）により、smORF符号化ペプチドやクリプティックペプチドを含むゲノムおよびメタゲノムの解析が、従来では不可能だった規模で可能となり、数百万ものAMP候補が予測されている。しかし、ほとんどのツールが配列をAMP様として分類するに留まり、効力を定量化するものは少なく、トランスレーショナルな有用性に対処するものはほぼ皆無であるため、予測は「発見」とは言えない。本Perspectiveでは、中心的な課題はもはや候補の生成ではなく、それらを信頼することにあると論じる。我々は4つの計算上の課題（予測、活性評価、トランスレーショナル創薬、および設計）を区別し、現行のツールが前者に集中していることを示す。次いで、非相同性制御されていないベンチマーク、全長や構造に起因するクラス不均衡、キュレート済みデータベースとメタゲノムデータ間の分布シフト、信頼性の低いネガティブラベル、およびアッセイ由来の不均一なラベルなど、報告された性能が実際のメタゲノムにおいて維持されないことが多い理由を検討する。最後に、予測を臨床的に意義のある抗生物質へと転換するための計算・実験フレームワークの概要を述べる。",
+      "answer_journal": "Frontiers in Microbiology",
+      "question_type": "published",
+      "options": [
+        "Journal of Crohn's & colitis",
+        "Frontiers in Microbiology",
+        "Journal of cataract and refractive surgery",
+        "Clinical microbiology and infection : the official publication of the European Society of Clinical Microbiology and Infectious Diseases"
       ]
     }
   ],
@@ -9728,6 +10417,13 @@ window.PAPER_DATA = {
       ]
     },
     {
+      "name": "Journal of Intelligence",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
       "name": "The Journal of international medical research",
       "scope": [
         "genomics",
@@ -12521,6 +13217,13 @@ window.PAPER_DATA = {
     },
     {
       "name": "Physiological genomics",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Physiological measurement",
       "scope": [
         "genomics",
         "microbiology"
