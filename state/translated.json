@@ -459619,5 +459619,299 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "インディカ米とジャポニカ米の亜種間における種レベルの葉圏微生物叢の進化生態学",
     "abstract_ja": "要旨 宿主の遺伝的変異は植物の微生物叢組成を規定するが、それが共通の微生物種内における進化的分化とも関連しているかどうかは、依然として十分に解明されていない。本研究では、一般的な圃場条件下で栽培されたインディカ種56系統およびジャポニカ種36系統の葉メタゲノム276セットを用い、豊富に存在する67の細菌集団における種内ゲノム変異を検討した。これら2つのイネ亜種は大部分の細菌種を共有していたが、ゲノムカバレッジを制御した後でも、ヌクレオチド多様性、単一ヌクレオチド変異密度、連鎖不平衡、あるいは非同義多型と同義多型の比率において、25の集団で亜種間の差異が認められた。ただし、これらの差異の方向性は細菌種によって異なっていた。アレル頻度スキャンにより、分化は43集団の151の高度に分化した領域に局在しており、そのうち26集団の51領域では、ゲノム背景と比較してヌクレオチド多様性の低下と連鎖の上昇が併発していた。これは遺伝子特異的な選択と整合する。これらの領域には、菌糸形成、排出、および多糖類の生合成・輸出に関わる遺伝子が含まれており、宿主関連の分化に細菌の表面相互作用や環境応答に関連する形質が関与している可能性が示唆された。Pantoea dispersaの菌糸遺伝子座は、インディカ関連集団ではゲノム背景多様性の11.2%しか保持していなかったが、ジャポニカではゲノム全体の多様性が高いにもかかわらず、同様の低下は見られなかった。両イネ亜種の細菌におけるシグナル伝達および転写調節遺伝子では非同義変異の増加が認められた一方、アセチルトランスフェラーゼ遺伝子で増加が見られたのは、3種の細菌のジャポニカ関連集団のみであった。総じて、2つのイネ亜種の細菌間における遺伝的分化は、ゲノム全体の多様性に一貫して反映されるのではなく、特定のゲノム領域に集中しており、宿主の遺伝的背景が微生物集団をどのように規定するかについての進化論的な視点を提供するものである。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag954",
+    "title": "stGPTNet: fine-tuning foundation models enables transferable domains in spatial transcriptomics",
+    "abstract": "AbstractMotivationSpatial transcriptomics enables the identification of spatial domains by mapping gene expression within tissues while preserving spatial context. However, most existing methods rely on unsupervised clustering, limiting their ability to leverage annotated data and to generalize across studies.ResultsHere we introduce stGPTNet, a learning framework that integrates pretrained transcriptomic foundation models with spatial graph modeling. By combining large-scale single-cell representations with spatial context, stGPTNet enables supervised spatial domain identification and robust transfer of spatial annotations across samples and platforms. We show that stGPTNet improves spatial domain identification across diverse experimental settings, including scenarios with limited labeled data, and supports reliable transfer of spatial annotations between datasets. Notably, the model enables cross-species transfer, where representations pretrained on human data can be adapted to mouse tissues while maintaining strong performance. Together, these results establish foundation model–based spatial learning as a scalable and transferable approach for analyzing tissue organization beyond dataset-specific clustering.Availability and ImplementationThe source code of stGPTNet is available at https://github.com/CamiLQDTULab/stGPTNet and at https://doi.org/10.5281/zenodo.23163672.Supplementary InformationSupplementary Information is available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag954",
+    "date": "2026-12-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag954/9288131?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "clustering",
+        "framework",
+        "gene",
+        "method",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7562,
+    "collected_at": "2026-12-28T19:10:41.290899+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1093/bioinformatics/btag954"
+    ],
+    "translation": {
+      "title": {
+        "hash": "22aa1d4b56cf385e7251c745a42ff7016753e711fb2e6efbc4a0e25fe19d26f7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T19:37:56.760917+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8f6c08e22ee9f458331d9757b7bfbe0dd7cd222dc41d79bc9b083965209e63cc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T19:37:56.760917+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "stGPTNet: 基盤モデルのファインチューニングにより、空間トランスクリプトミクスにおける転移可能なドメインを実現する",
+    "abstract_ja": "要旨動機空間トランスクリプトミクスは、空間的コンテキストを保持しつつ組織内の遺伝子発現をマッピングすることで、空間ドメインの同定を可能にする。しかし、既存手法の多くは教師なしクラスタリングに依存しており、アノテーション済みデータの活用や研究間の汎化能力に限界がある。結果本稿では、事前学習済みトランスクリプトーム基盤モデルと空間グラフモデリングを統合した学習フレームワークstGPTNetを提案する。大規模なシングルセル表現と空間的コンテキストを組み合わせることで、stGPTNetは教師ありの空間ドメイン同定と、サンプルやプラットフォームをまたいだ空間アノテーションの頑健な転移を実現する。stGPTNetが、ラベル付きデータが限定的なシナリオを含む多様な実験設定において空間ドメイン同定性能を向上させ、データセット間での空間アノテーションの信頼性の高い転移をサポートすることを示す。特筆すべきは、本モデルが種間転移を可能にし、ヒトデータで事前学習された表現を、高い性能を維持したままマウス組織に適応できる点である。以上の結果により、基盤モデルに基づく空間学習が、データセット固有のクラスタリングを超えた組織構造解析のための、スケーラブルかつ転移可能なアプローチであることが実証された。利用可能性と実装stGPTNetのソースコードは、https://github.com/CamiLQDTULab/stGPTNet および https://doi.org/10.5281/zenodo.23163672 で公開されている。補足情報補足情報はBioinformatics onlineで公開されている。"
+  },
+  {
+    "id": "10.1111/1462-2920.70543",
+    "title": "Viral Metabolic Buffering: An Energetic Perspective on Microbial Resilience",
+    "abstract": "Phage‐encoded auxiliary metabolic genes (AMGs) may transiently sustain host bioenergetics during environmental stress, delaying bioenergetic collapse and prolonging bacterial defence activity. Depending on the infection strategy and host physiological state, viral metabolic buffering may contribute to cellular functioning, bacterial persistence, and microbial resilience.\n\nABSTRACT\nCurrent models of microbial resilience primarily rely on bacterial genetic determinants that directly counteract environmental stress, including antibiotic resistance genes, efflux pumps, and detoxification pathways. However, these mechanisms depend on sufficient bioenergetic capacity to remain functional, whereas the factors that preserve host bioenergetics remain largely overlooked. The viral metabolic buffer hypothesis proposes that bacteriophage‐encoded auxiliary metabolic genes (AMGs) may contribute to microbial resilience by transiently sustaining host bioenergetics, delaying bioenergetic collapse, and prolonging the activity of endogenous bacterial defence systems. The physiological and ecological consequences of this buffering are likely to depend on the infection strategy, the metabolic state of individual cells, and the environmental context. Whereas metabolic support during lytic infection may prolong cellular functioning before lysis, metabolic support during lysogeny may additionally contribute to bacterial persistence. This hypothesis expands the ecological role of phages beyond host mortality and horizontal gene transfer by identifying the virome as a potential regulator of microbial resilience. If supported experimentally, it would extend current models towards an integrated view in which microbial resilience emerges from the interaction between bacterial defence mechanisms and the buffering capacity of associated viromes.\n\nPhage-encoded auxiliary metabolic genes (AMGs) may transiently sustain host bioenergetics during environmental stress, delaying bioenergetic collapse and prolonging bacterial defence activity. Depending on the infection strategy and host physiological state, viral metabolic buffering may contribute to cellular functioning, bacterial persistence, and microbial resilience.\n\nABSTRACT\nCurrent models of microbial resilience primarily rely on bacterial genetic determinants that directly counteract environmental stress, including antibiotic resistance genes, efflux pumps, and detoxification pathways. However, these mechanisms depend on sufficient bioenergetic capacity to remain functional, whereas the factors that preserve host bioenergetics remain largely overlooked. The viral metabolic buffer hypothesis proposes that bacteriophage-encoded auxiliary metabolic genes (AMGs) may contribute to microbial resilience by transiently sustaining host bioenergetics, delaying bioenergetic collapse, and prolonging the activity of endogenous bacterial defence systems. The physiological and ecological consequences of this buffering are likely to depend on the infection strategy, the metabolic state of individual cells, and the environmental context. Whereas metabolic support during lytic infection may prolong cellular functioning before lysis, metabolic support during lysogeny may additionally contribute to bacterial persistence. This hypothesis expands the ecological role of phages beyond host mortality and horizontal gene transfer by identifying the virome as a potential regulator of microbial resilience. If supported experimentally, it would extend current models towards an integrated view in which microbial resilience emerges from the interaction between bacterial defence mechanisms and the buffering capacity of associated viromes.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70543",
+    "date": "2026-12-27",
+    "authors": "José L. Balcázar",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70543?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "microbial",
+        "phage",
+        "phages",
+        "viral",
+        "virome",
+        "viromes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7566,
+    "collected_at": "2026-12-28T19:10:41.290899+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1111/1462-2920.70543"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5655a8256844df106a2c350377e0073b67078ce0fd5c5434dafbbea1e9df98f1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T19:37:56.760917+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "888385e72772c5fc479424502ec2a874e82d357bbad1148f2a602a06d071b367",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T19:37:56.760917+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ウイルス性代謝緩衝作用：微生物のレジリエンスに関するエネルギー学的視点",
+    "abstract_ja": "ファージコード補助代謝遺伝子（AMG）は、環境ストレス下において宿主の生体エネルギー状態を一時的に維持し、生体エネルギー崩壊を遅延させ、細菌の防御活性を延長させる可能性がある。感染戦略や宿主の生理的状態に応じて、ウイルスによる代謝緩衝作用は、細胞機能、細菌の生存性、および微生物のレジリエンスに寄与し得る。\n\n要旨\n微生物のレジリエンスに関する現在のモデルは、主に抗生物質耐性遺伝子、排出ポンプ、解毒経路など、環境ストレスに直接対抗する細菌の遺伝的決定因子に依存している。しかし、これらの機構が機能を維持するためには十分な生体エネルギー能力が必要であり、一方で宿主の生体エネルギー状態を維持する因子は大部分が見過ごされてきた。ウイルス代謝緩衝仮説は、バクテリオファージコード補助代謝遺伝子（AMG）が、宿主の生体エネルギー状態を一時的に維持し、生体エネルギー崩壊を遅延させ、内因性細菌防御系の活性を延長させることで、微生物のレジリエンスに寄与し得ると提唱する。この緩衝作用がもたらす生理学的・生態学的帰結は、感染戦略、個々の細胞の代謝状態、および環境的文脈に依存すると考えられる。溶菌感染時の代謝支持は溶菌前の細胞機能を延長させる可能性がある一方で、溶原形成時の代謝支持は細菌の生存性にさらに寄与し得る。本仮説は、ウイルス叢を微生物レジリエンスの潜在的な調節因子として特定することで、ファージの生態学的役割を宿主の死滅や水平遺伝子転移の枠を超えて拡張するものである。もし実験的に裏付けられれば、微生物のレジリエンスが細菌の防御機構と関連するウイルス叢の緩衝能との相互作用から生じるという統合的な視点へと、現在のモデルを拡張することになる。\n\nファージコード補助代謝遺伝子（AMG）は、環境ストレス下において宿主の生体エネルギー状態を一時的に維持し、生体エネルギー崩壊を遅延させ、細菌の防御活性を延長させる可能性がある。感染戦略や宿主の生理的状態に応じて、ウイルスによる代謝緩衝作用は、細胞機能、細菌の生存性、および微生物のレジリエンスに寄与し得る。\n\n要旨\n微生物のレジリエンスに関する現在のモデルは、主に抗生物質耐性遺伝子、排出ポンプ、解毒経路など、環境ストレスに直接対抗する細菌の遺伝的決定因子に依存している。しかし、これらの機構が機能を維持するためには十分な生体エネルギー能力が必要であり、一方で宿主の生体エネルギー状態を維持する因子は大部分が見過ごされてきた。ウイルス代謝緩衝仮説は、バクテリオファージコード補助代謝遺伝子（AMG）が、宿主の生体エネルギー状態を一時的に維持し、生体エネルギー崩壊を遅延させ、内因性細菌防御系の活性を延長させることで、微生物のレジリエンスに寄与し得ると提唱する。この緩衝作用がもたらす生理学的・生態学的帰結は、感染戦略、個々の細胞の代謝状態、および環境的文脈に依存すると考えられる。溶菌感染時の代謝支持は溶菌前の細胞機能を延長させる可能性がある一方で、溶原形成時の代謝支持は細菌の生存性にさらに寄与し得る。本仮説は、ウイルス叢を微生物レジリエンスの潜在的な調節因子として特定することで、ファージの生態学的役割を宿主の死滅や水平遺伝子転移の枠を超えて拡張するものである。もし実験的に裏付けられれば、微生物のレジリエンスが細菌の防御機構と関連するウイルス叢の緩衝能との相互作用から生じるという統合的な視点へと、現在のモデルを拡張することになる。"
+  },
+  {
+    "id": "10.1093/femsyr/foag074",
+    "title": "Life From the Yeast End",
+    "abstract": "AbstractBeginning with a childhood moment of wonder—“Somebody knows how this crane works, but nobody knows how that tree works”—my career has been a pursuit of mechanistic understanding. Early discouragement from a leading figure in the Botanical Society only strengthened my resolve to forge a career as a scientist. An inspirational supply teacher shifted my interests from classical botany to microbiology and, as a BSc student at Bristol, I became committed to molecular genetics and convinced of the experimental advantages of yeast. My PhD work at Mill Hill centered on mitochondrial biogenesis and the petite mutation but was severely limited by the tools available at the time. A postdoctoral move to California expanded my research into RNA regulation, and an initial search for ‘magic spot’ compounds simply uncovered a role for polyphosphates in intracellular buffering. However, I then moved on to defining distinct controls for tRNA and rRNA synthesis, work that was completed back in the UK when I took up my first academic position at the University of Kent. A move to UMIST in Manchester led me to initiate the sequencing of S. cerevisiae chromosome III, which was later completed by a large European Consortium. After the finalization of the yeast genome sequence, I then led another European Consortium dedicated to functional genomics initiating the metabolomics approach in collaboration with Douglas Kelland. Moves to the University of Manchester and, finally, Cambridge. During this period, work centered on the genetic control of growth rate and gene dosage effects. I was also able to work with Ross King on his Robot Scientist project which enabled us to make the first demonstration of the discovery of new scientific knowledge by a machine, going on to use this yeast-based system to find new drugs against tropical diseases. Supportive mentors, competitive conferences, institutional politics, and serendipity provided me with career-shaping encounters. Throughout, however, it was persistence, intellectual curiosity, excellent collaborators and team members, as well as being “looked after” at a crucial point when it seemed my career would be still born, that enabled my journey from the East End of London to scientific leadership on the international stage. In all of this, I have been supported by the yeast research community and its almost unique ability to set aside competitiveness and come together to generate resources that were essential to the advancement of the field.",
+    "journal": "FEMS Yeast Research",
+    "doi": "10.1093/femsyr/foag074",
+    "date": "2026-12-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsyr/advance-article/doi/10.1093/femsyr/foag074/9286781?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiology",
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7560,
+    "collected_at": "2026-12-28T19:10:41.290899+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1093/femsyr/foag074"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0016c76b755109649eba457c35ecb184a87b63cc0ffeda6f33d451e4c4bd91e1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T19:37:56.760917+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6b41142d950c0bdc41b8ed5759439751db275a8b5e7c596f472f1e5c6a358c93",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T19:37:56.760917+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "酵母の端からの人生",
+    "abstract_ja": "要旨幼少期の「このクレーンの仕組みは誰かが知っているが、あの木の仕組みは誰も知らない」という驚きの瞬間を起点に、私のキャリアは機械論的な理解の追求であった。植物学会の第一人者から当初受けた落胆は、科学者としての道を切り拓こうという私の決意をより強固なものにした。刺激的な派遣教員の存在により、私の関心は古典植物学から微生物学へと移り、ブリストル大学の理学士課程の学生として、分子遺伝学に傾倒し、酵母の実験的な優位性を確信するに至った。ミルヒルでの博士課程の研究は、ミトコンドリア生合成と小変異を中心に展開したが、当時利用可能だったツールによって著しく制約を受けていた。カリフォルニアへのポスドク移籍により研究範囲をRNA調節へと広げ、「マジックスポット」化合物の初期探索を行ったところ、単に細胞内緩衝作用におけるポリリン酸の役割が明らかになったにとどまった。しかし、その後、tRNAおよびrRNA合成の明確な制御機構の定義へと取り組み、英国のケント大学で最初のアカデミックな職に就いた際にその研究を完了させた。マンチェスターのUMISTへの移籍を経て、S. cerevisiaeの第III染色体のシーケンシングに着手し、これは後に欧州の大規模なコンソーシアムによって完了した。酵母ゲノム配列の確定後、私は機能ゲノミクスに特化した別の欧州コンソーシアムを率い、ダグラス・ケランドと共同でメタボロミクス・アプローチを開始した。その後、マンチェスター大学、そして最終的にケンブリッジ大学へと移った。この期間、研究の中心は増殖速度の遺伝的制御と遺伝子量の影響であった。また、ロス・キング氏の「Robot Scientist」プロジェクトに携わることができ、機械による新たな科学的知見の発見を初めて実証した。その後、この酵母ベースのシステムを用いて、熱帯病に対する新薬の探索を行った。支援的なメンター、競争的な学会、組織内の政治的な駆け引き、そして偶然の幸運が、私のキャリアを形作る出会いをもたらした。しかし、一貫して私をロンドンのイーストエンドから国際舞台の科学的リーダーシップへと導いたのは、粘り強さ、知的好奇心、優れた共同研究者やチームメンバー、そしてキャリアがまだ芽生え始めたばかりに見えた決定的な局面で「支えられた」ことであった。これらすべてにおいて、私は酵母研究コミュニティと、競争心を脇に置いてこの分野の発展に不可欠なリソースを創出するという、同コミュニティならではの類まれな能力に支えられてきた。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag961",
+    "title": "PlasChain: an algorithm for improving long plasmid reconstruction from metagenome assemblies",
+    "abstract": "AbstractBackgroundPlasmids play a critical role in horizontal gene transfer and the spread of antibiotic resistance. However, recovering complete plasmid sequences from metagenomic samples remains highly challenging due to extensive repeat content, structural heterogeneity, and large variation in plasmid size. Existing methods typically identify plasmids from metagenome assemblies by exploiting coverage differences or detecting minimum-weight cycles in assembly graphs. While effective for dominant plasmids, these approaches often fail to recover low-abundance and long plasmids.ResultsHere we present PlasChain, a novel algorithm designed to improve plasmid assembly and identification from complex metagenomic data. Building upon the cycle-peeling strategy of SCAPP, PlasChain incorporates contig path information and a cycle-merging procedure to prevent long plasmids from being fragmented into multiple shorter cycles. In addition, PlasChain jointly leverages paired-end read alignments, sequence composition patterns, and coverage variation to filter out assembly artifacts and reduce false positives. We evaluated PlasChain against state-of-the-art methods, including SCAPP, metaplasmidSPAdes, and PlasMAAG, using a diverse set of simulated and real metagenomic datasets. Across nearly all benchmarks, PlasChain demonstrates superior performance in recovering long plasmids while maintaining competitive accuracy in assembling short plasmids. Furthermore, results from a marine metagenomic sample suggest that PlasChain may help recover previously uncharacterized plasmids, including putative megaplasmids that are typically underrepresented in current plasmid databases.Availability and ImplementationThe source code and testing data of PlasChain are available at https://github.com/SDU-ACG-Lab/PlasChain. The v1.0.0 release is archived on Zenodo at https://doi.org/10.5281/zenodo.24215979.Supplementary InformationThis manuscript is accompanied by a supplementary file.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag961",
+    "date": "2026-12-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag961/9288126?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "algorithm",
+        "assembly",
+        "metagenom",
+        "metagenome",
+        "metagenomic"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "assemblies",
+          "assembly",
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7563,
+    "collected_at": "2026-12-28T19:10:41.290899+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1093/bioinformatics/btag961"
+    ],
+    "translation": {
+      "title": {
+        "hash": "947abb13b700087a5f9c2b9442b79d8d33447dfa5119e7862c1eef28484f3e29",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T19:37:56.760917+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "25d4b389795dae7c8d659cba97db9adb264d3f98cfa41ce0f8237cbd7b872792",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T19:37:56.760917+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PlasChain: メタゲノムアセンブリからの長鎖プラスミド再構築を改善するアルゴリズム",
+    "abstract_ja": "要旨背景プラスミドは、水平遺伝子伝達および抗生物質耐性の拡散において極めて重要な役割を果たしている。しかし、メタゲノムサンプルから完全なプラスミド配列を復元することは、広範な反復配列、構造的不均一性、およびプラスミドサイズの大きなばらつきにより、依然として非常に困難な課題である。既存の手法では通常、カバレッジの差を利用したり、アセンブリグラフにおける最小重みサイクルを検出したりすることで、メタゲノムアセンブリからプラスミドを同定する。これらの手法は優占的なプラスミドに対しては有効であるものの、低存在量かつ長鎖のプラスミドの復元には失敗することが多い。結果本稿では、複雑なメタゲノムデータからのプラスミドアセンブリおよび同定を改善するために設計された新規アルゴリズム「PlasChain」を提案する。SCAPPのサイクルピーリング戦略を基盤としたPlasChainは、コンティグパス情報とサイクルマージ手順を組み込むことで、長鎖プラスミドが複数の短いサイクルに断片化されるのを防ぐ。さらに、PlasChainはペアエンドリードアライメント、配列組成パターン、およびカバレッジ変動を併用してアセンブリアーティファクトを除去し、偽陽性を低減する。我々は、多様なシミュレーションおよび実メタゲノムデータセットを用い、SCAPP、metaplasmidSPAdes、およびPlasMAAGを含む最先端の手法とPlasChainを比較評価した。ほぼすべてのベンチマークにおいて、PlasChainは長鎖プラスミドの復元において優れた性能を示す一方で、短鎖プラスミドのアセンブリにおいても競争力のある精度を維持した。さらに、海洋メタゲノムサンプルからの結果は、PlasChainが、現在のプラスミドデータベースでは通常十分に代表されていない推定メガプラスミドを含む、これまで特性解析されていなかったプラスミドの復元に寄与し得ることを示唆している。利用可能性と実装PlasChainのソースコードおよびテストデータは、https://github.com/SDU-ACG-Lab/PlasChain で公開されている。v1.0.0リリースはZenodoの https://doi.org/10.5281/zenodo.24215979 にアーカイブされている。補足情報本原稿には補足ファイルが付属している。"
   }
 ]
