@@ -459913,5 +459913,290 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "PlasChain: メタゲノムアセンブリからの長鎖プラスミド再構築を改善するアルゴリズム",
     "abstract_ja": "要旨背景プラスミドは、水平遺伝子伝達および抗生物質耐性の拡散において極めて重要な役割を果たしている。しかし、メタゲノムサンプルから完全なプラスミド配列を復元することは、広範な反復配列、構造的不均一性、およびプラスミドサイズの大きなばらつきにより、依然として非常に困難な課題である。既存の手法では通常、カバレッジの差を利用したり、アセンブリグラフにおける最小重みサイクルを検出したりすることで、メタゲノムアセンブリからプラスミドを同定する。これらの手法は優占的なプラスミドに対しては有効であるものの、低存在量かつ長鎖のプラスミドの復元には失敗することが多い。結果本稿では、複雑なメタゲノムデータからのプラスミドアセンブリおよび同定を改善するために設計された新規アルゴリズム「PlasChain」を提案する。SCAPPのサイクルピーリング戦略を基盤としたPlasChainは、コンティグパス情報とサイクルマージ手順を組み込むことで、長鎖プラスミドが複数の短いサイクルに断片化されるのを防ぐ。さらに、PlasChainはペアエンドリードアライメント、配列組成パターン、およびカバレッジ変動を併用してアセンブリアーティファクトを除去し、偽陽性を低減する。我々は、多様なシミュレーションおよび実メタゲノムデータセットを用い、SCAPP、metaplasmidSPAdes、およびPlasMAAGを含む最先端の手法とPlasChainを比較評価した。ほぼすべてのベンチマークにおいて、PlasChainは長鎖プラスミドの復元において優れた性能を示す一方で、短鎖プラスミドのアセンブリにおいても競争力のある精度を維持した。さらに、海洋メタゲノムサンプルからの結果は、PlasChainが、現在のプラスミドデータベースでは通常十分に代表されていない推定メガプラスミドを含む、これまで特性解析されていなかったプラスミドの復元に寄与し得ることを示唆している。利用可能性と実装PlasChainのソースコードおよびテストデータは、https://github.com/SDU-ACG-Lab/PlasChain で公開されている。v1.0.0リリースはZenodoの https://doi.org/10.5281/zenodo.24215979 にアーカイブされている。補足情報本原稿には補足ファイルが付属している。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag968",
+    "title": "bedder: flexible genome interval intersection with user-defined scripting and index-aware streaming",
+    "abstract": "AbstractSummarybedder is a command-line tool and a Rust library for interval intersections. As authors and maintainers of BEDTools, we found that users often want custom tools, and to change output formats. We designed bedder to complement BEDTools by empowering users to customize output intersections, columns, and VCF fields through small Python functions that operate directly on the intersection results. This approach provides a balance of simplicity and functionality. We demonstrate the use of the scripting interface and highlight other useful features of bedder, including leveraging indexes for faster queries and the ability to customize how intersections are evaluated and reported.Availability and Implementationbedder is implemented in Rust and available at https://github.com/quinlan-lab/bedder-rs under the MIT license.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag968",
+    "date": "2026-12-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag968/9288124?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7564,
+    "collected_at": "2026-12-28T19:10:41.290899+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1093/bioinformatics/btag968"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b3fbb9b6ef33cf67864b37836735a23eee3325cb76a766583818646251cea844",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T19:42:37.407082+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bcf63685385207f91b5d2fd7e05c420b1b1e24a052839cea9128981c098213ec",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T19:42:37.407082+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "bedder: ユーザー定義スクリプトとインデックス認識型ストリーミングによる柔軟なゲノム区間交差",
+    "abstract_ja": "概要Bedderは、区間交差処理のためのコマンドラインツールおよびRustライブラリである。BEDToolsの開発者およびメンテナーとして、ユーザーがカスタムツールの利用や出力形式の変更を求めることが多いことに気づいた。そこで我々は、交差結果を直接操作する小規模なPython関数を通じて、ユーザーが交差結果、列、およびVCFフィールドをカスタマイズできるようにすることで、BEDToolsを補完するBedderを設計した。このアプローチにより、シンプルさと機能性のバランスを実現している。本稿では、スクリプティングインターフェースの使用方法を実演するとともに、インデックスを活用した高速なクエリ実行や、交差の評価・報告方法をカスタマイズできる機能など、Bedderのその他の有用な特徴を紹介する。利用可能性と実装BedderはRustで実装されており、MITライセンスの下で https://github.com/quinlan-lab/bedder-rs から入手可能である。補足情報補足データはBioinformatics onlineで公開されている。"
+  },
+  {
+    "id": "10.1111/1462-2920.70539",
+    "title": "Research Progress on the Impact Mechanisms and Recovery Strategies of Typical Emerging Contaminants on the Anammox Process",
+    "abstract": "This review shows that emerging contaminants inhibit Anammox through oxidative stress, membrane damage, electron‐transfer disruption, suppression of key enzymes, and microbial community shifts, whereas EPS and microbial adaptation provide partial protection. Operational regulation, functional enhancement, bioaugmentation and long‐term acclimation may facilitate process recovery.\n\nABSTRACT\nThe anaerobic ammonium oxidation (Anammox) process offers substantial advantages for low‐carbon and energy‐efficient nitrogen removal, but anaerobic ammonia‐oxidising bacteria (AnAOB), the functional microorganisms responsible for this process, are highly sensitive to emerging contaminants (ECs). This review critically examines the effects of representative ECs, including antibiotics, micro‐ and nano‐plastics (MNPs), per‐ and polyfluoroalkyl substances (PFAS) and their alternatives, and endocrine‐disrupting chemicals (EDCs), while also considering metal(loid)‐based contaminants as a related category. By synthesising evidence across contaminant classes and examining responses at the microbial and molecular levels, this review links contaminant‐induced inhibition to adaptation and recovery. Anammox responses depend strongly on contaminant concentration, exposure duration, physicochemical form, sludge characteristics, and reactor configuration. Excessive or prolonged exposure generally impairs nitrogen removal through oxidative stress, membrane damage, electron‐transfer disruption, inhibition of key Anammox‐related enzymes, and microbial community shifts, whereas extracellular polymeric substances and community adaptation may provide partial protection. Recovery strategies involving operational regulation, functional enhancement, bioaugmentation and long‐term acclimation are also evaluated. Future research should prioritise real wastewater, chronic low‐dose and combined exposures, integrated multi‐omics analyses, and engineering validation to support stable full‐scale Anammox operation.\n\nThis review shows that emerging contaminants inhibit Anammox through oxidative stress, membrane damage, electron-transfer disruption, suppression of key enzymes, and microbial community shifts, whereas EPS and microbial adaptation provide partial protection. Operational regulation, functional enhancement, bioaugmentation and long-term acclimation may facilitate process recovery.\n\nABSTRACT\nThe anaerobic ammonium oxidation (Anammox) process offers substantial advantages for low-carbon and energy-efficient nitrogen removal, but anaerobic ammonia-oxidising bacteria (AnAOB), the functional microorganisms responsible for this process, are highly sensitive to emerging contaminants (ECs). This review critically examines the effects of representative ECs, including antibiotics, micro- and nano-plastics (MNPs), per- and polyfluoroalkyl substances (PFAS) and their alternatives, and endocrine-disrupting chemicals (EDCs), while also considering metal(loid)-based contaminants as a related category. By synthesising evidence across contaminant classes and examining responses at the microbial and molecular levels, this review links contaminant-induced inhibition to adaptation and recovery. Anammox responses depend strongly on contaminant concentration, exposure duration, physicochemical form, sludge characteristics, and reactor configuration. Excessive or prolonged exposure generally impairs nitrogen removal through oxidative stress, membrane damage, electron-transfer disruption, inhibition of key Anammox-related enzymes, and microbial community shifts, whereas extracellular polymeric substances and community adaptation may provide partial protection. Recovery strategies involving operational regulation, functional enhancement, bioaugmentation and long-term acclimation are also evaluated. Future research should prioritise real wastewater, chronic low-dose and combined exposures, integrated multi-omics analyses, and engineering validation to support stable full-scale Anammox operation.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70539",
+    "date": "2026-12-27",
+    "authors": "Yuan Yuan, \nShuai‐Hao Liu, \nHai‐Juan Qin, \nSong Yan, \nHai‐Yan Guo",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70539?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7567,
+    "collected_at": "2026-12-28T19:10:41.290899+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1111/1462-2920.70539"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0f2bf9eceb9cd213930f5b1e4e2e819a5ff096e568c300ae8d3379bf87656797",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T19:42:37.407082+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "079d2bad1fbfcddb15396090f0ccc6f50e143f26e28a087d19dab7a04c3a0cf3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T19:42:37.407082+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "代表的な新興汚染物質のアナモックス過程への影響機構と回復策に関する研究の進展",
+    "abstract_ja": "本総説は、新興汚染物質が酸化ストレス、膜損傷、電子伝達の阻害、主要酵素の抑制、および微生物群集の変動を通じてAnammoxを阻害する一方で、EPSおよび微生物の適応が部分的な保護効果をもたらすことを示している。運転制御、機能強化、バイオオーグメンテーション、および長期順応は、プロセスの回復を促進する可能性がある。\n\n要旨\n嫌気性アンモニウム酸化（Anammox）プロセスは、低炭素かつエネルギー効率の高い窒素除去において大きな利点をもたらすが、このプロセスを担う機能性微生物である嫌気性アンモニア酸化細菌（AnAOB）は、新興汚染物質（ECs）に対して極めて敏感である。本総説では、抗生物質、マイクロ・ナノプラスチック（MNPs）、ペルフルオロアルキルおよびポリフルオロアルキル物質（PFAS）とその代替品、ならびに内分泌攪乱化学物質（EDCs）を含む代表的なECsの影響を批判的に検討するとともに、関連カテゴリーとして金属（様）系汚染物質についても考察する。汚染物質クラスを横断してエビデンスを統合し、微生物レベルおよび分子レベルでの応答を検討することで、本総説は汚染物質による阻害を適応および回復へと結びつける。Anammoxの応答は、汚染物質濃度、曝露時間、物理化学的形態、汚泥特性、および反応器構成に強く依存する。過剰または長期的な曝露は、一般に酸化ストレス、膜損傷、電子伝達の阻害、主要なAnammox関連酵素の抑制、および微生物群集の変動を通じて窒素除去を損なうが、細胞外高分子物質や群集の適応が部分的な保護効果をもたらす可能性がある。運転制御、機能強化、バイオオーグメンテーション、および長期順応を含む回復戦略についても評価を行う。今後の研究では、安定したフルスケールのAnammox運転を支援するため、実廃水、慢性低用量および複合曝露、統合マルチオミクス解析、および工学的検証を優先すべきである。\n\n本総説は、新興汚染物質が酸化ストレス、膜損傷、電子伝達の阻害、主要酵素の抑制、および微生物群集の変動を通じてAnammoxを阻害する一方で、EPSおよび微生物の適応が部分的な保護効果をもたらすことを示している。運転制御、機能強化、バイオオーグメンテーション、および長期順応は、プロセスの回復を促進する可能性がある。\n\n要旨\n嫌気性アンモニウム酸化（Anammox）プロセスは、低炭素かつエネルギー効率の高い窒素除去において大きな利点をもたらすが、このプロセスを担う機能性微生物である嫌気性アンモニア酸化細菌（AnAOB）は、新興汚染物質（ECs）に対して極めて敏感である。本総説では、抗生物質、マイクロ・ナノプラスチック（MNPs）、ペルフルオロアルキルおよびポリフルオロアルキル物質（PFAS）とその代替品、ならびに内分泌攪乱化学物質（EDCs）を含む代表的なECsの影響を批判的に検討するとともに、関連カテゴリーとして金属（様）系汚染物質についても考察する。汚染物質クラスを横断してエビデンスを統合し、微生物レベルおよび分子レベルでの応答を検討することで、本総説は汚染物質による阻害を適応および回復へと結びつける。Anammoxの応答は、汚染物質濃度、曝露時間、物理化学的形態、汚泥特性、および反応器構成に強く依存する。過剰または長期的な曝露は、一般に酸化ストレス、膜損傷、電子伝達の阻害、主要なAnammox関連酵素の抑制、および微生物群集の変動を通じて窒素除去を損なうが、細胞外高分子物質や群集の適応が部分的な保護効果をもたらす可能性がある。運転制御、機能強化、バイオオーグメンテーション、および長期順応を含む回復戦略についても評価を行う。今後の研究では、安定したフルスケールのAnammox運転を支援するため、実廃水、慢性低用量および複合曝露、統合マルチオミクス解析、および工学的検証を優先すべきである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.20944/preprints202611.0452.v1",
+    "title": "Generative AI and Cognitive Processes in Education: A Narrative Review and Conceptual Framework",
+    "abstract": "Generative artificial intelligence (GenAI) is increasingly being integrated into educational practices, transforming how students access information, develop ideas, and carry out cognitive tasks. While GenAI offers opportunities to foster critical thinking and creativity, its use raises concerns regarding \"cognitive offloading\"—the delegation of reasoning processes that are fundamental to learning. This study presents a review based on 108 documents from Scopus and Web of Science, which allowed for an examination of the relationships between GenAI, critical thinking, creativity, and cognitive offloading, as well as their pedagogical and institutional implications. The evidence analyzed suggests that GenAI can improve immediate task performance, facilitate idea generation, and support content development. However, these benefits do not necessarily translate into autonomous learning or greater creative originality. Outcomes appear to depend on students' prior knowledge, their AI literacy, task design, metacognitive regulation, and the nature and timing of pedagogical support. Based on this review, an AI-Mediated Cognitive Infrastructure Framework (AMCIF) is proposed, which links GenAI usage patterns with cognitive processes, educational practices, and institutional conditions. This framework distinguishes between forms of assistance that promote cognitive engagement and those that might replace the mental activity necessary for learning, emphasizing the essential role of instructor mediation, source verification, reflective practices, and process-oriented assessment. The AMCIF provides a conceptual foundation for analyzing how to integrate GenAI into educational settings while preserving critical judgment, creativity, and the capacity for independent reasoning. The proposed relationships require rigorous empirical validation.",
+    "journal": "",
+    "doi": "10.20944/preprints202611.0452.v1",
+    "date": "2026-11-05",
+    "authors": "Zapata-Hernandez C, Becerra MA, Duque-Grisales E, Serna-Guarín L, Peluffo-Ordoñez D, Navarro-Espinosa J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1359956",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7551,
+    "collected_at": "2026-12-28T18:59:40.622057+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.20944/preprints202611.0452.v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "488895930a534566efc7d6ef982ece0ccf8dc045cd2bf79dbcb9947087093792",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T19:42:37.407082+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3602f22b34f62523235231ea7df4280267a5a2af0edf34c66741d182c4e1893b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T19:42:37.407082+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "教育における生成AIと認知プロセス：ナラティブ・レビューと概念的枠組み",
+    "abstract_ja": "生成人工知能（GenAI）は教育実践への導入が進んでおり、学生が情報にアクセスし、アイデアを創出し、認知的タスクを遂行する方法を変容させている。GenAIは批判的思考や創造性を育む機会を提供する一方で、その利用は、学習の根幹をなす推論プロセスの委譲である「認知的オフロード」に関する懸念を引き起こしている。本研究では、ScopusおよびWeb of Scienceの108件の文献に基づくレビューを提示し、GenAI、批判的思考、創造性、および認知的オフロードの相互関係と、それらが教育学的・制度的に持つ含意について検討した。分析したエビデンスは、GenAIが即時的なタスク遂行能力を向上させ、アイデア創出を促進し、コンテンツ開発を支援し得ることを示唆している。しかし、こうした利点が必ずしも自律的な学習や創造的な独創性の向上につながるわけではない。成果は、学生の既有知識、AIリテラシー、タスク設計、メタ認知的調整、および教育的支援の性質とタイミングに依存すると考えられる。本レビューに基づき、GenAIの利用パターンを認知プロセス、教育実践、および制度的条件と結びつける「AI媒介型認知インフラストラクチャ・フレームワーク（AMCIF）」を提案する。このフレームワークでは、認知的関与を促進する支援形態と、学習に必要な精神的活動を代替し得る支援形態を区別し、指導者による媒介、情報源の検証、省察的実践、およびプロセス指向の評価が果たす不可欠な役割を強調する。AMCIFは、批判的判断力、創造性、および独立した推論能力を維持しつつ、GenAIを教育現場にどのように統合するかを分析するための概念的基盤を提供する。提案された関係性については、厳格な実証的検証が必要である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.64898/2026.11.02.763469",
+    "title": "Context, not contradiction: a pan-cancer framework for conforming and nonconforming co-expression programmes",
+    "abstract": "Reports of a gene’s role in cancer frequently conflict: the same transcript is described as an adverse prognostic marker in one tumour type and a favourable one in another, and such discordance is usually attributed to cohort differences or to irreproducibility. An alternative explanation is that the transcriptional company a gene keeps genuinely differs between lineages. That claim is testable, but testing it requires separating real lineage-dependence from three artefacts that pervade pan-cancer co-expression analysis: public summaries report only coefficients above a fixed threshold, a gene in a recurrently gained region acquires correlates through dosage alone, and conservation across cancer types is assumed rather than measured. We present a framework that addresses all three for any index gene. Correlations are recomputed threshold-free from each cohort’s expression matrix; transcripts are partitioned into cis and trans sets relative to the index gene after retired symbols are resolved; a recurrence rule freezes the gene set before any downstream analysis; cohorts are scored against expression- decile-matched permutation nulls; and copy number is residualised out using the cis set as a built-in positive control, so the adjustment is shown to work before the trans result is read. Applied to PTK2, encoding focal adhesion kinase, across 17 TCGA cohorts, expression was associated with poor outcome in several cancers and better outcome in others, independently of tumour purity. The framework shows this is not noise: cohorts separate into conforming and nonconforming groups enriched for different biology. The 44-transcript trans programme is unchanged by copy-number adjustment while the cis control collapses by 38%, and co- expression is recoverable within individual tumours in 133 of 243 single-cell cases.",
+    "journal": "",
+    "doi": "10.64898/2026.11.02.763469",
+    "date": "2026-11-04",
+    "authors": "Khan SU, Storgard A, Tenorio AM, Stupack DG.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1358766",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7557,
+    "collected_at": "2026-12-28T18:59:40.622057+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.64898/2026.11.02.763469"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9c0ebd9c86882ce5ee47fe94d8640774ad5a9c1e482d872021020a710b5dbd13",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T19:42:37.407082+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "cf0a035a8bd53946968079cd7fda109f808ea59d96a5c8a1f30e605a79eedf73",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T19:42:37.407082+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "矛盾ではなく文脈：適合型および非適合型共発現プログラムのための汎がんフレームワーク",
+    "abstract_ja": "がんにおける遺伝子の役割に関する報告はしばしば矛盾している。同一の転写産物が、ある腫瘍型では予後不良マーカーとされ、別の腫瘍型では予後良好マーカーとして記述されることがあり、こうした不一致は通常、コホート間の差異や再現性の低さに起因するとされる。別の説明としては、遺伝子が維持する転写共役が系統間で本質的に異なるという点が挙げられる。この主張は検証可能だが、検証には真の系統依存性と、汎がん共発現解析に蔓延する3つのアーティファクトを切り分ける必要がある。すなわち、公開サマリーでは固定閾値を超える係数のみが報告されること、反復的に獲得される領域の遺伝子は用量のみで相関を獲得すること、そしてがん種間の保存性は測定されるのではなく想定されていることである。本稿では、任意のインデックス遺伝子に対してこれら3点すべてに対処するフレームワークを提示する。相関は各コホートの発現行列から閾値なしで再計算され、使用済みシンボルを解決した後、インデックス遺伝子に基づいて転写産物をシスセットとトランスセットに分割する。反復ルールにより、後続の解析を行う前に遺伝子セットを固定する。コホートは、発現デシルマッチさせた順列ヌル仮説に対してスコアリングされ、シスセットを組み込みのポジティブコントロールとして用いることでコピー数を残差化し、トランス結果を読み取る前に調整が有効であることが示される。焦点接着キナーゼをコードするPTK2に適用し、17のTCGAコホートにおいて、腫瘍純度に関わらず、発現はいくつかのがんでは予後不良と、他のがんでは予後良好と関連していた。このフレームワークは、これがノイズではないことを示している。すなわち、コホートは異なる生物学的特性を持つ、適合群と非適合群に分かれる。44転写産物のトランスプログラムはコピー数調整の影響を受けない一方、シスコントロールは38%崩壊し、単一細胞症例243例のうち133例において、個々の腫瘍内で共発現が回復した。"
   }
 ]
