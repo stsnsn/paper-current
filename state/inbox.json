@@ -687385,5 +687385,559 @@
     "related_dois": [
       "10.64898/2026.11.02.763469"
     ]
+  },
+  {
+    "id": "10.1093/ismejo/wrag325",
+    "title": "Evolutionary ecology of the species-level phyllosphere microbiomes across indica and japonica rice subspecies",
+    "abstract": "AbstractHost genetic variation shapes plant microbiome composition, but whether it is also associated with evolutionary differentiation within shared microbial species remains poorly understood. We examined intraspecific genomic variation in 67 abundant bacterial populations using 276 leaf metagenomes from 56 indica and 36 japonica rice accessions grown under common field conditions. Although the two rice subspecies shared most prevalent bacterial species, 25 populations differed between subspecies in nucleotide diversity, single-nucleotide variant density, linkage disequilibrium or the ratio of nonsynonymous to synonymous polymorphisms after controlling for genome coverage. However, the direction of these differences varied across bacterial species. Allele-frequency scans localized differentiation to 151 highly differentiated regions in 43 populations, of which 51 regions in 26 populations combined reduced nucleotide diversity with elevated linkage relative to genomic backgrounds, consistent with gene-specific selection. These regions contained genes for fimbrial assembly, efflux, and polysaccharide biosynthesis and export, suggesting that host-associated differentiation may involve traits related to bacterial surface interactions and environmental responses. A fimbrial locus in Pantoea dispersa retained only 11.2% of its genomic background diversity in indica-associated populations but showed no comparable reduction in japonica, despite higher genome-wide diversity in japonica. Signaling and transcriptional regulatory genes in bacteria from both rice subspecies showed elevated nonsynonymous variation, whereas acetyltransferase genes did so only in japonica-associated populations of three bacterial species. Together, genetic differentiation between bacteria from two rice subspecies was concentrated in specific genomic regions rather than consistently reflected in genome-wide diversity, providing an evolutionary perspective on how host genetic background shapes microbial populations.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag325",
+    "date": "2026-12-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag325/9288162?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomes",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenome",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7558,
+    "collected_at": "2026-12-28T19:10:41.290899+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1093/ismejo/wrag325"
+    ]
+  },
+  {
+    "id": "10.1093/femsyr/foag072",
+    "title": "An atlas of ATP6 gene mutations in S. cerevisiae: a lesson about the proton translocation mechanism within ATP synthase proton channel",
+    "abstract": "AbstractMitochondrial ATP synthase converts the proton-motive force into ATP through proton translocation across the FO domain and rotary catalysis within the F1 sector. The mitochondrially encoded subunit a (ATP6) forms the proton-conducting pathway. Mutations in MT-ATP6 cause a broad spectrum of mitochondrial disorders, including NARP and Leigh syndrome; however, the molecular mechanisms linking individual variants to ATP synthase dysfunction remain incompletely understood. This review focuses on the emerging mechanistic understanding of the proton-conducting pathway derived from functional studies of disease-associated MT-ATP6 variants modeled in Saccharomyces cerevisiae. Yeast studies demonstrate that pathogenic substitutions impair ATP synthase predominantly through two mechanisms: disruption of proton translocation and defective enzyme assembly or stability, with some variants affecting both processes. Systematic mutagenesis combined with intragenic suppressor analysis reveals that proton conduction depends on an extended network of residues rather than on a few catalytic residues alone. Within subunit a, we distinguish residues directly involved in proton transfer, residues maintaining the hydrophobic seal and structural integrity of the proton pathway, and residues required for ATP synthase assembly. The studies of naturally occurring disease mutations have significantly advanced our understanding of the molecular principles governing proton translocation and energy conversion by mitochondrial ATP synthase.",
+    "journal": "FEMS Yeast Research",
+    "doi": "10.1093/femsyr/foag072",
+    "date": "2026-12-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsyr/advance-article/doi/10.1093/femsyr/foag072/9286783?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces",
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7559,
+    "collected_at": "2026-12-28T19:10:41.290899+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1093/femsyr/foag072"
+    ]
+  },
+  {
+    "id": "10.1093/femsyr/foag074",
+    "title": "Life From the Yeast End",
+    "abstract": "AbstractBeginning with a childhood moment of wonder—“Somebody knows how this crane works, but nobody knows how that tree works”—my career has been a pursuit of mechanistic understanding. Early discouragement from a leading figure in the Botanical Society only strengthened my resolve to forge a career as a scientist. An inspirational supply teacher shifted my interests from classical botany to microbiology and, as a BSc student at Bristol, I became committed to molecular genetics and convinced of the experimental advantages of yeast. My PhD work at Mill Hill centered on mitochondrial biogenesis and the petite mutation but was severely limited by the tools available at the time. A postdoctoral move to California expanded my research into RNA regulation, and an initial search for ‘magic spot’ compounds simply uncovered a role for polyphosphates in intracellular buffering. However, I then moved on to defining distinct controls for tRNA and rRNA synthesis, work that was completed back in the UK when I took up my first academic position at the University of Kent. A move to UMIST in Manchester led me to initiate the sequencing of S. cerevisiae chromosome III, which was later completed by a large European Consortium. After the finalization of the yeast genome sequence, I then led another European Consortium dedicated to functional genomics initiating the metabolomics approach in collaboration with Douglas Kelland. Moves to the University of Manchester and, finally, Cambridge. During this period, work centered on the genetic control of growth rate and gene dosage effects. I was also able to work with Ross King on his Robot Scientist project which enabled us to make the first demonstration of the discovery of new scientific knowledge by a machine, going on to use this yeast-based system to find new drugs against tropical diseases. Supportive mentors, competitive conferences, institutional politics, and serendipity provided me with career-shaping encounters. Throughout, however, it was persistence, intellectual curiosity, excellent collaborators and team members, as well as being “looked after” at a crucial point when it seemed my career would be still born, that enabled my journey from the East End of London to scientific leadership on the international stage. In all of this, I have been supported by the yeast research community and its almost unique ability to set aside competitiveness and come together to generate resources that were essential to the advancement of the field.",
+    "journal": "FEMS Yeast Research",
+    "doi": "10.1093/femsyr/foag074",
+    "date": "2026-12-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsyr/advance-article/doi/10.1093/femsyr/foag074/9286781?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiology",
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7560,
+    "collected_at": "2026-12-28T19:10:41.290899+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1093/femsyr/foag074"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag967",
+    "title": "SEMGC: Structural enhancement with multi-group consistency for spatial transcriptomics",
+    "abstract": "AbstractMotivationSpatial transcriptomics enables the characterization of gene expression within its spatial context, providing insights into tissue organization and cellular interactions. However, accurate spatial domain identification remains challenging, particularly for low-resolution, spot-based data, where fixed spatial neighborhoods and expression similarity may be insufficient to resolve fine-grained tissue structures.ResultsWe develop SEMGC (Structural Enhancement with Multi-Group Consistency), a novel spatial domain identification framework for alleviating the influence of low-resolution in spatial transcriptomics. SEMGC first designs structural position enhancement module to refine spatial neighborhoods and incorporating complementary spectral position embeddings. Second, SEMGC designs multi-group space consistency module to learn feature consistency from multiple group spaces via mutual information restriction. Extensive experiments on several datasets show that SEMGC consistently improves spatial clustering accuracy, proving its effectiveness from the perspective of the UMAP visualization, trajectory inference. Moreover, SEMGC provides molecular and functional evidence supporting the biological plausibility via the marker gene localization and GO enrichment analysis. Furthermore, SEMGC supports biological interpretation by linking ligand–receptor pairs to cell-cell communication signals as well as spatially coherent activity in domain-associated transcriptional programs.Availability and implementationCode and datasets are released at https://zenodo.org/records/19160669.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag967",
+    "date": "2026-12-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag967/9288158?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7561,
+    "collected_at": "2026-12-28T19:10:41.290899+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1093/bioinformatics/btag967"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag954",
+    "title": "stGPTNet: fine-tuning foundation models enables transferable domains in spatial transcriptomics",
+    "abstract": "AbstractMotivationSpatial transcriptomics enables the identification of spatial domains by mapping gene expression within tissues while preserving spatial context. However, most existing methods rely on unsupervised clustering, limiting their ability to leverage annotated data and to generalize across studies.ResultsHere we introduce stGPTNet, a learning framework that integrates pretrained transcriptomic foundation models with spatial graph modeling. By combining large-scale single-cell representations with spatial context, stGPTNet enables supervised spatial domain identification and robust transfer of spatial annotations across samples and platforms. We show that stGPTNet improves spatial domain identification across diverse experimental settings, including scenarios with limited labeled data, and supports reliable transfer of spatial annotations between datasets. Notably, the model enables cross-species transfer, where representations pretrained on human data can be adapted to mouse tissues while maintaining strong performance. Together, these results establish foundation model–based spatial learning as a scalable and transferable approach for analyzing tissue organization beyond dataset-specific clustering.Availability and ImplementationThe source code of stGPTNet is available at https://github.com/CamiLQDTULab/stGPTNet and at https://doi.org/10.5281/zenodo.23163672.Supplementary InformationSupplementary Information is available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag954",
+    "date": "2026-12-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag954/9288131?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "clustering",
+        "framework",
+        "gene",
+        "method",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7562,
+    "collected_at": "2026-12-28T19:10:41.290899+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1093/bioinformatics/btag954"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag961",
+    "title": "PlasChain: an algorithm for improving long plasmid reconstruction from metagenome assemblies",
+    "abstract": "AbstractBackgroundPlasmids play a critical role in horizontal gene transfer and the spread of antibiotic resistance. However, recovering complete plasmid sequences from metagenomic samples remains highly challenging due to extensive repeat content, structural heterogeneity, and large variation in plasmid size. Existing methods typically identify plasmids from metagenome assemblies by exploiting coverage differences or detecting minimum-weight cycles in assembly graphs. While effective for dominant plasmids, these approaches often fail to recover low-abundance and long plasmids.ResultsHere we present PlasChain, a novel algorithm designed to improve plasmid assembly and identification from complex metagenomic data. Building upon the cycle-peeling strategy of SCAPP, PlasChain incorporates contig path information and a cycle-merging procedure to prevent long plasmids from being fragmented into multiple shorter cycles. In addition, PlasChain jointly leverages paired-end read alignments, sequence composition patterns, and coverage variation to filter out assembly artifacts and reduce false positives. We evaluated PlasChain against state-of-the-art methods, including SCAPP, metaplasmidSPAdes, and PlasMAAG, using a diverse set of simulated and real metagenomic datasets. Across nearly all benchmarks, PlasChain demonstrates superior performance in recovering long plasmids while maintaining competitive accuracy in assembling short plasmids. Furthermore, results from a marine metagenomic sample suggest that PlasChain may help recover previously uncharacterized plasmids, including putative megaplasmids that are typically underrepresented in current plasmid databases.Availability and ImplementationThe source code and testing data of PlasChain are available at https://github.com/SDU-ACG-Lab/PlasChain. The v1.0.0 release is archived on Zenodo at https://doi.org/10.5281/zenodo.24215979.Supplementary InformationThis manuscript is accompanied by a supplementary file.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag961",
+    "date": "2026-12-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag961/9288126?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "algorithm",
+        "assembly",
+        "metagenom",
+        "metagenome",
+        "metagenomic"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "assemblies",
+          "assembly",
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7563,
+    "collected_at": "2026-12-28T19:10:41.290899+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1093/bioinformatics/btag961"
+    ]
+  },
+  {
+    "id": "10.1093/bioinformatics/btag968",
+    "title": "bedder: flexible genome interval intersection with user-defined scripting and index-aware streaming",
+    "abstract": "AbstractSummarybedder is a command-line tool and a Rust library for interval intersections. As authors and maintainers of BEDTools, we found that users often want custom tools, and to change output formats. We designed bedder to complement BEDTools by empowering users to customize output intersections, columns, and VCF fields through small Python functions that operate directly on the intersection results. This approach provides a balance of simplicity and functionality. We demonstrate the use of the scripting interface and highlight other useful features of bedder, including leveraging indexes for faster queries and the ability to customize how intersections are evaluated and reported.Availability and Implementationbedder is implemented in Rust and available at https://github.com/quinlan-lab/bedder-rs under the MIT license.Supplementary informationSupplementary data are available at Bioinformatics online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag968",
+    "date": "2026-12-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag968/9288124?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7564,
+    "collected_at": "2026-12-28T19:10:41.290899+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1093/bioinformatics/btag968"
+    ]
+  },
+  {
+    "id": "10.1111/1462-2920.70529",
+    "title": "Taxonomic Characterisation of High Arctic Biocrust Microalgae: A Comparison of Methods and Reference Databases",
+    "abstract": "Metagenomics, metatranscriptomics, microscopy and marker‐gene sequencing were used to characterise High Arctic biocrust microalgae. Higher‐level taxonomic patterns were consistent across databases, whereas genus‐level assignments differed, with reference database explaining more variation in cyanobacterial taxonomic composition than dataset type. Isolated strains partly corroborated omics‐based assignments and provided reference sequences for taxonomic annotation.\n\nABSTRACT\nMicroalgae, including cyanobacteria and eukaryotic microalgae, are important components of Arctic biological soil crusts. Reliable taxonomic characterisation is essential for studying their diversity and distribution, yet direct comparisons of available methods for High Arctic biocrust microalgae remain limited. Here, we compared three approaches for the taxonomic characterisation of High Arctic biocrust microalgae: culture‐based identification (microscopy and marker‐gene sequencing), metagenomics and metatranscriptomics, using the SILVA, RefSeq and Greengenes2 databases. All methods were applied to the same biocrust samples from Svalbard. We compared taxonomic composition, relative read abundance and alpha diversity across datasets. In total, 151 genera representing 13 classes were detected. Metatranscriptomics recovered more genera than metagenomics. For cyanobacteria, differences among reference databases exceeded those between datasets, whereas for eukaryotic microalgae only differences between datasets could be assessed. SILVA was the only database that recovered both cyanobacteria and eukaryotic microalgae, whereas RefSeq and Greengenes2 recovered only cyanobacteria. Despite differences in genus richness and taxonomic composition, the taxonomic groups with the highest relative read abundance were recovered consistently across datasets. The suitability of methods and reference databases depended on the target taxonomic group and the required taxonomic resolution. These findings provide practical guidance for future taxonomic studies of Arctic biocrust microalgae.\n\nMetagenomics, metatranscriptomics, microscopy and marker-gene sequencing were used to characterise High Arctic biocrust microalgae. Higher-level taxonomic patterns were consistent across databases, whereas genus-level assignments differed, with reference database explaining more variation in cyanobacterial taxonomic composition than dataset type. Isolated strains partly corroborated omics-based assignments and provided reference sequences for taxonomic annotation.\n\nABSTRACT\nMicroalgae, including cyanobacteria and eukaryotic microalgae, are important components of Arctic biological soil crusts. Reliable taxonomic characterisation is essential for studying their diversity and distribution, yet direct comparisons of available methods for High Arctic biocrust microalgae remain limited. Here, we compared three approaches for the taxonomic characterisation of High Arctic biocrust microalgae: culture-based identification (microscopy and marker-gene sequencing), metagenomics and metatranscriptomics, using the SILVA, RefSeq and Greengenes2 databases. All methods were applied to the same biocrust samples from Svalbard. We compared taxonomic composition, relative read abundance and alpha diversity across datasets. In total, 151 genera representing 13 classes were detected. Metatranscriptomics recovered more genera than metagenomics. For cyanobacteria, differences among reference databases exceeded those between datasets, whereas for eukaryotic microalgae only differences between datasets could be assessed. SILVA was the only database that recovered both cyanobacteria and eukaryotic microalgae, whereas RefSeq and Greengenes2 recovered only cyanobacteria. Despite differences in genus richness and taxonomic composition, the taxonomic groups with the highest relative read abundance were recovered consistently across datasets. The suitability of methods and reference databases depended on the target taxonomic group and the required taxonomic resolution. These findings provide practical guidance for future taxonomic studies of Arctic biocrust microalgae.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70529",
+    "date": "2026-12-28",
+    "authors": "Oleksandr Bren, \nAnastasiia Kolomiiets, \nPavel Přibyl, \nEkaterina Pushkareva, \nLenka Procházková, \nJosef Elster, \nBurkhard Becker",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70529?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "cyanobacteria",
+        "cyanobacterial",
+        "metagenom",
+        "metagenomics",
+        "metatranscriptom",
+        "metatranscriptomics",
+        "microalgae"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7565,
+    "collected_at": "2026-12-28T19:10:41.290899+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1111/1462-2920.70529"
+    ]
+  },
+  {
+    "id": "10.1111/1462-2920.70543",
+    "title": "Viral Metabolic Buffering: An Energetic Perspective on Microbial Resilience",
+    "abstract": "Phage‐encoded auxiliary metabolic genes (AMGs) may transiently sustain host bioenergetics during environmental stress, delaying bioenergetic collapse and prolonging bacterial defence activity. Depending on the infection strategy and host physiological state, viral metabolic buffering may contribute to cellular functioning, bacterial persistence, and microbial resilience.\n\nABSTRACT\nCurrent models of microbial resilience primarily rely on bacterial genetic determinants that directly counteract environmental stress, including antibiotic resistance genes, efflux pumps, and detoxification pathways. However, these mechanisms depend on sufficient bioenergetic capacity to remain functional, whereas the factors that preserve host bioenergetics remain largely overlooked. The viral metabolic buffer hypothesis proposes that bacteriophage‐encoded auxiliary metabolic genes (AMGs) may contribute to microbial resilience by transiently sustaining host bioenergetics, delaying bioenergetic collapse, and prolonging the activity of endogenous bacterial defence systems. The physiological and ecological consequences of this buffering are likely to depend on the infection strategy, the metabolic state of individual cells, and the environmental context. Whereas metabolic support during lytic infection may prolong cellular functioning before lysis, metabolic support during lysogeny may additionally contribute to bacterial persistence. This hypothesis expands the ecological role of phages beyond host mortality and horizontal gene transfer by identifying the virome as a potential regulator of microbial resilience. If supported experimentally, it would extend current models towards an integrated view in which microbial resilience emerges from the interaction between bacterial defence mechanisms and the buffering capacity of associated viromes.\n\nPhage-encoded auxiliary metabolic genes (AMGs) may transiently sustain host bioenergetics during environmental stress, delaying bioenergetic collapse and prolonging bacterial defence activity. Depending on the infection strategy and host physiological state, viral metabolic buffering may contribute to cellular functioning, bacterial persistence, and microbial resilience.\n\nABSTRACT\nCurrent models of microbial resilience primarily rely on bacterial genetic determinants that directly counteract environmental stress, including antibiotic resistance genes, efflux pumps, and detoxification pathways. However, these mechanisms depend on sufficient bioenergetic capacity to remain functional, whereas the factors that preserve host bioenergetics remain largely overlooked. The viral metabolic buffer hypothesis proposes that bacteriophage-encoded auxiliary metabolic genes (AMGs) may contribute to microbial resilience by transiently sustaining host bioenergetics, delaying bioenergetic collapse, and prolonging the activity of endogenous bacterial defence systems. The physiological and ecological consequences of this buffering are likely to depend on the infection strategy, the metabolic state of individual cells, and the environmental context. Whereas metabolic support during lytic infection may prolong cellular functioning before lysis, metabolic support during lysogeny may additionally contribute to bacterial persistence. This hypothesis expands the ecological role of phages beyond host mortality and horizontal gene transfer by identifying the virome as a potential regulator of microbial resilience. If supported experimentally, it would extend current models towards an integrated view in which microbial resilience emerges from the interaction between bacterial defence mechanisms and the buffering capacity of associated viromes.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70543",
+    "date": "2026-12-27",
+    "authors": "José L. Balcázar",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70543?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "microbial",
+        "phage",
+        "phages",
+        "viral",
+        "virome",
+        "viromes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7566,
+    "collected_at": "2026-12-28T19:10:41.290899+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1111/1462-2920.70543"
+    ]
+  },
+  {
+    "id": "10.1111/1462-2920.70539",
+    "title": "Research Progress on the Impact Mechanisms and Recovery Strategies of Typical Emerging Contaminants on the Anammox Process",
+    "abstract": "This review shows that emerging contaminants inhibit Anammox through oxidative stress, membrane damage, electron‐transfer disruption, suppression of key enzymes, and microbial community shifts, whereas EPS and microbial adaptation provide partial protection. Operational regulation, functional enhancement, bioaugmentation and long‐term acclimation may facilitate process recovery.\n\nABSTRACT\nThe anaerobic ammonium oxidation (Anammox) process offers substantial advantages for low‐carbon and energy‐efficient nitrogen removal, but anaerobic ammonia‐oxidising bacteria (AnAOB), the functional microorganisms responsible for this process, are highly sensitive to emerging contaminants (ECs). This review critically examines the effects of representative ECs, including antibiotics, micro‐ and nano‐plastics (MNPs), per‐ and polyfluoroalkyl substances (PFAS) and their alternatives, and endocrine‐disrupting chemicals (EDCs), while also considering metal(loid)‐based contaminants as a related category. By synthesising evidence across contaminant classes and examining responses at the microbial and molecular levels, this review links contaminant‐induced inhibition to adaptation and recovery. Anammox responses depend strongly on contaminant concentration, exposure duration, physicochemical form, sludge characteristics, and reactor configuration. Excessive or prolonged exposure generally impairs nitrogen removal through oxidative stress, membrane damage, electron‐transfer disruption, inhibition of key Anammox‐related enzymes, and microbial community shifts, whereas extracellular polymeric substances and community adaptation may provide partial protection. Recovery strategies involving operational regulation, functional enhancement, bioaugmentation and long‐term acclimation are also evaluated. Future research should prioritise real wastewater, chronic low‐dose and combined exposures, integrated multi‐omics analyses, and engineering validation to support stable full‐scale Anammox operation.\n\nThis review shows that emerging contaminants inhibit Anammox through oxidative stress, membrane damage, electron-transfer disruption, suppression of key enzymes, and microbial community shifts, whereas EPS and microbial adaptation provide partial protection. Operational regulation, functional enhancement, bioaugmentation and long-term acclimation may facilitate process recovery.\n\nABSTRACT\nThe anaerobic ammonium oxidation (Anammox) process offers substantial advantages for low-carbon and energy-efficient nitrogen removal, but anaerobic ammonia-oxidising bacteria (AnAOB), the functional microorganisms responsible for this process, are highly sensitive to emerging contaminants (ECs). This review critically examines the effects of representative ECs, including antibiotics, micro- and nano-plastics (MNPs), per- and polyfluoroalkyl substances (PFAS) and their alternatives, and endocrine-disrupting chemicals (EDCs), while also considering metal(loid)-based contaminants as a related category. By synthesising evidence across contaminant classes and examining responses at the microbial and molecular levels, this review links contaminant-induced inhibition to adaptation and recovery. Anammox responses depend strongly on contaminant concentration, exposure duration, physicochemical form, sludge characteristics, and reactor configuration. Excessive or prolonged exposure generally impairs nitrogen removal through oxidative stress, membrane damage, electron-transfer disruption, inhibition of key Anammox-related enzymes, and microbial community shifts, whereas extracellular polymeric substances and community adaptation may provide partial protection. Recovery strategies involving operational regulation, functional enhancement, bioaugmentation and long-term acclimation are also evaluated. Future research should prioritise real wastewater, chronic low-dose and combined exposures, integrated multi-omics analyses, and engineering validation to support stable full-scale Anammox operation.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70539",
+    "date": "2026-12-27",
+    "authors": "Yuan Yuan, \nShuai‐Hao Liu, \nHai‐Juan Qin, \nSong Yan, \nHai‐Yan Guo",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70539?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7567,
+    "collected_at": "2026-12-28T19:10:41.290899+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1111/1462-2920.70539"
+    ]
   }
 ]

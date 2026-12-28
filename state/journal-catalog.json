@@ -1205,6 +1205,7 @@
   {
     "name": "Bioinformatics",
     "scope": [
+      "ecology",
       "genomics",
       "microbiology"
     ]
@@ -8664,6 +8665,13 @@
   },
   {
     "name": "Organogenesis",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Theory in biosciences = Theorie in den Biowissenschaften",
     "scope": [
       "genomics",
       "microbiology"
