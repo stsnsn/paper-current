@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "saved_at": "2026-12-28T08:46:02.384929+00:00",
+  "saved_at": "2026-12-28T19:10:22.076862+00:00",
   "sha256": {
-    "inbox.json": "05a9e8faec90a374f44f54c77e59923097d40e0218f8624fc8afd5fd62dffa35",
-    "translated.json": "fddf52650e39fbbedbd2e54022a5dbeb2b645b33208aca9b6f5f29dce0fbb8b8",
+    "inbox.json": "582148662eef2bec7711014c75826d280e3429a5ede7f865002b751a75b4caa4",
+    "translated.json": "7d6a27077c647b51d8ee621832f2d9f8058085467573bb6df162e1f86dfc58bb",
     "translation-retries.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
-    "auto-state.json": "0a6ea0ac7b59520a9dd5ee97a092802b96b62133c3f7a45f1c43e716746de192",
+    "auto-state.json": "745104d65b11bdb9dea0028f9c26ec5bc8335fe9f3228365e789a7b3a1ce5caf",
     "journal-catalog.json": "061461dc0218064ed96d03a2c523ed23aa4cf048e2dd77215e4ea8ae85ec9469",
     "cloud-status.json": "822923fb4d0fcc46ea31c39ecaa09069ee50ec7c2c91a7e38bb796875e953298",
-    "backfill-progress.json.gz.part0000": "9d60b689436b56cb7f09c87b283735f310e1f2a27976a2d3d0fc318a5d4a7865"
+    "backfill-progress.json.gz.part0000": "fa84c83f7cd03b5b065607f6c84dd2f17565cbc67a914a6a74c5cf72e1e7b962"
   },
   "backfill_parts": [
     "backfill-progress.json.gz.part0000"

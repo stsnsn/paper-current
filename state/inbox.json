@@ -27236,184 +27236,6 @@
     "discovery": []
   },
   {
-    "id": "10.3389/fmicb.2026.1925346",
-    "title": "Therapeutic potential of oncolytic viruses in hematopoietic malignancies: from preclinical insights to clinical realities.",
-    "abstract": "While certain forms of lymphoma-such as classical Hodgkin lymphoma-are classified as curable, with over half of all patients achieving remission following first-line therapy, a significant proportion of patients still suffer from relapsed or refractory disease. Through autologous stem cell transplantation (ASCT) and chimeric antigen receptor (CAR) T-cell therapy can significantly improve survival rates, their widespread clinical utility is constrained by logistical bottlenecks, manufacturing complexities, and high financial burdens. Similarly, antibody-drug conjugates and bispecific antibodies have achieved striking success against hematologic malignancies, but their clinical adoption is often hindered by the requirement for continuous infusion. Consequently, systemically delivered oncolytic viruses engineered to express immunotherapeutic elements have emerged as highly innovative alternatives. This review provides a comprehensive overview of the current landscape and outlines the therapeutic potential of oncolytic virotherapy in the fight against hematopoietic malignancies. We cross-examined a robust dataset of over 100 preclinical investigations to critically assess the therapeutic efficacy and safety profiles of more than ten diverse oncolytic virus platforms developed for blood cancer treatment, alongside multiple early-phase clinical trials that are completed or currently underway. By synthesizing these preclinical and clinical data, we propose three critical development pathways-enhancing target specificity, arming viral vectors, and designing synergistic combination regimens-to accelerate the translation of clinically viable oncolytic viruses for hematologic oncology.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1925346",
-    "date": "2026-09-29",
-    "authors": "Erkens S, Ghebrehiwot DB, Knierer J, Wang X, Ehrhardt A, Zhang W.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42871809",
-    "preprint": false,
-    "review": true,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "viral",
-        "virus",
-        "viruses"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1925346"
-    ],
-    "collection_order": 604,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1927723",
-    "title": "Contact-mediated triclosan delivery for transmission blocking of <i>Plasmodium</i> in <i>Anopheles stephensi</i>.",
-    "abstract": "IntroductionExtensive and long-term insecticide use has led to the development of resistance in mosquito vectors, underscoring the need for novel insecticidal molecules and integrated, multifaceted strategies that simultaneously target both the vector and the parasite. In line with this, we evaluated the potential of a lipophilic drug triclosan, as a contact-mediated inhibitor to block the development of Plasmodium parasite within the malaria vector, Anopheles stephensi.MethodsMolecular docking and simulations identified the potential of triclosan to interact with the ookinete surface proteins of the Plasmodium species. Intrinsic toxicity of triclosan was first established on both larval and adult stages of laboratory reared An. stephensi through oral feeding and contact exposure (topical application and bottle bio-assay) in terms of survival and/or fecundity and egg hatchability. The transmission blocking potential of triclosan was initially tested in vitro using exflagellation assays and ookinete development assays. Finally, studies with P. berghei challenged mosquitoes were done to check the in vivo transmission blocking activity of triclosan through bottle bioassays.ResultsDocking and simulations showed stable binding of triclosan to Plasmodium ookinete surface proteins. Contact exposure of triclosan was non-toxic for adult mosquitoes. However, parasite development was markedly affected. We observed a concentration dependent reduction in exflagellation centers and ookinete formation with increasing concentrations of triclosan compared to the control group. However, at 70 μM concentration, a significant reduction of 87% in exflagellation centers was observed. There was a substantial reduction in ookinete formation; at 50 μM, it was 97.7%, while at 70 μM, the reduction reached 99%. In vivo, triclosan exposure resulted in a substantial decrease in oocyst development, with reductions of up to 86% at higher concentrations.ConclusionThese findings demonstrate triclosan as a contact-mediated anti-Plasmodium agent that disrupts parasite development within the mosquito vector, underscoring its potential as a novel vector-targeted transmission blocking intervention against malaria.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1927723",
-    "date": "2026-09-29",
-    "authors": "Jeena M, Kumar G, Goyal B, Lata S, Pradhan LK, Thakur Y, Kaur G, Verma V, Pandey KC, Pasi S, Kaur J.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42871256",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1927723"
-    ],
-    "collection_order": 605,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1897987",
-    "title": "Comparative evaluation of metabolomic, microbial, and integrated features for distinguishing a rat model of heatstroke death from cervical-dislocation controls and estimating postmortem interval across organs.",
-    "abstract": "ObjectivePostmortem diagnosis of heatstroke death and postmortem interval (PMI) estimation remain challenging in forensic practice. This study aimed to evaluate the value of untargeted metabolomics, postmortem microbial profiling, and integrated metabolite-genus features for distinguishing a rat model of heatstroke death from cervical-dislocation controls and estimating PMI across multiple organs.MethodsA controlled rat model of heatstroke death (HS) and a cervical-dislocation control group (C) were established. Brain, cerebellum, liver, kidney, and skeletal muscle samples were collected at multiple PMIs and analyzed by untargeted metabolomics and 16S rRNA sequencing. Organ-specific machine learning models were constructed using metabolomic, microbial, and integrated features. For HS/C classification, PMI-matched model-development and external-validation subsets were analyzed using random forest with repeated five-fold cross-validation, whereas PMI regression models were constructed within the HS group using XGBoost. Model performance was evaluated by cross-validation and independent external validation, and feature contribution by random forest importance and SHAP analysis.ResultsMulti-organ metabolomic profiles differed between HS and C and varied with PMI, whereas postmortem microbial profiles mainly reflected organ-dependent and PMI-associated community succession. For classification, aggregated OOF AUCs ranged from 0.971 to 1.000 for metabolomics, 0.837-0.918 for microbial profiling, and 0.986-1.000 for integrated models. Integration provided limited and inconsistent numerical gains over metabolomics alone, and feature-contribution analysis indicated that the discriminative signal was dominated by metabolites. For PMI regression, liver, kidney, and skeletal muscle showed stable external validation performance across their longer available PMI ranges, whereas brain and cerebellum were evaluated over shorter sampling windows. Integrated regression models achieved external validation R 2 values of 0.749-0.979, and SHAP analysis again indicated predominantly metabolomic contributions.ConclusionPostmortem metabolomic and microbial profiles provided complementary but unequal predictive information in this controlled heatstroke model. Metabolomics was the principal information source for distinguishing HS from cervical-dislocation controls and estimating PMI, whereas microbial profiling mainly reflected PMI-associated succession. Under the present experimental setup, adding 16S-derived genus profiles provided limited additional value for classification and should be regarded mainly as a comparative or auxiliary component rather than a necessary routine layer.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1897987",
-    "date": "2026-09-29",
-    "authors": "Lu J, Duan Z, Chen S, Ma Y, Qin X, Zhou Y, Xu Y, Ha S, Chen J, Deng J.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42871250",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "16s rrna",
-        "microbial"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1897987"
-    ],
-    "collection_order": 606,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1970129",
-    "title": "Contrasting ecological responses of abundant and rare bacterial and fungal subcommunities along an alpine marsh wetland degradation gradient.",
-    "abstract": "IntroductionAbundant and rare microbial taxa may respond differently to wetland degradation, yet their relative contributions to community reorganization remain poorly resolved in alpine marsh wetlands.MethodsWe investigated lightly (LD), moderately (MD), and severely degraded (SD) alpine marsh wetlands on the northern shore of Qinghai Lake using 15 soil metagenomes and nine soil physicochemical properties. Bacterial and fungal genera were classified as abundant, intermediate, rare, or low-prevalence taxa according to domain-specific prevalence and mean relative abundance. Sample-level richness and original abundance contributions, alpha and beta diversity, community composition, distribution breadth, candidate indicator genera, and environmental associations were compared across the degradation gradient.ResultsTotal detected bacterial richness declined from 346.2 genera per sample in LD to 287.0 in SD. The rare bacterial share of detected richness decreased from 45.3% to 40.4%, while its original abundance contribution decreased from 6.79% to 3.70%. Abundant fungi accounted for 97.1-98.5% of total fungal abundance. Rare bacterial richness declined monotonically with degradation, whereas Shannon diversity, Simpson diversity, and Pielou's evenness declined in abundant fungi. All four focal subcommunities differed significantly in composition among degradation levels, with the largest PERMANOVA effect observed for abundant fungi and the smallest for rare fungi. Rare fractions exhibited greater incidence-based beta diversity and narrower observed distributions than abundant fractions. Soil PC1 and PC2 were associated with 51.6%, 41.4%, and 55.1% of the variation in abundant bacterial, rare bacterial, and abundant fungal communities, respectively, but with only 0.6% of the variation in rare fungal communities.DiscussionPartitioning microbial communities into abundant and rare fractions revealed pronounced abundance- and domain-dependent reorganization along the wetland degradation gradient. Rare bacteria showed marked losses in richness and abundance contribution, whereas abundant fungi exhibited stronger declines in within-community diversity and greater environmental structuring. These contrasting responses were obscured in whole-community summaries, highlighting the value of explicitly separating abundant and rare taxa when evaluating microbial responses to alpine marsh wetland degradation.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1970129",
-    "date": "2026-09-29",
-    "authors": "Zhou S, Cao M, Tang J, Chen C, Zhang N, Wu T, Chen K.",
-    "tags": [
-      "微生物ゲノミクス",
-      "海洋微生物"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42871162",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "bacteria",
-        "bacterial",
-        "fungal",
-        "fungi",
-        "metagenom",
-        "metagenomes",
-        "microbial"
-      ],
-      "context": {
-        "marine": [
-          "lake"
-        ],
-        "genomics": [
-          "metagenom",
-          "metagenome"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "海洋微生物",
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1970129"
-    ],
-    "collection_order": 607,
-    "discovery": []
-  },
-  {
     "id": "10.3389/fmicb.2026.1957771",
     "title": "Long-distance RNA-RNA interactions shape dynamic RNA architectures and functional states in plant positive-strand RNA viruses.",
     "abstract": "The genomes of positive-strand RNA [(+)ssRNA] viruses function as dynamic RNA molecules that participate in multiple, sometimes competing, processes during infection, including translation, genome replication, subgenomic RNA (sgRNA) transcription, and genome packaging. These distinct processes require viral RNAs to adopt different conformational states, which are influenced by RNA-RNA interactions and associated viral or host factors. Therefore, understanding how viral RNAs undergo structural remodeling in space and time, and how they transition between different functional states, represents a central question in the regulation of positive-strand RNA virus gene expression. Recent studies of diverse plant positive-strand RNA viruses have revealed that long-distance RNA-RNA interactions (LDRIs) serve as important regulatory mechanisms that shape viral RNA higher-order structures and functional states. This review summarizes recent advances in understanding how LDRI-mediated RNA conformational transitions contribute to the formation of higher-order viral RNA structures and support diverse viral RNA functions. We propose that LDRIs should be viewed not only as physical connections between distant RNA regions, but also as dynamic structural elements embedded within viral RNA folding landscapes, where they contribute to transitions between alternative RNA conformations and functional states.",
@@ -27735,133 +27557,6 @@
     "discovery": []
   },
   {
-    "id": "10.3389/fmicb.2026.1945657",
-    "title": "Genetic organization and mobile-element basis of β-lactam resistance in a polyclonal respiratory <i>Haemophilus influenzae</i> population.",
-    "abstract": "BackgroundHaemophilus influenzae is an important respiratory colonizer and opportunistic pathogen. In the post-Hib vaccine era, non-type b and nontypeable strains have become increasingly associated with clinical disease, while β-lactam resistance complicates treatment and surveillance.MethodsTo investigate the genetic basis and dissemination of β-lactam resistance, we performed comparative whole-genome analysis of 65 respiratory H. influenzae isolates from sputum and bronchial lavage fluid. The collection showed a highly polyclonal structure, including 28 known sequence types and 12 unassigned isolates.ResultsPhylogenetic analysis demonstrated that β-lactamase-positive isolates were distributed across multiple lineages. Genotype-phenotype association analysis identified blaTEM-1 as strongly associated with ampicillin resistance, whereas PBP3 substitutions including ftsI_S357N, ftsI_S385T, and ftsI_L389F were significantly linked to cefuroxime resistance. Several blaTEM-negative but ampicillin-resistant isolates carried similar compound ftsI mutation profiles, indicating that β-lactam susceptibility is shaped by both enzymatic resistance and PBP3 target modification. Pangenome analysis identified 4,223 gene clusters, comprising 1,224 core, 1,913 dispensable, and 1,086 private clusters. Presence/absence association analysis revealed that significant signals were concentrated in ampicillin resistance and formed a co-occurring dispensable-genome module containing bla, tnpA, tnpR, and multiple hypothetical proteins. This module mapped to a putative ICEHinR2866/ICEHin1056-like mobile genetic region carrying blaTEM-1B, conjugation-associated components, and macrolide resistance determinants.ConclusionThese findings suggest that β-lactam resistance in respiratory H. influenzae is driven by combined effects of β-lactamase production, composite PBP3 substitutions, and ICE-like mobile resistance platforms.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1945657",
-    "date": "2026-09-29",
-    "authors": "Xu X, Luo Y, Tan J, Li N, Hu X, Zhang D.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42872203",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "genom",
-          "genome",
-          "pangenom",
-          "pangenome"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1945657"
-    ],
-    "collection_order": 615,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1916526",
-    "title": "Hyperinflammation and immunomodulation in influenza, SARS-CoV-2 and syncytial respiratory virus infection in adults: from innate immune responses and biomarkers to clinical and therapeutic implications.",
-    "abstract": "Influenza, SARS-CoV2-2 and syncytial respiratory virus infection in adults are major causes of morbidity and mortality. However, the pathophysiological mechanisms underlying these infections remain incompletely understood. Disease severity results from an interaction between viral factors and host responses. Lung damage and respiratory failure are produced by hyperinflammation. Understanding these mechanisms is necessary to improve risk stratification and may guide therapeutic decisions. C- reactive protein (CRP), IL-6, ferritin, and ApoH are relevant biomarkers which can identify inflammatory phenotypes. Antivirals and supportive care are the main approaches for these viral infections. From a therapeutic perspective, broad immunosuppression is unlikely to be optimal, and strategies should focus on selectively modulating harmful inflammation while preserving antiviral immunity. Nevertheless, there is scarce evidence of the best choice of treatment based on the patient's clinical profile and further studies are needed.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1916526",
-    "date": "2026-09-29",
-    "authors": "Alonso-Carrillo J, Obra M, Cereza M, Ruiz-Ruigomez M, Lumbreras C, Lalueza A.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42872109",
-    "preprint": false,
-    "review": true,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "viral",
-        "virus"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1916526"
-    ],
-    "collection_order": 616,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.2003200",
-    "title": "Editorial: Microbial interactions: from mechanisms to applications in the fight against antimicrobial resistance.",
-    "abstract": "",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.2003200",
-    "date": "2026-09-29",
-    "authors": "Pinto UM, Dos Santos TMA, Tahrioui A.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42871453",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "microbial"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.2003200"
-    ],
-    "collection_order": 617,
-    "discovery": []
-  },
-  {
     "id": "10.1093/nar/gkag1055",
     "title": "Cell3D: a comprehensive database for interactive 3D visualization and crosstalk analysis of single-cell and spatial omics.",
     "abstract": "Single-cell and spatial transcriptomics yield large-scale, high-dimensional datasets. However, cross-feature integrative exploration is constrained, since most current platforms support a single data type and lack interactive visualization for multi-feature analysis. To address this unmet need, we developed Cell3D, an accessible and versatile interactive platform designed to advance integrative multi-level feature analysis. Cell3D curates 898 publicly available datasets, comprising 397 single-cell and 501 spatial transcriptomic datasets, encompassing 2 924 646 single cells and spatial spots across 105 diseases, 756 cell types, and 83 organs/tissues from 11 species. The database integrates twelve mainstream functional annotation systems, providing a comprehensive landscape for dissecting molecular features across spatial and cellular dimensions. Users can explore data at multiple levels, from gene expression and cell clusters to pathway activities and clinical phenotypes. Cell3D offers a suite of user-friendly functionalities, including customizable 2D/3D interactive visualization for dynamic multi-level feature projection, flexible data integration with automatic recognition, quantitative crosstalk analysis, and microenvironment-focused integrative analysis supporting disease research and biomarker discovery. Collectively, Cell3D enables exploration of tissue microenvironments at both cellular and spatial resolutions, bridging molecular perturbations and tissue architecture in health and disease. The database is freely accessible at https://bio-bigdata.hrbmu.edu.cn/Cell3D.",
@@ -28138,228 +27833,6 @@
       "10.1093/nar/gkag1073"
     ],
     "collection_order": 623,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1882729",
-    "title": "Confirmation of gamma irradiation-mediated inactivation of a vero-adapted African swine fever virus Lisbon 60 strain for molecular assays.",
-    "abstract": "African swine fever virus (ASFV), the etiologic agent of African swine fever (ASF), is a high-consequence pathogen requiring experiments to be conducted in containment in non-endemic countries, thereby restricting diagnostic development, the creation of reference standards, and proficiency testing (PT). Safe and reliable inactivation methods are essential to expand diagnostic capacity while preserving nucleic acid integrity for molecular assays in unaffected countries. This study employed gamma irradiation to achieve complete inactivation of ASFV without compromising downstream molecular detection, as gamma irradiation offers deep penetration and uniform dose delivery. ASFV-cell culture supernatants were subjected to gamma irradiation doses ranging from 2 to 50 kGy. Viral replication was evaluated using TCID50 and serial passages, revealing a consistent dose-dependent reduction in infectivity across increasing irradiation dose levels and a complete loss of ASFV infectivity at 30 and 50 kGy. Molecular detection remained unaffected at all of the tested doses as confirmed by qPCR Ct values and sequence identity of the p72 gene. Whole genome sequencing demonstrated >99% genome coverage and consistent read depth profiles across irradiated and non-irradiated samples, indicating preservation of genomic integrity at all tested doses. These findings demonstrate that gamma irradiation at 50 kGy fully inactivates ASFV-cell supernatants while maintaining nucleic acid quality suitable for molecular diagnostics. The resulting inactivated material meets quality assurance requirements for molecular reference standards and PT panels and can be safely distributed to laboratories outside high containment facilities, supporting broader diagnostic readiness and harmonization of ASFV testing.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1882729",
-    "date": "2026-09-29",
-    "authors": "Kambakam S, Thomas J, Stuber T, Wu P, Robbe-Austerman S, Palinski R.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42871986",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "viral",
-        "virus"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "genom",
-          "genome",
-          "genomic"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1882729"
-    ],
-    "collection_order": 628,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1971785",
-    "title": "Deciphering the gut-liver axis in MASLD: from dysbiosis-driven pathogenesis to precision microbiome therapeutics.",
-    "abstract": "Metabolic dysfunction-associated steatotic liver disease (MASLD) has emerged as the most prevalent chronic liver disorder worldwide, characterized by a multifactorial pathogenesis involving genetic predisposition, metabolic disturbances, environmental influences, and gut microbiota interactions. In recent years, the gut microbiota has garnered significant attention for its pivotal role in MASLD development and progression through the gut-liver axis. This review comprehensively summarizes current understanding of the molecular mechanisms by which gut microbiota and their metabolites contribute to MASLD pathogenesis, including intestinal barrier dysfunction, bile acid metabolism dysregulation, abnormalities in short-chain fatty acid and tryptophan metabolism, oxidative stress, and mitochondrial impairment. Furthermore, we comprehensively discuss advances in therapeutic strategies targeting gut microbiota modulation, such as probiotics/prebiotics, fecal microbiota transplantation, dietary interventions, bioactive compounds from traditional Chinese medicine, and surgical approaches. By integrating these insights, this review aims to provide novel perspectives for precise prevention and treatment of MASLD, highlighting the gut microbiota as a promising target for future clinical management.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1971785",
-    "date": "2026-09-29",
-    "authors": "Liu W, Lan Y, Chen X, Wei H, Zhang T, Wang Y.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42871658",
-    "preprint": false,
-    "review": true,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "microbiome",
-        "microbiota"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1971785"
-    ],
-    "collection_order": 629,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1966245",
-    "title": "A compartment-resolved framework for microbial sulfur-reactive sulfur signaling in diabetic cardiomyopathy: from gut metabolism to cardiac sulfur responses.",
-    "abstract": "Diabetic cardiomyopathy (DCM) is an important substrate of diabetes-related heart failure and is increasingly considered within a gut-heart systems framework. Here, we propose a compartment-resolved microbial sulfur-cardiac signaling model rather than a linear pathway in which free gut-derived sulfide species are assumed to reach the myocardium intact. Gut microbes generate sulfide through dissimilatory sulfate reduction, anaerobic sulfite reduction, assimilatory sulfur pathways, and sulfur-amino-acid catabolism, whereas intestinal epithelial cells and liver strongly constrain systemic exposure through mitochondrial sulfide oxidation. Recent work reports that microbial sulfide-associated metabolism can influence enteroendocrine GLP-1 signaling, hepatic PPARα-dependent metabolism, and systemic sulfur handling through intestinal SQOR-dependent pathways; however, none of these studies demonstrates direct sulfur transfer from microbial metabolism to the diabetic heart or establishes a sulfur-specific causal pathway leading to myocardial persulfidation. In parallel, diabetic-heart studies report sulfide-donor-responsive persulfidation candidates including MuRF1 Cys44, SYVN1/Hrd1 Cys115, and SENP1 Cys683, but the evidence is concentrated in an overlapping research program and is methodologically dependent. We therefore separate better-supported local processes, cross-organ supporting evidence, and unresolved DCM-specific links, and outline source-resolved isotope tracing, microbial genetics, host sulfur-enzyme models, and orthogonal site-resolved persulfidation assays needed to test causality.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1966245",
-    "date": "2026-09-29",
-    "authors": "Han M, Sun X, Mu Y, Li J, Zhang Y, Xu H, Zhao J, Zhao S, Ma K, Jia J, Li M.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42871622",
-    "preprint": false,
-    "review": true,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "microbe",
-        "microbes",
-        "microbial"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1966245"
-    ],
-    "collection_order": 630,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1947695",
-    "title": "Gut microbiota-derived tryptophan metabolites in cardiovascular disease: mechanisms, biomarkers, and precision interventions.",
-    "abstract": "The gut microbiota plays a significant role in cardiovascular disease (CVD), through its metabolic products. Tryptophan is a key signaling molecule in the microbiota-host network; its gut microbial metabolites, including indole derivatives, kynurenine and serotonin, have dual effects on cardiovascular homeostasis. This review summarizes research progress on gut microbiota-derived tryptophan metabolites in atherosclerosis, hypertension, heart failure and other CVDs, focusing on metabolic flux in three pathways, the indole, kynurenine (KYN) and 5-hydroxytryptamine (5-HT) pathways, and their mechanisms via gut barrier maintenance, immune regulation through Th17/Treg and aryl hydrocarbon receptor (AhR) axis, and neuroendocrine blood pressure control. It also evaluates clinical evidence for key metabolites, such as indoxyl sulfate (IS), indole-3-propionic acid (IPA) and indole-3-acetic acid (IAA), as novel biomarkers, and explores precision interventions including dietary regimens, probiotic or postbiotic supplementation, traditional Chinese medicine ingredients, and host genetic background-guided strategies. Current evidence shows these metabolites exert both protective and pathogenic effects, highly dependent on disease context, microenvironment and host genetics. However, most data are from animal models and small cohort studies; remaining challenges include detection standardization, causality establishment and clinical translation. Future research should employ large prospective cohorts, multi-omics integration and mechanism-driven intervention trials to systematically elucidate the regulatory network and advance precision prevention and treatment.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1947695",
-    "date": "2026-09-29",
-    "authors": "Ding Q, Li S, Guo M, Pu J, Wei J, Chen W.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42871482",
-    "preprint": false,
-    "review": true,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "microbial",
-        "microbiota"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1947695"
-    ],
-    "collection_order": 631,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1897686",
-    "title": "Comparative analysis of adhesin-like proteins from <i>Methanobacteriales</i> species.",
-    "abstract": "Methanogenic archaea are key syntrophic partners in animal and human guts. However, the molecular basis of physical and functional interactions of methanogens with other cells remains poorly understood. Adhesin-like proteins (ALPs) are abundant, unusually large, and repeat-rich surface proteins and are potential prime candidates for mediating cell-cell interactions, however, due to poor characterization, ALPs often remain neglected in annotations of genomes and large-scale datasets. Here, we combined structure-guided analysis with comparative genomics to map ALP domain architectures across Methanobacteriales species, with emphasis on intestinal and rumen lineages. We curated predicted ALP structures and manually delineated domain boundaries to build a reference set encompassing ABD, RBH, membrane-anchoring domains (MAD), and miscellaneous accessory domains. Leveraging on a novel approach for ALP domain annotations, we generate ALP annotations and domain architectures for 17 Methanobacteriales species without reliance on primary-sequence homology. Applying this approach to strains of Methanobrevibacter smithii and Methanobrevibacter intestini, we assembled species-level \"adhesiomes\" and assessed conservation patterns of ALPs. Network analysis indicated that ALPs are more commonly shared among strains within a species than between species, suggesting species-specific adhesin repertoires. While total ALP counts differed significantly between M. smithii and M. intestini (Wilcoxon rank-sum p = 0.00295), median ALP lengths did not (p = 0.606). Our results provide a comprehensive overview of the ALP domain architectures in Methanobacteriales species and reveals species-specific adhesiomes that likely contribute to niche adaptation and syntrophic partnerships in gut ecosystems.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1897686",
-    "date": "2026-09-29",
-    "authors": "Tan A, Gupta AB, Er S, Seedorf H.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42871293",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "archaea",
-        "methanogen",
-        "methanogenic",
-        "methanogens"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "annotation",
-          "genom",
-          "genome",
-          "genomic"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1897686"
-    ],
-    "collection_order": 632,
     "discovery": []
   },
   {
@@ -28879,371 +28352,6 @@
       "10.1093/nar/gkag1030"
     ],
     "collection_order": 648,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1999152",
-    "title": "Editorial: Genomic and transcriptomic insights into ESKAPE pathogens' antimicrobial resistance.",
-    "abstract": "",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1999152",
-    "date": "2026-09-29",
-    "authors": "Singh T, Dar SA, Wani S, Das S.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42871342",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "genom",
-          "genomic",
-          "transcript"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1999152"
-    ],
-    "collection_order": 649,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1920281",
-    "title": "The gut microbiome and metabolome of people living with HIV altered during treatment.",
-    "abstract": "BackgroundDespite effective viral suppression with antiretroviral therapy (ART), people living with HIV (PLWH) often experience persistent immune activation and incomplete immune reconstitution. Gut barrier disruption and gut microbial dysbiosis contribute to chronic inflammation in PLWH. Shen Ling Ai Cao pill (SLAC) may have immunomodulatory effects, however, changes in the gut microbiota and fecal metabolome during SLAC administration remain unclear. This study aimed to characterize changes in the gut microbiota and fecal metabolome during SLAC administration in PLWH.MethodsIn this single-arm study, 46 PLWH on long-term ART received adjunctive SLAC for 6 months. Fecal samples were collected, and peripheral CD4+ and CD8+ T-cell counts and the CD4/CD8 ratio were measured at baseline and month 6. Gut microbiota were profiled by 16S rRNA gene sequencing, and untargeted metabolomics was performed to characterize fecal metabolic changes. Microbial diversity, differential taxa, functional pathways, differential metabolites, and KEGG enrichment were analyzed. Correlation analyses were conducted to explore associations among gut microbiota, metabolites, and T-cell subsets.ResultsAmong the 46 PLWH enrolled, 42 completed the 6-month follow-up and were included in the final analysis. From M0 to M6, median CD8+ T-cell counts increased from 448.5 to 565.0 cells/mm3 (P = 0.047), whereas median CD4+ T-cell counts increased non-significantly from 308.0 to 330.0 cells/mm3 (P = 0.118), with no change in the CD4/CD8 ratio (P = 0.89). Differences were also observed in gut microbial composition and fecal metabolomic profiles. Correlation analyses identified associations between gut microbial taxa and CD4+ and CD8+ T-cell counts. A total of 59 differential metabolites were identified, and enrichment analysis implicated lipid metabolism, bile acid metabolism, cholesterol metabolism, and mTOR signaling.ConclusionsIn this single-arm longitudinal study of ART-treated PLWH, 6 months of adjunctive SLAC administration was associated with changes in fecal microbial composition, fecal metabolomic profiles, and CD8+ T cell counts, whereas CD4+ T cell counts showed a nonsignificant increasing trend. Controlled studies are needed to determine whether these changes are attributable to SLAC.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1920281",
-    "date": "2026-09-29",
-    "authors": "Ding X, Li J, Qian P, Yue J, Ma X, Xu L.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42871189",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "16s rrna",
-        "microbial",
-        "microbiome",
-        "microbiota",
-        "viral"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1920281"
-    ],
-    "collection_order": 650,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1961661",
-    "title": "Pyrochar versus hydrochar: contrasting modulation of soil bacterial communities under severe nitrate-dominated acid rain stress in a <i>Quercus acutissima</i> plantation.",
-    "abstract": "Nitrate-dominated acid rain (NAR) has become an increasingly prevalent component of contemporary atmospheric deposition and can profoundly alter soil bacterial communities in forest ecosystems. Biochar amendment has been proposed as a potential strategy for modifying soil conditions under acid deposition stress. However, the material-dependent effects of pyrochar (PC) and hydrochar (HC) on bacterial community responses under severe NAR stress remain unclear. Here, a field experiment was conducted in a Quercus acutissima plantation to compare the effects of PC and HC on soil bacterial community structure and predicted functional potential under simulated severe NAR stress. Compared with the NAR-only treatment, PC and HC reduced the relative abundance of Chloroflexi by 41.20 and 38.06%, respectively, and increased Actinobacteriota by 43.30 and 38.52%. LEfSe analysis revealed Chloroflexi as a phylum showing differential enrichment under NAR stress, whereas Acidobacteriota and Proteobacteria were differentially enriched in PC-NAR and HC-NAR treatments, respectively. Predicted phenotypic and functional profiles further indicated different bacterial responses to PC and HC. Exploratory association analysis suggested that PC-associated responses were more closely related to microbial biomass-associated variables, whereas HC-associated responses showed stronger relationships with soil chemical properties and microbial biomass. These findings highlight the material-dependent roles of PC and HC as carbon-based amendments and provide field-based insights into selecting biochar types for managing bacterial community responses in NAR-affected plantation soils.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1961661",
-    "date": "2026-09-29",
-    "authors": "Feng Y, Yao S, Yuan K, Hu H, Cui P, Feng Y, Xue L.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42871120",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "bacteria",
-        "bacterial",
-        "microbial"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1961661"
-    ],
-    "collection_order": 651,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1935663",
-    "title": "A novel bacterial symbiont in the seaweed <i>Gracilaria tenuistipitata</i> and its promising anti-inflammatory and antiproliferative potential in relation to special secreted metabolites.",
-    "abstract": "Marine macroalgae host compositionally complex microbiomes that constitute an evolutionarily refined, yet largely unexplored source of structurally diverse natural products. Thus, the bioactivities of the algae may be related to those of their associated microorganisms. Here we describe the discovery of strain S.100, an endophytic bacterium isolated from the red alga Gracilaria tenuistipitata and displaying remarkable anti-inflammatory and antiproliferative activities, through a primary screening on ethyl acetate (EtAc), chloroform and n-hexane extracts of its culture. S.100 was taxonomically identified to the species level by morphology observation, and sequence analyses of 16S rRNA and housekeeping rpoB genes. Its anti-inflammatory and antiproliferative activities, as well as toxicity, were further investigated by using standard procedures performed on the EtAc extract. This extract was also fractionated to five fractions and the fraction with the most pronounced activities was subject to liquid chromatography-high-resolution mass spectrometry (LC-HRMS) to identify its chemical components. The results show that S.100 belongs to a Bacillus species reported for the first time to be associated with Gracilaria tenuistipitata. The EtAc extract of its culture selectively inhibited proliferation of human cervical (HeLa, IC50 = 31.87 μg/mL) and hepatocellular (HepG2, IC50 = 63.8 μg/mL) carcinoma cell lines, with substantially lower cytotoxicity toward normal human embryonic kidney cells (HEK 293T, IC50 = 181.1 μg/mL). At 120 μg/mL, the extract also suppressed lipopolysaccharide-induced nitric oxide production in RAW264.7 macrophages. Toxicological assessment in zebrafish embryos revealed no developmental abnormalities below 200 mg/L and an LC50 of 421.6 mg/L at 96 h, consistent with a favorable safety profile. Bioactivity-guided fractionation, coupled with LC-HRMS analysis, putatively annotated 16 specialized metabolites in the most active fraction (fraction 4), including noteworthily bioactive cyclic lipopeptides (surfactins B and C), β-carboline and quinoline alkaloids (norharmane, harmane, and quinoline-4-carboxylic acid), and phenolic acids (gallic and 2,3-dihydroxybenzoic acids). Together, these findings show exciting biopharmaceutical application potential of S.100 and highlight macroalgal endophytes as a promising chemical source for the discovery of marine-derived therapeutics.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1935663",
-    "date": "2026-09-29",
-    "authors": "Le AH, Nguyen LNT, Tran TT, Nguyen LT, Nguyen DA, Trung KK, Vu PH, Nguyen TKN, Nguyen TL, Minh HD, Nguyen TT, Ho HHQ, Bui LTT, Nguyen TL, Pham HT.",
-    "tags": [
-      "微生物ゲノミクス",
-      "微生物進化",
-      "海洋微生物"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42870924",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "16S rRNA",
-        "16s rrna",
-        "Bacillus",
-        "bacteria",
-        "bacterial",
-        "bacterium",
-        "microbiome",
-        "microbiomes",
-        "microorganism",
-        "microorganisms"
-      ],
-      "context": {
-        "marine": [
-          "marine"
-        ],
-        "genomics": [
-          "evolution"
-        ],
-        "evolution": [
-          "evolution"
-        ]
-      },
-      "tags": [
-        "海洋微生物",
-        "微生物ゲノミクス",
-        "微生物進化"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1935663"
-    ],
-    "collection_order": 652,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1948430",
-    "title": "A non-GMO <i>Saccharomyces cerevisiae</i> × <i>Saccharomyces paradoxus</i> brewing hybrid moderately reduces ethanol production and modifies beer aroma.",
-    "abstract": "The increasing demand for beers with moderate ethanol content and diversified sensory profiles has stimulated the search for non-GMO yeast-based strategies that preserve brewing performance. In this study, a collection of 28 yeast strains from different species and isolation sources was screened to identify parental strains with complementary fermentative and metabolic traits. Based on their performance under brewing conditions, selected parents were crossed by rare-mating to generate a novel interspecific hybrid, DR1 (Saccharomyces cerevisiae × Saccharomyces paradoxus), which was molecularly confirmed and subsequently characterized. The fermentative behavior of DR1 was assessed in comparison with its parental strains under representative and industrial brewing conditions. DR1 retained efficient maltose consumption but showed limited maltotriose utilization, resulting in a moderate ethanol reduction relative to the industrial parent, reaching 21 % in synthetic wort and 17.5 % in industrial wort. The hybrid also produced higher glycerol and a volatile profile enriched in selected acetate and fatty acid esters. Consumer sensory analysis showed that DR1 retained beer-like sensory attributes, although overall liking and purchase intention were lower than for the industrial parent, indicating that further optimization will be required for broad consumer acceptance. Overall, this work supports rare-mating-based interspecific hybridization as a non-GMO strategy to generate brewing yeasts with reduced ethanol production and expanded aromatic diversity.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1948430",
-    "date": "2026-09-29",
-    "authors": "Roldán-López D, Sánchez-Adriá IE, Carrillo E, Sánchez-Martí S, Pérez-Torrado R.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42871402",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "Saccharomyces",
-        "yeast",
-        "yeasts"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1948430"
-    ],
-    "collection_order": 657,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1958414",
-    "title": "An FTA card-based CRISPR/Cas12a platform with isothermal amplification for portable tuberculosis diagnosis.",
-    "abstract": "Mycobacterium tuberculosis remains a major global public health threat, imposing significant socioeconomic burdens. Current molecular diagnostics rely heavily on nucleic acid extraction and specialized equipment, which limits their use in resource-limited settings. We developed a rapid, sensitive platform suitable for point-of-care detection by integrating FTA cards with ERA/RT-ERA amplification and CRISPR/Cas12a, enabling direct analysis of samples without conventional nucleic acid purification. Leveraging FTA cards for efficient nucleic acid release and stable preservation, we established assays targeting IS6110, esxB, gyrB, and the RNA target ASdes. Integration of FTA-based sample processing, ERA/RT-ERA amplification, and Cas12a detection enables fast and reliable identification of nucleic acid markers. The detection limits were 12.5 pM for IS6110, 6.25 pM for esxB, 25 pM for gyrB, and 12.5 pM for ASdes. Our results showed strong concordance between endpoint fluorescence and qPCR results, demonstrating robust quantitative performance for both DNA and RNA targets. In clinical serum samples, the fluorescence readouts and lateral flow strip outputs showed strong concordance with quantitative PCR results across all four targets. Collectively, the FTA-ERA-CRISPR/Cas12a platform serves as a practical and offers a reliable approach for rapid tuberculosis diagnosis at the point of need. This integrated multiple distinct targets strategy provides a versatile framework for portable molecular diagnostics and holds promise for improving TB case detection in resource-limited settings.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1958414",
-    "date": "2026-09-29",
-    "authors": "Xing J, Zhao X, Wang G, Ren S, Chen L, Diao W, Qu M, Chang Z, Wang X, Zhao S, Zhang Y, Song N.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42871210",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "DNA"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1958414"
-    ],
-    "collection_order": 658,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1961267",
-    "title": "Improving beef quality through rumen microbial modulation by varying alfalfa hay proportions in the diet.",
-    "abstract": "IntroductionThis study evaluated the effects of different dietary proportions of alfalfa hay on growth performance, carcass characteristics, meat quality, rumen fermentation, and rumen microbiota in beef cattle.MethodsSixty Simmental crossbred cattle were randomly assigned to diets containing 11.57% (low alfalfa hay group, LAG), 20.83% (medium alfalfa hay group, MAG), or 30.09% (high alfalfa hay group, HAG) alfalfa hay, with four replicates per treatment and five cattle per replicate.ResultsThe LAG diet significantly increased final body weight and reduced beef shear force. The LAG diet also resulted in the highest saturated fatty acid content in the longissimus thoracis muscle. Based on 16S rRNA analysis, the LAG group had significantly higher relative abundances of Eubacterium_brachy_group and norank_f_Eubacterium_coprostanoligenes_group. Muscle n-6 polyunsaturated fatty acid content was positively correlated with the relative abundance of Christensenellaceae_R-7_group, whereas Succiniclasticum abundance was negatively correlated with the PICRUSt2-predicted acarbose and validamycin biosynthesis pathway.DiscussionA dietary alfalfa hay proportion of 11.57% improved final body weight and beef tenderness and was associated with distinct changes in rumen microbial composition and predicted microbial functions. These findings provide a scientific basis for using alfalfa hay to produce high-quality beef.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1961267",
-    "date": "2026-09-29",
-    "authors": "Liu B, Zheng Y, Gao Z, Li D, Zhu X, Sun H, Wang Z, Cui Y, Shi Y.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42871090",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "16s rrna",
-        "microbial",
-        "microbiota"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1961267"
-    ],
-    "collection_order": 659,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1986052",
-    "title": "Development and preliminary validation of an <i>omp25</i>-based RPA-CRISPR/Cas12a visual assay for rapid screening of brucellosis-associated <i>Brucella</i> DNA.",
-    "abstract": "Brucellosis remains an important zoonotic disease for livestock production and public health, creating a need for rapid molecular screening methods with limited equipment requirements. We developed a visual recombinase polymerase amplification (RPA)-CRISPR/Cas12a assay targeting a 642-bp region of the Brucella omp25 gene. Comparative sequence analysis was used to assess target conservation, after which four RPA primer pairs and two CRISPR RNAs (crRNAs) were experimentally screened. RPA3-crRNA1 produced the strongest fluorescence response and was used for assay optimization. The final Cas12a reaction contained 250 nM Cas12a, 200 nM crRNA, and 200 nM single-stranded DNA fluorescent reporter. RPA amplification and Cas12a detection required 20 min each, and positive reactions produced visible yellow-green fluorescence under 470-nm blue light. No cross-reactivity was observed with the non-target pathogens included in the experimental panel. In silico comparisons with selected phylogenetically related taxa identified sequence differences within the final RPA3 primer-binding sites and crRNA1 recognition region, supporting a low predicted risk of sequence-based cross-reactivity for the taxa examined. Using purified plasmid DNA, the lowest DNA concentration detected under the experimental conditions tested was 2.72 copies/μL of input template, corresponding to an estimated 13.6 copies per RPA reaction. Among 96 bovine nasal swab samples collected during routine surveillance, agreement analysis against the qPCR comparator showed concordant results for 93 of 96 samples, with positive percent agreement (PPA), negative percent agreement (NPA), and overall percent agreement (OPA) of 100.00, 93.75, and 96.88%, respectively; three qPCR-negative samples showed weak RPA-CRISPR/Cas12a fluorescence and could not be independently resolved. Because the target region is conserved in the vaccine strains A19, S19, and RB51, the assay is intended for preliminary screening of brucellosis-associated Brucella DNA rather than species identification or differentiation of vaccine-derived and wild-type DNA. Broader validation with additional specimen types and specificity panels is required before routine diagnostic application.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1986052",
-    "date": "2026-09-29",
-    "authors": "Zhang Y, Zhang S, Yin C, Jin M, Zang X, Wu Y, Bai T, Ma L, Wang X, Shi Y, Li Z.",
-    "tags": [
-      "微生物ゲノミクス",
-      "微生物進化"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42870996",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "DNA",
-          "phylogen",
-          "phylogenetic"
-        ],
-        "evolution": [
-          "phylogenetic"
-        ]
-      },
-      "tags": [
-        "微生物ゲノミクス",
-        "微生物進化"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1986052"
-    ],
-    "collection_order": 660,
     "discovery": []
   },
   {
@@ -37846,94 +36954,6 @@
       "10.1038/s41467-026-77925-y"
     ],
     "collection_order": 942,
-    "discovery": []
-  },
-  {
-    "id": "10.1038/s41467-026-77989-w",
-    "title": "Deep-learning single-cell profiling uncovers interbacterial and drug-driven reshaping of pathogen virulence.",
-    "abstract": "Bacterial invasion and genotoxicity are key contributors to infectious disease progression and carcinogenesis. Yet current methods do not quantify these processes systematically and at single-cell resolution, limiting our ability to explore how interplay of virulence factors and drug effects shape pathogenicity. Here, we present MALVINA, a high-throughput deep-learning workflow integrating host-pathogen co-culture and high-content imaging to jointly measure bacterial invasion and host DNA damage. Applied to Escherichia coli isolates and human colorectal epithelial cells, we demonstrate MALVINA's versatility by deciphering (1) strains with elevated invasive or genotoxic potential, (2) interbacterial modulation of virulence, (3) pro-virulent drug effects, (4) virulence-targeting drugs, and (5) bacterial potentiation of drug toxicity. MALVINA revealed strain-specific virulence profiles and colibactin-dependent suppression of competitors' invasion coupled with enhanced genotoxicity. It also enabled identification of drug-induced modulation of bacterial invasion and genotoxicity, offering a new perspective for virulence-aware drug profiling. Overall, MALVINA offers an adaptable framework for dissecting pathogen-host-drug interactions.",
-    "journal": "Nature Communications",
-    "doi": "10.1038/s41467-026-77989-w",
-    "date": "2026-09-29",
-    "authors": "Bognár B, Kovács T, Muresan R, Migh E, Balogh T, Kovács NM, Somogyi Á, Molnár Á, Csörgő B, Pál C, Horváth P, Juhász S, Lázár V.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42957675",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "DNA",
-        "Escherichia",
-        "bacteria",
-        "bacterial",
-        "workflow"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "DNA"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 4"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1038/s41467-026-77989-w"
-    ],
-    "collection_order": 943,
-    "discovery": []
-  },
-  {
-    "id": "10.1038/s41467-026-77993-0",
-    "title": "A role for selective ER autophagy in gametogenic rejuvenation revealed by high-throughput lifespan profiling.",
-    "abstract": "During mitotic growth, Saccharomyces cerevisiae cells age by dividing asymmetrically, producing young daughter cells while retaining age-associated damage in the mother cell, which will eventually become senescent. Gametogenesis naturally and fully resets precursor cell lifespan, even for replicatively aged cells. However, the mechanisms responsible for gametogenic rejuvenation have remained mysterious. This is partly due to the existing methods to quantify lifespan resetting in this context, which are limited to low-throughput and labor-intensive approaches. Here, we introduce a high-throughput assay that allows systematic characterization of factors required for gametogenic rejuvenation. With this approach, we show that we can sensitively measure a wide range of gamete replicative lifespans that are consistent with established mutants. Excitingly, we also discover that Atg39 and Atg40, receptors involved in selective autophagy of the ER, are molecular determinants of gametogenic rejuvenation. This technique will enable systematic identification of the molecular factors that drive gametogenic rejuvenation.",
-    "journal": "Nature Communications",
-    "doi": "10.1038/s41467-026-77993-0",
-    "date": "2026-09-29",
-    "authors": "Spiri S, Sing TL, Phung N, Goodman JS, Ünal E, Brar GA.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42957684",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": false,
-      "reason": "no_microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "Saccharomyces"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 4"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1038/s41467-026-77993-0"
-    ],
-    "collection_order": 944,
     "discovery": []
   },
   {
@@ -49740,47 +48760,6 @@
     "discovery": []
   },
   {
-    "id": "10.1016/j.isci.2026.117683",
-    "title": "<i>Bifidobacterium adolescentis</i> SBT2786-induced early-night sleep requires CCHamide-1 signaling in <i>Drosophila</i> ellipsoid body ring neuron circuits.",
-    "abstract": "We previously identified the sleep-promoting bacterium Bifidobacterium adolescentis SBT2786; however, its molecular mechanism remains unknown. In Drosophila melanogaster, tissue-/region-specific RNA interference (RNAi) targeted the gut-brain neuropeptide CCHamide-1 (CCHa1) and the CCHa1 receptor (CCHa1R). The increase in SBT2786-induced early-night sleep was abolished by systemic CCHa1 and pan-neuronal CCHa1R knockdown. This phenotype persisted after enteroendocrine cell-specific CCHa1 knockdown, suggesting that it is not fully explained by gut enteroendocrine cell-derived CCHa1 alone. Region-specific RNAi revealed that CCHa1R is required in the ellipsoid body (EB), not the fan-shaped body and tested dopaminergic populations. Ring-driver mapping implicated EB ring neuron circuits, including R3-enriched populations, in the SBT2786 effect: CCHa1R knockdown with the 189 years driver abolished the effect, whereas knockdown with drivers labeling R2/R4m populations did not. These findings show that SBT2786-induced early-night sleep requires CCHa1-CCHa1R signaling and EB ring neuron circuits, and is not fully explained by enteroendocrine cell-derived CCHa1.",
-    "journal": "iScience",
-    "doi": "10.1016/j.isci.2026.117683",
-    "date": "2026-09-29",
-    "authors": "Murakami H, Kobayashi S.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42861405",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": false,
-      "reason": "no_microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "bacterium"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 4"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1016/j.isci.2026.117683"
-    ],
-    "collection_order": 1242,
-    "discovery": []
-  },
-  {
     "id": "10.1016/j.cub.2026.09.045",
     "title": "Temporal heterogeneity in the animal fossil record driven by proliferation of microbial collagenases.",
     "abstract": "The animal fossil record is a non-uniform archive of evolutionary history in which exceptional preservation diminishes toward the present,1,2,3 with biomineralized skeletal elements constituting the majority of the fossil record. Preservation of soft tissues requires rare combinations of chemical, biological, and physical conditions that preclude or delay decay until biological substrates can be geologically stabilized via mineralization or maturation.4 However, during the late Ediacaran Period (∼579-539 mya) fossilization of soft-bodied macroorganisms was common across a wide range of depositional settings.5,6 Taphonomic models seeking to explain Ediacaran exceptionalism typically appeal to unusual mineralogical and geochemical conditions or microbiological influence (e.g., Gehling,7 Tarhan et al.,8 Bykova et al.,9 and Bobrovskiy et al.10), and the Paleozoic decline in exceptional preservation has invariably been explained in terms of expansion of the oxic zone through metazoan bioturbation (though see Cribb et al.11) and enhanced scavenging.12 We explore the hypothesis that temporal heterogeneity in metazoan exceptional preservation is a consequence of the origin and/or proliferation of microbial collagenases.13 Collagenase gene trees reconciled with a time-calibrated phylogeny show that collagenases arose and were produced by obligate anaerobes billions of years before proliferating by lateral gene transfer, approximately coincident with the diversification of early animals. These results support a link between the evolution of collagenases, animals, and the non-uniformity of the fossil record. Proliferation of collagenase-producing microbial lineages occurred in concert with early animal evolution. Evidence also indicates a shift in the locus of collagen degradation within the sediment redox profile, coincident with the decline of exceptional soft-tissue preservation in the marine realm.",
@@ -49967,92 +48946,6 @@
       "10.1016/j.cub.2026.08.056"
     ],
     "collection_order": 1259,
-    "discovery": []
-  },
-  {
-    "id": "epmc:PMC:PMC13659910",
-    "title": "A versatile fluorescent reporter for Usutu virus drug screening and infection tracking",
-    "abstract": "",
-    "journal": "PNAS Nexus",
-    "doi": "",
-    "date": "2026-09-29",
-    "authors": "",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/PMC/PMC13659910",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": false,
-      "reason": "metadata_pending",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "virus"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 5"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [],
-    "pmcid": "PMC13659910",
-    "collection_order": 1260,
-    "discovery": []
-  },
-  {
-    "id": "10.1093/pnasnexus/pgag328",
-    "title": "A versatile fluorescent reporter for Usutu virus drug screening and infection tracking.",
-    "abstract": "Usutu virus (USUV) is an emerging mosquito-borne orthoflavivirus closely related to West Nile and Japanese encephalitis viruses. Despite its increasing prevalence in Europe and reports of neuroinvasive disease in humans, the molecular and immunological determinants of USUV infection remain poorly understood, largely due to the absence of tractable experimental tools. Here, we report the generation and characterization of the first full-length fluorescent reporter USUV. Using a previously established infectious clone of the Vienna 2001 strain, we inserted the mScarlet-I gene into a permissive region of the viral genome, generating a stable and replication-competent reporter virus. In human hepatoma cells, USUV-mScarlet exhibited replication kinetics comparable to wild-type virus and maintained fluorescence over at least 10 serial passages. Application of this system identified remdesivir and interferon-alpha 2a (IFN-α2a) as potent USUV inhibitors and revealed robust induction of the type I IFN response in infected mouse fibroblasts, despite overall attenuation in this cell type. In IFN signaling deficient mice, which are permissive for viral replication, USUV-mScarlet infection resulted in transient disease and reporter expression in multiple peripheral tissues. Among splenocytes, specific myeloid cell subsets were highly enriched in reporter expression, suggesting their role as targets of viral infection. Collectively, these findings demonstrate that USUV-mScarlet recapitulates wild-type infection dynamics in human hepatoma cells while enabling single-cell/quantitative visualization and sorting of infected cells to assess viral spread and host responses. This reporter platform provides a versatile tool for studying USUV biology and will facilitate the development of targeted antivirals and vaccines against this emerging orthoflavivirus.",
-    "journal": "PNAS Nexus",
-    "doi": "10.1093/pnasnexus/pgag328",
-    "date": "2026-09-29",
-    "authors": "Nelson AN, Lin AE, Sinha S, Mullin SJ, Liu J, Bell AG, Carver SS, Sethiadi J, Zhang J, Heller BL, Myhrvold C, Schwartz RE, Ploss A.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42872074",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "viral",
-        "virus",
-        "viruses"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "genom",
-          "genome"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 5"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1093/pnasnexus/pgag328"
-    ],
-    "collection_order": 1261,
     "discovery": []
   },
   {
@@ -687960,6 +686853,537 @@
     "first_seen": "2026-12-28",
     "related_dois": [
       "10.3389/fmars.2026.2034788"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1007/s12064-026-00497-4",
+    "title": "The protein partitioning model of body composition.",
+    "abstract": "Two leading paradigms dominate discussions of obesity: the Energy Balance Model (EBM), which attributes weight gain to a surplus of caloric intake over expenditure, and the Carbohydrate-Insulin Model (CIM), which emphasizes carbohydrate-driven hormonal shifts that promote fat storage. Here we introduce the Protein Partitioning Model (PPM), a muscle-centric framework proposing that dietary protein and muscular activity interact to influence energy partitioning and thereby shape body composition even under constant caloric intake. By integrating PPM with the Rational Addiction framework from economics, we model how food choices and body composition co-evolve over time through their effects on lean and fat tissue. The model predicts that, when paired with resistance exercise, protein intake supports functional lean mass, which in turn enhances insulin sensitivity and increases the marginal utility of protein consumption. This creates a virtuous feedback loop characterized by bounded escalation, converging on stable states with relatively low adiposity. In contrast, carbohydrate-consumption feedback can produce relatively volatile, binge-prone trajectories with much higher steady-state adiposity. By treating muscle as an active regulator of nutrient partitioning rather than a passive consequence of energy balance, PPM unifies key features of both existing paradigms while suggesting a proactive, muscle-centric approach to obesity prevention and long-term metabolic health.",
+    "journal": "Theory in biosciences = Theorie in den Biowissenschaften",
+    "doi": "10.1007/s12064-026-00497-4",
+    "date": "2026-11-06",
+    "authors": "Roy D, Roy J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42988974",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13740075",
+    "pmid": "42988974",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7546,
+    "collected_at": "2026-12-28T18:59:40.622057+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1007/s12064-026-00497-4"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1016/j.neunet.2026.109866",
+    "title": "A knowledge-guided and pattern-constrained framework for medical dialogue generation.",
+    "abstract": "Medical dialogue generation (MDG) aims to generate clinically accurate and structurally coherent responses from doctor-patient interactions by integrating comprehensive clinical cues and organizing them in a clinically logical manner. Existing approaches primarily rely on explicit entities and relations from medical knowledge graphs (KGs), overlooking implicit clinical cues essential for constructing a comprehensive patient state. Moreover, insufficient structural constraint for clinically organized generation limits their ability to coherently transform clinical evidence into assessment and actionable plans. To address these challenges, we present a knowledge-guided and pattern-constrained framework (KGPC) for MDG, which leverages comprehensive clinical evidence and learnable structural constraint to guide response generation toward clinical accuracy and structural coherence. Specifically, KGPC constructs a heterogeneous patient condition graph by enriching explicit dialogue entities with implicit clinical cues inferred from medical KGs and temporal signals, and retrieves context-relevant knowledge paths through hierarchical dialogue-aware traversal as reliable evidence for accurate reasoning. Meanwhile, KGPC derives a learnable structural constraint signal by converting dialogues into Subjective, Objective, Assessment, and Plan (SOAP)-style notes, retrieving SOAP notes of similar clinical states, and aggregating their structural representations. The retrieved knowledge paths, dialogue history, and structural constraint signal are jointly incorporated into the generator, grounding response generation in comprehensive clinical cues and guiding it to follow clinically logical structural patterns, thereby producing structurally coherent responses. Experiments on four public datasets show that KGPC consistently outperforms competitive baselines. Further analyses confirm module complementarity, clinical reliability, and plug-and-play adaptability across open-source LLM backbones.",
+    "journal": "Neural networks : the official journal of the International Neural Network Society",
+    "doi": "10.1016/j.neunet.2026.109866",
+    "date": "2026-11-05",
+    "authors": "He Y, Hong Y, Gao X, He S, Zhang Y, Wan J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43025109",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43025109",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7549,
+    "collected_at": "2026-12-28T18:59:40.622057+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1016/j.neunet.2026.109866"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1016/j.foodchem.2026.151787",
+    "title": "Transitioning to a flexitarian diet: A mixed methods study exploring barriers, enablers and strategies to increasing family non-animal protein consumption among parents with children aged 6 months to 16 years in the UK.",
+    "abstract": "Shifting family dietary patterns to reduce meat and increase non-animal protein consumption is key to improving sustainability and health. We conducted a mixed-methods study exploring enablers, barriers and strategies to increasing family-level consumption of non-animal proteins and explored parental perceptions across a range of non-animal proteins. We integrated findings from qualitative focus groups (N = 32) and a large online questionnaire (N = 1013) with parents of children aged 6 months-16 years in the UK. Cost, lack of convenience and perceived high levels of processing were identified as important barriers for parents. However, incorporating non-animal proteins into familiar family meals to increase dietary variety and improve affordability enabled greater consumption. Our integrated findings suggest that strategies to increase non-animal protein consumption among UK families are likely to be more acceptable if they align with existing family routines and support incremental dietary change through suitable substitutions and hybrid approaches that combine animal and non-animal ingredients.",
+    "journal": "Food chemistry",
+    "doi": "10.1016/j.foodchem.2026.151787",
+    "date": "2026-11-05",
+    "authors": "Porter A, Dobrescu A, Cawley E, Ferriday D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42998421",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42998421",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "method",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "method",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7550,
+    "collected_at": "2026-12-28T18:59:40.622057+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1016/j.foodchem.2026.151787"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.20944/preprints202611.0452.v1",
+    "title": "Generative AI and Cognitive Processes in Education: A Narrative Review and Conceptual Framework",
+    "abstract": "Generative artificial intelligence (GenAI) is increasingly being integrated into educational practices, transforming how students access information, develop ideas, and carry out cognitive tasks. While GenAI offers opportunities to foster critical thinking and creativity, its use raises concerns regarding \"cognitive offloading\"—the delegation of reasoning processes that are fundamental to learning. This study presents a review based on 108 documents from Scopus and Web of Science, which allowed for an examination of the relationships between GenAI, critical thinking, creativity, and cognitive offloading, as well as their pedagogical and institutional implications. The evidence analyzed suggests that GenAI can improve immediate task performance, facilitate idea generation, and support content development. However, these benefits do not necessarily translate into autonomous learning or greater creative originality. Outcomes appear to depend on students' prior knowledge, their AI literacy, task design, metacognitive regulation, and the nature and timing of pedagogical support. Based on this review, an AI-Mediated Cognitive Infrastructure Framework (AMCIF) is proposed, which links GenAI usage patterns with cognitive processes, educational practices, and institutional conditions. This framework distinguishes between forms of assistance that promote cognitive engagement and those that might replace the mental activity necessary for learning, emphasizing the essential role of instructor mediation, source verification, reflective practices, and process-oriented assessment. The AMCIF provides a conceptual foundation for analyzing how to integrate GenAI into educational settings while preserving critical judgment, creativity, and the capacity for independent reasoning. The proposed relationships require rigorous empirical validation.",
+    "journal": "",
+    "doi": "10.20944/preprints202611.0452.v1",
+    "date": "2026-11-05",
+    "authors": "Zapata-Hernandez C, Becerra MA, Duque-Grisales E, Serna-Guarín L, Peluffo-Ordoñez D, Navarro-Espinosa J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1359956",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7551,
+    "collected_at": "2026-12-28T18:59:40.622057+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.20944/preprints202611.0452.v1"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "video-audio media",
+      "journal article"
+    ],
+    "id": "10.3791/73190",
+    "title": "Cryo-EM Analysis of Photosynthetic Complexes: From Purification to Data Collection.",
+    "abstract": "Oxygenic photosynthesis, the process that converts solar energy into chemical energy, begins with light capture by pigment-protein complexes in thylakoid membranes. Cryo-electron microscopy (Cryo-EM) can determine the structures of these complexes at near-atomic resolution, thereby unveiling the molecular basis of light harvesting, excitation energy transfer, and dissipation, and their regulation. Here, we present a workflow for studying plant photosynthetic complexes using Cryo-EM, from isolation and purification of pigment-protein complexes to sample preparation and data acquisition. Using plant Photosystem I as a case study, the protocol provides guidance on grid preparation, vitrification, and the collection of high-quality datasets. It further underscores how purification and sample-preparation strategies can be adapted to different plant sources and photosystem populations, while preserving the stability and integrity of these labile membrane assemblies. Coupled to Cryo-EM parameters tailored to the specific biophysical properties of distinct photosynthetic complexes, this workflow provides a robust and reproducible route from leaf tissue to near-atomic-resolution structures.",
+    "journal": "Journal of visualized experiments : JoVE",
+    "doi": "10.3791/73190",
+    "date": "2026-11-05",
+    "authors": "Amelii A, Sanità G, Donadio F, Esposito E, Bassi R, Dall'Osto L, Capaldi S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42992719",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42992719",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "protein",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7552,
+    "collected_at": "2026-12-28T18:59:40.622057+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.3791/73190"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1002/anie.9465567",
+    "title": "Orchestrating Tumor-Immune Interface and Microenvironment Remodeling via a Tumor-Preferential DNA Nano-Regulator for Metabolic-Immunotherapy.",
+    "abstract": "Metabolic reprogramming in malignant cells drives tumor progression and impairs immunotherapy efficacy, highlighting the urgent need for synergistic metabolic-immunotherapy. However, the pharmacokinetic disparity and systemic toxicities pose significant challenges on this synergy. We develop a tumor-preferential, multifunctional DNA nano-regulator assembled on a DNA origami-based framework with two functional layers for the integration of immune cues and metabolic modulation at the tumor-immune interface. The inner layer is precisely functionalized with anti-CD3/CD28/PD-L1 antibodies and glutamine synthetase, enabling in situ T-cell engagement, PD-L1 blockade, and metabolic environment improvement. The outer layer combines albumin-binding domains with pH-responsive i-motif switches to form a pH-sensitive albumin coating in vivo, which shields the inner antibodies during systemic circulation and specifically exposes them within the tumoral acidic microenvironment. In the xenograft and syngeneic mouse models, the regulator-mediated broad remodeling of the intratumoral immune and metabolic landscapes results in enhanced T‑cell infiltration and activation, potent tumor-growth suppression, and a favorable safety profile. This study combines metabolic intervention with immunotherapy by integrating the synergism and tumor preference of therapies.",
+    "journal": "Angewandte Chemie (International ed. in English)",
+    "doi": "10.1002/anie.9465567",
+    "date": "2026-11-05",
+    "authors": "Li CQ, Shi WJ, Liu YS, Li HD, Zhang Y, Yin BC, Ma PQ, Ye BC.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42989732",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42989732",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "framework"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7553,
+    "collected_at": "2026-12-28T18:59:40.622057+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1002/anie.9465567"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "comparative study",
+      "journal article"
+    ],
+    "id": "10.1016/j.foodres.2026.121163",
+    "title": "A comparison of fractionation methods for the reliable in vitro quantification of protein digestibility.",
+    "abstract": "Reliable in vitro methods are needed to accurately assess protein digestibility. Sulfosalicylic acid (SSA) (4.5%) and methanol (80%) fractionation were applied to in vitro digesta (INFOGEST 2.0) of 15N-labelled micellar casein and mashed faba bean meals (5.2 and 8.5% of protein content) to measure real in vitro protein digestibility (RIVPD) in comparison with human values. The peptide molecular size distribution of bioaccessible fractions and MWCO were determined by size exclusion chromatography and compared with that obtained after tangential filtration. The use of 15N-labelled protein enabled the precise quantification of dietary and endogenous N in the non-bioaccessible fraction. RIVPD was compared with the human real ileal protein digestibility on the same dietary protein sources. For a given meal, chemical fractionations and tangential filtration had non-significantly different MWCOs ( 0.05) except for casein at 5.2% (3% points of difference, p 15N-labelled protein sources. This should however be further validated.",
+    "journal": "Food research international (Ottawa, Ont.)",
+    "doi": "10.1016/j.foodres.2026.121163",
+    "date": "2026-11-04",
+    "authors": "Pogu S, Henry G, Ménard O, Khodorova N, Chapelais M, Dupont D, Nau F, Calvez J, Deglaire A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43051822",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43051822",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "method",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "method",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7555,
+    "collected_at": "2026-12-28T18:59:40.622057+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1016/j.foodres.2026.121163"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1016/j.foodchem.2026.151952",
+    "title": "Elucidating the gel-enhancing mechanism of ferulic acid with myofibrillar protein: Insights from molecular docking and dynamics simulations on water-holding capacity and network formation.",
+    "abstract": "The purpose of this study is to elucidate the mechanism of interaction and the effects of ferulic acid (FA) on myofibrillar proteins (MPs), as well as its impact on protein properties and gel characteristics. Fluorescence quenching of MPs by FA was demonstrated to occur via a static mechanism, as evidenced by integrated fluorescence spectroscopy, receptor-ligand docking, computational molecular dynamics (MD) simulations, and physicochemical assays. The FA-MP complex is primarily stabilized by hydrogen bonding and hydrophobic forces, resulting in a tighter protein conformation. These interactions significantly enhanced protein solubility, reduced surface hydrophobicity and particle size, and effectively suppressed protein aggregation. The application of FA at a concentration of 0.4 mmol/L facilitated the formation of a homogeneous and compact three-dimensional gel network, which in turn led to enhanced water retention, improved viscoelasticity, and more uniform water distribution. Correlation analysis further corroborated the relationships between physicochemical properties of the protein and gel quality. These studies elucidate the mechanism of interaction between FA and MPs at the molecular level and lay the foundation for the use of FA as a native functional ingredient in the production of higher-quality meats with enhanced nutritional value.",
+    "journal": "Food chemistry",
+    "doi": "10.1016/j.foodchem.2026.151952",
+    "date": "2026-11-04",
+    "authors": "Chang H, Huang Y, Wen X, Hu Y, Zhou W, Wu L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42994254",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42994254",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "protein",
+        "simulation"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "protein",
+          "simulation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7556,
+    "collected_at": "2026-12-28T18:59:40.622057+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1016/j.foodchem.2026.151952"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.64898/2026.11.02.763469",
+    "title": "Context, not contradiction: a pan-cancer framework for conforming and nonconforming co-expression programmes",
+    "abstract": "Reports of a gene’s role in cancer frequently conflict: the same transcript is described as an adverse prognostic marker in one tumour type and a favourable one in another, and such discordance is usually attributed to cohort differences or to irreproducibility. An alternative explanation is that the transcriptional company a gene keeps genuinely differs between lineages. That claim is testable, but testing it requires separating real lineage-dependence from three artefacts that pervade pan-cancer co-expression analysis: public summaries report only coefficients above a fixed threshold, a gene in a recurrently gained region acquires correlates through dosage alone, and conservation across cancer types is assumed rather than measured. We present a framework that addresses all three for any index gene. Correlations are recomputed threshold-free from each cohort’s expression matrix; transcripts are partitioned into cis and trans sets relative to the index gene after retired symbols are resolved; a recurrence rule freezes the gene set before any downstream analysis; cohorts are scored against expression- decile-matched permutation nulls; and copy number is residualised out using the cis set as a built-in positive control, so the adjustment is shown to work before the trans result is read. Applied to PTK2, encoding focal adhesion kinase, across 17 TCGA cohorts, expression was associated with poor outcome in several cancers and better outcome in others, independently of tumour purity. The framework shows this is not noise: cohorts separate into conforming and nonconforming groups enriched for different biology. The 44-transcript trans programme is unchanged by copy-number adjustment while the cis control collapses by 38%, and co- expression is recoverable within individual tumours in 133 of 243 single-cell cases.",
+    "journal": "",
+    "doi": "10.64898/2026.11.02.763469",
+    "date": "2026-11-04",
+    "authors": "Khan SU, Storgard A, Tenorio AM, Stupack DG.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1358766",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7557,
+    "collected_at": "2026-12-28T18:59:40.622057+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.64898/2026.11.02.763469"
     ]
   }
 ]
