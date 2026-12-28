@@ -459731,5 +459731,310 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "オンベース、ノーマル、およびニアノーマルシーケンス",
     "abstract_ja": "要旨  \\iffalse基底数列 BS(n+1,n) は、成分 \\((\\pm1)\\) で長さがそれぞれ n+1, n+1, n, n であり、自己相関がゼロである4つの数列である。基底数列予想は、すべての正の整数に対して BS(n+1,n) が存在することを述べるものであり、\\((n\\le40)\\) について検証されている。本稿では、我々のアルゴリズムを提示するとともに、\\((n=41,42,43)\\) における BS(n+1,n) の構成を初めて示す。\\\\正規数列 NS (n) および準正規数列 NNS (n) は、BS(n+1,n) の部分クラスである。Yang予想は、各偶数 n に対して NNS(n) が存在することを主張するものであり、\\((n\\le40)\\) について検証されている。網羅的探索により、n=42 および 44 に対して NNS(n) が存在しないことが判明し、これによりYang予想の最初の反例が得られた。また、網羅的探索により n=41,42,43,44,45 に対して NS(n) が存在しないことを示し、\\((n=8k-2,k \\in Z_+)\\) に対して NS(n) が存在しないことを証明する。\\fi基底数列 \\((\\mathrm{BS}(n+1,n))\\) は、成分 \\((\\pm1)\\) で長さがそれぞれ \\((n+1)\\), \\((n+1)\\), \\((n)\\), \\((n)\\) である4つの数列からなり、それらの合成非周期自己相関和が零となる。基底数列予想は、すべての正の整数 \\((n)\\) に対して \\((\\mathrm{BS}(n+1,n))\\) が存在することを主張するものであり、これは以前に \\((n\\leq 40)\\) について検証されている。本論文では、基底数列を構成するためのアルゴリズムを提示し、\\((n=41,42,)\\) および \\((43)\\) に対する \\((\\mathrm{BS}(n+1,n))\\) を初めて構成する。正規数列 \\((\\mathrm{NS}(n))\\) および準正規数列 \\((\\mathrm{NNS}(n))\\) は、基底数列の部分クラスである。Yang予想は、各偶数の正の整数 \\((n)\\) に対して \\((\\mathrm{NNS}(n))\\) が存在することを主張するものであり、これは以前に \\((n\\leq 40)\\) について検証されている。コンピュータによる網羅的探索により、\\((n=42)\\) または \\((44)\\) に対して \\((\\mathrm{NNS}(n))\\) が存在しないことが示され、これによりYang予想の最初の反例が得られた。また、コンピュータによる網羅的探索により、\\((n=41,42,43,44,)\\) または \\((45)\\) に対して \\((\\mathrm{NS}(n))\\) が存在しないことも示された。さらに、任意の正の整数 \\((k)\\) に対して \\((n=8k-2)\\) のとき \\((\\mathrm{NS}(n))\\) が存在しないことを証明する。MSC分類: 05B20 , 05B05"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11105581/v1",
+    "title": "QPotatoNet-A Hybrid Quantum Transformer Context for Haplotype-Aware Genomic Prediction and Accelerated Polyploid Potato Breeding",
+    "abstract": "Abstract    Genomic selection has revolutionized the pace of crop breeding, but the cultivated potato (Solanum tuberosum, 2n = 4x = 48) still stands as a challenge: the accuracy of linear models like GBLUP, and of conventional deep learning is reduced by autotetrasomic inheritance, double-reduction, complex non-additive gene action, and small training populations. Approach: Results: We present QPotatoNet, a hybrid quantum–Transformer model that integrates a dosage-aware genomic Transformer encoder and a haplotype-block encoder with an 8-qubit variational quantum layer via cross-attention.tetrasomic SNP dosages and LD-defined phased haplotypes are simultaneously tokenized and processed to simultaneously predict genomic-estimated breeding values (GEBVs) for eight key agronomic traits. Results. On a 3,012-clone tetraploid panel (21,432 SNP loci), QPotatoNet attained a mean prediction accuracy of r = 0.734 across eight traits, improving on the best deep-learning baseline by 9.2% and on GBLUP by 22.6% on average, with the largest gains for low-heritability and non-additive traits. The variational quantum layer and the haplotype encoder led to the largest improve of accuracy in both cases when the ablation was executed. Conclusions. Through the integration of tetrasomic dosage structure and haplotype context into a quantum-enhanced attention mechanism, QPotatoNet closes the polyploid predictive gap and provides a feasible way for potato breeding cycle reduction.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11105581/v1",
+    "date": "2026-10-21",
+    "authors": "M s, K P, T MM, S DK, K S, G A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1346756",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genomic",
+        "prediction"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7510,
+    "collected_at": "2026-12-28T01:03:38.314186+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.21203/rs.3.rs-11105581/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d063699666345e1dec187901757af9b545e2e59251a10b15717487274856752e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:44:03.918658+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "de33e353f585ff26d1bfff39dd258c87e00d7c8c6628c10644513309724825b6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:44:03.918658+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "QPotatoNet-A：ハプロタイプを考慮したゲノム予測および倍数体ジャガイモ育種の加速を実現するハイブリッド量子トランスフォーマー・コンテキスト",
+    "abstract_ja": "要旨    ゲノム選抜は作物育種の速度に革命をもたらしたが、栽培ジャガイモ（Solanum tuberosum, 2n = 4x = 48）は依然として課題となっている。GBLUPのような線形モデルや従来の深層学習の精度は、オートテトラソミック遺伝、二重還元、複雑な非加法的遺伝子作用、および小規模な訓練集団によって低下する。手法：結果：本研究では、用量認識型ゲノムTransformerエンコーダとハプロタイプブロックエンコーダを、クロスアテンションを介して8量子ビットの変分量子層と統合したハイブリッド量子Transformerモデル「QPotatoNet」を提案する。テトラソミックSNP用量とLDで定義された段階的ハプロタイプを同時にトークン化・処理することで、8つの主要な農学的形質に対するゲノム推定育種価（GEBVs）を同時に予測する。結果。3,012クローンの四倍体パネル（21,432 SNP遺伝子座）において、QPotatoNetは8つの形質で平均予測精度 r = 0.734を達成し、最良の深層学習ベースラインを平均9.2%、GBLUPを平均22.6%上回った。特に低遺伝率形質および非加法的形質において最大の向上が見られた。アブレーションを実施した場合、変分量子層とハプロタイプエンコーダの両方が最大の精度向上をもたらした。結論。テトラソミック用量構造とハプロタイプコンテキストを量子強化アテンション機構に統合することで、QPotatoNetは多倍体の予測ギャップを埋め、ジャガイモの育種サイクル短縮を実現する現実的な手法を提供する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/f1000research.187908.2",
+    "title": "Analytical Workflow for FMC Portfolio Migration Decision Support System: Service Integration, Decomposition, and Managerial Rule Generation",
+    "abstract": "Background:  Fixed–Mobile Convergence (FMC) integrates fixed broadband and mobile services within a unified portfolio to support a cross-selling integration strategy. As customers move from fixed-only (FO) or mobile-only (MO) services to FMC bundles, cannibalization may occur; however, such movement is not necessarily harmful. The key managerial challenge is to distinguish strategic internal migration from destructive cannibalization and potential external leakage. This study develops a decision-support system for FMC portfolio migration that converts portfolio outcomes into migration-quality diagnosis, tuning feedback, and managerial rules. Methods A quantitative analytical case-study design was applied using post-portfolio diagnostic decomposition. Portfolio outcomes from prior Balanced Goal Programming calculations for Big City, Mid City, and Small City archetypes were combined with FMC, FO, and MO prices, unit costs, FMC CAPEX allocation, baseline demand, and external competitor demand. The workflow comprises five stages: portfolio outcome, cannibalization decomposition, migration-quality diagnosis, portfolio-tuning feedback, and managerial rule generation. It can also be applied to other finalized portfolio outcomes. Results Using Indonesian broadband portfolio outcomes, the system identified contrasting migration patterns across city archetypes. Big City was classified as Leakage Risk, with SIMR = 0.00%, DUCR = 100.00%, PELR = 74.08%, and FTPI = 87.04%, indicating that FO/MO losses were not absorbed by FMC growth and may be associated with competitor gain. Mid City and Small City were classified as Healthy Migration, with SIMR = 100.00%, DUCR = 0.00%, PELR = 0.00%, and FTPI = 0.00%. Although all archetypes remained financially feasible, low FMC market share showed that financial feasibility alone does not ensure healthy migration. Conclusions The proposed system reframes FMC cannibalization as a migration-quality issue. By separating strategic migration, destructive cannibalization, and external leakage, it helps operators determine whether demand movement strengthens or weakens the portfolio. The resulting rules support scaling and monitoring healthy migration, recalibrating destructive cannibalization, and correcting and defending against leakage risk.",
+    "journal": "",
+    "doi": "10.12688/f1000research.187908.2",
+    "date": "2026-10-20",
+    "authors": "- N, Singgih ML, Gunarta IK.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1363839",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "workflow"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7514,
+    "collected_at": "2026-12-28T01:03:38.314186+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.12688/f1000research.187908.2"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9324654f0579e07312e1a57ddb475715e3414d386dd8d9d67bd79fbbf1fe0d39",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:44:03.918658+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "920cf946f9675fab566e067de05d54647af0a5858e21eeb7df7e7f949ebe995f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:44:03.918658+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "FMCポートフォリオ移行意思決定支援システムの分析ワークフロー：サービス統合・分解・管理ルール生成",
+    "abstract_ja": "背景：固定・モバイル融合（FMC）は、クロスセル統合戦略を支援するため、固定ブロードバンドサービスとモバイルサービスを統合されたポートフォリオ内に集約するものである。顧客が固定専用（FO）またはモバイル専用（MO）サービスからFMCバンドルへと移行する際、カニバリゼーションが発生する可能性があるが、こうした移行が必ずしも有害であるとは限らない。経営上の主要な課題は、戦略的な内部移行と、破壊的なカニバリゼーションおよび潜在的な外部流出を区別することにある。本研究では、ポートフォリオの結果を移行品質の診断、チューニング・フィードバック、および経営ルールへと変換する、FMCポートフォリオ移行のための意思決定支援システムを開発する。手法：ポートフォリオ移行後の診断的分解を用いた定量的分析ケーススタディ設計を適用した。Big City、Mid City、およびSmall Cityのアーキタイプに関する事前のバランス目標プログラミング（Balanced Goal Programming）計算によるポートフォリオ結果を、FMC、FO、およびMOの価格、単位コスト、FMCのCAPEX配分、ベースライン需要、および外部競合他社の需要と組み合わせた。ワークフローは、ポートフォリオ結果、カニバリゼーション分解、移行品質診断、ポートフォリオ・チューニング・フィードバック、および経営ルール生成の5段階で構成される。また、他の確定したポートフォリオ結果にも適用可能である。結果：インドネシアのブロードバンド・ポートフォリオ結果を用いて、本システムは都市アーキタイプ間で対照的な移行パターンを特定した。Big Cityは「流出リスク（Leakage Risk）」に分類され、SIMR = 0.00%、DUCR = 100.00%、PELR = 74.08%、FTPI = 87.04%となった。これは、FO/MOの損失がFMCの成長によって吸収されず、競合他社の利益に関連している可能性があることを示している。Mid CityおよびSmall Cityは「健全な移行（Healthy Migration）」に分類され、SIMR = 100.00%、DUCR = 0.00%、PELR = 0.00%、FTPI = 0.00%となった。すべてのアーキタイプにおいて財務的な実現可能性は維持されていたが、FMCの市場シェアが低いことから、財務的な実現可能性だけでは健全な移行が保証されないことが示された。結論：提案システムは、FMCのカニバリゼーションを移行品質の問題として再定義する。戦略的移行、破壊的なカニバリゼーション、および外部流出を分離することで、事業者が需要の移動によってポートフォリオが強化されるか、あるいは弱体化するかを判断することを支援する。得られたルールは、健全な移行のスケーリングとモニタリング、破壊的なカニバリゼーションの再調整、および流出リスクの是正と防御を支援する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-10972189/v1",
+    "title": "Beyond pathogen enrichment: restructuring of the foliar mycobiome in declining giant sequoia",
+    "abstract": "Abstract    Background  Sequoiadendron giganteum  is increasingly affected by decline symptoms caused by the fungal disease  Botryosphaeria  tip blight and associated fungal pathogens. However, very little is known about the contribution of fungal communities, as well as their associations, to disease occurrence. Here, we present the first characterisation of the foliar fungal mycobiome of giant sequoia using high-throughput amplicon sequencing, integrated with culture-based isolation methods to examine how fungal community composition, diversity, and interaction patterns relate to tree health status. Results  Fungal phyla consisted of Ascomycota (75.1%), Basidiomycota (24.2%), Mucoromycota (0.4%), Zoopagomycota (0.1%) and unidentified (0.2%). These phyla differed significantly between symptomatic and asymptomatic trees (PERMANOVA: R² = 0.158, p = 0.001). Metabarcoding analysis showed significant enrichment of pathogenic genera, most notably  Botryosphaeria  (log₂FC = 7.82), in symptomatic trees. Additionally,  Peltaster  was significantly more abundant in asymptomatic trees and occurred at very low abundance in symptomatic samples. Using the classical isolation method,  Neofusicoccum  was recovered exclusively from symptomatic trees. Co-occurrence network analysis showed that asymptomatic trees formed a single integrated network with greater overall connectivity, whereas symptomatic trees were fragmented into four modules. Pathogenic genera such as  Botryosphaeria  showed contrasting association patterns between asymptomatic and symptomatic trees, suggesting a restructuring of fungal association patterns as host health declines. Conclusion  Collectively, these findings indicate that giant sequoia decline is associated with broader changes in mycobiome organisation rather than the dominance of a single pathogen, providing a baseline for future studies of fungal community dynamics and disease monitoring in this species across its introduced European range. Key pathogens, including  Botryosphaeria  , showed contrasting co-occurrence patterns in asymptomatic versus symptomatic trees, suggesting a restructuring of fungal interactions associated with disease. These patterns indicate that the declining health of giant sequoia reflects a broader restructuring of mycobiome organisation rather than a single dominant pathogen, providing a baseline for future studies on fungal community dynamics and disease monitoring in this species across its European introduced range.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-10972189/v1",
+    "date": "2026-10-20",
+    "authors": "Alabi B, Azeez AA, Lührs E, Siebert FL, Blumenstein K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1346057",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "method",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "method",
+          "sequencing"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7520,
+    "collected_at": "2026-12-28T01:03:38.314186+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.21203/rs.3.rs-10972189/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "836091ae2fcb686ed6b732c555f49b518d2b7fed935ef0c200ecefa9bff641ff",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:44:03.918658+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3fbcca2430019c524b8eaed1802fceb27584ac35c4d3a5ae153ec6a87fdc5e5f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:44:03.918658+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "病原体の濃縮を超えて：衰退するジャイアントセコイアにおける葉上菌叢の再構築",
+    "abstract_ja": "要旨    背景  セコイアデンドロン・ギガンテウム（Sequoia giganteum）は、真菌性疾患であるボトリオスファエリア・ティップブライト（Botryosphaeria tip blight）および関連真菌病原体による衰退症状の影響をますます受けている。しかし、真菌群集の寄与やそれらの関連性が疾患の発生にどのように関与しているかについては、ほとんど解明されていない。本研究では、ハイスループットアンプリコンシーケンシングと培養ベースの分離法を統合し、ジャイアントセコイアの葉面真菌マイコバイオームを初めて特性解析することで、真菌群集の組成、多様性、および相互作用パターンが樹木の健康状態とどのように関連しているかを検討した。結果  真菌門は、子嚢菌門（Ascomycota）（75.1%）、担子菌門（Basidiomycota）（24.2%）、ムコール菌門（Mucoromycota）（0.4%）、動物菌門（Zoopagomycota）（0.1%）、および未同定（0.2%）で構成されていた。これらの門は、症状のある樹木と症状のない樹木の間で有意に異なっていた（PERMANOVA: R² = 0.158, p = 0.001）。メタバーコーディング解析の結果、症状のある樹木において病原性属の有意な濃縮が認められ、特にボトリオスファエリア属（Botryosphaeria）（log₂FC = 7.82）が顕著であった。さらに、ペルタスター属（Peltaster）は症状のない樹木で有意に豊富に存在し、症状のあるサンプルでは極めて低頻度であった。古典的な分離法を用いたところ、ネオフシコクム属（Neofusicoccum）は症状のある樹木からのみ回収された。共起ネットワーク解析の結果、症状のない樹木は全体的な連結性が高い単一の統合ネットワークを形成していたのに対し、症状のある樹木は4つのモジュールに断片化していた。ボトリオスファエリア属などの病原性属は、症状のない樹木と症状のある樹木の間で対照的な関連性パターンを示し、宿主の健康状態の低下に伴い真菌の関連性パターンが再構築されることを示唆した。結論  総合的に、これらの知見は、ジャイアントセコイアの衰退が単一の病原体の優占ではなく、マイコバイオーム構成のより広範な変化に関連していることを示しており、本種の導入先である欧州全域における真菌群集動態および疾患モニタリングに関する今後の研究の基盤となるものである。ボトリオスファエリア属を含む主要な病原体は、症状のない樹木と症状のある樹木で対照的な共起パターンを示し、疾患に関連した真菌相互作用の再構築を示唆した。これらのパターンは、ジャイアントセコイアの健康状態の低下が、単一の優占病原体ではなく、マイコバイオーム構成のより広範な再構築を反映していることを示しており、本種の欧州導入域における真菌群集動態および疾患モニタリングに関する今後の研究の基盤となるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.20944/preprints202610.1802.v1",
+    "title": "Automated Dense Reward Function Design for Reinforcement Learning in Autonomous Driving",
+    "abstract": "Crafting reward functions remains a challenge in reinforcement learning, particularly in autonomous driving (AD), where safety, efficiency, and task completion must be balanced. We introduce a GPT-5.6-based revision of AD Reward Designer, a framework for generating interpretable dense reward functions from natural language goals and concise Pythonic environment descriptions. The initial reward generation requires no expert demonstrations or model fine-tuning. GPT-5.6 translates task requirements into executable reward code, which is checked before being used by a reinforcement learning algorithm. Policy rollout summaries and human feedback then guide iterative refinement of the reward terms and their weights. An optional demonstration-conditioned extension supplies expert and policy trajectories as additional context for reward design. We retain Highway-env and MetaDrive as the evaluation environments and PPO as the policy learning algorithm. The original experiments provide evidence for the feasibility of language-model-generated rewards; their numerical results are retained as historical evidence and are not reported as GPT-5.6 measurements. The revised GPT-5.6 configuration requires a new evaluation under the same task settings.",
+    "journal": "",
+    "doi": "10.20944/preprints202610.1802.v1",
+    "date": "2026-10-20",
+    "authors": "Qiao G, Weng Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1345601",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7521,
+    "collected_at": "2026-12-28T01:03:38.314186+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.20944/preprints202610.1802.v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "893fff7520fd221944f7eaddbf33e1ca4acceda3252cfe3df3cdd6a609dbb36d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:44:03.918658+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f9b037123bc506f02d96f5b60b317718954337ffb373ca7ce9d37c3ba4e649fb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:44:03.918658+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "自動運転における強化学習のための自動高密度報酬関数設計",
+    "abstract_ja": "強化学習、特に安全性、効率性、およびタスク完了のバランスが求められる自動運転（AD）において、報酬関数の構築は依然として課題となっている。本稿では、自然言語による目標と簡潔なPython形式の環境記述から、解釈可能な密な報酬関数を生成するフレームワークである、GPT-5.6ベースのAD Reward Designerの改訂版を提案する。初期の報酬生成には、専門家によるデモンストレーションやモデルのファインチューニングは不要である。GPT-5.6はタスク要件を実行可能な報酬コードに変換し、それが強化学習アルゴリズムで使用される前に検証される。その後、方策ロールアウトの要約と人間によるフィードバックが、報酬項とその重みの反復的な精緻化の指針となる。オプションのデモンストレーション条件付き拡張機能は、報酬設計のための追加コンテキストとして、専門家および方策の軌跡を提供する。評価環境にはHighway-envとMetaDriveを、方策学習アルゴリズムにはPPOを維持する。元の実験は、言語モデルによって生成された報酬の実現可能性を示す根拠となっており、その数値結果は歴史的な証拠として保持され、GPT-5.6の測定値としては報告されない。改訂版のGPT-5.6構成では、同一のタスク設定の下で新たな評価が必要となる。"
   }
 ]
