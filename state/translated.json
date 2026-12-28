@@ -460036,5 +460036,305 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "自動運転における強化学習のための自動高密度報酬関数設計",
     "abstract_ja": "強化学習、特に安全性、効率性、およびタスク完了のバランスが求められる自動運転（AD）において、報酬関数の構築は依然として課題となっている。本稿では、自然言語による目標と簡潔なPython形式の環境記述から、解釈可能な密な報酬関数を生成するフレームワークである、GPT-5.6ベースのAD Reward Designerの改訂版を提案する。初期の報酬生成には、専門家によるデモンストレーションやモデルのファインチューニングは不要である。GPT-5.6はタスク要件を実行可能な報酬コードに変換し、それが強化学習アルゴリズムで使用される前に検証される。その後、方策ロールアウトの要約と人間によるフィードバックが、報酬項とその重みの反復的な精緻化の指針となる。オプションのデモンストレーション条件付き拡張機能は、報酬設計のための追加コンテキストとして、専門家および方策の軌跡を提供する。評価環境にはHighway-envとMetaDriveを、方策学習アルゴリズムにはPPOを維持する。元の実験は、言語モデルによって生成された報酬の実現可能性を示す根拠となっており、その数値結果は歴史的な証拠として保持され、GPT-5.6の測定値としては報告されない。改訂版のGPT-5.6構成では、同一のタスク設定の下で新たな評価が必要となる。"
+  },
+  {
+    "id": "10.3389/fmars.2026.2034788",
+    "title": "Genome-resolved metagenomics of the sea-surface microlayer reveals compositional variation in resistance gene homolog density",
+    "abstract": "In environmental bacteria, sequences that match curated antibiotic-resistance databases are often homologs of unknown function. Community-level counts of such sequences cannot separate how many taxa are present from how many homologs each genome carries. We therefore treated resistance gene homologs (RGHs) as a genomic trait and asked whether their density in marine bacteria is set more by host taxonomy or by the local environment. We recovered near-complete genomes of 371 genomic operational taxonomic units (gOTUs) from metagenomes of the North Sea, the Baltic Sea, and West Greenland. The homologs were distant from characterized references (median 58.4% amino-acid identity), but nearly all carried their expected protein domain. Gammaproteobacteria made up 23% of the gOTUs and carried 65% of the RGHs, and RGH density was structured by phylogeny (Pagel’s λ = 0.90) and conserved to about the family level, a depth that rested largely on clades of a single gOTU. After accounting for taxonomic class, Baltic Sea gOTUs carried 1.9 times as many RGHs per Mbp as North Sea gOTUs (95% CI 1.3–2.8), an excess carried almost entirely by Gammaproteobacteria. It was not significant when whole classes were resampled or only the 59 homologs close to characterized references were counted, and it fell from +113% to +64% when class composition was estimated from reads. Within the genera shared between regions, which held 18 of the 80 Baltic gOTUs, this excess was not detectable. It came largely from four RGH-dense Gammaproteobacteria genera found only in the Baltic Sea and abundant in a surface slick. Within regions, the North Sea microlayer and underlying water were equivalent in RGH density, by abundance (−0.1%) and per gOTU (−8.4%, interval reaching 86% of the margin), whereas deep-water communities off West Greenland and particle-associated communities in the North Sea were dominated by gOTUs with fewer RGHs. Because each gOTU has a fixed RGH density, differences in community RGH content within regions arose by design from which taxa were present, and the regional difference also followed lineage composition. Separating community assembly from environmental effects on such traits requires comparisons within lineages at the depth to which the trait is conserved.",
+    "journal": "Frontiers in Marine Science",
+    "doi": "10.3389/fmars.2026.2034788",
+    "date": "2026-12-28",
+    "authors": "Thomas Reinthaler",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2034788",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "metagenom",
+        "metagenomes",
+        "metagenomics"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenome",
+          "metagenomic",
+          "phylogen",
+          "phylogeny"
+        ],
+        "evolution": [
+          "phylogeny"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/marine-science/rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7548,
+    "collected_at": "2026-12-28T08:15:44.705380+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "https://www.frontiersin.org/journals/marine-science/rss"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.3389/fmars.2026.2034788"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2756608303569371060ebb2f69247e5f9f540556b9c86b5c87e3f566c0995622",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T08:37:29.949786+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d0d04acb231fb7bab7c552325565d90507bb5fe1bc0123cceed014d6dd64e274",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T08:37:29.949786+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "海面微小層のゲノム分解能メタゲノミクスが明かす耐性遺伝子ホモログ密度の組成変動",
+    "abstract_ja": "環境細菌において、キュレートされた抗生物質耐性データベースに一致する配列は、しばしば機能未知のホモログである。このような配列の群集レベルのカウントでは、どれだけの分類群が存在するかと、各ゲノムがいくつのホモログを保持しているかを区別することはできない。そこで我々は、耐性遺伝子ホモログ（RGH）をゲノム形質として扱い、海洋細菌におけるその密度が、宿主の分類体系と局所環境のどちらによって決定されるのかを検討した。北海、バルト海、および西グリーンランドのメタゲノムから、371個のゲノム運用分類単位（gOTU）のほぼ完全なゲノムを回収した。ホモログは特性解析済みのリファレンスから遠かったが（アミノ酸同一性の中央値 58.4%）、ほぼすべてが期待されるタンパク質ドメインを保持していた。ガンマプロテオバクテリアはgOTUの23%を占め、RGHの65%を保持しており、RGH密度は系統によって構造化され（Pagel’s λ = 0.90）、ファミリーレベルまで保存されていた。この深度は主に単一gOTUのクレードに基づいていた。分類階級を考慮すると、バルト海のgOTUは北海のgOTUに比べて1 Mbpあたり1.9倍多くのRGHを保持しており（95% CI 1.3–2.8）、この過剰分はほぼすべてガンマプロテオバクテリアによるものであった。階級全体を再サンプリングした場合や、特性解析済みリファレンスに近い59個のホモログのみをカウントした場合は有意ではなく、リードから階級組成を推定した場合は+113%から+64%へと低下した。バルト海のgOTU 80個のうち18個を保持していた地域間で共有される属内では、この過剰分は検出されなかった。これは主に、バルト海にのみ存在し、表層スリックに豊富に含まれる、RGH密度の高い4つのガンマプロテオバクテリア属に起因していた。地域内では、北海のマイクロレイヤーとその下層水は、存在量（−0.1%）およびgOTUあたり（−8.4%、区間はマージンの86%に達する）においてRGH密度が同等であった一方、西グリーンランド沖の深海域群集および北海の粒子関連群集は、RGHの少ないgOTUが支配的であった。各gOTUは固定されたRGH密度を持つため、地域内での群集RGH含有量の差異は、どの分類群が存在するかによって設計上生じており、地域差もまた系統組成に従っていた。群集の形成をこのような形質への環境影響から分離するには、その形質が保存されている深度における系統内の比較が必要である。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2037366",
+    "title": "LacLM governs lactose utilization in Lactiplantibacillus plantarum and influences host–microbiota interactions during sweet whey utilization",
+    "abstract": "Lactose metabolism by lactic acid bacteria is important for dairy fermentation and may influence interactions with the intestinal host. However, the relative contributions of the β-galactosidases LacLM and LacA to lactose utilization in Lactiplantibacillus plantarum remain incompletely defined. Here, the roles of LacLM and LacA in L. plantarum Ne2 were investigated using targeted gene deletion and plasmid-based complementation, β-galactosidase assays, carbohydrate-utilization profiling, transcriptomic analysis, and a murine colonization model. Deletion of lacLM markedly impaired growth on lactose and selected β-galactoside substrates and abolished detectable cellular β-galactosidase activity, whereas the ΔlacA mutant retained substantial activity and growth capacity. In mice, lacLM-deficient strains showed reduced fecal recovery and were associated with increased plasma fluorescein isothiocyanate (FITC)-dextran concentrations, indicating greater intestinal permeability, as well as altered circulating neutrophil gelatinase-associated lipocalin (NGAL) responses. Gut microbiota profiles differed among the bacterial genotype and dietary substrate groups, with weighted UniFrac PERMANOVA indicating an overall difference in microbial community composition (R2 = 0.485, P = 0.001). These findings identify LacLM as a major contributor to lactose utilization in L. plantarum Ne2. The animal findings reveal associations between bacterial genotype and dietary substrate and fecal recovery, intestinal permeability, circulating NGAL, and gut microbial community composition. However, they do not establish a direct metabolic mechanism linking LacLM activity to host or microbiota outcomes. Further metabolomic and mechanistic studies are needed to clarify the pathways underlying these associations.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2037366",
+    "date": "2026-12-28",
+    "authors": "Xinglin Zhang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2037366",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7545,
+    "collected_at": "2026-12-28T08:15:44.705380+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.3389/fmicb.2026.2037366"
+    ],
+    "translation": {
+      "title": {
+        "hash": "52ce5c8eb165b542bd593ece16430aa955d244384a8ca517b9e1844ccf4b7d46",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T08:37:29.949786+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7c7efec817fb16524ef106e657f9666cd2d01f1ea91c4dd5534eaf1670edd791",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T08:37:29.949786+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "LacLMはLactiplantibacillus plantarumにおけるラクトース利用を制御し、甘味ホエイ利用時の宿主－微生物叢間の相互作用に影響を及ぼす。",
+    "abstract_ja": "乳酸菌による乳糖代謝は、乳製品の発酵において重要であり、腸管宿主との相互作用に影響を及ぼす可能性がある。しかし、Lactiplantibacillus plantarumにおける乳糖利用に対するβ-ガラクトシダーゼLacLMおよびLacAの相対的な寄与については、未だ十分に解明されていない。本研究では、標的遺伝子欠失およびプラスミドベースの相補導入、β-ガラクトシダーゼアッセイ、炭水化物利用プロファイリング、トランスクリプトーム解析、およびマウス定着モデルを用いて、L. plantarum Ne2におけるLacLMおよびLacAの役割を検討した。lacLMの欠失は、乳糖および特定のβ-ガラクトシド基質に対する増殖を著しく阻害し、検出可能な細胞内β-ガラクトシダーゼ活性を消失させたが、ΔlacA変異体は相当な活性と増殖能を保持していた。マウスにおいて、lacLM欠損株は糞便回収量の減少を示し、血漿中フルオレセインイソチオシアネート（FITC）-デキストラン濃度の上昇（腸管透過性の亢進を示す）および循環好中球ゼラチン化関連リポカリン（NGAL）応答の変化が認められた。腸内細菌叢プロファイルは細菌遺伝子型および食事基質群間で異なり、重み付きUniFrac PERMANOVAは微生物群集組成に全体的な差異があることを示した（R2 = 0.485, P = 0.001）。これらの知見は、LacLMがL. plantarum Ne2における乳糖利用の主要な寄与因子であることを明らかにしている。動物実験の結果は、細菌遺伝子型および食事基質と、糞便回収量、腸管透過性、循環NGAL、および腸内微生物群集組成との関連性を示している。しかし、LacLM活性と宿主または微生物叢の結果を結びつける直接的な代謝機構は確立されていない。これらの関連性の根底にある経路を解明するためには、さらなるメタボローム解析および機序研究が必要である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/iai.00557-26",
+    "title": "Strain-level variation in <i>Proteus mirabilis</i> chondroitin sulfate degradation kinetics and regulation by urea.",
+    "abstract": "To establish infection, uropathogens must overcome several host defenses, including the glycosaminoglycan (GAG) layer coating the apical surface of the bladder urothelium. GAGs are thought to protect against urinary tract infections (UTIs) by acting as a barrier to uropathogen adherence. However, the ability of uropathogens to degrade and utilize GAGs, and the contribution of these activities toward UTI progression, are largely unknown. We previously discovered that Proteus mirabilis, a common cause of catheter-associated UTI (CAUTI), degrades the GAG chondroitin sulfate (CS). In this study, we sought to define the kinetics and regulation of CS degradation by diverse urinary P. mirabilis strains. We found variation in CS degradation kinetics between P. mirabilis strains and media types. CS degradation in one isolate, Pm123, was repressed by urea, and this repression was dependent on P. mirabilis urease activity. Complementation of the Pm123 endolyase into urea-insensitive HI4320 resulted in a urea-sensitive CS degradation phenotype, suggesting functional differences between the Pm123 and HI4320 endolyases. Sequence alignment and structural modeling identified two unique mutations within the Pm123 endolyase that may contribute to urea sensitivity. Finally, unlike urea-insensitive P. mirabilis strains, loss of CS lyase activity had no effect on Pm123 virulence in a mouse CAUTI model. Our results suggest that the kinetics and regulation of CS degradation differ between P. mirabilis strains, and regulation by urea in some strains may reduce the contribution of CS degradation to urovirulence during murine CAUTI.",
+    "journal": "Infection and Immunity",
+    "doi": "10.1128/iai.00557-26",
+    "date": "2026-11-10",
+    "authors": "Shipman BM, Zhou S, Hunt B, Salaudeen I, Brix V, Evers AN, Amarasinghe N, Learman BS, Dillon NA, Zimmern PE, Armbruster CE, De Nisco NJ.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43006996",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13846634",
+    "pmid": "43006996",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 7527,
+    "collected_at": "2026-12-28T08:05:06.759395+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1128/iai.00557-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4be8ddb3f86d630402d8d759b96d63cf8944a0586fb15deef331cde8622e5839",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T08:37:29.949786+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "af92517e3f628f0389eb77d1544657cdd7c26ff614ae4243f3d3d1ca6d2e5ccd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T08:37:29.949786+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "<i>Proteus mirabilis</i>におけるコンドロイチン硫酸分解速度論の菌株間変動と尿素による調節",
+    "abstract_ja": "感染が成立するためには、尿路病原体は、膀胱尿路上皮の頂端面を覆うグリコサミノグリカン（GAG）層を含む、いくつかの宿主防御機構を克服しなければならない。GAGは、尿路病原体の付着に対する障壁として機能することで、尿路感染症（UTI）から保護すると考えられている。しかし、尿路病原体がGAGを分解・利用する能力や、これらの活性がUTIの進行に果たす寄与については、大部分が不明である。我々は以前、カテーテル関連UTI（CAUTI）の一般的な原因であるProteus mirabilisが、GAGであるコンドロイチン硫酸（CS）を分解することを発見した。本研究では、多様な尿中P. mirabilis株によるCS分解の速度論と調節を明らかにすることを目的とした。その結果、P. mirabilis株間および培地タイプ間でCS分解の速度論に差異があることが判明した。ある分離株Pm123におけるCS分解は尿素によって抑制され、この抑制はP. mirabilisのウレアーゼ活性に依存していた。Pm123のエンドリアーゼを尿素非感受性のHI4320に相補的に導入したところ、尿素感受性のCS分解表現型が得られ、Pm123とHI4320のエンドリアーゼ間に機能的な差異があることが示唆された。配列アライメントと構造モデリングにより、Pm123エンドリアーゼ内に、尿素感受性に寄与している可能性のある2つの固有の変異が同定された。最後に、尿素非感受性のP. mirabilis株とは異なり、尿素リガーゼ活性の喪失は、マウスCAUTIモデルにおけるPm123の病原性に影響を及ぼさなかった。我々の結果は、CS分解の速度論と調節がP. mirabilis株間で異なり、一部の株における尿素による調節が、マウスCAUTIにおける尿路病原性へのCS分解の寄与を低下させる可能性があることを示唆している。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1974362",
+    "title": "Treasure-hunt for novel antimicrobial peptides from metagenomes using AI and deep learning",
+    "abstract": "The increasing prevalence of antimicrobial resistance (AMR) has created an urgent need for novel antibiotics. Antimicrobial peptides (AMPs) have emerged as promising candidates due to their short length, broad-spectrum activity, multiple mechanisms of action, and slower development of resistance than conventional antibiotics. Artificial intelligence (AI) and deep learning (DL) now enable the mining of genomes and metagenomes, including smORF-encoded and cryptic peptides, at a previously unattainable scale, producing millions of predicted AMP candidates. Yet prediction is not “discovery” since most tools classify sequences as AMP-like, few quantify potency, and almost none address translational viability. In this Perspective, we argue that the central challenge is no longer generating candidates but trusting them. We distinguish four computational problems (prediction, activity assessment, translational drug discovery, and design) and show that current tools concentrate on the first. We then examine why reported performance often fails to hold on real metagenomes, including non-homology-controlled benchmarks, length- and structure-driven class imbalance, distribution shift between curated databases and metagenomic data, unreliable negative labels, and heterogeneous assay-derived labels. Finally, we outline a computational-experimental framework to turn predictions into clinically meaningful antibiotics.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1974362",
+    "date": "2026-12-28",
+    "authors": "Piyush Agrawal",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1974362",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomes",
+        "metagenomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7546,
+    "collected_at": "2026-12-28T08:15:44.705380+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.3389/fmicb.2026.1974362"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d008ef6d78fe9c5cab0d3bdcfcbb834081838d0d7e190c828d7d97384b2d7cd0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T08:37:29.949786+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a4a85d105525e26ed76041778523b19cc6ae7775ab848c9d45abc6129d48ec16",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T08:37:29.949786+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "AIと深層学習を用いたメタゲノムからの新規抗菌ペプチドの探索",
+    "abstract_ja": "薬剤耐性（AMR）の蔓延が進む中、新規抗生物質への切実なニーズが生じている。抗菌ペプチド（AMP）は、全長が短く、広範な活性域を持ち、多様な作用機序を有し、さらに従来の抗生物質よりも耐性の獲得速度が遅いことから、有望な候補として注目されている。人工知能（AI）と深層学習（DL）により、smORF符号化ペプチドやクリプティックペプチドを含むゲノムおよびメタゲノムの解析が、従来では不可能だった規模で可能となり、数百万ものAMP候補が予測されている。しかし、ほとんどのツールが配列をAMP様として分類するに留まり、効力を定量化するものは少なく、トランスレーショナルな有用性に対処するものはほぼ皆無であるため、予測は「発見」とは言えない。本Perspectiveでは、中心的な課題はもはや候補の生成ではなく、それらを信頼することにあると論じる。我々は4つの計算上の課題（予測、活性評価、トランスレーショナル創薬、および設計）を区別し、現行のツールが前者に集中していることを示す。次いで、非相同性制御されていないベンチマーク、全長や構造に起因するクラス不均衡、キュレート済みデータベースとメタゲノムデータ間の分布シフト、信頼性の低いネガティブラベル、およびアッセイ由来の不均一なラベルなど、報告された性能が実際のメタゲノムにおいて維持されないことが多い理由を検討する。最後に、予測を臨床的に意義のある抗生物質へと転換するための計算・実験フレームワークの概要を述べる。"
   }
 ]
