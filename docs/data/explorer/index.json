@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T21:32:09.052177+00:00",
-  "count": 6539,
+  "generated_at": "2026-12-28T01:48:13.966745+00:00",
+  "count": 6551,
   "years": [
     {
       "year": "unknown",
@@ -11,9 +11,9 @@
     },
     {
       "year": "2026",
-      "count": 6538,
-      "path": "data/explorer/2026-38974ae97104.json",
-      "bytes": 33001077
+      "count": 6550,
+      "path": "data/explorer/2026-894108837141.json",
+      "bytes": 33077635
     }
   ],
   "journals": [

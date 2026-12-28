@@ -24210,5 +24210,886 @@ window.PAPER_RECENT_DATA = [
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "画像由来のシェル形態弾性成長に関する患者個別有限要素モデリング：汎用的枠組みとステント留置大動脈解離への応用",
     "abstract_ja": "血管病理は、縦断的コンピュータ断層撮影（CT）画像で可視化される複雑な形状変化として現れることが多い。この進展の根底にある力学を解析するため、成長・再構築（G&R）フレームワークが有限要素（FE）モデリングに組み込まれており、患者個別のアプローチへと拡張されている。しかし、その拡張性と適用可能性は、不均一かつ異方性の成長場および厚方向メッシュに伴う計算負荷によって制限されている。既存のシェル成長定式化はこの負荷を軽減できるが、特に商用ソフトウェア（例：Abaqus）においては非自明なFE実装を必要とし、複雑な荷重条件下における患者個別の幾何学形状に対する有効性は不明である。本研究では、レジストレーション済みの患者個別CT画像から直接算出する、シェルの形態弾性成長を実装するための汎用的な計算フレームワークを提案する。このシェル実装は、ソリッド3D定式化を用いて検証されており、厚さの調整が可能であるとともに、CT表面との互換性が向上している。我々は、ステントベースの荷重条件下における患者個別の大動脈解離の術後成長をモデリングすることで、本定式化の頑健性を実証した。結果からまず、複雑なステントベースの荷重がシェル解離弁を変形させ、術後の幾何学形状を再現できることが示された。次いで、術後1か月および5年のCT画像のレジストレーションから算出された成長場を大動脈外壁に付与し、これをステントベースの荷重および加圧とともに実装した。このモデルによる結果は、中間時点において観察された全容および管腔の形態学的変化の傾向を捉えている。これらの知見は、大動脈解離の患者個別ケーススタディによって検証された汎用的なフレームワークを確立するものであり、他の複雑な系への拡張、より大規模な患者集団へのスケールアップ、およびG&Rの臨床応用への適用の可能性を有している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/f1000research.187908.2",
+    "title": "Analytical Workflow for FMC Portfolio Migration Decision Support System: Service Integration, Decomposition, and Managerial Rule Generation",
+    "abstract": "Background:  Fixed–Mobile Convergence (FMC) integrates fixed broadband and mobile services within a unified portfolio to support a cross-selling integration strategy. As customers move from fixed-only (FO) or mobile-only (MO) services to FMC bundles, cannibalization may occur; however, such movement is not necessarily harmful. The key managerial challenge is to distinguish strategic internal migration from destructive cannibalization and potential external leakage. This study develops a decision-support system for FMC portfolio migration that converts portfolio outcomes into migration-quality diagnosis, tuning feedback, and managerial rules. Methods A quantitative analytical case-study design was applied using post-portfolio diagnostic decomposition. Portfolio outcomes from prior Balanced Goal Programming calculations for Big City, Mid City, and Small City archetypes were combined with FMC, FO, and MO prices, unit costs, FMC CAPEX allocation, baseline demand, and external competitor demand. The workflow comprises five stages: portfolio outcome, cannibalization decomposition, migration-quality diagnosis, portfolio-tuning feedback, and managerial rule generation. It can also be applied to other finalized portfolio outcomes. Results Using Indonesian broadband portfolio outcomes, the system identified contrasting migration patterns across city archetypes. Big City was classified as Leakage Risk, with SIMR = 0.00%, DUCR = 100.00%, PELR = 74.08%, and FTPI = 87.04%, indicating that FO/MO losses were not absorbed by FMC growth and may be associated with competitor gain. Mid City and Small City were classified as Healthy Migration, with SIMR = 100.00%, DUCR = 0.00%, PELR = 0.00%, and FTPI = 0.00%. Although all archetypes remained financially feasible, low FMC market share showed that financial feasibility alone does not ensure healthy migration. Conclusions The proposed system reframes FMC cannibalization as a migration-quality issue. By separating strategic migration, destructive cannibalization, and external leakage, it helps operators determine whether demand movement strengthens or weakens the portfolio. The resulting rules support scaling and monitoring healthy migration, recalibrating destructive cannibalization, and correcting and defending against leakage risk.",
+    "journal": "",
+    "doi": "10.12688/f1000research.187908.2",
+    "date": "2026-10-20",
+    "authors": "- N, Singgih ML, Gunarta IK.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1363839",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "workflow"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7514,
+    "collected_at": "2026-12-28T01:03:38.314186+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.12688/f1000research.187908.2"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9324654f0579e07312e1a57ddb475715e3414d386dd8d9d67bd79fbbf1fe0d39",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:44:03.918658+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "920cf946f9675fab566e067de05d54647af0a5858e21eeb7df7e7f949ebe995f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:44:03.918658+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "FMCポートフォリオ移行意思決定支援システムの分析ワークフロー：サービス統合・分解・管理ルール生成",
+    "abstract_ja": "背景：固定・モバイル融合（FMC）は、クロスセル統合戦略を支援するため、固定ブロードバンドサービスとモバイルサービスを統合されたポートフォリオ内に集約するものである。顧客が固定専用（FO）またはモバイル専用（MO）サービスからFMCバンドルへと移行する際、カニバリゼーションが発生する可能性があるが、こうした移行が必ずしも有害であるとは限らない。経営上の主要な課題は、戦略的な内部移行と、破壊的なカニバリゼーションおよび潜在的な外部流出を区別することにある。本研究では、ポートフォリオの結果を移行品質の診断、チューニング・フィードバック、および経営ルールへと変換する、FMCポートフォリオ移行のための意思決定支援システムを開発する。手法：ポートフォリオ移行後の診断的分解を用いた定量的分析ケーススタディ設計を適用した。Big City、Mid City、およびSmall Cityのアーキタイプに関する事前のバランス目標プログラミング（Balanced Goal Programming）計算によるポートフォリオ結果を、FMC、FO、およびMOの価格、単位コスト、FMCのCAPEX配分、ベースライン需要、および外部競合他社の需要と組み合わせた。ワークフローは、ポートフォリオ結果、カニバリゼーション分解、移行品質診断、ポートフォリオ・チューニング・フィードバック、および経営ルール生成の5段階で構成される。また、他の確定したポートフォリオ結果にも適用可能である。結果：インドネシアのブロードバンド・ポートフォリオ結果を用いて、本システムは都市アーキタイプ間で対照的な移行パターンを特定した。Big Cityは「流出リスク（Leakage Risk）」に分類され、SIMR = 0.00%、DUCR = 100.00%、PELR = 74.08%、FTPI = 87.04%となった。これは、FO/MOの損失がFMCの成長によって吸収されず、競合他社の利益に関連している可能性があることを示している。Mid CityおよびSmall Cityは「健全な移行（Healthy Migration）」に分類され、SIMR = 100.00%、DUCR = 0.00%、PELR = 0.00%、FTPI = 0.00%となった。すべてのアーキタイプにおいて財務的な実現可能性は維持されていたが、FMCの市場シェアが低いことから、財務的な実現可能性だけでは健全な移行が保証されないことが示された。結論：提案システムは、FMCのカニバリゼーションを移行品質の問題として再定義する。戦略的移行、破壊的なカニバリゼーション、および外部流出を分離することで、事業者が需要の移動によってポートフォリオが強化されるか、あるいは弱体化するかを判断することを支援する。得られたルールは、健全な移行のスケーリングとモニタリング、破壊的なカニバリゼーションの再調整、および流出リスクの是正と防御を支援する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.12688/wellcomeopenres.28023.1",
+    "title": "The chromosomal genome sequence of the diamond squid, Thysanoteuthis major (Gray, 1828) (Oegopsida: Thysanoteuthidae)",
+    "abstract": "We present a genome assembly from a specimen of  Thysanoteuthis major (diamond squid; Mollusca; Cephalopoda; Oegopsida; Thysanoteuthidae). The primary assembly has a total length of 2,735.86 megabases. Most of the primary assembly (98.92%) is scaffolded into 46 chromosomal pseudomolecules. The mitochondrial genome has also been assembled, with a length of 20.54 kilobases.",
+    "journal": "Wellcome open research",
+    "doi": "10.12688/wellcomeopenres.28023.1",
+    "date": "2026-10-20",
+    "authors": "Sanchez G, Simakov O, Nyholm S, Nishiguchi M, McFall-Ngai M, Lami R, Heath-Heckman E, Oatley G, Sinclair E, Aunin E, Gettle N, Santos C, Paulini M, Niu H, McKenna V, O’Brien R, Wellcome Sanger Institute Tree of Life Management, Samples and Laboratory team, Wellcome Sanger Institute Scientific Operations: Sequencing Operations, Wellcome Sanger Institute Tree of Life Core Informatics team, EBI Aquatic Symbiosis Genomics Data Portal Team, Aquatic Symbiosis Genomics Project Leadership.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1345465",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7513,
+    "collected_at": "2026-12-28T01:03:38.314186+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.12688/wellcomeopenres.28023.1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c1b76ef85b0ca6131c3b184703fd556939f425daf54ae0414d41048dcfacaf2a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:40:30.499240+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "67b0f71c65de1467f929d43ac9c6dffd41298fe7d37948b51ea7694ba1015635",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:40:30.499240+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ダイヤモンドイカ Thysanoteuthis major (Gray, 1828) (Oegopsida: Thysanoteuthidae) の染色体ゲノム配列",
+    "abstract_ja": "Thysanoteuthis major（ダイヤモンドイカ；軟体動物門；頭足綱；オエゴプシダ目；ティサノテウティス科）の標本から得られたゲノムアセンブリを提示する。一次アセンブリの全長は2,735.86メガベースである。一次アセンブリの大部分（98.92%）は、46本の染色体擬似分子へとスキャフォールディングされている。ミトコンドリアゲノムについてもアセンブリが行われており、その全長は20.54キロベースである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.20944/preprints202610.1802.v1",
+    "title": "Automated Dense Reward Function Design for Reinforcement Learning in Autonomous Driving",
+    "abstract": "Crafting reward functions remains a challenge in reinforcement learning, particularly in autonomous driving (AD), where safety, efficiency, and task completion must be balanced. We introduce a GPT-5.6-based revision of AD Reward Designer, a framework for generating interpretable dense reward functions from natural language goals and concise Pythonic environment descriptions. The initial reward generation requires no expert demonstrations or model fine-tuning. GPT-5.6 translates task requirements into executable reward code, which is checked before being used by a reinforcement learning algorithm. Policy rollout summaries and human feedback then guide iterative refinement of the reward terms and their weights. An optional demonstration-conditioned extension supplies expert and policy trajectories as additional context for reward design. We retain Highway-env and MetaDrive as the evaluation environments and PPO as the policy learning algorithm. The original experiments provide evidence for the feasibility of language-model-generated rewards; their numerical results are retained as historical evidence and are not reported as GPT-5.6 measurements. The revised GPT-5.6 configuration requires a new evaluation under the same task settings.",
+    "journal": "",
+    "doi": "10.20944/preprints202610.1802.v1",
+    "date": "2026-10-20",
+    "authors": "Qiao G, Weng Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1345601",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7521,
+    "collected_at": "2026-12-28T01:03:38.314186+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.20944/preprints202610.1802.v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "893fff7520fd221944f7eaddbf33e1ca4acceda3252cfe3df3cdd6a609dbb36d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:44:03.918658+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f9b037123bc506f02d96f5b60b317718954337ffb373ca7ce9d37c3ba4e649fb",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:44:03.918658+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "自動運転における強化学習のための自動高密度報酬関数設計",
+    "abstract_ja": "強化学習、特に安全性、効率性、およびタスク完了のバランスが求められる自動運転（AD）において、報酬関数の構築は依然として課題となっている。本稿では、自然言語による目標と簡潔なPython形式の環境記述から、解釈可能な密な報酬関数を生成するフレームワークである、GPT-5.6ベースのAD Reward Designerの改訂版を提案する。初期の報酬生成には、専門家によるデモンストレーションやモデルのファインチューニングは不要である。GPT-5.6はタスク要件を実行可能な報酬コードに変換し、それが強化学習アルゴリズムで使用される前に検証される。その後、方策ロールアウトの要約と人間によるフィードバックが、報酬項とその重みの反復的な精緻化の指針となる。オプションのデモンストレーション条件付き拡張機能は、報酬設計のための追加コンテキストとして、専門家および方策の軌跡を提供する。評価環境にはHighway-envとMetaDriveを、方策学習アルゴリズムにはPPOを維持する。元の実験は、言語モデルによって生成された報酬の実現可能性を示す根拠となっており、その数値結果は歴史的な証拠として保持され、GPT-5.6の測定値としては報告されない。改訂版のGPT-5.6構成では、同一のタスク設定の下で新たな評価が必要となる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-10972189/v1",
+    "title": "Beyond pathogen enrichment: restructuring of the foliar mycobiome in declining giant sequoia",
+    "abstract": "Abstract    Background  Sequoiadendron giganteum  is increasingly affected by decline symptoms caused by the fungal disease  Botryosphaeria  tip blight and associated fungal pathogens. However, very little is known about the contribution of fungal communities, as well as their associations, to disease occurrence. Here, we present the first characterisation of the foliar fungal mycobiome of giant sequoia using high-throughput amplicon sequencing, integrated with culture-based isolation methods to examine how fungal community composition, diversity, and interaction patterns relate to tree health status. Results  Fungal phyla consisted of Ascomycota (75.1%), Basidiomycota (24.2%), Mucoromycota (0.4%), Zoopagomycota (0.1%) and unidentified (0.2%). These phyla differed significantly between symptomatic and asymptomatic trees (PERMANOVA: R² = 0.158, p = 0.001). Metabarcoding analysis showed significant enrichment of pathogenic genera, most notably  Botryosphaeria  (log₂FC = 7.82), in symptomatic trees. Additionally,  Peltaster  was significantly more abundant in asymptomatic trees and occurred at very low abundance in symptomatic samples. Using the classical isolation method,  Neofusicoccum  was recovered exclusively from symptomatic trees. Co-occurrence network analysis showed that asymptomatic trees formed a single integrated network with greater overall connectivity, whereas symptomatic trees were fragmented into four modules. Pathogenic genera such as  Botryosphaeria  showed contrasting association patterns between asymptomatic and symptomatic trees, suggesting a restructuring of fungal association patterns as host health declines. Conclusion  Collectively, these findings indicate that giant sequoia decline is associated with broader changes in mycobiome organisation rather than the dominance of a single pathogen, providing a baseline for future studies of fungal community dynamics and disease monitoring in this species across its introduced European range. Key pathogens, including  Botryosphaeria  , showed contrasting co-occurrence patterns in asymptomatic versus symptomatic trees, suggesting a restructuring of fungal interactions associated with disease. These patterns indicate that the declining health of giant sequoia reflects a broader restructuring of mycobiome organisation rather than a single dominant pathogen, providing a baseline for future studies on fungal community dynamics and disease monitoring in this species across its European introduced range.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-10972189/v1",
+    "date": "2026-10-20",
+    "authors": "Alabi B, Azeez AA, Lührs E, Siebert FL, Blumenstein K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1346057",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal",
+        "method",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "method",
+          "sequencing"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7520,
+    "collected_at": "2026-12-28T01:03:38.314186+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.21203/rs.3.rs-10972189/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "836091ae2fcb686ed6b732c555f49b518d2b7fed935ef0c200ecefa9bff641ff",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:44:03.918658+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3fbcca2430019c524b8eaed1802fceb27584ac35c4d3a5ae153ec6a87fdc5e5f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:44:03.918658+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "病原体の濃縮を超えて：衰退するジャイアントセコイアにおける葉上菌叢の再構築",
+    "abstract_ja": "要旨    背景  セコイアデンドロン・ギガンテウム（Sequoia giganteum）は、真菌性疾患であるボトリオスファエリア・ティップブライト（Botryosphaeria tip blight）および関連真菌病原体による衰退症状の影響をますます受けている。しかし、真菌群集の寄与やそれらの関連性が疾患の発生にどのように関与しているかについては、ほとんど解明されていない。本研究では、ハイスループットアンプリコンシーケンシングと培養ベースの分離法を統合し、ジャイアントセコイアの葉面真菌マイコバイオームを初めて特性解析することで、真菌群集の組成、多様性、および相互作用パターンが樹木の健康状態とどのように関連しているかを検討した。結果  真菌門は、子嚢菌門（Ascomycota）（75.1%）、担子菌門（Basidiomycota）（24.2%）、ムコール菌門（Mucoromycota）（0.4%）、動物菌門（Zoopagomycota）（0.1%）、および未同定（0.2%）で構成されていた。これらの門は、症状のある樹木と症状のない樹木の間で有意に異なっていた（PERMANOVA: R² = 0.158, p = 0.001）。メタバーコーディング解析の結果、症状のある樹木において病原性属の有意な濃縮が認められ、特にボトリオスファエリア属（Botryosphaeria）（log₂FC = 7.82）が顕著であった。さらに、ペルタスター属（Peltaster）は症状のない樹木で有意に豊富に存在し、症状のあるサンプルでは極めて低頻度であった。古典的な分離法を用いたところ、ネオフシコクム属（Neofusicoccum）は症状のある樹木からのみ回収された。共起ネットワーク解析の結果、症状のない樹木は全体的な連結性が高い単一の統合ネットワークを形成していたのに対し、症状のある樹木は4つのモジュールに断片化していた。ボトリオスファエリア属などの病原性属は、症状のない樹木と症状のある樹木の間で対照的な関連性パターンを示し、宿主の健康状態の低下に伴い真菌の関連性パターンが再構築されることを示唆した。結論  総合的に、これらの知見は、ジャイアントセコイアの衰退が単一の病原体の優占ではなく、マイコバイオーム構成のより広範な変化に関連していることを示しており、本種の導入先である欧州全域における真菌群集動態および疾患モニタリングに関する今後の研究の基盤となるものである。ボトリオスファエリア属を含む主要な病原体は、症状のない樹木と症状のある樹木で対照的な共起パターンを示し、疾患に関連した真菌相互作用の再構築を示唆した。これらのパターンは、ジャイアントセコイアの健康状態の低下が、単一の優占病原体ではなく、マイコバイオーム構成のより広範な再構築を反映していることを示しており、本種の欧州導入域における真菌群集動態および疾患モニタリングに関する今後の研究の基盤となるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11105581/v1",
+    "title": "QPotatoNet-A Hybrid Quantum Transformer Context for Haplotype-Aware Genomic Prediction and Accelerated Polyploid Potato Breeding",
+    "abstract": "Abstract    Genomic selection has revolutionized the pace of crop breeding, but the cultivated potato (Solanum tuberosum, 2n = 4x = 48) still stands as a challenge: the accuracy of linear models like GBLUP, and of conventional deep learning is reduced by autotetrasomic inheritance, double-reduction, complex non-additive gene action, and small training populations. Approach: Results: We present QPotatoNet, a hybrid quantum–Transformer model that integrates a dosage-aware genomic Transformer encoder and a haplotype-block encoder with an 8-qubit variational quantum layer via cross-attention.tetrasomic SNP dosages and LD-defined phased haplotypes are simultaneously tokenized and processed to simultaneously predict genomic-estimated breeding values (GEBVs) for eight key agronomic traits. Results. On a 3,012-clone tetraploid panel (21,432 SNP loci), QPotatoNet attained a mean prediction accuracy of r = 0.734 across eight traits, improving on the best deep-learning baseline by 9.2% and on GBLUP by 22.6% on average, with the largest gains for low-heritability and non-additive traits. The variational quantum layer and the haplotype encoder led to the largest improve of accuracy in both cases when the ablation was executed. Conclusions. Through the integration of tetrasomic dosage structure and haplotype context into a quantum-enhanced attention mechanism, QPotatoNet closes the polyploid predictive gap and provides a feasible way for potato breeding cycle reduction.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11105581/v1",
+    "date": "2026-10-21",
+    "authors": "M s, K P, T MM, S DK, K S, G A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1346756",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genomic",
+        "prediction"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7510,
+    "collected_at": "2026-12-28T01:03:38.314186+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.21203/rs.3.rs-11105581/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d063699666345e1dec187901757af9b545e2e59251a10b15717487274856752e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:44:03.918658+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "de33e353f585ff26d1bfff39dd258c87e00d7c8c6628c10644513309724825b6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:44:03.918658+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "QPotatoNet-A：ハプロタイプを考慮したゲノム予測および倍数体ジャガイモ育種の加速を実現するハイブリッド量子トランスフォーマー・コンテキスト",
+    "abstract_ja": "要旨    ゲノム選抜は作物育種の速度に革命をもたらしたが、栽培ジャガイモ（Solanum tuberosum, 2n = 4x = 48）は依然として課題となっている。GBLUPのような線形モデルや従来の深層学習の精度は、オートテトラソミック遺伝、二重還元、複雑な非加法的遺伝子作用、および小規模な訓練集団によって低下する。手法：結果：本研究では、用量認識型ゲノムTransformerエンコーダとハプロタイプブロックエンコーダを、クロスアテンションを介して8量子ビットの変分量子層と統合したハイブリッド量子Transformerモデル「QPotatoNet」を提案する。テトラソミックSNP用量とLDで定義された段階的ハプロタイプを同時にトークン化・処理することで、8つの主要な農学的形質に対するゲノム推定育種価（GEBVs）を同時に予測する。結果。3,012クローンの四倍体パネル（21,432 SNP遺伝子座）において、QPotatoNetは8つの形質で平均予測精度 r = 0.734を達成し、最良の深層学習ベースラインを平均9.2%、GBLUPを平均22.6%上回った。特に低遺伝率形質および非加法的形質において最大の向上が見られた。アブレーションを実施した場合、変分量子層とハプロタイプエンコーダの両方が最大の精度向上をもたらした。結論。テトラソミック用量構造とハプロタイプコンテキストを量子強化アテンション機構に統合することで、QPotatoNetは多倍体の予測ギャップを埋め、ジャガイモの育種サイクル短縮を実現する現実的な手法を提供する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11274228/v1",
+    "title": "On Base , Normal and Near-normal Sequences",
+    "abstract": "Abstract  \\iffalseThe Base Sequences BS(n+1,n) are four sequences of \\((\\pm1)\\) and lengths n+1,n+1,n,n with zero auto correlation. The base sequence conjecture states that BS(n+1,n) exists for all positive integers and has been verified for \\((n\\le40)\\). We present our algorithm and give construction of BS(n+1,n) when \\((n=41,42,43)\\) for the first time.\\\\The Normal Sequences NS (n) and the Near-normal Sequences NNS (n) are subclasses of BS(n+1,n). Yang conjecture asserts that there is a NNS(n) for each even integer n and has been verified for \\((n\\le40)\\). We found that there is no NNS(n) for n=42 and 44 by exhaustive search, which gives the first counter case of Yang conjecture. We also show that there is no NS(n) for n=41,42,43,44,45 by exhaustive search and proves that no NS(n) exist for \\((n=8k-2,k \\in Z_+)\\).\\fiA base sequence \\((\\mathrm{BS}(n+1,n))\\) consists of four sequences of \\((\\pm1)\\) entries with lengths \\((n+1)\\), \\((n+1)\\), \\((n)\\), and \\((n)\\), respectively, whose combined nonperiodic autocorrelation sums vanish. The base sequence conjecture asserts that \\((\\mathrm{BS}(n+1,n))\\) exists for every positive integer \\((n)\\); this has previously been verified for \\((n\\leq 40)\\). In this paper, we present an algorithm for constructing base sequences and construct \\((\\mathrm{BS}(n+1,n))\\) for \\((n=41,42,)\\) and \\((43)\\) for the first time.Normal sequences \\((\\mathrm{NS}(n))\\) and near-normal sequences \\((\\mathrm{NNS}(n))\\) are subclasses of base sequences. Yang's conjecture asserts that an \\((\\mathrm{NNS}(n))\\) exists for every even positive integer \\((n)\\); this has previously been verified for \\((n\\leq 40)\\). An exhaustive computer search shows that no \\((\\mathrm{NNS}(n))\\) exists for \\((n=42)\\) or \\((44)\\), providing the first counterexamples to Yang's conjecture. Exhaustive computer search also shows that no \\((\\mathrm{NS}(n))\\) exists for \\((n=41,42,43,44,)\\) or \\((45)\\). We also prove that no \\((\\mathrm{NS}(n))\\) exists when \\((n=8k-2)\\) for any positive integer \\((k)\\). MSC Classification: 05B20 , 05B05",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11274228/v1",
+    "date": "2026-10-21",
+    "authors": "Wang X, Zhu J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1347015",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "algorithm",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "algorithm",
+          "sequence"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7509,
+    "collected_at": "2026-12-28T01:03:38.314186+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.21203/rs.3.rs-11274228/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4095ab3ce4a66e037972ec52b38f3d440c8a34d09d7b9e7e67ca89835c1a5c1d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:40:30.499240+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4da41c037c9053a26aa0d177d345ea7f42759ed0056ed81c426aec70dbcab423",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:40:30.499240+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "オンベース、ノーマル、およびニアノーマルシーケンス",
+    "abstract_ja": "要旨  \\iffalse基底数列 BS(n+1,n) は、成分 \\((\\pm1)\\) で長さがそれぞれ n+1, n+1, n, n であり、自己相関がゼロである4つの数列である。基底数列予想は、すべての正の整数に対して BS(n+1,n) が存在することを述べるものであり、\\((n\\le40)\\) について検証されている。本稿では、我々のアルゴリズムを提示するとともに、\\((n=41,42,43)\\) における BS(n+1,n) の構成を初めて示す。\\\\正規数列 NS (n) および準正規数列 NNS (n) は、BS(n+1,n) の部分クラスである。Yang予想は、各偶数 n に対して NNS(n) が存在することを主張するものであり、\\((n\\le40)\\) について検証されている。網羅的探索により、n=42 および 44 に対して NNS(n) が存在しないことが判明し、これによりYang予想の最初の反例が得られた。また、網羅的探索により n=41,42,43,44,45 に対して NS(n) が存在しないことを示し、\\((n=8k-2,k \\in Z_+)\\) に対して NS(n) が存在しないことを証明する。\\fi基底数列 \\((\\mathrm{BS}(n+1,n))\\) は、成分 \\((\\pm1)\\) で長さがそれぞれ \\((n+1)\\), \\((n+1)\\), \\((n)\\), \\((n)\\) である4つの数列からなり、それらの合成非周期自己相関和が零となる。基底数列予想は、すべての正の整数 \\((n)\\) に対して \\((\\mathrm{BS}(n+1,n))\\) が存在することを主張するものであり、これは以前に \\((n\\leq 40)\\) について検証されている。本論文では、基底数列を構成するためのアルゴリズムを提示し、\\((n=41,42,)\\) および \\((43)\\) に対する \\((\\mathrm{BS}(n+1,n))\\) を初めて構成する。正規数列 \\((\\mathrm{NS}(n))\\) および準正規数列 \\((\\mathrm{NNS}(n))\\) は、基底数列の部分クラスである。Yang予想は、各偶数の正の整数 \\((n)\\) に対して \\((\\mathrm{NNS}(n))\\) が存在することを主張するものであり、これは以前に \\((n\\leq 40)\\) について検証されている。コンピュータによる網羅的探索により、\\((n=42)\\) または \\((44)\\) に対して \\((\\mathrm{NNS}(n))\\) が存在しないことが示され、これによりYang予想の最初の反例が得られた。また、コンピュータによる網羅的探索により、\\((n=41,42,43,44,)\\) または \\((45)\\) に対して \\((\\mathrm{NS}(n))\\) が存在しないことも示された。さらに、任意の正の整数 \\((k)\\) に対して \\((n=8k-2)\\) のとき \\((\\mathrm{NS}(n))\\) が存在しないことを証明する。MSC分類: 05B20 , 05B05"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag924",
+    "title": "Correction to: Assessing citation integrity in biomedical publications: corpus annotation and NLP models",
+    "abstract": "This is a correction to: Maria Janina Sarol, Shufan Ming, Shruthan Radhakrishna, Degaulle Dai, Jodi Schneider, Halil Kilicoglu, Assessing citation integrity in biomedical publications: corpus annotation and NLP models, Bioinformatics, Volume 40, Issue 7, July 2024, btae420, https://doi.org/10.1093/bioinformatics/btae420",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag924",
+    "date": "2026-12-19",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/article/doi/10.1093/bioinformatics/btag924/9261338?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7528,
+    "collected_at": "2026-12-28T01:14:16.645661+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/3001.xml"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1093/bioinformatics/btag924"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7e2d7502a46e427d8545e80717a57332f4253d37e7f569edf1352a9fe353e0bf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:35:51.656639+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7e39577b0773c07749696bbf9fc4700eab0eff94ebe174bfe4f191c334f04dce",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:35:51.656639+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "訂正：生物医学系論文における引用の整合性評価：コーパスアノテーションとNLPモデル",
+    "abstract_ja": "本稿は、Maria Janina Sarol, Shufan Ming, Shruthan Radhakrishna, Degaulle Dai, Jodi Schneider, Halil Kilicoglu, Assessing citation integrity in biomedical publications: corpus annotation and NLP models, Bioinformatics, Volume 40, Issue 7, July 2024, btae420, https://doi.org/10.1093/bioinformatics/btae420 の訂正である。"
+  },
+  {
+    "id": "10.1111/1758-2229.70498",
+    "title": "Effects of Sulphide on the Activity of the Ammonia‐Oxidizing Archaeon Nitrosopumilus maritimus SCM1",
+    "abstract": "We investigated how sulphide affects the activity of Nitrosopumilus maritimus SCM1. When oxygen was present, lower‐micromolar sulphide concentrations temporarily inhibited ammonia oxidation, resuming after sulphide depletion, whereas 90 μM completely inhibited activity. Under oxygen depletion with 20 μM sulphide, we found no evidence for NO‐dismutation.\n\nABSTRACT\nAmmonia‐oxidizing archaea (AOA) are frequently found in oxygen‐depleted marine environments with permanent or temporal presence of sulphide (HS−). However, it remains unexplored how sulphide affects the activity of AOA. We studied the capability of Nitrosopumilus maritimus SCM1 to oxidize ammonia when exposed to HS−. Ammonia oxidation resumed after sulphidic spikes in the lower micromolar range were depleted, albeit at reduced rates compared to the absence of HS−. However, 90 μM HS− completely inhibited ammonia oxidation. We found no evidence of nitric oxide (NO) dismutation under oxygen depletion in the presence of HS− (20 μM): the formation of O2, N2O, and N2 did not occur. All in all, we confirmed ammonia oxidation in N. maritimus SCM1 under oxic conditions after sulphiide additions, but no evidence of NO‐dismutation under sulphidic conditions. Our findings suggest that AOA can recover ammonia‐oxidation activity after oxygen re‐exposure in regions with periodic sulphide accumulation. However, in permanently sulphidic areas, ammonia oxidation recovery seems unlikely, as NO‐dismutation does not appear to be a viable mechanism.\n\nWe investigated how sulphide affects the activity of Nitrosopumilus maritimus SCM1. When oxygen was present, lower-micromolar sulphide concentrations temporarily inhibited ammonia oxidation, resuming after sulphide depletion, whereas 90 μM completely inhibited activity. Under oxygen depletion with 20 μM sulphide, we found no evidence for NO-dismutation.\n\nABSTRACT\nAmmonia-oxidizing archaea (AOA) are frequently found in oxygen-depleted marine environments with permanent or temporal presence of sulphide (HS−). However, it remains unexplored how sulphide affects the activity of AOA. We studied the capability of Nitrosopumilus maritimus SCM1 to oxidize ammonia when exposed to HS−. Ammonia oxidation resumed after sulphidic spikes in the lower micromolar range were depleted, albeit at reduced rates compared to the absence of HS−. However, 90 μM HS− completely inhibited ammonia oxidation. We found no evidence of nitric oxide (NO) dismutation under oxygen depletion in the presence of HS− (20 μM): the formation of O2, N2O, and N2 did not occur. All in all, we confirmed ammonia oxidation in N. maritimus SCM1 under oxic conditions after sulphiide additions, but no evidence of NO-dismutation under sulphidic conditions. Our findings suggest that AOA can recover ammonia-oxidation activity after oxygen re-exposure in regions with periodic sulphide accumulation. However, in permanently sulphidic areas, ammonia oxidation recovery seems unlikely, as NO-dismutation does not appear to be a viable mechanism.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70498",
+    "date": "2026-12-20",
+    "authors": "Paula García‐Otero, \nBeate Kraft",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70498?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Nitrosopumilus",
+        "archaea",
+        "archaeon"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7530,
+    "collected_at": "2026-12-28T01:14:16.645661+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1111/1758-2229.70498"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b728ac5288cd2e219f14fa381e1037709d8ea7aaad4ce95c10d880286ed005f9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:35:51.656639+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d7c1b5646c2898f36f2b5c89cc58bced0eaece70f20485a5778b6f63b4901b2e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:35:51.656639+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "硫化物がアンモニア酸化古細菌 Nitrosopumilus maritimus SCM1 の活性に及ぼす影響",
+    "abstract_ja": "硫化物がNitrosopumilus maritimus SCM1の活性に及ぼす影響を検討した。酸素存在下では、低マイクロモル濃度の硫化物がアンモニア酸化を一時的に抑制し、硫化物が枯渇した後に再開したが、90 μMでは活性が完全に抑制された。20 μMの硫化物存在下で酸素を枯渇させた条件では、NO脱離の証拠は認められなかった。\n\n要旨\nアンモニア酸化古細菌（AOA）は、硫化物（HS−）が恒常的または一時的に存在する酸素枯渇状態の海洋環境において頻繁に認められる。しかし、硫化物がAOAの活性にどのように影響するかについては未解明である。本研究では、Nitrosopumilus maritimus SCM1がHS−に曝露された際のアンモニア酸化能を検討した。低マイクロモル範囲の硫化物スパイクが枯渇した後、アンモニア酸化は再開したが、HS−不在時と比較してその速度は低下していた。しかし、90 μMのHS−はアンモニア酸化を完全に抑制した。HS−（20 μM）存在下で酸素を枯渇させた条件では、一酸化窒素（NO）脱離の証拠は認められず、O2、N2O、およびN2の生成は起こらなかった。総じて、硫化物添加後の好気的条件下においてN. maritimus SCM1のアンモニア酸化が確認されたが、硫化物存在条件下ではNO脱離の証拠は認められなかった。本知見は、周期的に硫化物が蓄積する領域において、AOAが酸素再曝露後にアンモニア酸化活性を回復し得ることを示唆している。しかし、恒常的に硫化物が存在する領域では、NO脱離が有効な機構ではないと考えられるため、アンモニア酸化の回復は考えにくい。\n\n硫化物がNitrosopumilus maritimus SCM1の活性に及ぼす影響を検討した。酸素存在下では、低マイクロモル濃度の硫化物がアンモニア酸化を一時的に抑制し、硫化物が枯渇した後に再開したが、90 μMでは活性が完全に抑制された。20 μMの硫化物存在下で酸素を枯渇させた条件では、NO脱離の証拠は認められなかった。\n\n要旨\nアンモニア酸化古細菌（AOA）は、硫化物（HS−）が恒常的または一時的に存在する酸素枯渇状態の海洋環境において頻繁に認められる。しかし、硫化物がAOAの活性にどのように影響するかについては未解明である。本研究では、Nitrosopumilus maritimus SCM1がHS−に曝露された際のアンモニア酸化能を検討した。低マイクロモル範囲の硫化物スパイクが枯渇した後、アンモニア酸化は再開したが、HS−不在時と比較してその速度は低下していた。しかし、90 μMのHS−はアンモニア酸化を完全に抑制した。HS−（20 μM）存在下で酸素を枯渇させた条件では、一酸化窒素（NO）脱離の証拠は認められず、O2、N2O、およびN2の生成は起こらなかった。総じて、硫化物添加後の好気的条件下においてN. maritimus SCM1のアンモニア酸化が確認されたが、硫化物存在条件下ではNO脱離の証拠は認められなかった。本知見は、周期的に硫化物が蓄積する領域において、AOAが酸素再曝露後にアンモニア酸化活性を回復し得ることを示唆している。しかし、恒常的に硫化物が存在する領域では、NO脱離が有効な機構ではないと考えられるため、アンモニア酸化の回復は考えにくい。"
+  },
+  {
+    "id": "10.1111/1758-2229.70499",
+    "title": "Mobile Oxazolidinone Resistance Genes and Putative Phage‐Associated ARGs in Integrated Poultry–Fish Farms of Bangladesh",
+    "abstract": "We analysed published shotgun metagenomes of pooled chicken gut, chicken droppings and pond sediment from integrated poultry–aquaculture farms in Bangladesh to examine how often antibiotic resistance genes (ARGs) are associated with viral sequences. After assembly, viral contigs were predicted with VirSorter2 and geNomad and quality‐checked with CheckV, and ARGs were annotated with explicit identity and coverage thresholds and quantified by normalised read mapping. Chicken droppings carried most of the normalised resistome, which was dominated by macrolide–lincosamide–streptogramin, aminoglycoside and tetracycline resistance genes, and mobile oxazolidinone resistance genes occurred in all compartments. Eighteen of 337 ARG loci lay on contigs predicted as viral by VirSorter2, mostly macrolide and tetracycline resistance genes; these putative associations were not supported by geNomad or CheckV, whereas 27% of ARG loci were on plasmid‐predicted contigs. The candidate associations and the phage‐rich droppings compartment provide targets for future virion‐based studies of phage‐mediated transfer.\n\nABSTRACT\nBacteriophages have been proposed as vehicles of antibiotic resistance genes (ARGs), but the evidence depends on how viral sequences and ARGs are identified. We reanalysed published shotgun metagenomes (BioProject PRJNA1165771) of pooled chicken gut, droppings and pond sediment from three integrated poultry–aquaculture farms in Jashore, Bangladesh, to estimate how often ARGs are associated with viral contigs. Each compartment was assembled separately, viral contigs were predicted with VirSorter2, CheckV and geNomad, and ARGs were annotated against MEGARes v3.00 at ≥ 90% identity and ≥ 80% reference coverage, excluding mutation‐dependent models. Read‐based abundance was normalised for gene length and sequencing depth. Droppings carried most of the normalised resistome (87.6%), followed by sediment (11.1%) and gut (1.3%). Macrolide–lincosamide–streptogramin, aminoglycoside and tetracycline resistance genes dominated all compartments, and mobile oxazolidinone resistance genes (cfr variants, optrA and poxtA) were detected at 94%–100% amino‐acid identity. Of 337 ARG loci on contigs ≥ 1 kb, 18 (5.3%) lay on VirSorter2 viral contigs, mainly macrolide and tetracycline genes; these were not supported by geNomad or CheckV and carried bacterial taxonomic signals, whereas 27.0% of loci lay on plasmid‐predicted contigs. Plasmids therefore appear the more prominent genetic context of ARGs here; the candidate ARG–virus associations warrant virion‐enriched and experimental follow‐up.\n\nWe analysed published shotgun metagenomes of pooled chicken gut, chicken droppings and pond sediment from integrated poultry–aquaculture farms in Bangladesh to examine how often antibiotic resistance genes (ARGs) are associated with viral sequences. After assembly, viral contigs were predicted with VirSorter2 and geNomad and quality-checked with CheckV, and ARGs were annotated with explicit identity and coverage thresholds and quantified by normalised read mapping. Chicken droppings carried most of the normalised resistome, which was dominated by macrolide–lincosamide–streptogramin, aminoglycoside and tetracycline resistance genes, and mobile oxazolidinone resistance genes occurred in all compartments. Eighteen of 337 ARG loci lay on contigs predicted as viral by VirSorter2, mostly macrolide and tetracycline resistance genes; these putative associations were not supported by geNomad or CheckV, whereas 27% of ARG loci were on plasmid-predicted contigs. The candidate associations and the phage-rich droppings compartment provide targets for future virion-based studies of phage-mediated transfer.\n\nABSTRACT\nBacteriophages have been proposed as vehicles of antibiotic resistance genes (ARGs), but the evidence depends on how viral sequences and ARGs are identified. We reanalysed published shotgun metagenomes (BioProject PRJNA1165771) of pooled chicken gut, droppings and pond sediment from three integrated poultry–aquaculture farms in Jashore, Bangladesh, to estimate how often ARGs are associated with viral contigs. Each compartment was assembled separately, viral contigs were predicted with VirSorter2, CheckV and geNomad, and ARGs were annotated against MEGARes v3.00 at ≥ 90% identity and ≥ 80% reference coverage, excluding mutation-dependent models. Read-based abundance was normalised for gene length and sequencing depth. Droppings carried most of the normalised resistome (87.6%), followed by sediment (11.1%) and gut (1.3%). Macrolide–lincosamide–streptogramin, aminoglycoside and tetracycline resistance genes dominated all compartments, and mobile oxazolidinone resistance genes (cfr variants, optrA and poxtA) were detected at 94%–100% amino-acid identity. Of 337 ARG loci on contigs ≥ 1 kb, 18 (5.3%) lay on VirSorter2 viral contigs, mainly macrolide and tetracycline genes; these were not supported by geNomad or CheckV and carried bacterial taxonomic signals, whereas 27.0% of loci lay on plasmid-predicted contigs. Plasmids therefore appear the more prominent genetic context of ARGs here; the candidate ARG–virus associations warrant virion-enriched and experimental follow-up.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70499",
+    "date": "2026-12-20",
+    "authors": "Samiran Das, \nS. M. Kador, \nTanay Chakrovarty, \nOvinu Kibria Islam, \nMd. Tanvir Islam",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70499?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "bacteriophages",
+        "metagenom",
+        "metagenomes",
+        "phage",
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7531,
+    "collected_at": "2026-12-28T01:14:16.645661+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1111/1758-2229.70499"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8315c0f5c62654d3a29d8d2df401910a726f566d9c0aff7cad3ac884146e2363",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:35:51.656639+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "39be91958f157e6f537817ab2b2585d61780399cbc94bdd852bf2f2c33f0bc17",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:35:51.656639+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "バングラデシュの統合型家禽・養魚場における可動性オキサゾリジノン耐性遺伝子および推定ファージ関連ARG",
+    "abstract_ja": "バングラデシュの統合型家禽・水産養殖農場から得られた鶏腸、鶏糞、および池底堆積物の既報のショットガンメタゲノムを解析し、抗生物質耐性遺伝子（ARG）がウイルス配列とどの程度の頻度で関連しているかを検討した。アセンブリ後、VirSorter2およびgeNomadを用いてウイルスコンティグを予測し、CheckVで品質チェックを行った。また、ARGには明示的な同一性およびカバレッジ閾値を用いてアノテーションを付与し、正規化リードマッピングにより定量化した。鶏糞には正規化レジストームの大部分が含まれており、その大部分をマクロライド系、リンコサミド系、ストレプトグラミン系、アミノグリコシド系、およびテトラサイクリン系の耐性遺伝子が占めていた。また、可動性オキサゾリジノン耐性遺伝子はすべてのコンパートメントで認められた。337箇所のARG遺伝子座のうち18箇所がVirSorter2によりウイルスと予測されたコンティグ上に位置しており、その多くはマクロライド系およびテトラサイクリン系の耐性遺伝子であった。これらの推定的な関連性はgeNomadやCheckVでは支持されなかった一方、ARG遺伝子座の27%はプラスミド予測コンティグ上に位置していた。これらの候補関連性およびファージに富む糞便コンパートメントは、今後のファージ媒介性伝播に関するビリオンベースの研究の標的となる。\n\n要旨\nバクテリオファージは抗生物質耐性遺伝子（ARG）の媒介体として提案されてきたが、その根拠はウイルス配列およびARGがどのように同定されるかに依存する。本研究では、バングラデシュのジャショールにある3つの統合型家禽・水産養殖農場から得られた鶏腸、鶏糞、および池底堆積物の既報のショットガンメタゲノム（BioProject PRJNA1165771）を再解析し、ARGがウイルスコンティグとどの程度の頻度で関連しているかを推定した。各コンパートメントを個別にアセンブルし、VirSorter2、CheckV、およびgeNomadを用いてウイルスコンティグを予測し、変異依存モデルを除外した上で、MEGARes v3.00を用いて同一性90%以上かつリファレンスカバレッジ80%以上でARGにアノテーションを付与した。リードベースの存在量は、遺伝子長およびシーケンシング深度で正規化した。正規化レジストームの大部分（87.6%）は鶏糞に含まれ、次いで堆積物（11.1%）、腸（1.3%）の順であった。マクロライド系、リンコサミド系、ストレプトグラミン系、アミノグリコシド系、およびテトラサイクリン系の耐性遺伝子がすべてのコンパートメントで支配的であり、可動性オキサゾリジノン耐性遺伝子（cfrバリアント、optrAおよびpoxtA）は94%～100%のアミノ酸同一性で検出された。1 kb以上のコンティグ上の337箇所のARG遺伝子座のうち、18箇所（5.3%）がVirSorter2のウイルスコンティグ上に位置しており、その多くはマクロライド系およびテトラサイクリン系の遺伝子であった。これらはgeNomadやCheckVでは支持されず、細菌分類学的シグナルを示していた。一方、遺伝子座の27.0%はプラスミド予測コンティグ上に位置していた。したがって、本研究においてプラスミドはARGのより顕著な遺伝的コンテキストであると考えられる。候補となるARG－ウイルス関連性については、ビリオン濃縮および実験的な追跡調査が必要である。\n\nバングラデシュの統合型家禽・水産養殖農場から得られた鶏腸、鶏糞、および池底堆積物の既報のショットガンメタゲノムを解析し、抗生物質耐性遺伝子（ARG）がウイルス配列とどの程度の頻度で関連しているかを検討した。アセンブリ後、VirSorter2およびgeNomadを用いてウイルスコンティグを予測し、CheckVで品質チェックを行った。また、ARGには明示的な同一性およびカバレッジ閾値を用いてアノテーションを付与し、正規化リードマッピングにより定量化した。鶏糞には正規化レジストームの大部分が含まれており、その大部分をマクロライド系、リンコサミド系、ストレプトグラミン系、アミノグリコシド系、およびテトラサイクリン系の耐性遺伝子が占めていた。また、可動性オキサゾリジノン耐性遺伝子（cfrバリアント、optrAおよびpoxtA）はすべてのコンパートメントで認められた。337箇所のARG遺伝子座のうち18箇所がVirSorter2によりウイルスと予測されたコンティグ上に位置しており、その多くはマクロライド系およびテトラサイクリン系の耐性遺伝子であった。これらの推定的な関連性はgeNomadやCheckVでは支持されず、一方でARG遺伝子座の27%はプラスミド予測コンティグ上に位置していた。これらの候補関連性およびファージに富む糞便コンパートメントは、今後のファージ媒介性伝播に関するビリオンベースの研究の標的となる。\n\n要旨\nバクテリオファージは抗生物質耐性遺伝子（ARG）の媒介体として提案されてきたが、その根拠はウイルス配列およびARGがどのように同定されるかに依存する。本研究では、バングラデシュのジャショールにある3つの統合型家禽・水産養殖農場から得られた鶏腸、鶏糞、および池底堆積物の既報のショットガンメタゲノム（BioProject PRJNA1165771）を再解析し、ARGがウイルスコンティグとどの程度の頻度で関連しているかを推定した。各コンパートメントを個別にアセンブルし、VirSorter2、CheckV、およびgeNomadを用いてウイルスコンティグを予測し、変異依存モデルを除外した上で、MEGARes v3.00を用いて同一性90%以上かつリファレンスカバレッジ80%以上でARGにアノテーションを付与した。リードベースの存在量は、遺伝子長およびシーケンシング深度で正規化した。正規化レジストームの大部分（87.6%）は鶏糞に含まれ、次いで堆積物（11.1%）、腸（1.3%）の順であった。マクロライド系、リンコサミド系、ストレプトグラミン系、アミノグリコシド系、およびテトラサイクリン系の耐性遺伝子がすべてのコンパートメントで支配的であり、可動性オキサゾリジノン耐性遺伝子（cfrバリアント、optrAおよびpoxtA）は94%～100%のアミノ酸同一性で検出された。1 kb以上のコンティグ上の337箇所のARG遺伝子座のうち、18箇所（5.3%）がVirSorter2のウイルスコンティグ上に位置しており、その多くはマクロライド系およびテトラサイクリン系の遺伝子であった。これらはgeNomadやCheckVでは支持されず、細菌分類学的シグナルを示していた。一方、遺伝子座の27.0%はプラスミド予測コンティグ上に位置していた。したがって、本研究においてプラスミドはARGのより顕著な遺伝的コンテキストであると考えられる。候補となるARG－ウイルス関連性については、ビリオン濃縮および実験的な追跡調査が必要である。"
+  },
+  {
+    "id": "10.1111/1758-2229.70500",
+    "title": "Genome Analysis of Kocuria alainensis sp. nov. Reveals Adaptation Strategies for a Seed Endophytic Lifestyle in Desert Environments",
+    "abstract": "A novel endophyte isolated from desert melon seeds in the United Arab Emirates was identified as Kocuria alainensis based on phenotypic, genomic and comparative analyses. Genomic characterization identified essential survival traits that plausibly facilitate adaptation to arid environments as a seed endophytic lifestyle.\n\nABSTRACT\nIn this study, a polyphasic approach was employed to assign taxonomy to the novel bacterium Kocuria alainensis strain U4B sp. nov., isolated from seeds of Citrullus colocynthis (desert melon) in the United Arab Emirates. The genome size of K. alainensis was determined to be 4.00 Mb with a G + C content of 72.83%, consistent with Kocuria genus members, which exhibit genome sizes ranging from 2.6 to 4.5 Mb and G + C content of 63% to 74%. Functional annotation of 3974 putative protein‐coding genes in strain U4B identified several genes linked to stress response, desiccation tolerance, nutrient acquisition, chemotaxis, adhesion and colonization, suggesting a genomic potential that may contribute to a seed endophytic lifestyle in desert conditions. Pan‐genome analysis indicates that the pan‐genome of strain U4B is open, comprising 50 core genes, 6921 dispensable genes and 474 unique genes. The identified core gene sets are primarily associated with housekeeping functions, maintaining evolutionary stability, whereas dispensable gene sets in K. alainensis are associated with evolutionary divergence and adaptation as seed endophytes in desert environments. To our knowledge, our study is the first to contribute to the understanding of the genomic features of K. alainensis contributing to an endophytic lifestyle under arid conditions.\n\nA novel endophyte isolated from desert melon seeds in the United Arab Emirates was identified as Kocuria alainensis based on phenotypic, genomic and comparative analyses. Genomic characterization identified essential survival traits that plausibly facilitate adaptation to arid environments as a seed endophytic lifestyle.\n\nABSTRACT\nIn this study, a polyphasic approach was employed to assign taxonomy to the novel bacterium Kocuria alainensis strain U4B sp. nov., isolated from seeds of Citrullus colocynthis (desert melon) in the United Arab Emirates. The genome size of K. alainensis was determined to be 4.00 Mb with a G + C content of 72.83%, consistent with Kocuria genus members, which exhibit genome sizes ranging from 2.6 to 4.5 Mb and G + C content of 63% to 74%. Functional annotation of 3974 putative protein-coding genes in strain U4B identified several genes linked to stress response, desiccation tolerance, nutrient acquisition, chemotaxis, adhesion and colonization, suggesting a genomic potential that may contribute to a seed endophytic lifestyle in desert conditions. Pan-genome analysis indicates that the pan-genome of strain U4B is open, comprising 50 core genes, 6921 dispensable genes and 474 unique genes. The identified core gene sets are primarily associated with housekeeping functions, maintaining evolutionary stability, whereas dispensable gene sets in K. alainensis are associated with evolutionary divergence and adaptation as seed endophytes in desert environments. To our knowledge, our study is the first to contribute to the understanding of the genomic features of K. alainensis contributing to an endophytic lifestyle under arid conditions.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70500",
+    "date": "2026-12-21",
+    "authors": "Beenish Sarfraz, \nVishnu Sukumari Nath, \nRekha Agrawal, \nYusra Al Dhaheri, \nAjay Kumar Mishra, \nKhaled Amiri",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70500?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacterium"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7529,
+    "collected_at": "2026-12-28T01:14:16.645661+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1111/1758-2229.70500"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e2f3f91f5d6430def75c4232ab52aa1e01ea8ee4cca46f64991844295e4dc814",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:35:51.656639+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9de245f49fcca5266947eb4ea7577f8a4fb1f3b26308aaab9b392653c2b1e58b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:35:51.656639+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Kocuria alainensis sp. nov. のゲノム解析から明らかになった砂漠環境における種子内生生活への適応戦略",
+    "abstract_ja": "アラブ首長国連邦のデザートメロン種子から単離された新規エンドファイトが、表現型解析、ゲノム解析および比較解析に基づき、Kocuria alainensisと同定された。ゲノム特性解析により、種子内エンドファイトとしての生活様式において、乾燥環境への適応を促進すると考えられる必須の生存形質が同定された。\n\n要旨\n本研究では、アラブ首長国連邦のCitrullus colocynthis（デザートメロン）の種子から単離された新規細菌Kocuria alainensis株U4B sp. nov.の分類学的位置付けを決定するため、多相的アプローチを採用した。K. alainensisのゲノムサイズは4.00 Mb、G + C含量は72.83%と決定され、これはゲノムサイズが2.6～4.5 Mb、G + C含量が63%～74%の範囲にあるKocuria属の菌株と一致していた。U4B株における3,974個の推定タンパク質符号化遺伝子の機能アノテーションにより、ストレス応答、乾燥耐性、栄養獲得、走化性、接着および定着に関連する複数の遺伝子が同定され、砂漠条件下における種子内エンドファイトとしての生活様式に寄与し得るゲノムポテンシャルが示唆された。パンゲノム解析の結果、U4B株のパンゲノムはオープンであり、50個のコア遺伝子、6,921個の非必須遺伝子、および474個のユニーク遺伝子で構成されていることが示された。同定されたコア遺伝子セットは主にハウスキーピング機能や進化的安定性の維持に関連している一方、K. alainensisの非必須遺伝子セットは、砂漠環境における種子内エンドファイトとしての進化的分岐および適応に関連している。我々の知る限り、本研究は乾燥条件下でのエンドファイトとしての生活様式に寄与するK. alainensisのゲノム特性の理解に寄与する初の研究である。\n\nアラブ首長国連邦のデザートメロン種子から単離された新規エンドファイトが、表現型解析、ゲノム解析および比較解析に基づき、Kocuria alainensisと同定された。ゲノム特性解析により、種子内エンドファイトとしての生活様式において、乾燥環境への適応を促進すると考えられる必須の生存形質が同定された。\n\n要旨\n本研究では、アラブ首長国連邦のCitrullus colocynthis（デザートメロン）の種子から単離された新規細菌Kocuria alainensis株U4B sp. nov.の分類学的位置付けを決定するため、多相的アプローチを採用した。K. alainensisのゲノムサイズは4.00 Mb、G + C含量は72.83%と決定され、これはゲノムサイズが2.6～4.5 Mb、G + C含量が63%～74%の範囲にあるKocuria属の菌株と一致していた。U4B株における3,974個の推定タンパク質符号化遺伝子の機能アノテーションにより、ストレス応答、乾燥耐性、栄養獲得、走化性、接着および定着に関連する複数の遺伝子が同定され、砂漠条件下における種子内エンドファイトとしての生活様式に寄与し得るゲノムポテンシャルが示唆された。パンゲノム解析の結果、U4B株のパンゲノムはオープンであり、50個のコア遺伝子、6,921個の非必須遺伝子、および474個のユニーク遺伝子で構成されていることが示された。同定されたコア遺伝子セットは主にハウスキーピング機能や進化的安定性の維持に関連している一方、K. alainensisの非必須遺伝子セットは、砂漠環境における種子内エンドファイトとしての進化的分岐および適応に関連している。我々の知る限り、本研究は乾燥条件下でのエンドファイトとしての生活様式に寄与するK. alainensisのゲノム特性の理解に寄与する初の研究である。"
+  },
+  {
+    "id": "10.1111/1758-2229.70507",
+    "title": "Exploring the Diversity and Community Structure of the Testudines Faecal Mycobiome",
+    "abstract": "Faecal mycobiome of both omnivorous and herbivorous turtles harbour Neocallimastigomycota. Deterministic selection shaped community assembly in the host family Testudinidae, compared to a more stochastic process in other host families. Distinct community structure was driven by differences in identity of the Neocallimastigomycota when comparing Testudinidae to other host families.\n\nABSTRACT\nWe assessed fungal diversity in the gastrointestinal tract of the reptilian order Testudines (turtles and tortoises) using samples from 6 families, 19 genera and 27 species. A highly diverse community affiliated with 17 phyla and 157 orders was encountered, with four phyla (Neocallimastigomycota, Chytridiomycota, Ascomycota, and Basidiomycota) representing 89.13% of the community. Neocallimastigomycota was identified in all host families, with higher relative abundances in Testudinidae (40.18% ± 37.97%) compared to all other families combined (2.71% ± 4.04%). Neocallimastigomycota sequences were mostly affiliated with family Testudinimycetaceae in the host family Testudinidae and order Neocallimastigales in other host families. Chytridiomycota was identified in all host families but was more ubiquitous and abundant in Kinosternidiae (45.17% ± 34.12%) and exhibited a high level of variability across samples. Dikarya communities were highly diverse (108 orders identified) and exhibited a highly stochastic distribution pattern. Representatives of multiple yet‐uncultured phyla were identified, as well as eight novel orders in Chytridiomycota and Rozellomycota. Deterministic selection shaped community assembly in the host family Testudinidae. Distinct community structure was driven by differences in abundance and identity of the Neocallimastigomycota when comparing Testudinidae to other host families. Our results describe a diverse and dynamic gut fungal community shaped by the co‐occurrence of autochthonous and allochthonous members.\n\nFaecal mycobiome of both omnivorous and herbivorous turtles harbour Neocallimastigomycota. Deterministic selection shaped community assembly in the host family Testudinidae, compared to a more stochastic process in other host families. Distinct community structure was driven by differences in identity of the Neocallimastigomycota when comparing Testudinidae to other host families.\n\nABSTRACT\nWe assessed fungal diversity in the gastrointestinal tract of the reptilian order Testudines (turtles and tortoises) using samples from 6 families, 19 genera and 27 species. A highly diverse community affiliated with 17 phyla and 157 orders was encountered, with four phyla (Neocallimastigomycota, Chytridiomycota, Ascomycota, and Basidiomycota) representing 89.13% of the community. Neocallimastigomycota was identified in all host families, with higher relative abundances in Testudinidae (40.18% ± 37.97%) compared to all other families combined (2.71% ± 4.04%). Neocallimastigomycota sequences were mostly affiliated with family Testudinimycetaceae in the host family Testudinidae and order Neocallimastigales in other host families. Chytridiomycota was identified in all host families but was more ubiquitous and abundant in Kinosternidiae (45.17% ± 34.12%) and exhibited a high level of variability across samples. Dikarya communities were highly diverse (108 orders identified) and exhibited a highly stochastic distribution pattern. Representatives of multiple yet-uncultured phyla were identified, as well as eight novel orders in Chytridiomycota and Rozellomycota. Deterministic selection shaped community assembly in the host family Testudinidae. Distinct community structure was driven by differences in abundance and identity of the Neocallimastigomycota when comparing Testudinidae to other host families. Our results describe a diverse and dynamic gut fungal community shaped by the co-occurrence of autochthonous and allochthonous members.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70507",
+    "date": "2026-12-20",
+    "authors": "Taylor Mills, \nJulia M. Vinzelj, \nEmma R. Cook, \nEmma Mills, \nAlexander J. Rurik, \nJason W. Dallas, \nDonald M. Walker, \nPaul A. Stone, \nCameron D. Siler, \nMostafa S. Elshahed, \nNoha H. Youssef",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70507?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7532,
+    "collected_at": "2026-12-28T01:14:16.645661+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1111/1758-2229.70507"
+    ],
+    "translation": {
+      "title": {
+        "hash": "921e2f679a6776c8503c30c7b2df7456a43478ce22b2b6fc410397806d932114",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:40:30.499240+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "22273c407bf37ec4ca659b7028d3f224937c724d2e0466e485e23ed6bd233e55",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:40:30.499240+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "カメ目糞微生物叢の多様性と群集構造の解明",
+    "abstract_ja": "雑食性および草食性のカメ双方の糞便マイコバイオームにはNeocallimastigomycotaが生息している。宿主科であるリクガメ科（Testudinidae）では、他の宿主科におけるより確率的なプロセスと比較して、決定論的な選択が群集形成を規定していた。リクガメ科を他の宿主科と比較した場合、Neocallimastigomycotaの同定性の差異が、明確な群集構造をもたらした。\n\n要旨\n本研究では、6科、19属、27種のサンプルを用いて、爬虫綱リクガメ目（Testudines）の消化管内における真菌多様性を評価した。17門および157目に属する極めて多様な群集が認められ、そのうち4門（Neocallimastigomycota、Chytridiomycota、Ascomycota、Basidiomycota）が群集の89.13%を占めていた。Neocallimastigomycotaはすべての宿主科で同定され、他の全科を合わせた割合（2.71% ± 4.04%）と比較して、リクガメ科においてより高い相対存在量（40.18% ± 37.97%）を示した。Neocallimastigomycotaの配列は、宿主科リクガメ科では主にリクガメタケ科（Testudinimycetaceae）に、その他の宿主科ではネオカリマスティガス目（Neocallimastigales）に帰属していた。Chytridiomycotaはすべての宿主科で同定されたが、キノステルニディア科（Kinosternidiae）においてより普遍的かつ豊富に存在し（45.17% ± 34.12%）、サンプル間で大きな変動を示した。二核菌群集は極めて多様であり（108目が同定）、非常に確率的な分布パターンを示した。未培養の複数の門の代表種に加え、ChytridiomycotaおよびRozellomycotaにおいて8つの新規目が同定された。宿主科リクガメ科では、決定論的な選択が群集形成を規定していた。リクガメ科を他の宿主科と比較した場合、Neocallimastigomycotaの存在量および同定性の差異が、明確な群集構造をもたらした。本研究の結果は、在来種と外来種の共存によって形成された、多様で動的な腸内真菌群集を記述するものである。\n\n雑食性および草食性のカメ双方の糞便マイコバイオームにはNeocallimastigomycotaが生息している。宿主科であるリクガメ科では、他の宿主科におけるより確率的なプロセスと比較して、決定論的な選択が群集形成を規定していた。リクガメ科を他の宿主科と比較した場合、Neocallimastigomycotaの同定性の差異が、明確な群集構造をもたらした。\n\n要旨\n本研究では、6科、19属、27種のサンプルを用いて、爬虫綱リクガメ目（Testudines）の消化管内における真菌多様性を評価した。17門および157目に属する極めて多様な群集が認められ、そのうち4門（Neocallimastigomycota、Chytridiomycota、Ascomycota、Basidiomycota）が群集の89.13%を占めていた。Neocallimastigomycotaはすべての宿主科で同定され、他の全科を合わせた割合（2.71% ± 4.04%）と比較して、リクガメ科においてより高い相対存在量（40.18% ± 37.97%）を示した。Neocallimastigomycotaの配列は、宿主科リクガメ科では主にリクガメタケ科（Testudinimycetaceae）に、その他の宿主科ではネオカリマスティガス目（Neocallimastigales）に帰属していた。Chytridiomycotaはすべての宿主科で同定されたが、キノステルニディア科（Kinosternidiae）においてより普遍的かつ豊富に存在し（45.17% ± 34.12%）、サンプル間で大きな変動を示した。二核菌群集は極めて多様であり（108目が同定）、非常に確率的な分布パターンを示した。未培養の複数の門の代表種に加え、ChytridiomycotaおよびRozellomycotaにおいて8つの新規目が同定された。宿主科リクガメ科では、決定論的な選択が群集形成を規定していた。リクガメ科を他の宿主科と比較した場合、Neocallimastigomycotaの存在量および同定性の差異が、明確な群集構造をもたらした。本研究の結果は、在来種と外来種の共存によって形成された、多様で動的な腸内真菌群集を記述するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.17.774932",
+    "title": "Population-level analyses of clinical Coccidioides species from New Mexico causing coccidioidomycosis",
+    "abstract": "Coccidioidomycosis is an emerging fungal disease in the Southwestern United States, Mexico, and arid regions of South and Central America, yet genomic characterization of Coccidioides populations in traditionally low-endemic regions remains limited. Here, we sequenced and analyzed eight Coccidioides clinical isolates from New Mexico, providing the first genomic analysis of Coccidioides from the state. The majority of the isolates were identified as C. posadasii and clustered into the proposed Texas/New Mexico/Mexico/South America (TX/NM/MX/SA) clade. Principal component analysis and ancestry coefficient analysis (LEA package) of 81 C. posadasii isolates revealed genetic diversity among New Mexico isolates. Both MAT idiomorphs were represented among the New Mexico isolates, indicating the potential for sexual reproduction within the regional population. Notably, New Mexico isolates were genetically distinct from neighboring Arizona populations, suggesting that observed population structure may reflect historical dispersal and biogeographic processes that do not correspond simply to geographic proximity. One C. immitis isolate from the Four Corners region highlights the need for additional genomic sampling to determine whether C. immitis occurs regionally in New Mexico versus this isolate representing a travel-acquired infection. Together, these findings demonstrate substantial genetic diversity among New Mexico Coccidioides and suggest that historical dispersal patterns extend beyond modern geopolitical boundaries. Expanded genomic surveillance across low-endemic regions will be critical for resolving the historical and contemporary processes shaping Coccidioides population structure and distribution.",
+    "journal": "",
+    "doi": "10.64898/2026.12.17.774932",
+    "date": "2026-12-26",
+    "authors": "Salazar-Hamm, P. S., Guerra Tenorio, B., Mead, H. L., Romualdo Alarcao Bernardes, J. P., de Melo Teixeira, M., Natvig, D. O., Barker, B. M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774932v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7527,
+    "collected_at": "2026-12-28T01:14:16.645661+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.64898/2026.12.17.774932"
+    ],
+    "translation": {
+      "title": {
+        "hash": "33bae55c9e9f43e005a742a128c772f12b5d15c250bfeef276ff068b8f396386",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:40:30.499240+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "82c05ec5a1113c682b8ac270863a24df467164f94afc6ba45b1537d23503243e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:40:30.499240+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ニューメキシコ州におけるコクシジオイデス症の原因となる臨床的コクシジオイデス属菌の集団レベル解析",
+    "abstract_ja": "コクシジオイデス症は、米国南西部、メキシコ、および中南米の乾燥地域において新たに出現している真菌性疾患であるが、従来低流行地域におけるコクシジオイデス属菌集団のゲノム特性解析は依然として限られている。本研究では、ニューメキシコ州由来のコクシジオイデス属菌臨床分離株8株の配列決定および解析を行い、同州におけるコクシジオイデス属菌の初のゲノム解析を実施した。分離株の大部分はC. posadasiiと同定され、提唱されているテキサス/ニューメキシコ/メキシコ/南米（TX/NM/MX/SA）クレードにクラスターを形成した。81株のC. posadasii分離株に対する主成分分析および祖先係数分析（LEAパッケージ）により、ニューメキシコ州の分離株間に遺伝的多様性が認められた。ニューメキシコ州の分離株には両方のMAT二型が存在しており、地域集団内での有性生殖の可能性が示唆された。特筆すべきは、ニューメキシコ州の分離株が隣接するアリゾナ州の集団とは遺伝的に異なっていた点であり、これは観察された集団構造が、単なる地理的近接性に起因するものではなく、歴史的な拡散および生物地理学的プロセスを反映している可能性を示唆している。フォーコーナーズ地域由来のC. immitis分離株1株は、C. immitisがニューメキシコ州で地域的に発生しているのか、あるいは本分離株が渡航感染によるものなのかを判断するために、さらなるゲノムサンプリングが必要であることを浮き彫りにしている。以上の知見を総合すると、ニューメキシコ州のコクシジオイデス属菌間には相当な遺伝的多様性が存在し、歴史的な拡散パターンが現代の地政学的境界を越えて広がっていることが示唆される。低流行地域におけるゲノムサーベイランスの拡充は、コクシジオイデス属菌の集団構造と分布を形作る歴史的および現代的なプロセスを解明する上で極めて重要となるだろう。"
   }
 ];
