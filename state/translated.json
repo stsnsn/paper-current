@@ -459155,5 +459155,293 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "FORGE: 教育におけるオーケストレーション型ロールベース生成のためのフレームワーク",
     "abstract_ja": "要旨　高等教育における生成AI研究は、利用者としての学生に焦点を当ててきた一方で、教員がコース教材においてどのようにAIと連携するかについては十分に検討されてこなかった。こうした連携のためのフレームワークが存在しないため、ワークフローは場当たり的なままであり、教員間や成果物間でプロンプトの習慣が引き継がれることは稀である。本稿では、「教育におけるオーケストレーション型ロールベース生成フレームワーク（Framework for Orchestrated Role-based Generation in Education: FORGE）」を提案する。FORGEは、どのロールをオーケストレーションすべきか、教材が要件定義から生成、検証へと進む過程でそれらのロールがどのように変化するか、そして教材に応じてどのインタラクション・パラメータが変化するかを規定する。また、「読者（Reader）」「執筆者（Writer）」「批評家（Critic）」「オーケストレーター（Orchestrator）」という7つの次元と4つのロールを定義する。デザインサイエンス研究の下で開発され、分散認知およびシステムエンジニアリングのプロセスモデルに根ざしたFORGEは、学部レベルの情報システム工学の1コースにおいて、2つの回顧的ケーススタディ（収束型試験と発散型学期プロジェクト仕様）を通じて評価された。全142件の教員プロンプト（試験用95件、学期プロジェクト用47件）は、それぞれ何を求めているかとそのフレーミング、および判断を求めるか直接的な実行を求めるかという4つの指標に基づいて分類された。FORGEが「インタラクション・スタイル」と呼ぶこのフレーミングは、滅多に検討されることのないパラメータである。同一のアーキテクチャの下で、ケースによって異なる連携プロファイルが得られた。学期プロジェクトのプロンプトでは26\\%が判断を求め、23\\%が新規コンテンツを要求したのに対し、試験のプロンプトではそれぞれ4\\%と6\\%であった。いずれのケースにおいても、教員がAIを指示し、AIがそれに応答して質問を行った。両ケースから導き出された7つのガイドラインは、場当たり的な連携を、教員が記述し、次の成果物へと引き継げる実践へと変えるものである。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag924",
+    "title": "Correction to: Assessing citation integrity in biomedical publications: corpus annotation and NLP models",
+    "abstract": "This is a correction to: Maria Janina Sarol, Shufan Ming, Shruthan Radhakrishna, Degaulle Dai, Jodi Schneider, Halil Kilicoglu, Assessing citation integrity in biomedical publications: corpus annotation and NLP models, Bioinformatics, Volume 40, Issue 7, July 2024, btae420, https://doi.org/10.1093/bioinformatics/btae420",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag924",
+    "date": "2026-12-19",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/article/doi/10.1093/bioinformatics/btag924/9261338?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7528,
+    "collected_at": "2026-12-28T01:14:16.645661+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/3001.xml"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1093/bioinformatics/btag924"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7e2d7502a46e427d8545e80717a57332f4253d37e7f569edf1352a9fe353e0bf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:35:51.656639+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "7e39577b0773c07749696bbf9fc4700eab0eff94ebe174bfe4f191c334f04dce",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:35:51.656639+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "訂正：生物医学系論文における引用の整合性評価：コーパスアノテーションとNLPモデル",
+    "abstract_ja": "本稿は、Maria Janina Sarol, Shufan Ming, Shruthan Radhakrishna, Degaulle Dai, Jodi Schneider, Halil Kilicoglu, Assessing citation integrity in biomedical publications: corpus annotation and NLP models, Bioinformatics, Volume 40, Issue 7, July 2024, btae420, https://doi.org/10.1093/bioinformatics/btae420 の訂正である。"
+  },
+  {
+    "id": "10.1111/1758-2229.70500",
+    "title": "Genome Analysis of Kocuria alainensis sp. nov. Reveals Adaptation Strategies for a Seed Endophytic Lifestyle in Desert Environments",
+    "abstract": "A novel endophyte isolated from desert melon seeds in the United Arab Emirates was identified as Kocuria alainensis based on phenotypic, genomic and comparative analyses. Genomic characterization identified essential survival traits that plausibly facilitate adaptation to arid environments as a seed endophytic lifestyle.\n\nABSTRACT\nIn this study, a polyphasic approach was employed to assign taxonomy to the novel bacterium Kocuria alainensis strain U4B sp. nov., isolated from seeds of Citrullus colocynthis (desert melon) in the United Arab Emirates. The genome size of K. alainensis was determined to be 4.00 Mb with a G + C content of 72.83%, consistent with Kocuria genus members, which exhibit genome sizes ranging from 2.6 to 4.5 Mb and G + C content of 63% to 74%. Functional annotation of 3974 putative protein‐coding genes in strain U4B identified several genes linked to stress response, desiccation tolerance, nutrient acquisition, chemotaxis, adhesion and colonization, suggesting a genomic potential that may contribute to a seed endophytic lifestyle in desert conditions. Pan‐genome analysis indicates that the pan‐genome of strain U4B is open, comprising 50 core genes, 6921 dispensable genes and 474 unique genes. The identified core gene sets are primarily associated with housekeeping functions, maintaining evolutionary stability, whereas dispensable gene sets in K. alainensis are associated with evolutionary divergence and adaptation as seed endophytes in desert environments. To our knowledge, our study is the first to contribute to the understanding of the genomic features of K. alainensis contributing to an endophytic lifestyle under arid conditions.\n\nA novel endophyte isolated from desert melon seeds in the United Arab Emirates was identified as Kocuria alainensis based on phenotypic, genomic and comparative analyses. Genomic characterization identified essential survival traits that plausibly facilitate adaptation to arid environments as a seed endophytic lifestyle.\n\nABSTRACT\nIn this study, a polyphasic approach was employed to assign taxonomy to the novel bacterium Kocuria alainensis strain U4B sp. nov., isolated from seeds of Citrullus colocynthis (desert melon) in the United Arab Emirates. The genome size of K. alainensis was determined to be 4.00 Mb with a G + C content of 72.83%, consistent with Kocuria genus members, which exhibit genome sizes ranging from 2.6 to 4.5 Mb and G + C content of 63% to 74%. Functional annotation of 3974 putative protein-coding genes in strain U4B identified several genes linked to stress response, desiccation tolerance, nutrient acquisition, chemotaxis, adhesion and colonization, suggesting a genomic potential that may contribute to a seed endophytic lifestyle in desert conditions. Pan-genome analysis indicates that the pan-genome of strain U4B is open, comprising 50 core genes, 6921 dispensable genes and 474 unique genes. The identified core gene sets are primarily associated with housekeeping functions, maintaining evolutionary stability, whereas dispensable gene sets in K. alainensis are associated with evolutionary divergence and adaptation as seed endophytes in desert environments. To our knowledge, our study is the first to contribute to the understanding of the genomic features of K. alainensis contributing to an endophytic lifestyle under arid conditions.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70500",
+    "date": "2026-12-21",
+    "authors": "Beenish Sarfraz, \nVishnu Sukumari Nath, \nRekha Agrawal, \nYusra Al Dhaheri, \nAjay Kumar Mishra, \nKhaled Amiri",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70500?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacterium"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7529,
+    "collected_at": "2026-12-28T01:14:16.645661+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1111/1758-2229.70500"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e2f3f91f5d6430def75c4232ab52aa1e01ea8ee4cca46f64991844295e4dc814",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:35:51.656639+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9de245f49fcca5266947eb4ea7577f8a4fb1f3b26308aaab9b392653c2b1e58b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:35:51.656639+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Kocuria alainensis sp. nov. のゲノム解析から明らかになった砂漠環境における種子内生生活への適応戦略",
+    "abstract_ja": "アラブ首長国連邦のデザートメロン種子から単離された新規エンドファイトが、表現型解析、ゲノム解析および比較解析に基づき、Kocuria alainensisと同定された。ゲノム特性解析により、種子内エンドファイトとしての生活様式において、乾燥環境への適応を促進すると考えられる必須の生存形質が同定された。\n\n要旨\n本研究では、アラブ首長国連邦のCitrullus colocynthis（デザートメロン）の種子から単離された新規細菌Kocuria alainensis株U4B sp. nov.の分類学的位置付けを決定するため、多相的アプローチを採用した。K. alainensisのゲノムサイズは4.00 Mb、G + C含量は72.83%と決定され、これはゲノムサイズが2.6～4.5 Mb、G + C含量が63%～74%の範囲にあるKocuria属の菌株と一致していた。U4B株における3,974個の推定タンパク質符号化遺伝子の機能アノテーションにより、ストレス応答、乾燥耐性、栄養獲得、走化性、接着および定着に関連する複数の遺伝子が同定され、砂漠条件下における種子内エンドファイトとしての生活様式に寄与し得るゲノムポテンシャルが示唆された。パンゲノム解析の結果、U4B株のパンゲノムはオープンであり、50個のコア遺伝子、6,921個の非必須遺伝子、および474個のユニーク遺伝子で構成されていることが示された。同定されたコア遺伝子セットは主にハウスキーピング機能や進化的安定性の維持に関連している一方、K. alainensisの非必須遺伝子セットは、砂漠環境における種子内エンドファイトとしての進化的分岐および適応に関連している。我々の知る限り、本研究は乾燥条件下でのエンドファイトとしての生活様式に寄与するK. alainensisのゲノム特性の理解に寄与する初の研究である。\n\nアラブ首長国連邦のデザートメロン種子から単離された新規エンドファイトが、表現型解析、ゲノム解析および比較解析に基づき、Kocuria alainensisと同定された。ゲノム特性解析により、種子内エンドファイトとしての生活様式において、乾燥環境への適応を促進すると考えられる必須の生存形質が同定された。\n\n要旨\n本研究では、アラブ首長国連邦のCitrullus colocynthis（デザートメロン）の種子から単離された新規細菌Kocuria alainensis株U4B sp. nov.の分類学的位置付けを決定するため、多相的アプローチを採用した。K. alainensisのゲノムサイズは4.00 Mb、G + C含量は72.83%と決定され、これはゲノムサイズが2.6～4.5 Mb、G + C含量が63%～74%の範囲にあるKocuria属の菌株と一致していた。U4B株における3,974個の推定タンパク質符号化遺伝子の機能アノテーションにより、ストレス応答、乾燥耐性、栄養獲得、走化性、接着および定着に関連する複数の遺伝子が同定され、砂漠条件下における種子内エンドファイトとしての生活様式に寄与し得るゲノムポテンシャルが示唆された。パンゲノム解析の結果、U4B株のパンゲノムはオープンであり、50個のコア遺伝子、6,921個の非必須遺伝子、および474個のユニーク遺伝子で構成されていることが示された。同定されたコア遺伝子セットは主にハウスキーピング機能や進化的安定性の維持に関連している一方、K. alainensisの非必須遺伝子セットは、砂漠環境における種子内エンドファイトとしての進化的分岐および適応に関連している。我々の知る限り、本研究は乾燥条件下でのエンドファイトとしての生活様式に寄与するK. alainensisのゲノム特性の理解に寄与する初の研究である。"
+  },
+  {
+    "id": "10.1111/1758-2229.70498",
+    "title": "Effects of Sulphide on the Activity of the Ammonia‐Oxidizing Archaeon Nitrosopumilus maritimus SCM1",
+    "abstract": "We investigated how sulphide affects the activity of Nitrosopumilus maritimus SCM1. When oxygen was present, lower‐micromolar sulphide concentrations temporarily inhibited ammonia oxidation, resuming after sulphide depletion, whereas 90 μM completely inhibited activity. Under oxygen depletion with 20 μM sulphide, we found no evidence for NO‐dismutation.\n\nABSTRACT\nAmmonia‐oxidizing archaea (AOA) are frequently found in oxygen‐depleted marine environments with permanent or temporal presence of sulphide (HS−). However, it remains unexplored how sulphide affects the activity of AOA. We studied the capability of Nitrosopumilus maritimus SCM1 to oxidize ammonia when exposed to HS−. Ammonia oxidation resumed after sulphidic spikes in the lower micromolar range were depleted, albeit at reduced rates compared to the absence of HS−. However, 90 μM HS− completely inhibited ammonia oxidation. We found no evidence of nitric oxide (NO) dismutation under oxygen depletion in the presence of HS− (20 μM): the formation of O2, N2O, and N2 did not occur. All in all, we confirmed ammonia oxidation in N. maritimus SCM1 under oxic conditions after sulphiide additions, but no evidence of NO‐dismutation under sulphidic conditions. Our findings suggest that AOA can recover ammonia‐oxidation activity after oxygen re‐exposure in regions with periodic sulphide accumulation. However, in permanently sulphidic areas, ammonia oxidation recovery seems unlikely, as NO‐dismutation does not appear to be a viable mechanism.\n\nWe investigated how sulphide affects the activity of Nitrosopumilus maritimus SCM1. When oxygen was present, lower-micromolar sulphide concentrations temporarily inhibited ammonia oxidation, resuming after sulphide depletion, whereas 90 μM completely inhibited activity. Under oxygen depletion with 20 μM sulphide, we found no evidence for NO-dismutation.\n\nABSTRACT\nAmmonia-oxidizing archaea (AOA) are frequently found in oxygen-depleted marine environments with permanent or temporal presence of sulphide (HS−). However, it remains unexplored how sulphide affects the activity of AOA. We studied the capability of Nitrosopumilus maritimus SCM1 to oxidize ammonia when exposed to HS−. Ammonia oxidation resumed after sulphidic spikes in the lower micromolar range were depleted, albeit at reduced rates compared to the absence of HS−. However, 90 μM HS− completely inhibited ammonia oxidation. We found no evidence of nitric oxide (NO) dismutation under oxygen depletion in the presence of HS− (20 μM): the formation of O2, N2O, and N2 did not occur. All in all, we confirmed ammonia oxidation in N. maritimus SCM1 under oxic conditions after sulphiide additions, but no evidence of NO-dismutation under sulphidic conditions. Our findings suggest that AOA can recover ammonia-oxidation activity after oxygen re-exposure in regions with periodic sulphide accumulation. However, in permanently sulphidic areas, ammonia oxidation recovery seems unlikely, as NO-dismutation does not appear to be a viable mechanism.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70498",
+    "date": "2026-12-20",
+    "authors": "Paula García‐Otero, \nBeate Kraft",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70498?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Nitrosopumilus",
+        "archaea",
+        "archaeon"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7530,
+    "collected_at": "2026-12-28T01:14:16.645661+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1111/1758-2229.70498"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b728ac5288cd2e219f14fa381e1037709d8ea7aaad4ce95c10d880286ed005f9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:35:51.656639+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d7c1b5646c2898f36f2b5c89cc58bced0eaece70f20485a5778b6f63b4901b2e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:35:51.656639+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "硫化物がアンモニア酸化古細菌 Nitrosopumilus maritimus SCM1 の活性に及ぼす影響",
+    "abstract_ja": "硫化物がNitrosopumilus maritimus SCM1の活性に及ぼす影響を検討した。酸素存在下では、低マイクロモル濃度の硫化物がアンモニア酸化を一時的に抑制し、硫化物が枯渇した後に再開したが、90 μMでは活性が完全に抑制された。20 μMの硫化物存在下で酸素を枯渇させた条件では、NO脱離の証拠は認められなかった。\n\n要旨\nアンモニア酸化古細菌（AOA）は、硫化物（HS−）が恒常的または一時的に存在する酸素枯渇状態の海洋環境において頻繁に認められる。しかし、硫化物がAOAの活性にどのように影響するかについては未解明である。本研究では、Nitrosopumilus maritimus SCM1がHS−に曝露された際のアンモニア酸化能を検討した。低マイクロモル範囲の硫化物スパイクが枯渇した後、アンモニア酸化は再開したが、HS−不在時と比較してその速度は低下していた。しかし、90 μMのHS−はアンモニア酸化を完全に抑制した。HS−（20 μM）存在下で酸素を枯渇させた条件では、一酸化窒素（NO）脱離の証拠は認められず、O2、N2O、およびN2の生成は起こらなかった。総じて、硫化物添加後の好気的条件下においてN. maritimus SCM1のアンモニア酸化が確認されたが、硫化物存在条件下ではNO脱離の証拠は認められなかった。本知見は、周期的に硫化物が蓄積する領域において、AOAが酸素再曝露後にアンモニア酸化活性を回復し得ることを示唆している。しかし、恒常的に硫化物が存在する領域では、NO脱離が有効な機構ではないと考えられるため、アンモニア酸化の回復は考えにくい。\n\n硫化物がNitrosopumilus maritimus SCM1の活性に及ぼす影響を検討した。酸素存在下では、低マイクロモル濃度の硫化物がアンモニア酸化を一時的に抑制し、硫化物が枯渇した後に再開したが、90 μMでは活性が完全に抑制された。20 μMの硫化物存在下で酸素を枯渇させた条件では、NO脱離の証拠は認められなかった。\n\n要旨\nアンモニア酸化古細菌（AOA）は、硫化物（HS−）が恒常的または一時的に存在する酸素枯渇状態の海洋環境において頻繁に認められる。しかし、硫化物がAOAの活性にどのように影響するかについては未解明である。本研究では、Nitrosopumilus maritimus SCM1がHS−に曝露された際のアンモニア酸化能を検討した。低マイクロモル範囲の硫化物スパイクが枯渇した後、アンモニア酸化は再開したが、HS−不在時と比較してその速度は低下していた。しかし、90 μMのHS−はアンモニア酸化を完全に抑制した。HS−（20 μM）存在下で酸素を枯渇させた条件では、一酸化窒素（NO）脱離の証拠は認められず、O2、N2O、およびN2の生成は起こらなかった。総じて、硫化物添加後の好気的条件下においてN. maritimus SCM1のアンモニア酸化が確認されたが、硫化物存在条件下ではNO脱離の証拠は認められなかった。本知見は、周期的に硫化物が蓄積する領域において、AOAが酸素再曝露後にアンモニア酸化活性を回復し得ることを示唆している。しかし、恒常的に硫化物が存在する領域では、NO脱離が有効な機構ではないと考えられるため、アンモニア酸化の回復は考えにくい。"
+  },
+  {
+    "id": "10.1111/1758-2229.70499",
+    "title": "Mobile Oxazolidinone Resistance Genes and Putative Phage‐Associated ARGs in Integrated Poultry–Fish Farms of Bangladesh",
+    "abstract": "We analysed published shotgun metagenomes of pooled chicken gut, chicken droppings and pond sediment from integrated poultry–aquaculture farms in Bangladesh to examine how often antibiotic resistance genes (ARGs) are associated with viral sequences. After assembly, viral contigs were predicted with VirSorter2 and geNomad and quality‐checked with CheckV, and ARGs were annotated with explicit identity and coverage thresholds and quantified by normalised read mapping. Chicken droppings carried most of the normalised resistome, which was dominated by macrolide–lincosamide–streptogramin, aminoglycoside and tetracycline resistance genes, and mobile oxazolidinone resistance genes occurred in all compartments. Eighteen of 337 ARG loci lay on contigs predicted as viral by VirSorter2, mostly macrolide and tetracycline resistance genes; these putative associations were not supported by geNomad or CheckV, whereas 27% of ARG loci were on plasmid‐predicted contigs. The candidate associations and the phage‐rich droppings compartment provide targets for future virion‐based studies of phage‐mediated transfer.\n\nABSTRACT\nBacteriophages have been proposed as vehicles of antibiotic resistance genes (ARGs), but the evidence depends on how viral sequences and ARGs are identified. We reanalysed published shotgun metagenomes (BioProject PRJNA1165771) of pooled chicken gut, droppings and pond sediment from three integrated poultry–aquaculture farms in Jashore, Bangladesh, to estimate how often ARGs are associated with viral contigs. Each compartment was assembled separately, viral contigs were predicted with VirSorter2, CheckV and geNomad, and ARGs were annotated against MEGARes v3.00 at ≥ 90% identity and ≥ 80% reference coverage, excluding mutation‐dependent models. Read‐based abundance was normalised for gene length and sequencing depth. Droppings carried most of the normalised resistome (87.6%), followed by sediment (11.1%) and gut (1.3%). Macrolide–lincosamide–streptogramin, aminoglycoside and tetracycline resistance genes dominated all compartments, and mobile oxazolidinone resistance genes (cfr variants, optrA and poxtA) were detected at 94%–100% amino‐acid identity. Of 337 ARG loci on contigs ≥ 1 kb, 18 (5.3%) lay on VirSorter2 viral contigs, mainly macrolide and tetracycline genes; these were not supported by geNomad or CheckV and carried bacterial taxonomic signals, whereas 27.0% of loci lay on plasmid‐predicted contigs. Plasmids therefore appear the more prominent genetic context of ARGs here; the candidate ARG–virus associations warrant virion‐enriched and experimental follow‐up.\n\nWe analysed published shotgun metagenomes of pooled chicken gut, chicken droppings and pond sediment from integrated poultry–aquaculture farms in Bangladesh to examine how often antibiotic resistance genes (ARGs) are associated with viral sequences. After assembly, viral contigs were predicted with VirSorter2 and geNomad and quality-checked with CheckV, and ARGs were annotated with explicit identity and coverage thresholds and quantified by normalised read mapping. Chicken droppings carried most of the normalised resistome, which was dominated by macrolide–lincosamide–streptogramin, aminoglycoside and tetracycline resistance genes, and mobile oxazolidinone resistance genes occurred in all compartments. Eighteen of 337 ARG loci lay on contigs predicted as viral by VirSorter2, mostly macrolide and tetracycline resistance genes; these putative associations were not supported by geNomad or CheckV, whereas 27% of ARG loci were on plasmid-predicted contigs. The candidate associations and the phage-rich droppings compartment provide targets for future virion-based studies of phage-mediated transfer.\n\nABSTRACT\nBacteriophages have been proposed as vehicles of antibiotic resistance genes (ARGs), but the evidence depends on how viral sequences and ARGs are identified. We reanalysed published shotgun metagenomes (BioProject PRJNA1165771) of pooled chicken gut, droppings and pond sediment from three integrated poultry–aquaculture farms in Jashore, Bangladesh, to estimate how often ARGs are associated with viral contigs. Each compartment was assembled separately, viral contigs were predicted with VirSorter2, CheckV and geNomad, and ARGs were annotated against MEGARes v3.00 at ≥ 90% identity and ≥ 80% reference coverage, excluding mutation-dependent models. Read-based abundance was normalised for gene length and sequencing depth. Droppings carried most of the normalised resistome (87.6%), followed by sediment (11.1%) and gut (1.3%). Macrolide–lincosamide–streptogramin, aminoglycoside and tetracycline resistance genes dominated all compartments, and mobile oxazolidinone resistance genes (cfr variants, optrA and poxtA) were detected at 94%–100% amino-acid identity. Of 337 ARG loci on contigs ≥ 1 kb, 18 (5.3%) lay on VirSorter2 viral contigs, mainly macrolide and tetracycline genes; these were not supported by geNomad or CheckV and carried bacterial taxonomic signals, whereas 27.0% of loci lay on plasmid-predicted contigs. Plasmids therefore appear the more prominent genetic context of ARGs here; the candidate ARG–virus associations warrant virion-enriched and experimental follow-up.",
+    "journal": "Environmental Microbiology Reports",
+    "doi": "10.1111/1758-2229.70499",
+    "date": "2026-12-20",
+    "authors": "Samiran Das, \nS. M. Kador, \nTanay Chakrovarty, \nOvinu Kibria Islam, \nMd. Tanvir Islam",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1758-2229.70499?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "bacteriophages",
+        "metagenom",
+        "metagenomes",
+        "phage",
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "genom",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17582229/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7531,
+    "collected_at": "2026-12-28T01:14:16.645661+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17582229/most-recent"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1111/1758-2229.70499"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8315c0f5c62654d3a29d8d2df401910a726f566d9c0aff7cad3ac884146e2363",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:35:51.656639+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "39be91958f157e6f537817ab2b2585d61780399cbc94bdd852bf2f2c33f0bc17",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T01:35:51.656639+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "バングラデシュの統合型家禽・養魚場における可動性オキサゾリジノン耐性遺伝子および推定ファージ関連ARG",
+    "abstract_ja": "バングラデシュの統合型家禽・水産養殖農場から得られた鶏腸、鶏糞、および池底堆積物の既報のショットガンメタゲノムを解析し、抗生物質耐性遺伝子（ARG）がウイルス配列とどの程度の頻度で関連しているかを検討した。アセンブリ後、VirSorter2およびgeNomadを用いてウイルスコンティグを予測し、CheckVで品質チェックを行った。また、ARGには明示的な同一性およびカバレッジ閾値を用いてアノテーションを付与し、正規化リードマッピングにより定量化した。鶏糞には正規化レジストームの大部分が含まれており、その大部分をマクロライド系、リンコサミド系、ストレプトグラミン系、アミノグリコシド系、およびテトラサイクリン系の耐性遺伝子が占めていた。また、可動性オキサゾリジノン耐性遺伝子はすべてのコンパートメントで認められた。337箇所のARG遺伝子座のうち18箇所がVirSorter2によりウイルスと予測されたコンティグ上に位置しており、その多くはマクロライド系およびテトラサイクリン系の耐性遺伝子であった。これらの推定的な関連性はgeNomadやCheckVでは支持されなかった一方、ARG遺伝子座の27%はプラスミド予測コンティグ上に位置していた。これらの候補関連性およびファージに富む糞便コンパートメントは、今後のファージ媒介性伝播に関するビリオンベースの研究の標的となる。\n\n要旨\nバクテリオファージは抗生物質耐性遺伝子（ARG）の媒介体として提案されてきたが、その根拠はウイルス配列およびARGがどのように同定されるかに依存する。本研究では、バングラデシュのジャショールにある3つの統合型家禽・水産養殖農場から得られた鶏腸、鶏糞、および池底堆積物の既報のショットガンメタゲノム（BioProject PRJNA1165771）を再解析し、ARGがウイルスコンティグとどの程度の頻度で関連しているかを推定した。各コンパートメントを個別にアセンブルし、VirSorter2、CheckV、およびgeNomadを用いてウイルスコンティグを予測し、変異依存モデルを除外した上で、MEGARes v3.00を用いて同一性90%以上かつリファレンスカバレッジ80%以上でARGにアノテーションを付与した。リードベースの存在量は、遺伝子長およびシーケンシング深度で正規化した。正規化レジストームの大部分（87.6%）は鶏糞に含まれ、次いで堆積物（11.1%）、腸（1.3%）の順であった。マクロライド系、リンコサミド系、ストレプトグラミン系、アミノグリコシド系、およびテトラサイクリン系の耐性遺伝子がすべてのコンパートメントで支配的であり、可動性オキサゾリジノン耐性遺伝子（cfrバリアント、optrAおよびpoxtA）は94%～100%のアミノ酸同一性で検出された。1 kb以上のコンティグ上の337箇所のARG遺伝子座のうち、18箇所（5.3%）がVirSorter2のウイルスコンティグ上に位置しており、その多くはマクロライド系およびテトラサイクリン系の遺伝子であった。これらはgeNomadやCheckVでは支持されず、細菌分類学的シグナルを示していた。一方、遺伝子座の27.0%はプラスミド予測コンティグ上に位置していた。したがって、本研究においてプラスミドはARGのより顕著な遺伝的コンテキストであると考えられる。候補となるARG－ウイルス関連性については、ビリオン濃縮および実験的な追跡調査が必要である。\n\nバングラデシュの統合型家禽・水産養殖農場から得られた鶏腸、鶏糞、および池底堆積物の既報のショットガンメタゲノムを解析し、抗生物質耐性遺伝子（ARG）がウイルス配列とどの程度の頻度で関連しているかを検討した。アセンブリ後、VirSorter2およびgeNomadを用いてウイルスコンティグを予測し、CheckVで品質チェックを行った。また、ARGには明示的な同一性およびカバレッジ閾値を用いてアノテーションを付与し、正規化リードマッピングにより定量化した。鶏糞には正規化レジストームの大部分が含まれており、その大部分をマクロライド系、リンコサミド系、ストレプトグラミン系、アミノグリコシド系、およびテトラサイクリン系の耐性遺伝子が占めていた。また、可動性オキサゾリジノン耐性遺伝子（cfrバリアント、optrAおよびpoxtA）はすべてのコンパートメントで認められた。337箇所のARG遺伝子座のうち18箇所がVirSorter2によりウイルスと予測されたコンティグ上に位置しており、その多くはマクロライド系およびテトラサイクリン系の耐性遺伝子であった。これらの推定的な関連性はgeNomadやCheckVでは支持されず、一方でARG遺伝子座の27%はプラスミド予測コンティグ上に位置していた。これらの候補関連性およびファージに富む糞便コンパートメントは、今後のファージ媒介性伝播に関するビリオンベースの研究の標的となる。\n\n要旨\nバクテリオファージは抗生物質耐性遺伝子（ARG）の媒介体として提案されてきたが、その根拠はウイルス配列およびARGがどのように同定されるかに依存する。本研究では、バングラデシュのジャショールにある3つの統合型家禽・水産養殖農場から得られた鶏腸、鶏糞、および池底堆積物の既報のショットガンメタゲノム（BioProject PRJNA1165771）を再解析し、ARGがウイルスコンティグとどの程度の頻度で関連しているかを推定した。各コンパートメントを個別にアセンブルし、VirSorter2、CheckV、およびgeNomadを用いてウイルスコンティグを予測し、変異依存モデルを除外した上で、MEGARes v3.00を用いて同一性90%以上かつリファレンスカバレッジ80%以上でARGにアノテーションを付与した。リードベースの存在量は、遺伝子長およびシーケンシング深度で正規化した。正規化レジストームの大部分（87.6%）は鶏糞に含まれ、次いで堆積物（11.1%）、腸（1.3%）の順であった。マクロライド系、リンコサミド系、ストレプトグラミン系、アミノグリコシド系、およびテトラサイクリン系の耐性遺伝子がすべてのコンパートメントで支配的であり、可動性オキサゾリジノン耐性遺伝子（cfrバリアント、optrAおよびpoxtA）は94%～100%のアミノ酸同一性で検出された。1 kb以上のコンティグ上の337箇所のARG遺伝子座のうち、18箇所（5.3%）がVirSorter2のウイルスコンティグ上に位置しており、その多くはマクロライド系およびテトラサイクリン系の遺伝子であった。これらはgeNomadやCheckVでは支持されず、細菌分類学的シグナルを示していた。一方、遺伝子座の27.0%はプラスミド予測コンティグ上に位置していた。したがって、本研究においてプラスミドはARGのより顕著な遺伝的コンテキストであると考えられる。候補となるARG－ウイルス関連性については、ビリオン濃縮および実験的な追跡調査が必要である。"
   }
 ]
