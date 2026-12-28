@@ -460631,5 +460631,157 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "生成AIへの認知的オフロード：記憶・メタ認知・消費者意思決定に関する理論的枠組み",
     "abstract_ja": "生成人工知能（Gen-AI）が製品の検索、評価、選択を媒介するようになるにつれ、消費者の認知は人間とAIのシステム間に分散しつつある。この転換は、広告理論における、ほとんど検証されてこなかった前提――すなわち、説得は個々の消費者内部での認知的精緻化を通じて機能するという点――に疑問を投げかけるものである。認知心理学における認知オフローディングの研究に基づき、本稿では、消費者がいつ認知的作業をGen-AIに委ね、どのような結果が生じるのかを説明するための「CogOffload」フレームワークを構築する。7段階の委譲連続体によってオフローディングのレベル上昇をマッピングし、価値ベースの費用便益フレームワークを用いて、その前駆要因と、消費者がそれらをどのように評価するかを規定する調整要因を特定する。我々は、3つのアウトカム・クラスターを提案する。第一に、オフローディングはブランドや製品属性に関する記憶を弱める一方で、AIが生成した要約に関する記憶を強化する。第二に、メタ認知的な自尊心と意思決定への自信を増幅させ、AIによる過信を生じさせることで、さらなる情報探索を減少させる。第三に、意思決定の質への影響はAIの信頼性に依存する。AIが信頼できない場合、AIの推奨事項を検証することは認知的・感情的なコストを伴うが、損なわれた記憶を回復させ、増幅した自信を再調整させることができる。7つの命題と3つの長期的仮説により、これらの効果を消費者の自律性、能力の浸食、およびブランド・ロイヤルティへと拡張する。総じて、CogOffloadフレームワークは、Gen-AI時代における広告を、人間と人工知能の認知が分散したシステム内で機能するものとして位置づける。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.31234/osf.io/79fza",
+    "title": "Cognitive Offloading to Generative AI: A Theoretical Framework for Memory, Metacognition, and Consumer Decision-Making",
+    "abstract": "As generative artificial intelligence (Gen-AI) increasingly mediates product search, evaluation, and choice, consumer cognition is becoming distributed across human–AI systems. This shift challenges a largely unexamined assumption in advertising theory: that persuasion operates through cognitive elaboration within the individual consumer. Drawing on cognitive offloading research from cognitive psychology, we develop the CogOffload framework to explain when consumers delegate cognitive work to Gen-AI and what consequences follow. A seven-stage delegation continuum maps increasing levels of offloading, and a value-based cost-benefit framework identifies its antecedents and the moderators that shape how consumers weigh them. We propose three clusters of outcomes. First, offloading weakens memory for brands and product attributes while strengthening memory for AI-generated summaries. Second, it inflates metacognitive self-esteem and decision confidence, producing AI-induced overconfidence that reduces further information-seeking. Third, effects on decision quality depend on AI reliability: when AI is unreliable, verifying AI recommendations imposes cognitive and emotional costs but can restore impaired memory and recalibrate inflated confidence. Seven propositions and three long-term conjectures extend these effects to consumer autonomy, competence erosion, and brand loyalty. Together, the CogOffload framework positions advertising in the era of Gen-AI as operating within a distributed system of human and artificial cognition.",
+    "journal": "",
+    "doi": "10.31234/osf.io/79fza",
+    "date": "2026-11-06",
+    "authors": "Chen C, Hamilton K, Fisher JT.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1360648",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7543,
+    "collected_at": "2026-12-28T08:05:06.759395+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.31234/osf.io/79fza"
+    ],
+    "translation": {
+      "title": {
+        "hash": "483f6697f33225377c4cd1ba9d89109a24950faec2fa815d7e092338333b6492",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T08:42:58.043040+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "34d8e9dfc2c1a895be112ee6edf93f2c8488834f928c959e54d4669c766d5fae",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T08:42:58.043040+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "生成AIへの認知的オフロード：記憶・メタ認知・消費者意思決定に関する理論的枠組み",
+    "abstract_ja": "生成人工知能（Gen-AI）が製品の検索、評価、選択をますます媒介するようになるにつれ、消費者の認知は人間とAIのシステムに分散しつつある。この転換は、広告理論における、ほとんど検証されてこなかった前提――すなわち、説得は個々の消費者内部での認知的精緻化を通じて機能するという点――に疑問を投げかけるものである。認知心理学における認知オフローディングの研究に基づき、本稿では、消費者がいつ認知的作業をGen-AIに委ね、どのような結果が生じるのかを説明するための「CogOffload」フレームワークを構築する。7段階の委譲連続体によってオフローディングのレベル上昇をマッピングし、価値ベースの費用便益フレームワークによって、その前駆要因と、消費者がそれらをどのように評価するかを規定する調整要因を特定する。我々は、3つのアウトカム・クラスターを提案する。第一に、オフローディングはブランドや製品属性に関する記憶を弱める一方で、AIが生成した要約に関する記憶を強化する。第二に、メタ認知的な自尊心と意思決定への自信を増幅させ、AIによる過信を生じさせることで、さらなる情報探索を減少させる。第三に、意思決定の質への影響はAIの信頼性に依存する。AIが信頼できない場合、AIの推奨事項を検証することは認知的・感情的なコストを伴うが、損なわれた記憶を回復させ、増幅した自信を再調整させることができる。7つの命題と3つの長期的仮説により、これらの効果を消費者の自律性、能力の浸食、およびブランド・ロイヤルティへと拡張する。総じて、CogOffloadフレームワークは、Gen-AI時代における広告を、人間と人工知能の認知が分散したシステム内で機能するものとして位置づける。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11326779/v1",
+    "title": "Career Readiness through Generation Z Narratives: A Framework on Knowledge-to- Capability Translation",
+    "abstract": "Abstract  Management education faces increased pressure to prepare students for workplaces characterised by technological disruption, changing skill requirements, and heightened expectations of immediate job readiness. While existing research has examined Generation Z's employability, digital competencies, and expectations from higher education, less is known about how management students themselves perceive the process through which classroom knowledge becomes career-relevant capability. This study explores how Generation Z postgraduate management students conceptualise career readiness, identify perceived gaps between management education and workplace expectations, and describe the learning experiences they believe facilitate the transition from knowing to doing. Guided by an interpretivist paradigm, the study adopts a participatory netnographic design to explore how Generation Z postgraduate management students construct meanings of career readiness through online community interactions. Data is collected through student discussions, reflective posts, polls, and researcher-facilitated conversations within a dedicated digital community and analysed using reflexive thematic analysis. The study aims to develop a Knowledge-to-Capability Translation Framework that explains how students perceive the movement from conceptual learning to workplace readiness through experiential learning, digital competence, AI literacy, professional confidence, and capability development.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11326779/v1",
+    "date": "2026-11-06",
+    "authors": "V J, U P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1360455",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7544,
+    "collected_at": "2026-12-28T08:05:06.759395+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.21203/rs.3.rs-11326779/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a56adef95c33b7a01ce25bed2b225f5ca99987878439f7697c896e8954d2dd20",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T08:42:58.043040+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0192fead0c42330d6f780c51964e286b6d5f2be73e439423e056390b0b5d980b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T08:42:58.043040+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Z世代のナラティブを通じたキャリア準備：知識から能力への翻訳に関するフレームワーク",
+    "abstract_ja": "要旨　経営学教育は、技術的破壊、スキル要件の変化、および即戦力としての期待の高まりを特徴とする職場環境に学生を適応させるという、増大する圧力に直面している。既存の研究では、Z世代の就業能力、デジタルコンピテンシー、および高等教育への期待について検討されてきたが、経営学を学ぶ学生自身が、教室で得た知識がキャリアに直結する能力へと転換されるプロセスをどのように捉えているかについては、あまり知られていない。本研究では、Z世代の経営学大学院学生が、キャリア準備をどのように概念化しているかを探り、経営学教育と職場の期待との間に認識されているギャップを特定し、「知ること」から「実践すること」への移行を促進すると考える学習経験について記述する。解釈主義的パラダイムに基づき、本研究では参加型ネットノグラフィー・デザインを採用し、Z世代の経営学大学院学生がオンラインコミュニティでの相互作用を通じて、キャリア準備の意味をどのように構築しているかを探究する。データは、専用のデジタルコミュニティ内における学生同士のディスカッション、リフレクティブ・ポスト、アンケート、および研究者がファシリテートする対話を通じて収集され、リフレクシブなテーマ分析を用いて分析される。本研究は、体験学習、デジタルコンピテンシー、AIリテラシー、職業的自信、および能力開発を通じて、学生が概念的な学習から職場の準備へと移行する過程をどのように捉えているかを説明する「知識から能力への翻訳フレームワーク（Knowledge-to-Capability Translation Framework）」の開発を目指している。"
   }
 ]
