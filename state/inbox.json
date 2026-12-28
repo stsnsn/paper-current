@@ -687733,5 +687733,233 @@
     "related_dois": [
       "10.21203/rs.3.rs-11326779/v1"
     ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2037366",
+    "title": "LacLM governs lactose utilization in Lactiplantibacillus plantarum and influences host–microbiota interactions during sweet whey utilization",
+    "abstract": "Lactose metabolism by lactic acid bacteria is important for dairy fermentation and may influence interactions with the intestinal host. However, the relative contributions of the β-galactosidases LacLM and LacA to lactose utilization in Lactiplantibacillus plantarum remain incompletely defined. Here, the roles of LacLM and LacA in L. plantarum Ne2 were investigated using targeted gene deletion and plasmid-based complementation, β-galactosidase assays, carbohydrate-utilization profiling, transcriptomic analysis, and a murine colonization model. Deletion of lacLM markedly impaired growth on lactose and selected β-galactoside substrates and abolished detectable cellular β-galactosidase activity, whereas the ΔlacA mutant retained substantial activity and growth capacity. In mice, lacLM-deficient strains showed reduced fecal recovery and were associated with increased plasma fluorescein isothiocyanate (FITC)-dextran concentrations, indicating greater intestinal permeability, as well as altered circulating neutrophil gelatinase-associated lipocalin (NGAL) responses. Gut microbiota profiles differed among the bacterial genotype and dietary substrate groups, with weighted UniFrac PERMANOVA indicating an overall difference in microbial community composition (R2 = 0.485, P = 0.001). These findings identify LacLM as a major contributor to lactose utilization in L. plantarum Ne2. The animal findings reveal associations between bacterial genotype and dietary substrate and fecal recovery, intestinal permeability, circulating NGAL, and gut microbial community composition. However, they do not establish a direct metabolic mechanism linking LacLM activity to host or microbiota outcomes. Further metabolomic and mechanistic studies are needed to clarify the pathways underlying these associations.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2037366",
+    "date": "2026-12-28",
+    "authors": "Xinglin Zhang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2037366",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7545,
+    "collected_at": "2026-12-28T08:15:44.705380+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.3389/fmicb.2026.2037366"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1974362",
+    "title": "Treasure-hunt for novel antimicrobial peptides from metagenomes using AI and deep learning",
+    "abstract": "The increasing prevalence of antimicrobial resistance (AMR) has created an urgent need for novel antibiotics. Antimicrobial peptides (AMPs) have emerged as promising candidates due to their short length, broad-spectrum activity, multiple mechanisms of action, and slower development of resistance than conventional antibiotics. Artificial intelligence (AI) and deep learning (DL) now enable the mining of genomes and metagenomes, including smORF-encoded and cryptic peptides, at a previously unattainable scale, producing millions of predicted AMP candidates. Yet prediction is not “discovery” since most tools classify sequences as AMP-like, few quantify potency, and almost none address translational viability. In this Perspective, we argue that the central challenge is no longer generating candidates but trusting them. We distinguish four computational problems (prediction, activity assessment, translational drug discovery, and design) and show that current tools concentrate on the first. We then examine why reported performance often fails to hold on real metagenomes, including non-homology-controlled benchmarks, length- and structure-driven class imbalance, distribution shift between curated databases and metagenomic data, unreliable negative labels, and heterogeneous assay-derived labels. Finally, we outline a computational-experimental framework to turn predictions into clinically meaningful antibiotics.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1974362",
+    "date": "2026-12-28",
+    "authors": "Piyush Agrawal",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1974362",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomes",
+        "metagenomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7546,
+    "collected_at": "2026-12-28T08:15:44.705380+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.3389/fmicb.2026.1974362"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2057395",
+    "title": "Resistance to fluxapyroxad and pyraclostrobin in Botrytis cinerea isolates from greenhouse tomatoes in Hebei Province, China: target-site mutations, fitness trade-offs, and a possible salinity-linked compensatory role of the SdhB P225F mutation",
+    "abstract": "Resistance to succinate dehydrogenase inhibitor (SDHI) and quinone outside inhibitor (QoI) fungicides in Botrytis cinerea is an escalating concern in greenhouse tomato cultivation in Hebei Province, China, where secondary soil salinization may provide selective advantages to particular resistance mutations. This study evaluated resistance to fluxapyroxad and pyraclostrobin, identified target-site mutations and fitness costs, analyzed cross-resistance, and explored whether the SdhB P225F mutation is associated with a possible compensatory effect under salinity stress. Among 193 field isolates from seven regions (2024–2025), resistance frequencies were 94.8% to fluxapyroxad and 93.3% to pyraclostrobin, with 90.2% exhibiting dual resistance. Among 30 sequenced fluxapyroxad-resistant isolates, SdhB P225F (33.3%) and N230I (26.7%) were most frequent; all 30 pyraclostrobin-resistant isolates harbored cytb G143A. The cytb G143A single mutation incurred no significant fitness cost (CFI = 0.997), whereas single SdhB/SdhC mutations reduced CFI to 0.705–0.755 and multi-mutation genotypes to 0.531–0.607. Despite the lowest CFI under non-stress conditions (0.705), P225F isolates showed significantly reduced growth inhibition under 80 g·L−1 NaCl (osmotic stress) and, separately, under 200 μg·mL−1 Congo red (cell-wall stress), consistent across single- and multi-mutation backgrounds. Under NaCl stress, P225F isolates exhibited elevated BcSak1 and BcBos1 transcripts and increased intracellular glycerol accumulation. Cross-resistance assays showed that both SDHI- and QoI-resistant isolates remained sensitive to fludioxonil, pyrisoxazole and iprodione, with no consistent positive cross-resistance between the two phenotypes (fluxapyroxad and pyraclostrobin: r = 0.196, p = 0.422). These findings indicate that the SdhB P225F mutation is associated with enhanced salinity tolerance and suggest, but do not establish, a possible compensatory role under specific environmental stressors; rotation or combination strategies involving fludioxonil, pyrisoxazole, or iprodione warrant field validation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2057395",
+    "date": "2026-12-28",
+    "authors": "Jianjiang Zhao",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2057395",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7547,
+    "collected_at": "2026-12-28T08:15:44.705380+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.3389/fmicb.2026.2057395"
+    ]
+  },
+  {
+    "id": "10.3389/fmars.2026.2034788",
+    "title": "Genome-resolved metagenomics of the sea-surface microlayer reveals compositional variation in resistance gene homolog density",
+    "abstract": "In environmental bacteria, sequences that match curated antibiotic-resistance databases are often homologs of unknown function. Community-level counts of such sequences cannot separate how many taxa are present from how many homologs each genome carries. We therefore treated resistance gene homologs (RGHs) as a genomic trait and asked whether their density in marine bacteria is set more by host taxonomy or by the local environment. We recovered near-complete genomes of 371 genomic operational taxonomic units (gOTUs) from metagenomes of the North Sea, the Baltic Sea, and West Greenland. The homologs were distant from characterized references (median 58.4% amino-acid identity), but nearly all carried their expected protein domain. Gammaproteobacteria made up 23% of the gOTUs and carried 65% of the RGHs, and RGH density was structured by phylogeny (Pagel’s λ = 0.90) and conserved to about the family level, a depth that rested largely on clades of a single gOTU. After accounting for taxonomic class, Baltic Sea gOTUs carried 1.9 times as many RGHs per Mbp as North Sea gOTUs (95% CI 1.3–2.8), an excess carried almost entirely by Gammaproteobacteria. It was not significant when whole classes were resampled or only the 59 homologs close to characterized references were counted, and it fell from +113% to +64% when class composition was estimated from reads. Within the genera shared between regions, which held 18 of the 80 Baltic gOTUs, this excess was not detectable. It came largely from four RGH-dense Gammaproteobacteria genera found only in the Baltic Sea and abundant in a surface slick. Within regions, the North Sea microlayer and underlying water were equivalent in RGH density, by abundance (−0.1%) and per gOTU (−8.4%, interval reaching 86% of the margin), whereas deep-water communities off West Greenland and particle-associated communities in the North Sea were dominated by gOTUs with fewer RGHs. Because each gOTU has a fixed RGH density, differences in community RGH content within regions arose by design from which taxa were present, and the regional difference also followed lineage composition. Separating community assembly from environmental effects on such traits requires comparisons within lineages at the depth to which the trait is conserved.",
+    "journal": "Frontiers in Marine Science",
+    "doi": "10.3389/fmars.2026.2034788",
+    "date": "2026-12-28",
+    "authors": "Thomas Reinthaler",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.2034788",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "metagenom",
+        "metagenomes",
+        "metagenomics"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "assembly",
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenome",
+          "metagenomic",
+          "phylogen",
+          "phylogeny"
+        ],
+        "evolution": [
+          "phylogeny"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/marine-science/rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7548,
+    "collected_at": "2026-12-28T08:15:44.705380+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "https://www.frontiersin.org/journals/marine-science/rss"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.3389/fmars.2026.2034788"
+    ]
   }
 ]

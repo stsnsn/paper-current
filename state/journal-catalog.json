@@ -6199,6 +6199,13 @@
     ]
   },
   {
+    "name": "Journal of Intelligence",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "The Journal of international medical research",
     "scope": [
       "genomics",
@@ -8992,6 +8999,13 @@
   },
   {
     "name": "Physiological genomics",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Physiological measurement",
     "scope": [
       "genomics",
       "microbiology"
