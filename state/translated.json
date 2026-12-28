@@ -460336,5 +460336,300 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "AIと深層学習を用いたメタゲノムからの新規抗菌ペプチドの探索",
     "abstract_ja": "薬剤耐性（AMR）の蔓延が進む中、新規抗生物質への切実なニーズが生じている。抗菌ペプチド（AMP）は、全長が短く、広範な活性域を持ち、多様な作用機序を有し、さらに従来の抗生物質よりも耐性の獲得速度が遅いことから、有望な候補として注目されている。人工知能（AI）と深層学習（DL）により、smORF符号化ペプチドやクリプティックペプチドを含むゲノムおよびメタゲノムの解析が、従来では不可能だった規模で可能となり、数百万ものAMP候補が予測されている。しかし、ほとんどのツールが配列をAMP様として分類するに留まり、効力を定量化するものは少なく、トランスレーショナルな有用性に対処するものはほぼ皆無であるため、予測は「発見」とは言えない。本Perspectiveでは、中心的な課題はもはや候補の生成ではなく、それらを信頼することにあると論じる。我々は4つの計算上の課題（予測、活性評価、トランスレーショナル創薬、および設計）を区別し、現行のツールが前者に集中していることを示す。次いで、非相同性制御されていないベンチマーク、全長や構造に起因するクラス不均衡、キュレート済みデータベースとメタゲノムデータ間の分布シフト、信頼性の低いネガティブラベル、およびアッセイ由来の不均一なラベルなど、報告された性能が実際のメタゲノムにおいて維持されないことが多い理由を検討する。最後に、予測を臨床的に意義のある抗生物質へと転換するための計算・実験フレームワークの概要を述べる。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2057395",
+    "title": "Resistance to fluxapyroxad and pyraclostrobin in Botrytis cinerea isolates from greenhouse tomatoes in Hebei Province, China: target-site mutations, fitness trade-offs, and a possible salinity-linked compensatory role of the SdhB P225F mutation",
+    "abstract": "Resistance to succinate dehydrogenase inhibitor (SDHI) and quinone outside inhibitor (QoI) fungicides in Botrytis cinerea is an escalating concern in greenhouse tomato cultivation in Hebei Province, China, where secondary soil salinization may provide selective advantages to particular resistance mutations. This study evaluated resistance to fluxapyroxad and pyraclostrobin, identified target-site mutations and fitness costs, analyzed cross-resistance, and explored whether the SdhB P225F mutation is associated with a possible compensatory effect under salinity stress. Among 193 field isolates from seven regions (2024–2025), resistance frequencies were 94.8% to fluxapyroxad and 93.3% to pyraclostrobin, with 90.2% exhibiting dual resistance. Among 30 sequenced fluxapyroxad-resistant isolates, SdhB P225F (33.3%) and N230I (26.7%) were most frequent; all 30 pyraclostrobin-resistant isolates harbored cytb G143A. The cytb G143A single mutation incurred no significant fitness cost (CFI = 0.997), whereas single SdhB/SdhC mutations reduced CFI to 0.705–0.755 and multi-mutation genotypes to 0.531–0.607. Despite the lowest CFI under non-stress conditions (0.705), P225F isolates showed significantly reduced growth inhibition under 80 g·L−1 NaCl (osmotic stress) and, separately, under 200 μg·mL−1 Congo red (cell-wall stress), consistent across single- and multi-mutation backgrounds. Under NaCl stress, P225F isolates exhibited elevated BcSak1 and BcBos1 transcripts and increased intracellular glycerol accumulation. Cross-resistance assays showed that both SDHI- and QoI-resistant isolates remained sensitive to fludioxonil, pyrisoxazole and iprodione, with no consistent positive cross-resistance between the two phenotypes (fluxapyroxad and pyraclostrobin: r = 0.196, p = 0.422). These findings indicate that the SdhB P225F mutation is associated with enhanced salinity tolerance and suggest, but do not establish, a possible compensatory role under specific environmental stressors; rotation or combination strategies involving fludioxonil, pyrisoxazole, or iprodione warrant field validation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2057395",
+    "date": "2026-12-28",
+    "authors": "Jianjiang Zhao",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2057395",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7547,
+    "collected_at": "2026-12-28T08:15:44.705380+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.3389/fmicb.2026.2057395"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6a1dd9c620b0c41632f6b0fd39c0315eccd27e2f5ed46388a8ec32b7c555e730",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T08:40:15.991578+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "68b95972ff6945b51b128e4b8cbb2fb5f112651d9c42761c66da866ef3a7d4d7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T08:40:15.991578+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "中国河北省の温室トマト由来Botrytis cinerea分離株におけるfluxapyroxadおよびpyraclostrobinへの抵抗性：標的部位の変異、適応度のトレードオフ、およびSdhB P225F変異の塩類濃度に関連した補償的役割の可能性",
+    "abstract_ja": "中国河北省の温室トマト栽培において、Botrytis cinereaに対するサクシネート脱水素酵素阻害剤（SDHI）およびキノン系外阻害剤（QoI）系殺菌剤への抵抗性が懸念事項となっており、土壌の二次塩類化が特定の抵抗性変異に選択的優位性をもたらす可能性がある。本研究では、フルクサピロキサドおよびピラクロストロビンに対する抵抗性を評価し、標的部位の変異と適応度コストを同定し、交差抵抗性を解析するとともに、SdhB P225F変異が塩類ストレス下での代償効果に関連している可能性を検討した。7地域から得られた193株の圃場分離株（2024–2025年）において、抵抗性頻度はフルクサピロキサドに対して94.8%、ピラクロストロビンに対して93.3%であり、90.2%が二重抵抗性を示した。配列解析を行ったフルクサピロキサド抵抗性分離株30株のうち、SdhB P225F（33.3%）とN230I（26.7%）が最も頻度が高く、ピラクロストロビン抵抗性分離株30株すべてがcytb G143Aを保持していた。cytb G143Aの単一変異による適応度コスト（CFI = 0.997）は有意ではなかったが、SdhB/SdhCの単一変異ではCFIが0.705–0.755に、多変異遺伝子型では0.531–0.607に低下した。非ストレス条件下では最低のCFI（0.705）であったにもかかわらず、P225F分離株は80 g·L−1 NaCl（浸透圧ストレス）および別途200 μg·mL−1 コンゴレッド（細胞壁ストレス）下で成長阻害が有意に軽減しており、これは単一変異および多変異の背景の双方で一貫していた。NaClストレス下において、P225F分離株はBcSak1およびBcBos1の転写産物の増加と、細胞内グリセロール蓄積の増大を示した。交差抵抗性試験の結果、SDHI抵抗性およびQoI抵抗性の両分離株はフルジオキソニル、ピリゾキサゾール、およびイプロジオンに対して感受性を維持しており、2つの表現型間で一貫した正の交差抵抗性は認められなかった（フルクサピロキサドとピラクロストロビン：r = 0.196, p = 0.422）。これらの知見は、SdhB P225F変異が塩類耐性の向上に関連していることを示しており、特定の環境ストレス下での代償的な役割の可能性を示唆するが、確定的なものではない。フルジオキソニル、ピリゾキサゾール、またはイプロジオンを用いた輪作または併用戦略については、圃場での検証が必要である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11219594/v1",
+    "title": "Extracting the anyon charge from shot noise in complex fractional quantum Hall edges",
+    "abstract": "Abstract  Shot-noise measurements with a quantum point contact provide a direct probe of the quasiparticle charge in Laughlin fractional quantum Hall (FQH) states. However, the interpretation of such measurements becomes more subtle for multichannel edges, where the point-contact tunneling noise coexists with noise generated by intermode equilibration and heating. We develop a general framework that incorporates both these contributions and apply it to the paradigmatic $\\nu=2/3$ FQH edge. We derive expressions for the drain auto- and cross-correlations in a four-terminal QPC geometry and show that equilibration-induced heating affects the auto- and cross-correlations in parametrically different way than the intrinsic partition noise. This distinction permits us to propose a specific combination of the two correlations which strongly suppresses the heating contribution and fully recovers the tunneling quasiparticle charge. Our results thereby provide a systematic framework for interpreting shot-noise measurements in complex FQH edges and can be further extended to more general counterpropagating edge structures.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11219594/v1",
+    "date": "2026-11-09",
+    "authors": "Jinhong P, Spånslätt C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1361796",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7535,
+    "collected_at": "2026-12-28T08:05:06.759395+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.21203/rs.3.rs-11219594/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "63f8db1a5e4961ab0acd5038f58220ed1f88187755085f3c8850417c444f36c5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T08:40:15.991578+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d5127e6f96de0d1c2e1e4610ec9f53d88a56ecd91ad8d18863070c0bb502d2a0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T08:40:15.991578+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "複雑な分数量子ホールエッジにおけるショットノイズからのエニオン電荷の抽出",
+    "abstract_ja": "要旨  量子点接触を用いたショットノイズ測定は、ラフリン分数量子ホール（FQH）状態における準粒子電荷の直接的なプローブとなる。しかし、点接触トンネルノイズがモード間平衡化および加熱によって生じるノイズと共存する多チャネルエッジにおいては、こうした測定の解釈はより複雑になる。本研究では、これら双方の寄与を組み込んだ汎用的な枠組みを構築し、それを典型的な$\\nu=2/3$ FQHエッジに適用する。4端子QPC構造におけるドレインの自己相関および相互相関の式を導出し、平衡化誘起加熱が、固有の分配ノイズとは異なるパラメトリックな方法で自己相関および相互相関に影響を及ぼすことを示す。この相違により、加熱の寄与を強く抑制し、トンネル準粒子電荷を完全に復元する、これら2つの相関の特定の組み合わせを提案することが可能となる。以上の結果は、複雑なFQHエッジにおけるショットノイズ測定を解釈するための体系的な枠組みを提供するものであり、さらに一般的な逆伝搬エッジ構造へと拡張することが可能である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.20944/preprints202611.0784.v1",
+    "title": "Six Colors for Generalized Sierpiński Graphs Over C5 and a Sharp Classification of Path Products",
+    "abstract": "We prove that the packing chromatic number of the generalized Sierpiński graph over the five-cycle is six in every dimension at least two. Together with the known values for the other cycle bases of length at least four, this completes their classification. Two explicit 125-vertex templates and twenty oriented profile states provide the construction. Each state admits two independently selectable productions, yielding at least 20 · 2^((5^(n−3)−1)/4) optimal labelled colorings in dimension n ≥ 3; their normalized base-two logarithmic count has a limit of at least 1/500. For Sierpiński path products, we determine the maximum packing chromatic number throughout the previously unresolved range m ≥ 12, n ≥ 3: it is seven exactly when m ≥ 20, n ≥ 5, and six otherwise. The proof gives two sharp structural guarantees for trees with at most two pendant paths at each spine vertex: nineteen spine vertices, or sixteen vertices bearing two arms of length at least two, suffice for six colors. Explicit examples show both guarantees are sharp. The finite computations have standalone certificates; the unbounded claims follow from the stated constructions, closure arguments, and induction.",
+    "journal": "",
+    "doi": "10.20944/preprints202611.0784.v1",
+    "date": "2026-11-09",
+    "authors": "Xu X.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1361467",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "classification",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "classification",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7536,
+    "collected_at": "2026-12-28T08:05:06.759395+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.20944/preprints202611.0784.v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "86bf0a237ed1ff0a1bf5e5f50ef18064cf738f77e872285d6600bfc12c805a84",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T08:40:15.991578+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3a0a333b5f7b8b00fd3d53e25b40f5b96e2c939b28840d824dc4d93bc8fec3e7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T08:40:15.991578+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "C5上の一般化シェルピンスキーグラフにおける6色とパス積の鋭い分類",
+    "abstract_ja": "5-サイクル上の一般化シエルピニスキグラフのパッキング彩色数が、少なくとも2つの次元において6であることを証明する。長さ4以上の他のサイクル基底について既知の値と合わせることで、これらの分類が完了する。2つの明示的な125頂点テンプレートと20個の有向プロファイル状態を用いて構成を行う。各状態は独立して選択可能な2つの生成を許容し、これにより次元 n ≥ 3 において少なくとも 20 · 2^((5^(n−3)−1)/4) 通りの最適ラベル付き彩色が得られる。これらの正規化された2進対数カウントの極限は少なくとも 1/500 となる。シエルピニスキパス積については、これまで未解決であった範囲 m ≥ 12, n ≥ 3 全体にわたって最大パッキング彩色数を決定する。m ≥ 20, n ≥ 5 のときちょうど7であり、それ以外の場合は6となる。この証明により、各スパイン頂点に高々2本のペンダントパスを持つ木に対して、2つの鋭い構造的保証が得られる。19個のスパイン頂点、あるいは長さ2以上の腕を2本持つ16個の頂点があれば、6色で十分である。明示的な例により、両保証が鋭いことが示される。有限計算については独立した証明があり、非有界な主張は、述べた構成、閉包論法、および帰納法から導かれる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.31234/osf.io/79fza_v2",
+    "title": "Cognitive Offloading to Generative AI: A Theoretical Framework for Memory, Metacognition, and Consumer Decision-Making",
+    "abstract": "As generative artificial intelligence (Gen-AI) increasingly mediates product search, evaluation, and choice, consumer cognition is becoming distributed across human–AI systems. This shift challenges a largely unexamined assumption in advertising theory: that persuasion operates through cognitive elaboration within the individual consumer. Drawing on cognitive offloading research from cognitive psychology, we develop the CogOffload framework to explain when consumers delegate cognitive work to Gen-AI and what consequences follow. A seven-stage delegation continuum maps increasing levels of offloading, and a value-based cost-benefit framework identifies its antecedents and the moderators that shape how consumers weigh them. We propose three clusters of outcomes. First, offloading weakens memory for brands and product attributes while strengthening memory for AI-generated summaries. Second, it inflates metacognitive self-esteem and decision confidence, producing AI-induced overconfidence that reduces further information-seeking. Third, effects on decision quality depend on AI reliability: when AI is unreliable, verifying AI recommendations imposes cognitive and emotional costs but can restore impaired memory and recalibrate inflated confidence. Seven propositions and three long-term conjectures extend these effects to consumer autonomy, competence erosion, and brand loyalty. Together, the CogOffload framework positions advertising in the era of Gen-AI as operating within a distributed system of human and artificial cognition.",
+    "journal": "",
+    "doi": "10.31234/osf.io/79fza_v2",
+    "date": "2026-11-06",
+    "authors": "Chen C, Hamilton K, Fisher JT.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1360649",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7542,
+    "collected_at": "2026-12-28T08:05:06.759395+00:00",
+    "collected_date": "2026-12-28",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.31234/osf.io/79fza_v2"
+    ],
+    "translation": {
+      "title": {
+        "hash": "483f6697f33225377c4cd1ba9d89109a24950faec2fa815d7e092338333b6492",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T08:40:15.991578+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "34d8e9dfc2c1a895be112ee6edf93f2c8488834f928c959e54d4669c766d5fae",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T08:40:15.991578+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "生成AIへの認知的オフロード：記憶・メタ認知・消費者意思決定に関する理論的枠組み",
+    "abstract_ja": "生成人工知能（Gen-AI）が製品の検索、評価、選択を媒介するようになるにつれ、消費者の認知は人間とAIのシステム間に分散しつつある。この転換は、広告理論における、ほとんど検証されてこなかった前提――すなわち、説得は個々の消費者内部での認知的精緻化を通じて機能するという点――に疑問を投げかけるものである。認知心理学における認知オフローディングの研究に基づき、本稿では、消費者がいつ認知的作業をGen-AIに委ね、どのような結果が生じるのかを説明するための「CogOffload」フレームワークを構築する。7段階の委譲連続体によってオフローディングのレベル上昇をマッピングし、価値ベースの費用便益フレームワークを用いて、その前駆要因と、消費者がそれらをどのように評価するかを規定する調整要因を特定する。我々は、3つのアウトカム・クラスターを提案する。第一に、オフローディングはブランドや製品属性に関する記憶を弱める一方で、AIが生成した要約に関する記憶を強化する。第二に、メタ認知的な自尊心と意思決定への自信を増幅させ、AIによる過信を生じさせることで、さらなる情報探索を減少させる。第三に、意思決定の質への影響はAIの信頼性に依存する。AIが信頼できない場合、AIの推奨事項を検証することは認知的・感情的なコストを伴うが、損なわれた記憶を回復させ、増幅した自信を再調整させることができる。7つの命題と3つの長期的仮説により、これらの効果を消費者の自律性、能力の浸食、およびブランド・ロイヤルティへと拡張する。総じて、CogOffloadフレームワークは、Gen-AI時代における広告を、人間と人工知能の認知が分散したシステム内で機能するものとして位置づける。"
   }
 ]
