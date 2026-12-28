@@ -459323,5 +459323,301 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "Z世代のナラティブを通じたキャリア準備：知識から能力への翻訳に関するフレームワーク",
     "abstract_ja": "要旨　経営学教育は、技術的破壊、スキル要件の変化、および即戦力としての期待の高まりを特徴とする職場環境に学生を適応させるという、増大する圧力に直面している。既存の研究では、Z世代の就業能力、デジタルコンピテンシー、および高等教育への期待について検討されてきたが、経営学を学ぶ学生自身が、教室で得た知識がキャリアに直結する能力へと転換されるプロセスをどのように捉えているかについては、あまり知られていない。本研究では、Z世代の経営学大学院学生が、キャリア準備をどのように概念化しているかを探り、経営学教育と職場の期待との間に認識されているギャップを特定し、「知ること」から「実践すること」への移行を促進すると考える学習経験について記述する。解釈主義的パラダイムに基づき、本研究では参加型ネットノグラフィー・デザインを採用し、Z世代の経営学大学院学生がオンラインコミュニティでの相互作用を通じて、キャリア準備の意味をどのように構築しているかを探究する。データは、専用のデジタルコミュニティ内における学生同士のディスカッション、リフレクティブ・ポスト、アンケート、および研究者がファシリテートする対話を通じて収集され、リフレクシブなテーマ分析を用いて分析される。本研究は、体験学習、デジタルコンピテンシー、AIリテラシー、職業的自信、および能力開発を通じて、学生が概念的な学習から職場の準備へと移行する過程をどのように捉えているかを説明する「知識から能力への翻訳フレームワーク（Knowledge-to-Capability Translation Framework）」の開発を目指している。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag967",
+    "title": "SEMGC: Structural enhancement with multi-group consistency for spatial transcriptomics",
+    "abstract": "AbstractMotivationSpatial transcriptomics enables the characterization of gene expression within its spatial context, providing insights into tissue organization and cellular interactions. However, accurate spatial domain identification remains challenging, particularly for low-resolution, spot-based data, where fixed spatial neighborhoods and expression similarity may be insufficient to resolve fine-grained tissue structures.ResultsWe develop SEMGC (Structural Enhancement with Multi-Group Consistency), a novel spatial domain identification framework for alleviating the influence of low-resolution in spatial transcriptomics. SEMGC first designs structural position enhancement module to refine spatial neighborhoods and incorporating complementary spectral position embeddings. Second, SEMGC designs multi-group space consistency module to learn feature consistency from multiple group spaces via mutual information restriction. Extensive experiments on several datasets show that SEMGC consistently improves spatial clustering accuracy, proving its effectiveness from the perspective of the UMAP visualization, trajectory inference. Moreover, SEMGC provides molecular and functional evidence supporting the biological plausibility via the marker gene localization and GO enrichment analysis. Furthermore, SEMGC supports biological interpretation by linking ligand–receptor pairs to cell-cell communication signals as well as spatially coherent activity in domain-associated transcriptional programs.Availability and implementationCode and datasets are released at https://zenodo.org/records/19160669.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag967",
+    "date": "2026-12-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag967/9288158?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7561,
+    "collected_at": "2026-12-28T19:10:41.290899+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1093/bioinformatics/btag967"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4386f300730a4151df75d715f6741363778e0b12cb5cdb036d6931345934b87f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T19:33:09.924736+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "696d1b442079f285bcadc4dc97fa979acb7b037f6eb004de7fc01bd1760989dd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T19:33:09.924736+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "SEMGC: 空間トランスクリプトミクスのためのマルチグループ一貫性による構造的強化",
+    "abstract_ja": "要旨動機空間トランスクリプトミクスは、空間的コンテキストにおける遺伝子発現の特性解析を可能にし、組織構造や細胞間相互作用に関する知見を提供する。しかし、正確な空間ドメイン同定は依然として困難であり、特に低解像度のスポットベースデータにおいては、固定された空間近傍や発現類似性だけでは微細な組織構造を解明するには不十分な場合がある。結果我々は、空間トランスクリプトミクスにおける低解像度の影響を軽減するための新たな空間ドメイン同定フレームワークであるSEMGC（Structural Enhancement with Multi-Group Consistency）を開発した。SEMGCでは、まず空間近傍を精緻化するための構造位置強調モジュールを設計し、相補的なスペクトル位置埋め込みを組み込んだ。次に、相互情報量制約を通じて複数のグループ空間から特徴量の一貫性を学習するマルチグループ空間一貫性モジュールを設計した。複数のデータセットを用いた広範な実験により、SEMGCが空間クラスタリングの精度を一貫して向上させることが示され、UMAP可視化やトラジェクトリ推論の観点からその有効性が実証された。さらに、SEMGCはマーカー遺伝子の局在解析およびGOエンリッチメント解析を通じて、生物学的な妥当性を裏付ける分子的・機能的な根拠を提供する。加えて、SEMGCはリガンド-受容体ペアを細胞間コミュニケーションシグナルや、ドメイン関連転写プログラムにおける空間的に一貫した活性に結びつけることで、生物学的解釈を支援する。利用可能性と実装コードおよびデータセットは https://zenodo.org/records/19160669 で公開されている。"
+  },
+  {
+    "id": "10.1111/1462-2920.70529",
+    "title": "Taxonomic Characterisation of High Arctic Biocrust Microalgae: A Comparison of Methods and Reference Databases",
+    "abstract": "Metagenomics, metatranscriptomics, microscopy and marker‐gene sequencing were used to characterise High Arctic biocrust microalgae. Higher‐level taxonomic patterns were consistent across databases, whereas genus‐level assignments differed, with reference database explaining more variation in cyanobacterial taxonomic composition than dataset type. Isolated strains partly corroborated omics‐based assignments and provided reference sequences for taxonomic annotation.\n\nABSTRACT\nMicroalgae, including cyanobacteria and eukaryotic microalgae, are important components of Arctic biological soil crusts. Reliable taxonomic characterisation is essential for studying their diversity and distribution, yet direct comparisons of available methods for High Arctic biocrust microalgae remain limited. Here, we compared three approaches for the taxonomic characterisation of High Arctic biocrust microalgae: culture‐based identification (microscopy and marker‐gene sequencing), metagenomics and metatranscriptomics, using the SILVA, RefSeq and Greengenes2 databases. All methods were applied to the same biocrust samples from Svalbard. We compared taxonomic composition, relative read abundance and alpha diversity across datasets. In total, 151 genera representing 13 classes were detected. Metatranscriptomics recovered more genera than metagenomics. For cyanobacteria, differences among reference databases exceeded those between datasets, whereas for eukaryotic microalgae only differences between datasets could be assessed. SILVA was the only database that recovered both cyanobacteria and eukaryotic microalgae, whereas RefSeq and Greengenes2 recovered only cyanobacteria. Despite differences in genus richness and taxonomic composition, the taxonomic groups with the highest relative read abundance were recovered consistently across datasets. The suitability of methods and reference databases depended on the target taxonomic group and the required taxonomic resolution. These findings provide practical guidance for future taxonomic studies of Arctic biocrust microalgae.\n\nMetagenomics, metatranscriptomics, microscopy and marker-gene sequencing were used to characterise High Arctic biocrust microalgae. Higher-level taxonomic patterns were consistent across databases, whereas genus-level assignments differed, with reference database explaining more variation in cyanobacterial taxonomic composition than dataset type. Isolated strains partly corroborated omics-based assignments and provided reference sequences for taxonomic annotation.\n\nABSTRACT\nMicroalgae, including cyanobacteria and eukaryotic microalgae, are important components of Arctic biological soil crusts. Reliable taxonomic characterisation is essential for studying their diversity and distribution, yet direct comparisons of available methods for High Arctic biocrust microalgae remain limited. Here, we compared three approaches for the taxonomic characterisation of High Arctic biocrust microalgae: culture-based identification (microscopy and marker-gene sequencing), metagenomics and metatranscriptomics, using the SILVA, RefSeq and Greengenes2 databases. All methods were applied to the same biocrust samples from Svalbard. We compared taxonomic composition, relative read abundance and alpha diversity across datasets. In total, 151 genera representing 13 classes were detected. Metatranscriptomics recovered more genera than metagenomics. For cyanobacteria, differences among reference databases exceeded those between datasets, whereas for eukaryotic microalgae only differences between datasets could be assessed. SILVA was the only database that recovered both cyanobacteria and eukaryotic microalgae, whereas RefSeq and Greengenes2 recovered only cyanobacteria. Despite differences in genus richness and taxonomic composition, the taxonomic groups with the highest relative read abundance were recovered consistently across datasets. The suitability of methods and reference databases depended on the target taxonomic group and the required taxonomic resolution. These findings provide practical guidance for future taxonomic studies of Arctic biocrust microalgae.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70529",
+    "date": "2026-12-28",
+    "authors": "Oleksandr Bren, \nAnastasiia Kolomiiets, \nPavel Přibyl, \nEkaterina Pushkareva, \nLenka Procházková, \nJosef Elster, \nBurkhard Becker",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70529?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "cyanobacteria",
+        "cyanobacterial",
+        "metagenom",
+        "metagenomics",
+        "metatranscriptom",
+        "metatranscriptomics",
+        "microalgae"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7565,
+    "collected_at": "2026-12-28T19:10:41.290899+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1111/1462-2920.70529"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7fe82ad8488422e221fd5c915ebd0cc8cb4980f7fcd9ad09714156ebe36dcaa6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T19:33:09.924736+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "fed6816a1c2403839710421fb8e57a5f241c68532b48cdfc00bb72b7f0782f29",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T19:33:09.924736+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "高北極域バイオクラスト微細藻類の分類学的特性評価：手法および参照データベースの比較",
+    "abstract_ja": "メタゲノミクス、メタトランスクリプトミクス、顕微鏡観察、およびマーカー遺伝子シーケンシングを用いて、高北極圏の生物地殻微細藻類の特性解析を行った。高次分類パターンはデータベース間で一貫していたが、属レベルの割り当てには差異が認められ、参照データベースがデータセットの種類よりもシアノバクテリアの分類組成における変動をより多く説明していた。単離株はオミクスに基づく割り当てを部分的に裏付け、分類学的アノテーションのためのリファレンス配列を提供した。\n\n要旨\nシアノバクテリアや真核微細藻類を含む微細藻類は、北極圏の生物土壌地殻の重要な構成要素である。その多様性と分布を研究するには信頼性の高い分類学的特性解析が不可欠であるが、高北極圏の生物地殻微細藻類に対して利用可能な手法の直接的な比較は依然として限られている。本研究では、SILVA、RefSeq、およびGreengenes2データベースを用い、高北極圏の生物地殻微細藻類の分類学的特性解析における3つのアプローチ（培養に基づく同定法（顕微鏡観察およびマーカー遺伝子シーケンシング）、メタゲノミクス、およびメタトランスクリプトミクス）を比較した。すべての手法をスヴァールバル諸島の同一の生物地殻サンプルに適用した。データセット間で分類組成、相対リード量、およびアルファ多様性を比較した。合計で、13綱を代表する151属が検出された。メタトランスクリプトミクスはメタゲノミクスよりも多くの属を検出した。シアノバクテリアについては、参照データベース間の差異がデータセット間の差異を上回ったが、真核微細藻類についてはデータセット間の差異のみが評価可能であった。SILVAはシアノバクテリアと真核微細藻類の両方を検出できた唯一のデータベースであり、RefSeqおよびGreengenes2はシアノバクテリアのみを検出した。属の豊富さと分類組成に差異があったものの、相対リード量が最も高い分類群は、データセット間で一貫して検出された。手法および参照データベースの適切性は、対象とする分類群および必要とされる分類解像度に依存した。これらの知見は、今後の北極圏生物地殻微細藻類の分類学的研究に実用的な指針を提供するものである。\n\nメタゲノミクス、メタトランスクリプトミクス、顕微鏡観察、およびマーカー遺伝子シーケンシングを用いて、高北極圏の生物地殻微細藻類の特性解析を行った。高次分類パターンはデータベース間で一貫していたが、属レベルの割り当てには差異が認められ、参照データベースがデータセットの種類よりもシアノバクテリアの分類組成における変動をより多く説明していた。単離株はオミクスに基づく割り当てを部分的に裏付け、分類学的アノテーションのためのリファレンス配列を提供した。\n\n要旨\nシアノバクテリアや真核微細藻類を含む微細藻類は、北極圏の生物土壌地殻の重要な構成要素である。その多様性と分布を研究するには信頼性の高い分類学的特性解析が不可欠であるが、高北極圏の生物地殻微細藻類に対して利用可能な手法の直接的な比較は依然として限られている。本研究では、SILVA、RefSeq、およびGreengenes2データベースを用い、高北極圏の生物地殻微細藻類の分類学的特性解析における3つのアプローチ（培養に基づく同定法（顕微鏡観察およびマーカー遺伝子シーケンシング）、メタゲノミクス、およびメタトランスクリプトミクス）を比較した。すべての手法をスヴァールバル諸島の同一の生物地殻サンプルに適用した。データセット間で分類組成、相対リード量、およびアルファ多様性を比較した。合計で、13綱を代表する151属が検出された。メタトランスクリプトミクスはメタゲノミクスよりも多くの属を検出した。シアノバクテリアについては、参照データベース間の差異がデータセット間の差異を上回ったが、真核微細藻類についてはデータセット間の差異のみが評価可能であった。SILVAはシアノバクテリアと真核微細藻類の両方を検出できた唯一のデータベースであり、RefSeqおよびGreengenes2はシアノバクテリアのみを検出した。属の豊富さと分類組成に差異があったものの、相対リード量が最も高い分類群は、データセット間で一貫して検出された。手法および参照データベースの適切性は、対象とする分類群および必要とされる分類解像度に依存した。これらの知見は、今後の北極圏生物地殻微細藻類の分類学的研究に実用的な指針を提供するものである。"
+  },
+  {
+    "id": "10.1093/femsyr/foag072",
+    "title": "An atlas of ATP6 gene mutations in S. cerevisiae: a lesson about the proton translocation mechanism within ATP synthase proton channel",
+    "abstract": "AbstractMitochondrial ATP synthase converts the proton-motive force into ATP through proton translocation across the FO domain and rotary catalysis within the F1 sector. The mitochondrially encoded subunit a (ATP6) forms the proton-conducting pathway. Mutations in MT-ATP6 cause a broad spectrum of mitochondrial disorders, including NARP and Leigh syndrome; however, the molecular mechanisms linking individual variants to ATP synthase dysfunction remain incompletely understood. This review focuses on the emerging mechanistic understanding of the proton-conducting pathway derived from functional studies of disease-associated MT-ATP6 variants modeled in Saccharomyces cerevisiae. Yeast studies demonstrate that pathogenic substitutions impair ATP synthase predominantly through two mechanisms: disruption of proton translocation and defective enzyme assembly or stability, with some variants affecting both processes. Systematic mutagenesis combined with intragenic suppressor analysis reveals that proton conduction depends on an extended network of residues rather than on a few catalytic residues alone. Within subunit a, we distinguish residues directly involved in proton transfer, residues maintaining the hydrophobic seal and structural integrity of the proton pathway, and residues required for ATP synthase assembly. The studies of naturally occurring disease mutations have significantly advanced our understanding of the molecular principles governing proton translocation and energy conversion by mitochondrial ATP synthase.",
+    "journal": "FEMS Yeast Research",
+    "doi": "10.1093/femsyr/foag072",
+    "date": "2026-12-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/femsyr/advance-article/doi/10.1093/femsyr/foag072/9286783?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces",
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7559,
+    "collected_at": "2026-12-28T19:10:41.290899+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://academic.oup.com/rss/site_5387/advanceAccess_3248.xml"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1093/femsyr/foag072"
+    ],
+    "translation": {
+      "title": {
+        "hash": "2d513eaaabd3982ce14baedb610de9e997ca9b5cf33ff869edfdffd7b088ce8a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T19:33:09.924736+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "18f282b39fe1f5206bad050412008fbe8c89a5abf23b8948fcc9deef59a26ea0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T19:33:09.924736+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "S. cerevisiaeにおけるATP6遺伝子変異アトラス：ATP合成酵素プロトンチャネル内のプロトン輸送機構に関する知見",
+    "abstract_ja": "要旨ミトコンドリアATP合成酵素は、FOドメインを介したプロトン輸送とF1セクター内での回転触媒作用により、プロトン駆動力をATPに変換する。ミトコンドリアにコードされたサブユニットa（ATP6）は、プロトン伝導経路を形成する。MT-ATP6の変異は、NARPやリー症候群を含む広範なミトコンドリア疾患を引き起こすが、個々の変異とATP合成酵素機能不全を結びつける分子メカニズムは依然として十分に解明されていない。本総説では、Saccharomyces cerevisiaeでモデル化した疾患関連MT-ATP6変異体の機能解析から得られた、プロトン伝導経路に関する新たなメカニズム的理解に焦点を当てる。酵母を用いた研究により、病原性置換は主にプロトン輸送の阻害と、酵素の組み立てまたは安定性の欠陥という2つのメカニズムを通じてATP合成酵素を障害し、一部の変異体はこれら両方のプロセスに影響を及ぼすことが示されている。系統的な変異導入と遺伝子内抑制因子解析を組み合わせた結果、プロトン伝導は少数の触媒残基のみではなく、拡張された残基ネットワークに依存していることが明らかになった。サブユニットa内において、我々はプロトン輸送に直接関与する残基、プロトン経路の疎水性シールと構造的完全性を維持する残基、およびATP合成酵素の組み立てに必要な残基を区別する。天然に存在する疾患変異体の研究は、ミトコンドリアATP合成酵素によるプロトン輸送とエネルギー変換を支配する分子原理の理解を大きく進展させた。"
+  },
+  {
+    "id": "10.1093/ismejo/wrag325",
+    "title": "Evolutionary ecology of the species-level phyllosphere microbiomes across indica and japonica rice subspecies",
+    "abstract": "AbstractHost genetic variation shapes plant microbiome composition, but whether it is also associated with evolutionary differentiation within shared microbial species remains poorly understood. We examined intraspecific genomic variation in 67 abundant bacterial populations using 276 leaf metagenomes from 56 indica and 36 japonica rice accessions grown under common field conditions. Although the two rice subspecies shared most prevalent bacterial species, 25 populations differed between subspecies in nucleotide diversity, single-nucleotide variant density, linkage disequilibrium or the ratio of nonsynonymous to synonymous polymorphisms after controlling for genome coverage. However, the direction of these differences varied across bacterial species. Allele-frequency scans localized differentiation to 151 highly differentiated regions in 43 populations, of which 51 regions in 26 populations combined reduced nucleotide diversity with elevated linkage relative to genomic backgrounds, consistent with gene-specific selection. These regions contained genes for fimbrial assembly, efflux, and polysaccharide biosynthesis and export, suggesting that host-associated differentiation may involve traits related to bacterial surface interactions and environmental responses. A fimbrial locus in Pantoea dispersa retained only 11.2% of its genomic background diversity in indica-associated populations but showed no comparable reduction in japonica, despite higher genome-wide diversity in japonica. Signaling and transcriptional regulatory genes in bacteria from both rice subspecies showed elevated nonsynonymous variation, whereas acetyltransferase genes did so only in japonica-associated populations of three bacterial species. Together, genetic differentiation between bacteria from two rice subspecies was concentrated in specific genomic regions rather than consistently reflected in genome-wide diversity, providing an evolutionary perspective on how host genetic background shapes microbial populations.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag325",
+    "date": "2026-12-28",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag325/9288162?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomes",
+        "microbial",
+        "microbiome",
+        "microbiomes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenome",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7558,
+    "collected_at": "2026-12-28T19:10:41.290899+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-28",
+    "related_dois": [
+      "10.1093/ismejo/wrag325"
+    ],
+    "translation": {
+      "title": {
+        "hash": "af7dc71fb7d4b5dfad6447de71a42c54252ea79901ef40adcd2b555eaff54e92",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T19:33:09.924736+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "33b563306ac2ef56592005444922c6b8fcff773036e2eb4c133ccfaeca95f82a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-28T19:33:09.924736+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "インディカ米とジャポニカ米の亜種間における種レベルの葉圏微生物叢の進化生態学",
+    "abstract_ja": "要旨 宿主の遺伝的変異は植物の微生物叢組成を規定するが、それが共通の微生物種内における進化的分化とも関連しているかどうかは、依然として十分に解明されていない。本研究では、一般的な圃場条件下で栽培されたインディカ種56系統およびジャポニカ種36系統の葉メタゲノム276セットを用い、豊富に存在する67の細菌集団における種内ゲノム変異を検討した。これら2つのイネ亜種は大部分の細菌種を共有していたが、ゲノムカバレッジを制御した後でも、ヌクレオチド多様性、単一ヌクレオチド変異密度、連鎖不平衡、あるいは非同義多型と同義多型の比率において、25の集団で亜種間の差異が認められた。ただし、これらの差異の方向性は細菌種によって異なっていた。アレル頻度スキャンにより、分化は43集団の151の高度に分化した領域に局在しており、そのうち26集団の51領域では、ゲノム背景と比較してヌクレオチド多様性の低下と連鎖の上昇が併発していた。これは遺伝子特異的な選択と整合する。これらの領域には、菌糸形成、排出、および多糖類の生合成・輸出に関わる遺伝子が含まれており、宿主関連の分化に細菌の表面相互作用や環境応答に関連する形質が関与している可能性が示唆された。Pantoea dispersaの菌糸遺伝子座は、インディカ関連集団ではゲノム背景多様性の11.2%しか保持していなかったが、ジャポニカではゲノム全体の多様性が高いにもかかわらず、同様の低下は見られなかった。両イネ亜種の細菌におけるシグナル伝達および転写調節遺伝子では非同義変異の増加が認められた一方、アセチルトランスフェラーゼ遺伝子で増加が見られたのは、3種の細菌のジャポニカ関連集団のみであった。総じて、2つのイネ亜種の細菌間における遺伝的分化は、ゲノム全体の多様性に一貫して反映されるのではなく、特定のゲノム領域に集中しており、宿主の遺伝的背景が微生物集団をどのように規定するかについての進化論的な視点を提供するものである。"
   }
 ]
