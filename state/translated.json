@@ -459932,5 +459932,265 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "飼料用アストラガルス・メンブラナセウス副産物の補給は、淘汰牛のルーメン発酵、微生物叢、および肉質を調節する。",
     "abstract_ja": "持続可能な飼料資源の開発は、農業副産物の利用促進および牛肉の品質向上において重要である。Astragalus membranaceusの加工過程で生じる副産物（ABP）は、潜在的な飼料資源となり得るが、淘汰牛への影響については依然として不明である。本研究では、アンガス種の淘汰牛48頭を、0%、3%、6%、または9%のABPを添加した4つの飼料処理群に無作為に割り付けた。飼料へのABP添加は、発育成績および見かけの栄養消化率に有意な影響を及ぼさなかった。しかし、血清免疫グロブリン濃度および総抗酸化能（T-AOC）を有意に上昇させ、血清マロンジアルデヒド（MDA）濃度を低下させた。さらに、ABP添加はアンモニア態窒素（NH3-N）の減少や微生物粗タンパク質（MCP）の増加を含むルーメン発酵パラメータを変化させ、処理群間でいくつかの揮発性脂肪酸に有意な差が認められた。肉質分析の結果、ABP添加により最長背筋の赤み（a*）値が上昇したが、その他のほとんどの肉質形質に変化は認められなかった。メタゲノムシーケンシングにより、ルーメン微生物群集組成の変化および予測機能プロファイルが明らかになり、デンプンやスクロース代謝などの炭水化物代謝関連経路における差異が認められた。総じて、飼料へのABP添加が発育成績および見かけの栄養消化率に及ぼす影響は限定的であったが、アンガス種の淘汰牛において、血清免疫・抗酸化状態、選択されたルーメン発酵パラメータ、ルーメン微生物プロファイル、および肉の赤みの変化に関連していた。これらの知見は、肉牛生産における飼料資源としてのABPの潜在的な利用を支持する予備的な根拠となるものである。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag981",
+    "title": "Riemannian Feature-Based Point Cloud Learning for Patient-Specific Ocular Prosthesis Surface Modeling",
+    "abstract": "AbstractMotivationConventional ocular prosthesis fabrication relies on repeated fitting and time-consuming manual workflows. These limit the scalability and reproducibility of current workflows and make high-fidelity digital archiving, rapid remanufacturing, and patient-specific repair of previously fitted prostheses difficult in practice. To address this upstream bottleneck, we study patient-specific surface modeling of ocular prosthesis point clouds. Existing point cloud learning methods typically model them as Euclidean point sets and mainly rely on coordinates and Euclidean neighborhoods. This makes it difficult to capture the intrinsic geometry of ocular prosthesis surfaces, which are more naturally viewed as two-dimensional smooth manifolds embedded in three-dimensional Euclidean space.ResultsWe propose a Riemannian feature-based point cloud learning model (RF-PCL) for patient-specific ocular prosthesis surface modeling, aiming to improve the representation and reconstruction fidelity of intrinsic surface geometry. RF-PCL consists of two modules. First, a Riemannian Feature Generator (RFG), built upon isometric immersion kernel learning, estimates a point-wise Riemannian metric field to explicitly encode intrinsic geometric information. Second, the learned Riemannian features are injected into a Local Region Reconstruction (LRR) module to enhance point-wise representations, and the resulting geometry-augmented reconstruction mapping is evaluated on held-out local surface regions. A clinically oriented dataset for ocular prostheses is constructed in collaboration with our partner hospital. On average, RF-PCL reduces local reconstruction error by more than 50%. Relative to the strongest baseline, the largest relative gains occur in the Mid region, while Tail errors also decrease substantially with closer preservation of peripheral contours.Availability and ImplementationThe source code is available at GitHub: https://github.com/1yoki/RF-PCL. The code release v1.0.0 is archived in Zenodo at https://doi.org/10.5281/zenodo.23060196.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag981",
+    "date": "2026-12-29",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag981/9295524?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7591,
+    "collected_at": "2026-12-29T19:00:47.627250+00:00",
+    "collected_date": "2026-12-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.1093/bioinformatics/btag981"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cf2d3bc45a6a35c30a54f382f46c487190ec1099859babd1533fd258aabfd376",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T19:23:11.115644+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c2914a1712f75989133eadf55cb48bbb3c41ff36fdddceb09ad7084de31ff681",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T19:23:11.115644+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "患者個別の眼義眼表面モデリングのためのリーマン特徴量に基づく点群学習",
+    "abstract_ja": "要旨動機従来の眼義眼製作は、繰り返しのフィッティングと時間を要する手作業によるワークフローに依存している。こうした手法は、現行のワークフローの拡張性と再現性を制限しており、実際には、高精度なデジタルアーカイブ化、迅速な再製作、および既製義眼の患者個別の修理を困難にしている。この上流工程におけるボトルネックを解消するため、我々は眼義眼の点群に対する患者個別の表面モデリングについて研究する。既存の点群学習手法は通常、それらをユークリッド点集合としてモデル化し、主に座標とユークリッド近傍に依存している。このため、三次元ユークリッド空間に埋め込まれた二次元の滑らかな多様体としてより自然に捉えられる、眼義眼表面の固有幾何学を捉えることが困難となっている。結果我々は、固有表面幾何学の表現および再構成の忠実度を向上させることを目的として、患者個別の眼義眼表面モデリングのためのリーマン特徴量ベースの点群学習モデル（RF-PCL）を提案する。RF-PCLは2つのモジュールで構成される。まず、等長浸漬カーネル学習に基づくリーマン特徴量生成器（RFG）が、固有の幾何学的情報を明示的に符号化するための点ごとのリーマン計量場を推定する。次に、学習されたリーマン特徴量を局所領域再構成（LRR）モジュールに注入して点ごとの表現を強化し、得られた幾何学的拡張再構成マッピングを、ホールドアウトされた局所表面領域で評価する。提携病院との協力により、眼義眼向けの臨床志向のデータセットを構築した。平均して、RF-PCLは局所再構成誤差を50%以上低減した。最も強力なベースラインと比較して、相対的な改善幅が最も大きかったのはMid領域であり、Tail領域の誤差も、周辺輪郭の保存度が高まるにつれて大幅に減少した。利用可能性と実装ソースコードはGitHubで公開されている：https://github.com/1yoki/RF-PCL。コードリリースv1.0.0はZenodoにアーカイブされている：https://doi.org/10.5281/zenodo.23060196。"
+  },
+  {
+    "id": "10.1038/s41564-026-02578-y",
+    "title": "Of chocolate, bugs and chemotherapy",
+    "abstract": "Tracking diet and the gut microbiome during colorectal cancer treatment reveals that chemotherapy-associated changes in food intake accompany shifts in microbial diversity, composition and function, highlighting diet as an important variable in studies of drug–microbiome interactions.",
+    "journal": "Nature Microbiology",
+    "doi": "10.1038/s41564-026-02578-y",
+    "date": "2026-12-24",
+    "authors": "Francesca S. Gazzaniga",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.nature.com/articles/s41564-026-02578-y",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nmicrobiol.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7596,
+    "collected_at": "2026-12-29T19:00:47.627250+00:00",
+    "collected_date": "2026-12-30",
+    "sources": [
+      "https://www.nature.com/nmicrobiol.rss"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.1038/s41564-026-02578-y"
+    ],
+    "translation": {
+      "title": {
+        "hash": "43c89227c8c36a4d6d847623b09f1565056fbc2e325f5b4a2e287c2344bb18f1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T19:23:11.115644+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "94cdb1adac15fd0a802fd113755ec5d8b2a7197b09d7bfcb97de7d412434da9f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T19:23:11.115644+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "チョコレートと虫と化学療法について",
+    "abstract_ja": "大腸がん治療における食事と腸内細菌叢の追跡調査により、化学療法に伴う食事摂取量の変化が、微生物の多様性、組成および機能の変動を伴っていることが明らかになった。このことは、薬剤と腸内細菌叢の相互作用に関する研究において、食事が重要な変数であることを浮き彫りにしている。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag982",
+    "title": "scUSALT: A Unified Structure- and Alignment-Aware Framework for scRNA-seq to scATAC-seq Label Transfer",
+    "abstract": "AbstractMotivationAccurate cell-type annotation of single-cell ATAC sequencing (scATAC-seq) data remains a long-standing challenge due to its inherent extreme sparsity and high dimensionality. In contrast, scRNA-seq cell-type annotation is comparatively mature, supported by abundant well-annotated reference atlases. Transferring annotations from these high-quality scRNA-seq references to unlabeled scATAC-seq cells therefore emerges as a highly practical and promising strategy.ResultsWe propose scUSALT, a unified structure- and alignment-aware framework tailored explicitly for cross-modal label transfer from scRNA-seq to scATAC-seq. scUSALT learns a shared latent space by jointly integrating embedding regularization, two-level cross-modal anchor alignment, domain-adversarial alignment, ATAC-cell focused graph contrastive learning, and reference-label guided scRNA embeddings optimization. Extensive experiments on paired, unpaired, and cross-platform datasets demonstrate that scUSALT achieves competitive or superior performance compared with six representative state-of-the-art baselines.Availability and implementationThe source code of scUSALT is available at https://github.com/chenxin1232/scUSALT and https://doi.org/10.5281/zenodo.24136541.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag982",
+    "date": "2026-12-29",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag982/9295523?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7592,
+    "collected_at": "2026-12-29T19:00:47.627250+00:00",
+    "collected_date": "2026-12-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.1093/bioinformatics/btag982"
+    ],
+    "translation": {
+      "title": {
+        "hash": "dd12123af0360dc831d460fa8dcbefd32d8e8e2bf3167819801c61cdeeb00fc6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T19:23:11.115644+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4511f26d4ed1b5895eb016cf81af6b86aae6c0c67eade9d9ef0f3f7f29b8d481",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T19:23:11.115644+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "scUSALT: scRNA-seqからscATAC-seqへのラベル転送のための統一的な構造・アライメント認識フレームワーク",
+    "abstract_ja": "要旨動機シングルセルATACシーケンシング（scATAC-seq）データの正確な細胞種アノテーションは、その本質的な極端なスパース性と高次元性により、長年の課題となっている。対照的に、scRNA-seqの細胞種アノテーションは、豊富かつ適切にアノテーションされたリファレンスアトラスに支えられ、比較的成熟している。したがって、これらの高品質なscRNA-seqリファレンスから未ラベルのscATAC-seq細胞へアノテーションを転移させることは、極めて実用的かつ有望な戦略となる。結果我々は、scRNA-seqからscATAC-seqへのクロスモーダルラベル転移に特化して設計された、構造およびアライメントを考慮した統一フレームワーク「scUSALT」を提案する。scUSALTは、埋め込み正則化、2レベルのクロスモーダルアンカーアライメント、ドメイン敵対的アライメント、ATAC細胞特化型グラフ対照学習、およびリファレンスラベル誘導型scRNA埋め込み最適化を統合的に用いることで、共有潜在空間を学習する。ペアデータ、非ペアデータ、およびクロスプラットフォームデータセットを用いた広範な実験により、scUSALTが6つの代表的な最先端ベースラインと比較して、同等または優れた性能を達成することが実証された。利用可能性と実装scUSALTのソースコードは、https://github.com/chenxin1232/scUSALT および https://doi.org/10.5281/zenodo.24136541 で公開されている。"
+  },
+  {
+    "id": "10.1038/s41564-026-02550-w",
+    "title": "Plasmids are major vectors of antiviral defence systems in prokaryotes",
+    "abstract": "Plasmids are best known for propagating antimicrobial resistance, but this large-scale analysis shows that they also encode diverse microbial immune systems, highlighting their role in spreading defence across taxonomic boundaries.",
+    "journal": "Nature Microbiology",
+    "doi": "10.1038/s41564-026-02550-w",
+    "date": "2026-12-24",
+    "authors": "Rafael Pinilla-Redondo",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.nature.com/articles/s41564-026-02550-w",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "prokaryote"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nmicrobiol.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7597,
+    "collected_at": "2026-12-29T19:00:47.627250+00:00",
+    "collected_date": "2026-12-30",
+    "sources": [
+      "https://www.nature.com/nmicrobiol.rss"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.1038/s41564-026-02550-w"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5a4a9a3819099cee07dbf914d1a206ed31db2269536a028ec1b8bdd1de352b26",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T19:23:11.115644+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8342d50528576663155200504974efc399fece3564ee01d4b147e337498cdf04",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T19:23:11.115644+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "プラスミドは、原核生物における抗ウイルス防御システムの主要な媒介因子である。",
+    "abstract_ja": "プラスミドは薬剤耐性の伝播で最もよく知られているが、今回の大規模解析により、多様な微生物免疫系もコードしていることが明らかになり、分類学的境界を越えて防御機構を拡散させる役割が浮き彫りとなった。"
   }
 ]
