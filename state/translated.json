@@ -460198,5 +460198,288 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "矛盾ではなく文脈：適合型および非適合型共発現プログラムのための汎がんフレームワーク",
     "abstract_ja": "がんにおける遺伝子の役割に関する報告はしばしば矛盾している。同一の転写産物が、ある腫瘍型では予後不良マーカーとされ、別の腫瘍型では予後良好マーカーとして記述されることがあり、こうした不一致は通常、コホート間の差異や再現性の低さに起因するとされる。別の説明としては、遺伝子が維持する転写共役が系統間で本質的に異なるという点が挙げられる。この主張は検証可能だが、検証には真の系統依存性と、汎がん共発現解析に蔓延する3つのアーティファクトを切り分ける必要がある。すなわち、公開サマリーでは固定閾値を超える係数のみが報告されること、反復的に獲得される領域の遺伝子は用量のみで相関を獲得すること、そしてがん種間の保存性は測定されるのではなく想定されていることである。本稿では、任意のインデックス遺伝子に対してこれら3点すべてに対処するフレームワークを提示する。相関は各コホートの発現行列から閾値なしで再計算され、使用済みシンボルを解決した後、インデックス遺伝子に基づいて転写産物をシスセットとトランスセットに分割する。反復ルールにより、後続の解析を行う前に遺伝子セットを固定する。コホートは、発現デシルマッチさせた順列ヌル仮説に対してスコアリングされ、シスセットを組み込みのポジティブコントロールとして用いることでコピー数を残差化し、トランス結果を読み取る前に調整が有効であることが示される。焦点接着キナーゼをコードするPTK2に適用し、17のTCGAコホートにおいて、腫瘍純度に関わらず、発現はいくつかのがんでは予後不良と、他のがんでは予後良好と関連していた。このフレームワークは、これがノイズではないことを示している。すなわち、コホートは異なる生物学的特性を持つ、適合群と非適合群に分かれる。44転写産物のトランスプログラムはコピー数調整の影響を受けない一方、シスコントロールは38%崩壊し、単一細胞症例243例のうち133例において、個々の腫瘍内で共発現が回復した。"
+  },
+  {
+    "id": "10.1101/gr.281801.125",
+    "title": "Targeted recruitment of NHEJ factors reshapes CRISPR-Cas9-induced double-strand break repair outcomes in Saccharomyces cerevisiae",
+    "abstract": "DNA repair pathways determine the outcomes of CRISPR-Cas9 genome editing, yet how individual repair activities shape the diversity of error-prone repair remains poorly understood. This is particularly evident in Saccharomyces cerevisiae, in which nonhomologous end joining (NHEJ) is inefficient despite the presence of a functional NHEJ machinery. Here, we engineer the local repair environment at Cas9-induced double-strand breaks by tethering individual NHEJ factors to Cas9 and determine how targeted recruitment influences repair outcomes. Combining phenotypic assays, deep amplicon sequencing, and long-read whole-genome sequencing, we show that targeted recruitment strongly enhances end joining, increasing repair frequencies by up to 79-fold while producing distinct outcome spectra associated with individual factors. Mre11 and Rad50 preferentially promote deletion-associated outcomes, whereas Pol4 promotes polymerase-dependent insertions and expands the diversity of generated edits. In contrast, recruitment of several other canonical NHEJ factors has limited effects, indicating that fusion to Cas9 does not uniformly enhance repair-associated outcomes. Across target loci and repair backgrounds, repair outcomes also vary with chromosomal position and local sequence features. Together, our findings establish targeted recruitment of repair factors as a strategy to dissect and modulate CRISPR-Cas9 repair outcomes and demonstrate that individual repair activities can bias the spectrum of genome-editing products.",
+    "journal": "Genome Research",
+    "doi": "10.1101/gr.281801.125",
+    "date": "2026-12-28",
+    "authors": "Gašper Žun",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://genome.cshlp.org/content/early/2026/12/28/gr281801125",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://genome.cshlp.org/rss/ahead.xml",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7568,
+    "collected_at": "2026-12-29T02:34:38.984119+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://genome.cshlp.org/rss/ahead.xml"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.1101/gr.281801.125"
+    ],
+    "translation": {
+      "title": {
+        "hash": "07d008c65e0858be683c24eab8a8866a42d0931aa0c9ba485445bd13133ac41e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T02:56:14.967546+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d6a0b23a6cc30abd5b9dd6b04bc2e4a114253994b340de2b2cb937f43b27ce3f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T02:56:14.967546+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "NHEJ因子の標的化リクルートメントがSaccharomyces cerevisiaeにおけるCRISPR-Cas9誘導性二本鎖切断修復の結果を変化させる",
+    "abstract_ja": "DNA修復経路はCRISPR-Cas9ゲノム編集の結果を決定づけるが、個々の修復活性がエラーを起こしやすい修復の多様性をどのように形作るかについては、依然として十分に解明されていない。この点は、機能的なNHEJ機構が存在するにもかかわらず非相同末端結合（NHEJ）が非効率であるSaccharomyces cerevisiaeにおいて特に顕著である。本研究では、個々のNHEJ因子をCas9に係留させることで、Cas9誘導性二本鎖切断における局所的な修復環境を設計し、標的特異的なリクルートが修復結果にどのような影響を及ぼすかを明らかにした。表現型アッセイ、ディープアンプリコンシーケンシング、およびロングリード全ゲノムシーケンシングを組み合わせることで、標的特異的なリクルートが末端結合を強力に促進し、修復頻度を最大79倍に増加させる一方で、個々の因子に関連した異なる結果スペクトルを生み出すことを示した。Mre11およびRad50は欠失関連の結果を優先的に促進するのに対し、Pol4はポリメラーゼ依存的な挿入を促進し、生成される編集の多様性を拡大させる。対照的に、他のいくつかの典型的なNHEJ因子のリクルートによる影響は限定的であり、Cas9への融合が修復関連の結果を一様に増強するわけではないことが示された。標的遺伝子座や修復背景にかかわらず、修復結果は染色体上の位置や局所的な配列特徴によっても異なる。以上の知見を総合すると、修復因子の標的特異的なリクルートは、CRISPR-Cas9修復結果を解析・調節するための戦略であることが確立され、個々の修復活性がゲノム編集産物のスペクトルに偏りをもたらし得ることが実証された。"
+  },
+  {
+    "id": "10.1111/1751-7915.70496",
+    "title": "Integrated Genomic and Phenotypic Characterisation of Virulence in Salmonella Typhimurium and Salmonella Hessarek",
+    "abstract": "This study compared the virulence of the emerging serotype, Salmonella Hessarek, with Salmonella typhimurium strains using comparative genomics, biofilm assays, epithelial cell invasion, and a Caenorhabditis elegans infection model. Selected S. Hessarek strains exhibited virulence comparable to S. typhimurium, highlighting their potential as emerging foodborne pathogens.\n\nABSTRACT\nNon‐typhoidal Salmonella remains a leading cause of foodborne disease worldwide, and its public health significance is closely related to its capacity for environmental persistence and host infection. Although Salmonella (S.) Typhimurium is well characterised, the virulence potential of the emerging serovar S. Hessarek remains poorly understood. This study compared two S. typhimurium strains and four S. Hessarek strains on their virulence profile. Comparative genomics showed that S. Hessarek and S. typhimurium shared largely conserved virulence‐associated gene profiles, with differences in pathogenicity island distribution. C63PI was detected only in S. Hessarek strains and may contribute to environmental persistence‐related traits. Biofilm morphotypes, biomass and cell metabolic activity within biofilm were assessed under different media and temperature conditions, followed by epithelial cell invasion using Caco‐2 cells, pathogenicity in the Caenorhabditis elegans survival model and comparative genomic analysis of virulence‐associated determinants. Biofilm morphotype varied with medium and incubation temperature, and temperature significantly influenced biofilm biomass and cell metabolic activity. However, better environmental persistence may not indicate greater virulence to hosts. ATCC 14028 produced the least biofilm at 25°C yet exhibited the greatest invasion capacity in Caco‐2 cells and the highest virulence in the Caenorhabditis elegans assay. S. Hessarek strains SH 3 and SH 4 were strong biofilm formers and displayed pathogenicity similar to ATCC 14028, suggesting that this emerging serovar may pose a food safety concern. These findings demonstrate that selected S. Hessarek strains possess substantial virulence potential and there is variation in invasive capacity between strains. Future investigations in animal models are needed for in vivo virulence.\n\nThis study compared the virulence of the emerging serotype, Salmonella Hessarek, with Salmonella typhimurium strains using comparative genomics, biofilm assays, epithelial cell invasion, and a Caenorhabditis elegans infection model. Selected S. Hessarek strains exhibited virulence comparable to S. typhimurium, highlighting their potential as emerging foodborne pathogens.\n\nABSTRACT\nNon-typhoidal Salmonella remains a leading cause of foodborne disease worldwide, and its public health significance is closely related to its capacity for environmental persistence and host infection. Although Salmonella (S.) Typhimurium is well characterised, the virulence potential of the emerging serovar S. Hessarek remains poorly understood. This study compared two S. typhimurium strains and four S. Hessarek strains on their virulence profile. Comparative genomics showed that S. Hessarek and S. typhimurium shared largely conserved virulence-associated gene profiles, with differences in pathogenicity island distribution. C63PI was detected only in S. Hessarek strains and may contribute to environmental persistence-related traits. Biofilm morphotypes, biomass and cell metabolic activity within biofilm were assessed under different media and temperature conditions, followed by epithelial cell invasion using Caco-2 cells, pathogenicity in the Caenorhabditis elegans survival model and comparative genomic analysis of virulence-associated determinants. Biofilm morphotype varied with medium and incubation temperature, and temperature significantly influenced biofilm biomass and cell metabolic activity. However, better environmental persistence may not indicate greater virulence to hosts. ATCC 14028 produced the least biofilm at 25°C yet exhibited the greatest invasion capacity in Caco-2 cells and the highest virulence in the Caenorhabditis elegans assay. S. Hessarek strains SH 3 and SH 4 were strong biofilm formers and displayed pathogenicity similar to ATCC 14028, suggesting that this emerging serovar may pose a food safety concern. These findings demonstrate that selected S. Hessarek strains possess substantial virulence potential and there is variation in invasive capacity between strains. Future investigations in animal models are needed for in vivo virulence.",
+    "journal": "Microbial Biotechnology",
+    "doi": "10.1111/1751-7915.70496",
+    "date": "2026-12-18",
+    "authors": "Lingyun Li, \nKapil K. Chousalkar, \nAndrea R. McWhorter",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1751-7915.70496?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/17517915/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7582,
+    "collected_at": "2026-12-29T02:34:38.984119+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/17517915/most-recent"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.1111/1751-7915.70496"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b3576fbb6c0d14905c46b9bac6aa887f047afa16cf5363be40c89fc68d19fa73",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T02:56:14.967546+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "557bb457ffa7305677672dbaebcb9aac7c8082f33ddae36ef6f81b36a405a406",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T02:56:14.967546+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Salmonella TyphimuriumおよびSalmonella Hessarekの病原性に関するゲノム・表現型統合的解析",
+    "abstract_ja": "本研究では、比較ゲノミクス、バイオフィルムアッセイ、上皮細胞浸潤、およびCaenorhabditis elegans感染モデルを用いて、新興血清型であるSalmonella Hessarekの病原性をSalmonella typhimurium株と比較した。選定したS. Hessarek株はS. typhimuriumに匹敵する病原性を示し、新興の食品由来病原体となる可能性が浮き彫りとなった。\n\n要旨\n非チフス性Salmonellaは依然として世界的な食品由来疾患の主要な原因であり、その公衆衛生上の重要性は、環境中での持続性および宿主感染能と密接に関連している。Salmonella (S.) Typhimuriumについては十分に特性解析されているが、新興血清型であるS. Hessarekの病原性ポテンシャルについては依然として十分に解明されていない。本研究では、2株のS. typhimurium株と4株のS. Hessarek株について、その病原性プロファイルを比較した。比較ゲノミクスにより、S. HessarekとS. typhimuriumは病原性関連遺伝子プロファイルの大部分が保存されており、病原性アイランドの分布に差異があることが示された。C63PIはS. Hessarek株でのみ検出され、環境中での持続性に関連する形質に寄与している可能性がある。異なる培地および温度条件下でバイオフィルム形態型、バイオフィルム内のバイオマスおよび細胞代謝活性を評価し、続いてCaco-2細胞を用いた上皮細胞浸潤、Caenorhabditis elegans生存モデルにおける病原性、および病原性関連決定因子の比較ゲノム解析を行った。バイオフィルム形態型は培地およびインキュベーション温度によって異なり、温度はバイオフィルムのバイオマスおよび細胞代謝活性に有意な影響を及ぼした。しかし、環境中での持続性が高いことが、宿主に対する病原性の強さを示すとは限らない。ATCC 14028は25°Cで最小のバイオフィルムしか形成しなかったが、Caco-2細胞において最大の浸潤能を示し、Caenorhabditis elegansアッセイにおいて最高の病原性を示した。S. Hessarek株のSH 3およびSH 4は強力なバイオフィルム形成能を示し、ATCC 14028と同様の病原性を示したことから、この新興血清型が食品安全上の懸念となる可能性が示唆された。これらの知見は、選定したS. Hessarek株が相当な病原性ポテンシャルを有していること、および株間で浸潤能に変異があることを示している。in vivoでの病原性については、動物モデルを用いた今後の検討が必要である。\n\n本研究では、比較ゲノミクス、バイオフィルムアッセイ、上皮細胞浸潤、およびCaenorhabditis elegans感染モデルを用いて、新興血清型であるSalmonella Hessarekの病原性をSalmonella typhimurium株と比較した。選定したS. Hessarek株はS. typhimuriumに匹敵する病原性を示し、新興の食品由来病原体となる可能性が浮き彫りとなった。\n\n要旨\n非チフス性Salmonellaは依然として世界的な食品由来疾患の主要な原因であり、その公衆衛生上の重要性は、環境中での持続性および宿主感染能と密接に関連している。Salmonella (S.) Typhimuriumについては十分に特性解析されているが、新興血清型であるS. Hessarekの病原性ポテンシャルについては依然として十分に解明されていない。本研究では、2株のS. typhimurium株と4株のS. Hessarek株について、その病原性プロファイルを比較した。比較ゲノミクスにより、S. HessarekとS. typhimuriumは病原性関連遺伝子プロファイルの大部分が保存されており、病原性アイランドの分布に差異があることが示された。C63PIはS. Hessarek株でのみ検出され、環境中での持続性に関連する形質に寄与している可能性がある。異なる培地および温度条件下でバイオフィルム形態型、バイオフィルム内のバイオマスおよび細胞代謝活性を評価し、続いてCaco-2細胞を用いた上皮細胞浸潤、Caenorhabditis elegans生存モデルにおける病原性、および病原性関連決定因子の比較ゲノム解析を行った。バイオフィルム形態型は培地およびインキュベーション温度によって異なり、温度はバイオフィルムのバイオマスおよび細胞代謝活性に有意な影響を及ぼした。しかし、環境中での持続性が高いことが、宿主に対する病原性の強さを示すとは限らない。ATCC 14028は25°Cで最小のバイオフィルムしか形成しなかったが、Caco-2細胞において最大の浸潤能を示し、Caenorhabditis elegansアッセイにおいて最高の病原性を示した。S. Hessarek株のSH 3およびSH 4は強力なバイオフィルム形成能を示し、ATCC 14028と同様の病原性を示したことから、この新興血清型が食品安全上の懸念となる可能性が示唆された。これらの知見は、選定したS. Hessarek株が相当な病原性ポテンシャルを有していること、および株間で浸潤能に変異があることを示している。in vivoでの病原性については、動物モデルを用いた今後の検討が必要である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-79286-y",
+    "title": "State space models naturally produce time cell and oscillatory behaviors and scale to abstract cognitive functions.",
+    "abstract": "A grand challenge in modern neuroscience is bridging the gap between the microscale neural circuits and cognitive functions. While extensive knowledge exists about neuronal connectivity and biophysics, how low-level phenomena give rise to abstract behaviors remains largely unresolved. Here, we propose that a mathematical framework based on State Space Models offers mathematical sufficiency and computational plausibility to generate response profiles that resemble time cells, ramping activity, and oscillatory responses. Our results suggest that such behaviors can emerge from a structured multi-timescale complex rotational basis, which enables optimized history compression and naturally generates structured temporal dynamics even prior to training, mirroring recent findings in biological circuits. Learning exploits and adapts to the pre-existing temporal basis for specific tasks. We show that the model can readily scale to abstract cognitive functions such as event counting, supporting its use as a computationally tractable framework for understanding neural activities.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79286-y",
+    "date": "2026-11-02",
+    "authors": "Lu S, Zhang X, Hu M, Lee EY, Kim S, Lu WD.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43132809",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13834270",
+    "pmid": "43132809",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7564,
+    "collected_at": "2026-12-29T02:24:02.087928+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.1038/s41467-026-79286-y"
+    ],
+    "translation": {
+      "title": {
+        "hash": "93553fd51294fe6f62c9b318b172e84189d8f048307e0f5bd4bd175ef8a81613",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T02:56:14.967546+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ca8c1bf146db72ad5b87a1fdde3e00f1f2de78ad3b5ad443774a68cc8a5b5259",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T02:56:14.967546+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "状態空間モデルは、自然に時間セルや振動的な挙動を生み出し、抽象的な認知機能へとスケールする。",
+    "abstract_ja": "現代の神経科学における大きな課題は、微小スケールの神経回路と認知機能との間の隔たりを埋めることである。神経細胞の結合や生物物理学に関する広範な知見は存在するものの、低次現象がいかにして抽象的な行動を生み出すのかについては、依然として大部分が未解明のままである。本研究では、状態空間モデルに基づく数学的枠組みが、時間細胞、ランプ活動、および振動応答に類似した応答プロファイルを生成するための数学的十分性と計算上の妥当性を備えていることを提案する。我々の結果は、こうした行動が構造化されたマルチタイムスケールの複雑な回転基底から生じ得ることを示唆しており、これにより最適化された履歴圧縮が可能となり、生物学的回路における最近の知見を反映して、学習前であっても構造化された時間的ダイナミクスが自然に生成される。学習は、特定のタスクに合わせて既存の時間的基底を利用し、それに適応する。我々は、このモデルがイベントカウントのような抽象的な認知機能へと容易にスケールできることを示し、神経活動を理解するための計算的に扱いやすい枠組みとしての有用性を裏付ける。"
+  },
+  {
+    "id": "10.1101/gr.281939.126",
+    "title": "Transformer-based Hi-C upscaling reveals 3D genome structure at low-resolution sequencing",
+    "abstract": "High-throughput chromosome conformation capture sequencing (Hi-C) is a key technology for studying the three-dimensional (3D) structure of genomes and chromatin folding. Hi-C data reveal underlying patterns of genome organization, such as topologically associating domains (TADs) and chromatin loops, with critical roles in transcriptional regulation and disease etiology and progression. However, the low sequencing depth of existing Hi-C data often hinders robust and reliable inference of 3D structures, resulting in limited capabilities to investigate the impact of 3D genome organization. Hence, we propose TRUHiC, a new computational method that leverages recent state-of-the-art deep generative modeling to augment low-resolution Hi-C data for the characterization of 3D chromatin structures. Applied to low-coverage Hi-C data from the GM12329 cell line, NA19317 cell line, and an independently generated ultra-high-resolution data set from the same individual, as well as additional human and mouse data sets, TRUHiC consistently improves the 3D genome structure characterization resulting from these Hi-C data, facilitating more reliable identification of TADs and loops across diverse cell lines and species. We further present a pretrained TRUHiC-LCL model for human lymphoblastoid cell lines (LCLs) that can be adaptable and transferable to improve chromatin characterization and understand the underlying mechanisms of 3D genome organization of various cell lines, tissues, and species.",
+    "journal": "Genome Research",
+    "doi": "10.1101/gr.281939.126",
+    "date": "2026-12-28",
+    "authors": "Chong Li1,28",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://genome.cshlp.org/content/early/2026/12/28/gr281939126",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "chromatin",
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://genome.cshlp.org/rss/ahead.xml",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7569,
+    "collected_at": "2026-12-29T02:34:38.984119+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://genome.cshlp.org/rss/ahead.xml"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.1101/gr.281939.126"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b4d343ca1046fcc6a448c86b00340c07a0ae71a0bcbfa735445c16569d4b6ac0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T02:56:14.967546+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4aa489b25f63d322b6aec55e697d6a72780b6d86d75de5401abc3a6126ee9e89",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T02:56:14.967546+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "TransformerベースのHi-Cアップスケーリングにより、低解像度シーケンシングにおける3次元ゲノム構造が明らかになる",
+    "abstract_ja": "ハイスループット染色体コンフォメーションキャプチャシーケンシング（Hi-C）は、ゲノムおよびクロマチンフォールディングの三次元（3D）構造を研究するための鍵となる技術である。Hi-Cデータは、トポロジカル関連ドメイン（TAD）やクロマチンループといったゲノム組織化の根底にあるパターンを明らかにしており、これらは転写調節や疾患の病因および進行において重要な役割を担っている。しかし、既存のHi-Cデータのシーケンシング深度が低いため、3D構造の堅牢かつ信頼性の高い推論が妨げられることが多く、その結果、3Dゲノム組織化の影響を調査する能力が限定的となっている。そこで我々は、最新の最先端深層生成モデリングを活用して低解像度のHi-Cデータを拡張し、3Dクロマチン構造の特性解析を行う新たな計算手法TRUHiCを提案する。GM12329細胞株、NA19317細胞株、および同一個体から独立して生成された超高解像度データセット、ならびに追加のヒトおよびマウスデータセットの低カバレッジHi-CデータにTRUHiCを適用したところ、これらのHi-Cデータから得られる3Dゲノム構造の特性解析が一貫して向上し、多様な細胞株や種にわたるTADおよびループのより信頼性の高い同定が可能となった。さらに、ヒトリンパ芽球様細胞株（LCLs）向けに事前学習済みのTRUHiC-LCLモデルを提示する。本モデルは適応および転移が可能であり、クロマチン特性解析の向上や、様々な細胞株、組織、種における3Dゲノム組織化の根底にあるメカニズムの解明に寄与し得る。"
   }
 ]
