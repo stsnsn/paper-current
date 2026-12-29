@@ -460762,5 +460762,278 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "土壌分離株Streptomyces nigra AA449のゲノムマイニングおよびパンゲノム解析により、種全体で保存された代謝レパートリーと、菌株特異的な抗ファージ防御機構が明らかになった。",
     "abstract_ja": "背景 Streptomyces属における生合成遺伝子クラスター（BGC）の多様性は、主に属全体の比較から推定されており、種間で極めて変動が大きいことが一貫して示されている。こうした傾向を種レベルで解明した研究は稀であり、単一種において代謝および防御レパートリーの変動を並行して研究した例はほとんどない。結果 土壌分離株であるStreptomyces nigra AA449を、ロングリードおよびショートリードのハイブリッドデータからアセンブルしたところ、長さ7,875,254 bpおよび77,854 bpの2つのコンティグ（GC含量71.8%、コーディング配列7,148個）が得られた。デジタルDNA-DNAハイブリダイゼーションにより、株452Tに対するd4値は75.3%となり、S. nigraに分類された。ゲノムには、主に植物多糖類に作用すると予測される103ファミリー由来の270種類の糖質活性酵素（CAZymes）のほか、キチンに作用すると予測される酵素、24個のBGC、および12個の防御システムがコードされている。他の39株のS. nigraゲノムを用いたパンゲノム解析により、14,934の遺伝子ファミリーからなるオープンなパンゲノムが明らかとなり、その59.7%が補助的であった。CAZymes、生合成遺伝子クラスター（BGC）、および防御遺伝子をPanaroo遺伝子ファミリーにマッピングした結果、CAZymes関連の遺伝子ファミリーの72.4%およびBGC関連の遺伝子ファミリーの50.1%が、コアおよびソフトコアとして同定された。防御システムについては対照的な傾向が見られ、72のサブタイプのいずれにおいてもコアの優位性は認められず、80.6%が15%未満のゲノムに認められた。結論 S. nigraにおいて、CAZymesの大部分は保存されており、BGCは保存されたバックボーンを持つ一方、防御システムは株間で変動するため、これらのレパートリーはそれぞれ異なる形で保持されている。保存された未特性解析のクラスターは、天然物発見の候補となる。"
+  },
+  {
+    "id": "10.64898/2026.12.27.776962",
+    "title": "Trichomonas vaginalis hijacks host TGF-β/SOX9 signaling to remodel viral entry receptor expression and enhance HPV susceptibility",
+    "abstract": "Trichomonas vaginalis (T. vaginalis) is one of the most prevalent non-viral sexually transmitted pathogens worldwide and an important risk factor for human papillomavirus (HPV) infection. Previous studies have shown that T. vaginalis promotes HPV infection by upregulating the host entry receptors HSPG2 and CD151; however, the upstream regulatory mechanisms remain poorly understood. Here, we combined transcriptomic profiling, bioinformatic analyses, and in vitro and in vivo infection models to investigate the molecular basis of T. vaginalis-mediated enhancement of HPV pseudovirus entry. Integrated transcriptomic and transcription factor analyses identified four candidate regulators, among which SOX9 was the only factor consistently upregulated in both infected HaCaT cells and mouse vaginal tissues. Chromatin immunoprecipitation and dual-luciferase reporter assays showed that SOX9 binds to the promoters of HSPG2 and CD151 and promotes their transcription. Further experiments showed that T. vaginalis infection activates host TGF-{beta} signaling, leading to increased SOX9 expression and nuclear accumulation. TGF-{beta}-dependent p38 MAPK activation also contributes to SOX9 protein stability. Inhibition of TGF-{beta} receptor signaling reduced SOX9, HSPG2, and CD151 expression and attenuated the increase in HPV pseudovirus entry induced by T. vaginalis. We also examined the parasite factor involved in this response. TvAP33 knockdown reduced the expression of SOX9, HSPG2, and CD151 and attenuated the enhancement of HPV18 pseudovirus entry, whereas its overexpression produced the opposite effects. These effects were partly reversed by SD208 treatment, supporting the involvement of TGF-{beta} receptor signaling in this process. By contrast, TvAP65 did not alter SOX9 expression, suggesting that its effects on HSPG2 and CD151 may involve a SOX9-independent mechanism. These findings provide insight into how T. vaginalis regulates host HPV entry-associated factors and enhances HPV pseudovirus entry through the TGF-{beta}/SOX9 pathway, highlighting the role of TvAP33 in this process.",
+    "journal": "",
+    "doi": "10.64898/2026.12.27.776962",
+    "date": "2026-12-28",
+    "authors": "Zhang, Y., Song, T., Zhao, Y., Cao, X., Fu, Z., He, S., Wu, F., Wang, J., Tian, X., Yang, Z., Wang, S., Zhang, Z., Mei, X.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776962v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7571,
+    "collected_at": "2026-12-29T02:34:38.984119+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.64898/2026.12.27.776962"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9aa750f743ac0b309028854ebe2c36753e0b95a699c4cd60dab1045aa6cb5f2a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T03:03:30.095890+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "54c4d2482275829ba15024807d1d12cf8035ce818526e60863ac0a1762c85742",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T03:03:30.095890+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Trichomonas vaginalisは宿主のTGF-β/SOX9シグナル伝達を乗っ取り、ウイルス侵入受容体の発現を改変してHPV感受性を高める。",
+    "abstract_ja": "Trichomonas vaginalis（T. vaginalis）は、世界で最も蔓延している非ウイルス性性感染症病原体の1つであり、ヒトパピローマウイルス（HPV）感染の重要なリスク因子である。これまでの研究により、T. vaginalisは宿主侵入受容体HSPG2およびCD151をアップレギュレートすることでHPV感染を促進することが示されているが、その上流の調節機構については十分に解明されていない。本研究では、トランスクリプトームプロファイリング、バイオインフォマティクス解析、およびin vitroおよびin vivo感染モデルを組み合わせて、T. vaginalisを介したHPV擬似ウイルス侵入の増強の分子基盤を調査した。統合的なトランスクリプトーム解析および転写因子解析により、4つの候補調節因子が同定され、そのうちSOX9は、感染したHaCaT細胞とマウス腟組織の両方で一貫してアップレギュレートされていた唯一の因子であった。クロマチン免疫沈降法およびデュアルルシフェラーゼレポーターアッセイにより、SOX9がHSPG2およびCD151のプロモーターに結合し、その転写を促進することが示された。さらなる実験により、T. vaginalis感染が宿主のTGF-{beta}シグナル伝達を活性化し、SOX9の発現増加と核内蓄積をもたらすことが示された。TGF-{beta}依存的なp38 MAPK活性化も、SOX9タンパク質の安定性に寄与している。TGF-{beta}受容体シグナル伝達の阻害は、SOX9、HSPG2、およびCD151の発現を減少させ、T. vaginalisによって誘導されるHPV擬似ウイルス侵入の増加を軽減した。また、この応答に関与する寄生虫因子についても検討した。TvAP33のノックダウンは、SOX9、HSPG2、およびCD151の発現を減少させ、HPV18擬似ウイルス侵入の増強を軽減したが、その過剰発現は逆の効果をもたらした。これらの効果はSD208処理によって部分的に逆転し、この過程におけるTGF-{beta}受容体シグナル伝達の関与が支持された。対照的に、TvAP65はSOX9の発現を変化させなかったことから、HSPG2およびCD151に対するその作用にはSOX9非依存的な機構が関与している可能性が示唆された。これらの知見は、T. vaginalisがTGF-{beta}/SOX9経路を介して宿主のHPV侵入関連因子を調節し、HPV擬似ウイルス侵入を増強する仕組みについての洞察を与えるものであり、この過程におけるTvAP33の役割を浮き彫りにしている。"
+  },
+  {
+    "id": "10.64898/2026.12.22.776115",
+    "title": "Symbiont signals and strain confounding in 591 public RNA-seq libraries from pesticide studies of whiteflies, thrips and mites",
+    "abstract": "Whole-body RNA sequencing can capture transcripts from an arthropod and its bacterial symbionts. Whether those data can separate symbiont-associated expression from differences between host strains depends on how the original experiments were designed. We screened 591 libraries from 45 pesticide-related BioProjects for six bacterial genera and examined the contrasts available for testing host detoxification gene expression. Of 3,546 library-genus pairs, 619 passed both classification and marker-supported mapping criteria, 1,407 passed only one and 1,520 passed neither. A rule selected against published host-lineage expectations detected 106 of 111 expected positives. Of 105 expected negatives, 66 remained uncertain. No calibration pair involved Cardinium, the only genus that yielded eligible expression contrasts. Six projects contributed 56 libraries. Three contained both call classes within experimental groups. Only one met additional mapping and replication criteria, with two detections and four non-detections across two mixed groups. All four non-detections contained low levels of Cardinium RNA. The primary analysis found no consistent enrichment of four detoxification gene families (minimum Holm-adjusted P = 0.747). Three families showed enrichment in a four-project adjusted analysis. In the three projects with mixed groups, enrichment depended on the assumed correlation among genes. Mitochondrial barcode comparisons also flagged four runs in three mite projects for host verification. The main constraint on inference was the distribution of symbiont signals across experimental groups. Matched infection assays, voucher-linked host identities and replication within host backgrounds would make resistance transcriptomes more informative for symbiosis research.",
+    "journal": "",
+    "doi": "10.64898/2026.12.22.776115",
+    "date": "2026-12-28",
+    "authors": "Chaudhari, V. K., Darji, T. R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776115v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7572,
+    "collected_at": "2026-12-29T02:34:38.984119+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.64898/2026.12.22.776115"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4b757d8427fde7e3014968948beb2a3c1ac62b6604017911e48b9984c6ba7c45",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T03:03:30.095890+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3e248f0b0ad1093ec17560f5cef9c54a645f62593721d8be840cd7aeb6a7456a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T03:03:30.095890+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "コナジラミ、アザミウマ、およびダニの農薬研究における591件の公開RNA-seqライブラリにおける共生生物シグナルと系統の交絡",
+    "abstract_ja": "全身RNAシーケンシングにより、節足動物とその細菌共生体の転写産物を捕捉することが可能である。これらのデータから共生体関連の発現と宿主系統間の差異を分離できるかどうかは、元の実験がどのように設計されたかに依存する。我々は、45件の農薬関連BioProjectsから591のライブラリを6つの細菌属についてスクリーニングし、宿主の解毒遺伝子発現の検証に利用可能な対比を検討した。3,546組のライブラリ・属ペアのうち、619組が分類基準とマーカー支持型マッピング基準の両方を満たし、1,407組は一方のみを満たし、1,520組はいずれの基準も満たさなかった。既報の宿主系統の期待値に反して選択されたルールでは、期待される陽性例111例のうち106例が検出された。期待される陰性例105例のうち、66例は判定不能のままであった。キャリブレーションペアに、適格な発現対比が得られた唯一の属であるCardiniumが含まれていた例はなかった。6つのプロジェクトから56のライブラリが提供された。そのうち3つでは、実験群内に両方のコールクラスが含まれていた。追加のマッピングおよび再現基準を満たしたのは1例のみであり、2つの混合群にわたって2例の検出と4例の非検出が認められた。4例の非検出例すべてにおいて、Cardinium RNAが低レベルで検出された。一次解析では、4つの解毒遺伝子ファミリーに一貫した濃縮は認められなかった（Holm補正後の最小P = 0.747）。4つのプロジェクトで調整した解析では、3つのファミリーで濃縮が認められた。混合群を含む3つのプロジェクトでは、濃縮の結果は遺伝子間に想定される相関に依存していた。ミトコンドリアバーコードの比較においても、3つのダニプロジェクトで宿主検証のためのランが4件検出された。推論における主な制約は、実験群間における共生体シグナルの分布であった。マッチングされた感染アッセイ、寄託者に紐付けられた宿主の同定、および宿主背景内での再現が行われれば、耐性トランスクリプトームは共生研究にとってより有益な情報をもたらすだろう。"
+  },
+  {
+    "id": "10.64898/2026.12.22.776004",
+    "title": "Discovery of gnavocin, a narrow-spectrum antibiotic protein, produced by Crohns disease-associated Mediterraneibacter gnavus",
+    "abstract": "Disturbance to gut microbiome structure can alter host immune responses, such as exacerbating inflammation in inflammatory bowel disease (IBD). Direct antagonism between bacteria via antimicrobial molecules at least partly shapes community structure. In Crohns disease, a subtype of IBD, Mediterraneibacter gnavus not only increases in abundance, but Crohns-associated isolates also form a distinct clade. As part of a larger effort to understand how these two M. gnavus clades contribute to Crohns, we investigated whether isolates from healthy donors and Crohns patients produce antimicrobial molecules that mediate interbacterial antagonism. We identified and purified an antibacterial protein that we have named gnavocin. This 109-amino acid bacteriocin is made by IBD-associated M. gnavus, and exhibits narrow-spectrum activity, inhibiting only closely related M. gnavus strains. Mutants with gene disruption confirm that gnavocin provides a competitive advantage to producing strains in co-culture. The biosynthetic gene cluster (BGC) of gnavocin contains genes putatively associated with cell-wall biosynthesis and quorum-sensing, and this BGC is unique to M. gnavus and is significantly enriched in metagenomics data from multiple Crohns cohorts. These findings provide insight into intraspecific antagonism within M. gnavus strains.",
+    "journal": "",
+    "doi": "10.64898/2026.12.22.776004",
+    "date": "2026-12-28",
+    "authors": "Henke, M., Pham, N. T. T., Sugimoto, Y., Walker, A. S., Bonitatibus, S. E., Koziara, A., Clardy, J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776004v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "metagenom",
+        "metagenomics",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7573,
+    "collected_at": "2026-12-29T02:34:38.984119+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.64898/2026.12.22.776004"
+    ],
+    "translation": {
+      "title": {
+        "hash": "cac92a9025085e049da467610a9c5abcf4231b353fe72311cee1b26dc605ff42",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T03:03:30.095890+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "998e456fdd4a5d91380d1c585727bf6937d32bbe570ffc3394a93f96b02d82ee",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T03:03:30.095890+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "クローン病関連菌Mediterraneibacter gnavusが産生する狭域抗生物質タンパク質Gnavocinの発見",
+    "abstract_ja": "腸内マイクロバイオーム構造の乱れは、炎症性腸疾患（IBD）における炎症の増悪など、宿主の免疫応答を変化させ得る。抗菌分子を介した細菌間の直接的な拮抗作用は、少なくとも部分的にコミュニティ構造を規定する。IBDの亜型であるクローン病では、Mediterraneibacter gnavusの存在量が増加するだけでなく、クローン病関連分離株が独自のクレードを形成する。これら2つのM. gnavusクレードがクローン病にどのように寄与しているかを解明するための広範な取り組みの一環として、我々は健常ドナーおよびクローン病患者由来の分離株が、細菌間拮抗作用を媒介する抗菌分子を産生するかどうかを検討した。その結果、我々はgnavocinと命名した抗菌タンパク質を同定し、精製した。この109アミノ酸からなるバクテリオシンは、IBD関連のM. gnavusによって産生され、近縁のM. gnavus株のみを阻害する狭域活性を示す。遺伝子破壊変異体により、gnavocinが共培養において産生株に競争上の優位性をもたらすことが確認された。gnavocinの生合成遺伝子クラスター（BGC）には、細胞壁生合成およびクオラムセンシングに関連すると考えられる遺伝子が含まれており、このBGCはM. gnavusに固有のものであり、複数のクローン病コホートのメタゲノムデータにおいて有意に濃縮されている。これらの知見は、M. gnavus株内における種内拮抗作用に関する洞察を与えるものである。"
+  },
+  {
+    "id": "10.64898/2026.12.27.776988",
+    "title": "Imbalanced cccDNA Turnover and Reduced cccDNA Burden in Most Infected Cells Across In Vivo and In Vitro HBV Infections",
+    "abstract": "Background and Aims: Clinical evidence shows that HBV covalently closed circular DNA (cccDNA) turnover occurs frequently during chronic infection. Because cccDNA turnover reflects the balance between loss and replenishment, replenishment that fails to match loss leads to imbalanced turnover and a reduced cccDNA burden. This study aimed to determine whether infected hepatocytes maintain at least one copy of cccDNA per cell across in vivo and in intro HBV infections. Approach and Results: In vivo and in vitro HBV infected hepatocytes were sorted singly or in bulk by flow cytometry using forward scatter (FSC) and viral marker staining. Cellular hepatitis B surface antigen (HBsAg) was measured by mean fluorescence intensity, and cccDNA was quantified by digital PCR Imbalanced turnover was defined as an average cccDNA level <1 copy/cell in infected populations. Whereas 85% to 92% of low FSC hepatocytes contained detectable cccDNA, up to 53% of high FSC hepatocytes had detectable relaxed circular DNA (rcDNA) without detectable cccDNA. Furthermore, cccDNA levels were significantly lower in higher FSC, higher HBsAg cells than in lower FSC, lower HBsAg cells. Across most HBsAg positive, HBc-positive, and double-positive populations, average cccDNA levels were <1 copy/cell. Conclusions: HBsAg positive cells with higher intracellular HBsAg levels more frequently exhibit greater cccDNA turnover than those with lower HBsAg levels. Because average cccDNA levels fell below 1 copy/cell across most infected populations, replenishment appears insufficient to restore even a single copy per cell after loss, thereby lowering the cccDNA burden. This imbalanced turnover represents a biological vulnerability favoring cccDNA depletion and warrants therapeutic exploration toward an HBV cure.",
+    "journal": "",
+    "doi": "10.64898/2026.12.27.776988",
+    "date": "2026-12-28",
+    "authors": "Zhang, B.-H., Zhou, Y., Chen, Y., Loke, C. M., Horrigan, S., Ayithan, N., Fan, X., Wu, Y., Zoulim, F., Hu, J., Zhang, Y.-Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776988v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7574,
+    "collected_at": "2026-12-29T02:34:38.984119+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.64898/2026.12.27.776988"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7a4b1a82e408df4f947a41add0232367d2ccc162d144a97ee9e7eb3cb00ce285",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T03:03:30.095890+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d2e3cd1942a03b7ea136f88b72d66abf82cbed4d268d942ece00238bc5581530",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T03:03:30.095890+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "生体内および体外HBV感染におけるほとんどの感染細胞でのcccDNAターンオーバーの不均衡とcccDNA負荷の軽減",
+    "abstract_ja": "背景および目的：臨床的エビデンスにより、慢性感染においてHBV共有結合閉環DNA（cccDNA）のターンオーバーが頻繁に起こることが示されている。cccDNAのターンオーバーは喪失と補充のバランスを反映するため、喪失に見合わない補充が起こると、ターンオーバーの不均衡が生じ、cccDNA負荷が減少する。本研究では、in vivoおよびin vitroのHBV感染において、感染肝細胞が細胞あたり少なくとも1コピーのcccDNAを維持しているか否かを明らかにすることを目的とした。方法および結果：in vivoおよびin vitroのHBV感染肝細胞を、前方散乱（FSC）法およびウイルスマーカー染色を用いたフローサイトメトリーにより、単一細胞またはバルクで分取した。細胞性B型肝炎表面抗原（HBsAg）を平均蛍光強度で測定し、cccDNAをデジタルPCRにより定量した。不均衡なターンオーバーは、感染集団における平均cccDNAレベルが1コピー/細胞未満であることと定義した。FSC値が低い肝細胞の85%～92%に検出可能なcccDNAが含まれていたのに対し、FSC値が高い肝細胞の最大53%では、検出可能なcccDNAを伴わない緩和環状DNA（rcDNA）が検出された。さらに、cccDNAレベルは、FSC値が高くHBsAgレベルが高い細胞において、FSC値が低くHBsAgレベルが低い細胞よりも有意に低かった。ほとんどのHBsAg陽性、HBc陽性、および二重陽性集団において、平均cccDNAレベルは1コピー/細胞未満であった。結論：細胞内HBsAgレベルが高いHBsAg陽性細胞は、HBsAgレベルが低い細胞よりも、cccDNAのターンオーバーが大きい頻度で認められる。ほとんどの感染集団において平均cccDNAレベルが1コピー/細胞未満であったため、喪失後に細胞あたり1コピーを回復させるための補充が不十分であると考えられ、その結果、cccDNA負荷が低下している。この不均衡なターンオーバーは、cccDNAの枯渇を助長する生物学的脆弱性を表しており、HBV根治に向けた治療的探索の価値がある。"
   }
 ]
