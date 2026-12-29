@@ -2509,6 +2509,13 @@
     ]
   },
   {
+    "name": "Clinical psychology & psychotherapy",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Clinical research in cardiology : official journal of the German Cardiac Society",
     "scope": [
       "ecology",
@@ -6201,6 +6208,13 @@
   },
   {
     "name": "Journal of inflammation research",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Journal of inherited metabolic disease",
     "scope": [
       "genomics",
       "microbiology"
