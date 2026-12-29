@@ -6,31 +6,6 @@ window.PAPER_DATA = {
     "addition_tracking_since": "2026-11-08T16:41:37.586944+09:00",
     "addition_history": [
       {
-        "at": "2026-12-28T01:49:20.853259+09:00",
-        "papers": [
-          {
-            "id": "10.21203/rs.3.rs-6900829/v1",
-            "preprint": true
-          },
-          {
-            "id": "10.20944/preprints202610.2446.v1",
-            "preprint": true
-          },
-          {
-            "id": "10.1073/pnas.2617783123",
-            "preprint": false
-          },
-          {
-            "id": "10.21203/rs.3.rs-11469316/v1",
-            "preprint": true
-          },
-          {
-            "id": "10.20944/preprints202610.2484.v1",
-            "preprint": true
-          }
-        ]
-      },
-      {
         "at": "2026-12-28T06:30:25.345061+09:00",
         "papers": [
           {
@@ -363,20 +338,61 @@ window.PAPER_DATA = {
             "preprint": false
           }
         ]
+      },
+      {
+        "at": "2026-12-30T04:29:53.250923+09:00",
+        "papers": [
+          {
+            "id": "10.1038/s41564-026-02578-y",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/bioinformatics/btag965",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/bioinformatics/btag975",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/bioinformatics/btag982",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/bioinformatics/btag977",
+            "preprint": false
+          },
+          {
+            "id": "10.1038/s41564-026-02550-w",
+            "preprint": false
+          },
+          {
+            "id": "10.1038/s41564-026-02555-5",
+            "preprint": false
+          },
+          {
+            "id": "10.1093/bioinformatics/btag981",
+            "preprint": false
+          }
+        ]
       }
     ],
     "date": "2026-12-28",
     "publication_mode": "daily",
-    "updated_at": "2026-12-29T20:30:51.318553+09:00",
-    "daily_updated_at": "2026-12-29T20:30:51.318553+09:00",
+    "updated_at": "2026-12-30T04:29:53.250923+09:00",
+    "daily_updated_at": "2026-12-30T04:29:53.250923+09:00",
     "week_ends_at": "2027-01-04T00:00:00+09:00",
     "added_ids": [
-      "10.3389/fmars.2026.1998785",
-      "10.1111/1462-2920.70531",
-      "10.3389/fmicb.2026.2033262",
-      "10.3389/fmicb.2026.2061880"
+      "10.1038/s41564-026-02578-y",
+      "10.1093/bioinformatics/btag965",
+      "10.1093/bioinformatics/btag975",
+      "10.1093/bioinformatics/btag982",
+      "10.1093/bioinformatics/btag977",
+      "10.1038/s41564-026-02550-w",
+      "10.1038/s41564-026-02555-5",
+      "10.1093/bioinformatics/btag981"
     ],
-    "added_date": "2026-12-29"
+    "added_date": "2026-12-30"
   },
   "papers": [
     {
@@ -7009,6 +7025,599 @@ window.PAPER_DATA = {
         "GigaByte (Hong Kong, China)",
         "Annals of hepatology"
       ]
+    },
+    {
+      "id": "10.1038/s41564-026-02578-y",
+      "title": "Of chocolate, bugs and chemotherapy",
+      "abstract": "Tracking diet and the gut microbiome during colorectal cancer treatment reveals that chemotherapy-associated changes in food intake accompany shifts in microbial diversity, composition and function, highlighting diet as an important variable in studies of drug–microbiome interactions.",
+      "journal": "Nature Microbiology",
+      "doi": "10.1038/s41564-026-02578-y",
+      "date": "2026-12-24",
+      "authors": "Francesca S. Gazzaniga",
+      "tags": [
+        "微生物学"
+      ],
+      "source_url": "https://www.nature.com/articles/s41564-026-02578-y",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "microbial",
+          "microbiome"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "微生物学"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.nature.com/nmicrobiol.rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7596,
+      "collected_at": "2026-12-29T19:00:47.627250+00:00",
+      "collected_date": "2026-12-30",
+      "sources": [
+        "https://www.nature.com/nmicrobiol.rss"
+      ],
+      "first_seen": "2026-12-29",
+      "related_dois": [
+        "10.1038/s41564-026-02578-y"
+      ],
+      "translation": {
+        "title": {
+          "hash": "43c89227c8c36a4d6d847623b09f1565056fbc2e325f5b4a2e287c2344bb18f1",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-29T19:23:11.115644+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "94cdb1adac15fd0a802fd113755ec5d8b2a7197b09d7bfcb97de7d412434da9f",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-29T19:23:11.115644+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "チョコレートと虫と化学療法について",
+      "abstract_ja": "大腸がん治療における食事と腸内細菌叢の追跡調査により、化学療法に伴う食事摂取量の変化が、微生物の多様性、組成および機能の変動を伴っていることが明らかになった。このことは、薬剤と腸内細菌叢の相互作用に関する研究において、食事が重要な変数であることを浮き彫りにしている。",
+      "answer_journal": "Nature Microbiology",
+      "question_type": "published",
+      "options": [
+        "Clinical psychology & psychotherapy",
+        "Veterinary pathology",
+        "Oncogenesis",
+        "Nature Microbiology"
+      ]
+    },
+    {
+      "id": "10.1093/bioinformatics/btag965",
+      "title": "CellChatESS: efficient signal streaming for CellChat inference",
+      "abstract": "AbstractSummaryCellChatESS implements Efficient Signal Streaming in R and Rcpp to accelerate CellChat’s standard non-spatial triMean RNA workflow through selecting interaction-referenced genes before densification, adaptive quartile evaluation, direct bootstrap-label generation, cached on-demand bootstrap gene–group summaries and support-set pruning, while preserving the mathematical formulation and full probability and p-value arrays. Across 216 paired runs, the median paired CellChat 2.2.0.9001/CellChatESS 0.2.2 inference running-time ratio was 27.48 (95% confidence interval 22.31–38.47), with a maximum absolute probability difference of 1.11×10−16 and exact agreement in empirical p-values and aggregate counts.Availability and implementationCellChatESS is available under the GPL-3 license at https://github.com/Blake-Deng/CellChatESS. The repository provides a minimal example, benchmark scripts, input manifests and recorded results. Version 0.2.2 is archived at https://doi.org/10.5281/zenodo.24417212.Supplementary informationSupplementary data accompany this manuscript.",
+      "journal": "Bioinformatics",
+      "doi": "10.1093/bioinformatics/btag965",
+      "date": "2026-12-28",
+      "authors": "",
+      "tags": [
+        "微生物学"
+      ],
+      "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag965/9288759?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [],
+        "context": {
+          "marine": [],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "微生物学"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7595,
+      "collected_at": "2026-12-29T19:00:47.627250+00:00",
+      "collected_date": "2026-12-30",
+      "sources": [
+        "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+      ],
+      "first_seen": "2026-12-29",
+      "related_dois": [
+        "10.1093/bioinformatics/btag965"
+      ],
+      "translation": {
+        "title": {
+          "hash": "19bfdc308711dc84d3016315687ed25e07328a8b3439263f8470a4bfb9f2b66e",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-29T19:26:21.119187+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "ec555a676ec74a2ecbd3c6ac9d4b999cea6fb035027307b0b23dbd65599bfe20",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-29T19:26:21.119187+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "CellChatESS: CellChat推論のための効率的な信号ストリーミング",
+      "abstract_ja": "要旨CellChatESSは、RおよびRcppを用いて効率的なシグナルストリーミングを実装し、密度化前の相互作用参照遺伝子の選択、適応的四分位評価、直接的なブートストラップラベル生成、オンデマンドでキャッシュされたブートストラップ遺伝子・グループ要約、およびサポートセットのプルーニングを通じて、CellChatの標準的な非空間的triMean RNAワークフローを高速化する。その際、数学的定式化ならびに完全な確率値およびp値配列は維持される。216回のペア実行において、CellChat 2.2.0.9001/CellChatESS 0.2.2のペア推論実行時間の中央値比は27.48（95%信頼区間 22.31–38.47）であり、最大絶対確率差は1.11×10⁻¹⁶、経験的p値および集計カウントにおいて完全な一致が認められた。利用可能性と実装CellChatESSは、GPL-3ライセンスに基づき https://github.com/Blake-Deng/CellChatESS で公開されている。リポジトリには、最小限のサンプル、ベンチマークスクリプト、入力マニフェスト、および記録済みの結果が提供されている。バージョン0.2.2は https://doi.org/10.5281/zenodo.24417212 にアーカイブされている。補足情報補足データが本原稿に付随している。",
+      "answer_journal": "Bioinformatics",
+      "question_type": "published",
+      "options": [
+        "Molecular Ecology",
+        "Expert opinion on investigational drugs",
+        "Bioinformatics",
+        "European journal of medicinal chemistry"
+      ]
+    },
+    {
+      "id": "10.1093/bioinformatics/btag975",
+      "title": "SSRA-MDA: A Multi-View Deep Learning Framework for Microbe-Disease Association Prediction via Structural-Semantic Representation Alignment",
+      "abstract": "AbstractMotivationAccurate identification of microbe–disease associations (MDAs) plays a crucial role in understanding disease mechanisms and guiding experimental validation. Though promising, most existing methods for MDA prediction are topology-driven and do not fully leverage curated semantic knowledge of microbes and diseases. In addition, they lack explicit alignment between structural and semantic representations, which may limit representation quality and reduce prediction performance.ResultsWe propose SSRA-MDA, a structural-semantic representation alignment framework for MDA prediction. SSRA-MDA integrates semantic knowledge learned from NCBI Taxonomy and MeSH databases, respectively, with structural patterns from a heterogeneous association network. Specifically, knowledge-derived textual descriptions are encoded using a pretrained text embedding model to obtain semantic representations of microbes and diseases, from which homogeneous similarity graphs are constructed. In parallel, a heterogeneous microbe-disease graph is used to capture latent structural patterns of MDAs. A multi-view learning framework is then employed to learn semantic-view and structural-view node representations, while a contrastive alignment module promotes consistency between the two views. Experiments on benchmark datasets, i.e., HMDAD and Disbiome, show that SSRA-MDA achieves the best overall performance among the compared methods. Ablation experiments support the contributions of semantic modeling and cross-view alignment, and case studies further demonstrate the ability of the model to prioritize biologically plausible MDAs.Availability and ImplementationThe datasets and source code are available at https://github.com/kelio-byte/SSRA-MDA.Supplementary informationSupplementary data are available online.",
+      "journal": "Bioinformatics",
+      "doi": "10.1093/bioinformatics/btag975",
+      "date": "2026-12-29",
+      "authors": "",
+      "tags": [
+        "微生物学"
+      ],
+      "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag975/9295521?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "microbe",
+          "microbes"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "微生物学"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7594,
+      "collected_at": "2026-12-29T19:00:47.627250+00:00",
+      "collected_date": "2026-12-30",
+      "sources": [
+        "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+      ],
+      "first_seen": "2026-12-29",
+      "related_dois": [
+        "10.1093/bioinformatics/btag975"
+      ],
+      "translation": {
+        "title": {
+          "hash": "f4eb13a0b4b5bfd95379b5374b783c789940969e4ae2ab2312eeafd5bf1bd22c",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-29T19:26:21.119187+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "8c73fe559d6824df130ae6c1e2bc69ab5729d1f7acb9d425d449321dee4e497a",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-29T19:26:21.119187+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "SSRA-MDA: 構造・意味表現アライメントによる微生物-疾患関連予測のためのマルチビュー深層学習フレームワーク",
+      "abstract_ja": "要旨動機微生物－疾患関連（MDA）の正確な同定は、疾患メカニズムの解明および実験的検証の指針において極めて重要な役割を果たす。MDA予測のための既存手法の多くは有望であるものの、その大半はトポロジー駆動型であり、微生物と疾患に関するキュレート済みの意味的知識を十分に活用できていない。さらに、構造表現と意味表現の間に明示的なアライメントが欠如しており、これが表現品質を制限し、予測性能を低下させる可能性がある。結果MDA予測のための構造・意味表現アライメントフレームワークであるSSRA-MDAを提案する。SSRA-MDAは、NCBI TaxonomyおよびMeSHデータベースからそれぞれ学習した意味的知識と、ヘテロジニアスな関連ネットワークの構造パターンを統合する。具体的には、知識から導出されたテキスト記述を事前学習済みテキスト埋め込みモデルを用いてエンコードすることで微生物と疾患の意味的表現を得て、そこから均質な類似度グラフを構築する。並行して、ヘテロジニアスな微生物－疾患グラフを用いてMDAの潜在的な構造パターンを捉える。その後、マルチビュー学習フレームワークを用いて意味ビューおよび構造ビューのノード表現を学習し、対照アライメントモジュールによってこれら2つのビュー間の一貫性を促進する。ベンチマークデータセットであるHMDADおよびDisbiomeを用いた実験により、SSRA-MDAが比較対象の手法の中で最高の総合性能を達成することが示された。アブレーション実験は、意味的モデリングとクロスビューアライメントの寄与を裏付けており、ケーススタディでは生物学的に妥当なMDAを優先するモデルの能力がさらに実証されている。利用可能性と実装データセットおよびソースコードは https://github.com/kelio-byte/SSRA-MDA で公開されている。補足情報補足データはオンラインで公開されている。",
+      "answer_journal": "Bioinformatics",
+      "question_type": "published",
+      "options": [
+        "Pathophysiology : the official journal of the International Society for Pathophysiology",
+        "Molecular & cellular proteomics : MCP",
+        "Bioinformatics",
+        "Advances in nutrition (Bethesda, Md.)"
+      ]
+    },
+    {
+      "id": "10.1093/bioinformatics/btag982",
+      "title": "scUSALT: A Unified Structure- and Alignment-Aware Framework for scRNA-seq to scATAC-seq Label Transfer",
+      "abstract": "AbstractMotivationAccurate cell-type annotation of single-cell ATAC sequencing (scATAC-seq) data remains a long-standing challenge due to its inherent extreme sparsity and high dimensionality. In contrast, scRNA-seq cell-type annotation is comparatively mature, supported by abundant well-annotated reference atlases. Transferring annotations from these high-quality scRNA-seq references to unlabeled scATAC-seq cells therefore emerges as a highly practical and promising strategy.ResultsWe propose scUSALT, a unified structure- and alignment-aware framework tailored explicitly for cross-modal label transfer from scRNA-seq to scATAC-seq. scUSALT learns a shared latent space by jointly integrating embedding regularization, two-level cross-modal anchor alignment, domain-adversarial alignment, ATAC-cell focused graph contrastive learning, and reference-label guided scRNA embeddings optimization. Extensive experiments on paired, unpaired, and cross-platform datasets demonstrate that scUSALT achieves competitive or superior performance compared with six representative state-of-the-art baselines.Availability and implementationThe source code of scUSALT is available at https://github.com/chenxin1232/scUSALT and https://doi.org/10.5281/zenodo.24136541.",
+      "journal": "Bioinformatics",
+      "doi": "10.1093/bioinformatics/btag982",
+      "date": "2026-12-29",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag982/9295523?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "annotation"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7592,
+      "collected_at": "2026-12-29T19:00:47.627250+00:00",
+      "collected_date": "2026-12-30",
+      "sources": [
+        "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+      ],
+      "first_seen": "2026-12-29",
+      "related_dois": [
+        "10.1093/bioinformatics/btag982"
+      ],
+      "translation": {
+        "title": {
+          "hash": "dd12123af0360dc831d460fa8dcbefd32d8e8e2bf3167819801c61cdeeb00fc6",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-29T19:23:11.115644+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "4511f26d4ed1b5895eb016cf81af6b86aae6c0c67eade9d9ef0f3f7f29b8d481",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-29T19:23:11.115644+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "scUSALT: scRNA-seqからscATAC-seqへのラベル転送のための統一的な構造・アライメント認識フレームワーク",
+      "abstract_ja": "要旨動機シングルセルATACシーケンシング（scATAC-seq）データの正確な細胞種アノテーションは、その本質的な極端なスパース性と高次元性により、長年の課題となっている。対照的に、scRNA-seqの細胞種アノテーションは、豊富かつ適切にアノテーションされたリファレンスアトラスに支えられ、比較的成熟している。したがって、これらの高品質なscRNA-seqリファレンスから未ラベルのscATAC-seq細胞へアノテーションを転移させることは、極めて実用的かつ有望な戦略となる。結果我々は、scRNA-seqからscATAC-seqへのクロスモーダルラベル転移に特化して設計された、構造およびアライメントを考慮した統一フレームワーク「scUSALT」を提案する。scUSALTは、埋め込み正則化、2レベルのクロスモーダルアンカーアライメント、ドメイン敵対的アライメント、ATAC細胞特化型グラフ対照学習、およびリファレンスラベル誘導型scRNA埋め込み最適化を統合的に用いることで、共有潜在空間を学習する。ペアデータ、非ペアデータ、およびクロスプラットフォームデータセットを用いた広範な実験により、scUSALTが6つの代表的な最先端ベースラインと比較して、同等または優れた性能を達成することが実証された。利用可能性と実装scUSALTのソースコードは、https://github.com/chenxin1232/scUSALT および https://doi.org/10.5281/zenodo.24136541 で公開されている。",
+      "answer_journal": "Bioinformatics",
+      "question_type": "published",
+      "options": [
+        "Bioinformatics",
+        "Environmental research",
+        "Biofilm",
+        "FEMS Microbes"
+      ]
+    },
+    {
+      "id": "10.1093/bioinformatics/btag977",
+      "title": "Improving Protein Remote Homology Alignment via Data Smoothing of Embedding Similarity Matrices",
+      "abstract": "AbstractMotivationProtein remote homology alignment remains a challenging problem in bioinformatics, particularly in low-identity settings where weak evolutionary signals often limit the reliability of conventional sequence-based methods. Recent protein language model–based approaches have improved sequence-only alignment by introducing embedding-derived residue similarity matrices, but these matrices can still be affected by score bias, local noise, and fragmented matching patterns, thereby constraining alignment quality.ResultsIn this study, we present SEBA (Smoothed Embedding-Based Alignment), an unsupervised sequence-only framework designed to refine residue-level similarity estimation for remote homology alignment. SEBA combines bidirectional Z-score normalization with repeated alignment-aware diagonal smoothing to refine embedding-derived similarity matrices by reducing score bias, suppressing isolated noisy responses, and enhancing locally continuous homologous signals before dynamic programming. Evaluations across multiple benchmarks show that SEBA improves residue-residue alignment performance over existing sequence-only baselines while preserving sensitivity to structural similarity. Thus, SEBA provides an effective and computationally simple refinement strategy for embedding-based residue-residue alignment in sequence-only remote homology analysis.Availability and ImplementationSEBA is freely available at GitHub (https://github.com/fanyuliuhua/SEBA) and Zenodo (doi.org/10.5281/zenodo.22268876).",
+      "journal": "Bioinformatics",
+      "doi": "10.1093/bioinformatics/btag977",
+      "date": "2026-12-29",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag977/9295522?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "alignment",
+          "framework",
+          "protein",
+          "sequence"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "evolution"
+          ],
+          "evolution": [
+            "evolution",
+            "evolutionary"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7593,
+      "collected_at": "2026-12-29T19:00:47.627250+00:00",
+      "collected_date": "2026-12-30",
+      "sources": [
+        "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+      ],
+      "first_seen": "2026-12-29",
+      "related_dois": [
+        "10.1093/bioinformatics/btag977"
+      ],
+      "translation": {
+        "title": {
+          "hash": "0e75956ef0b65f2197a9c917a0b07b92946e0c7298d6db9b7d20649120be5ea7",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-29T19:26:21.119187+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "b6dc163038050baca816b7f619c0a18df96c2d4d274bdd2eed74fb2476db7087",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-29T19:26:21.119187+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "埋め込み類似度行列のデータ平滑化によるタンパク質リモートホモロジーアライメントの改善",
+      "abstract_ja": "要旨動機タンパク質のリモートホモロジーアライメントは、バイオインフォマティクスにおいて依然として困難な課題であり、特に進化シグナルが弱く、従来の配列ベースの手法の信頼性が制限されることが多い低同一性の設定において顕著である。近年のタンパク質言語モデルに基づくアプローチでは、埋め込み由来の残基類似度行列を導入することで配列のみのアライメントを改善しているが、これらの行列は依然としてスコアバイアス、局所的なノイズ、および断片化したマッチングパターンの影響を受けやすく、それがアライメントの品質を制約する要因となっている。結果本研究では、リモートホモロジーアライメントにおける残基レベルの類似度推定を精緻化するために設計された、教師なしの配列のみのフレームワークであるSEBA（Smoothed Embedding-Based Alignment）を提案する。SEBAは、双方向Zスコア正規化と繰り返しのアライメントを考慮した対角線スムージングを組み合わせることで、スコアバイアスを低減し、孤立したノイズ応答を抑制し、動的計画法に先立って局所的に連続的な相同シグナルを強化することにより、埋め込み由来の類似度行列を精緻化する。複数のベンチマークを用いた評価により、SEBAは構造的類似性に対する感度を維持しつつ、既存の配列のみのベースラインと比較して残基間アライメントの性能を向上させることが示された。したがって、SEBAは配列のみのリモートホモロジー解析における埋め込みベースの残基間アライメントのための、効果的かつ計算的にシンプルな精緻化戦略を提供する。利用可能性と実装SEBAは、GitHub (https://github.com/fanyuliuhua/SEBA) およびZenodo (doi.org/10.5281/zenodo.22268876) で無料で公開されている。",
+      "answer_journal": "Bioinformatics",
+      "question_type": "published",
+      "options": [
+        "The FEBS journal",
+        "Environmental Microbiology",
+        "Genome",
+        "Bioinformatics"
+      ]
+    },
+    {
+      "id": "10.1038/s41564-026-02550-w",
+      "title": "Plasmids are major vectors of antiviral defence systems in prokaryotes",
+      "abstract": "Plasmids are best known for propagating antimicrobial resistance, but this large-scale analysis shows that they also encode diverse microbial immune systems, highlighting their role in spreading defence across taxonomic boundaries.",
+      "journal": "Nature Microbiology",
+      "doi": "10.1038/s41564-026-02550-w",
+      "date": "2026-12-24",
+      "authors": "Rafael Pinilla-Redondo",
+      "tags": [
+        "微生物学"
+      ],
+      "source_url": "https://www.nature.com/articles/s41564-026-02550-w",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "microbial",
+          "prokaryote"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "微生物学"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.nature.com/nmicrobiol.rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7597,
+      "collected_at": "2026-12-29T19:00:47.627250+00:00",
+      "collected_date": "2026-12-30",
+      "sources": [
+        "https://www.nature.com/nmicrobiol.rss"
+      ],
+      "first_seen": "2026-12-29",
+      "related_dois": [
+        "10.1038/s41564-026-02550-w"
+      ],
+      "translation": {
+        "title": {
+          "hash": "5a4a9a3819099cee07dbf914d1a206ed31db2269536a028ec1b8bdd1de352b26",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-29T19:23:11.115644+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "8342d50528576663155200504974efc399fece3564ee01d4b147e337498cdf04",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-29T19:23:11.115644+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "プラスミドは、原核生物における抗ウイルス防御システムの主要な媒介因子である。",
+      "abstract_ja": "プラスミドは薬剤耐性の伝播で最もよく知られているが、今回の大規模解析により、多様な微生物免疫系もコードしていることが明らかになり、分類学的境界を越えて防御機構を拡散させる役割が浮き彫りとなった。",
+      "answer_journal": "Nature Microbiology",
+      "question_type": "published",
+      "options": [
+        "La Radiologia medica",
+        "Nature Microbiology",
+        "Infectious diseases (London, England)",
+        "Oral oncology"
+      ]
+    },
+    {
+      "id": "10.1038/s41564-026-02555-5",
+      "title": "Human gut microbiome alterations during cancer chemotherapy are diet dependent",
+      "abstract": "Longitudinal follow-up of the diet and gut microbiome of patients undergoing treatment for colorectal cancer reveals diet as a major factor that alters the gut microbiome and may worsen therapy outcomes.",
+      "journal": "Nature Microbiology",
+      "doi": "10.1038/s41564-026-02555-5",
+      "date": "2026-12-24",
+      "authors": "Peter J. Turnbaugh",
+      "tags": [
+        "微生物学"
+      ],
+      "source_url": "https://www.nature.com/articles/s41564-026-02555-5",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "microbiome"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "微生物学"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.nature.com/nmicrobiol.rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7598,
+      "collected_at": "2026-12-29T19:00:47.627250+00:00",
+      "collected_date": "2026-12-30",
+      "sources": [
+        "https://www.nature.com/nmicrobiol.rss"
+      ],
+      "first_seen": "2026-12-29",
+      "related_dois": [
+        "10.1038/s41564-026-02555-5"
+      ],
+      "translation": {
+        "title": {
+          "hash": "579d57079b66641caf142a0b10cebe4834da72bda4d5c9dd9e494265e70b1d09",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-29T19:26:21.119187+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "2b2ab27ecac212b5b03d5b75081a5d4bf5a187a69603f7c2cad208359fea6593",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-29T19:26:21.119187+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "がん化学療法中のヒト腸内細菌叢の変化は食事に依存する",
+      "abstract_ja": "大腸がん治療を受ける患者の食事と腸内細菌叢を縦断的に追跡した結果、食事が腸内細菌叢を変化させ、治療成績を悪化させる可能性のある主要な要因であることが明らかになった。",
+      "answer_journal": "Nature Microbiology",
+      "question_type": "published",
+      "options": [
+        "Molecular medicine reports",
+        "Nature Microbiology",
+        "ACM transactions on computing for healthcare",
+        "Metabolism: clinical and experimental"
+      ]
+    },
+    {
+      "id": "10.1093/bioinformatics/btag981",
+      "title": "Riemannian Feature-Based Point Cloud Learning for Patient-Specific Ocular Prosthesis Surface Modeling",
+      "abstract": "AbstractMotivationConventional ocular prosthesis fabrication relies on repeated fitting and time-consuming manual workflows. These limit the scalability and reproducibility of current workflows and make high-fidelity digital archiving, rapid remanufacturing, and patient-specific repair of previously fitted prostheses difficult in practice. To address this upstream bottleneck, we study patient-specific surface modeling of ocular prosthesis point clouds. Existing point cloud learning methods typically model them as Euclidean point sets and mainly rely on coordinates and Euclidean neighborhoods. This makes it difficult to capture the intrinsic geometry of ocular prosthesis surfaces, which are more naturally viewed as two-dimensional smooth manifolds embedded in three-dimensional Euclidean space.ResultsWe propose a Riemannian feature-based point cloud learning model (RF-PCL) for patient-specific ocular prosthesis surface modeling, aiming to improve the representation and reconstruction fidelity of intrinsic surface geometry. RF-PCL consists of two modules. First, a Riemannian Feature Generator (RFG), built upon isometric immersion kernel learning, estimates a point-wise Riemannian metric field to explicitly encode intrinsic geometric information. Second, the learned Riemannian features are injected into a Local Region Reconstruction (LRR) module to enhance point-wise representations, and the resulting geometry-augmented reconstruction mapping is evaluated on held-out local surface regions. A clinically oriented dataset for ocular prostheses is constructed in collaboration with our partner hospital. On average, RF-PCL reduces local reconstruction error by more than 50%. Relative to the strongest baseline, the largest relative gains occur in the Mid region, while Tail errors also decrease substantially with closer preservation of peripheral contours.Availability and ImplementationThe source code is available at GitHub: https://github.com/1yoki/RF-PCL. The code release v1.0.0 is archived in Zenodo at https://doi.org/10.5281/zenodo.23060196.",
+      "journal": "Bioinformatics",
+      "doi": "10.1093/bioinformatics/btag981",
+      "date": "2026-12-29",
+      "authors": "",
+      "tags": [
+        "微生物学"
+      ],
+      "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag981/9295524?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [],
+        "context": {
+          "marine": [],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "微生物学"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 7591,
+      "collected_at": "2026-12-29T19:00:47.627250+00:00",
+      "collected_date": "2026-12-30",
+      "sources": [
+        "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+      ],
+      "first_seen": "2026-12-29",
+      "related_dois": [
+        "10.1093/bioinformatics/btag981"
+      ],
+      "translation": {
+        "title": {
+          "hash": "cf2d3bc45a6a35c30a54f382f46c487190ec1099859babd1533fd258aabfd376",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-29T19:23:11.115644+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "c2914a1712f75989133eadf55cb48bbb3c41ff36fdddceb09ad7084de31ff681",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-29T19:23:11.115644+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "患者個別の眼義眼表面モデリングのためのリーマン特徴量に基づく点群学習",
+      "abstract_ja": "要旨動機従来の眼義眼製作は、繰り返しのフィッティングと時間を要する手作業によるワークフローに依存している。こうした手法は、現行のワークフローの拡張性と再現性を制限しており、実際には、高精度なデジタルアーカイブ化、迅速な再製作、および既製義眼の患者個別の修理を困難にしている。この上流工程におけるボトルネックを解消するため、我々は眼義眼の点群に対する患者個別の表面モデリングについて研究する。既存の点群学習手法は通常、それらをユークリッド点集合としてモデル化し、主に座標とユークリッド近傍に依存している。このため、三次元ユークリッド空間に埋め込まれた二次元の滑らかな多様体としてより自然に捉えられる、眼義眼表面の固有幾何学を捉えることが困難となっている。結果我々は、固有表面幾何学の表現および再構成の忠実度を向上させることを目的として、患者個別の眼義眼表面モデリングのためのリーマン特徴量ベースの点群学習モデル（RF-PCL）を提案する。RF-PCLは2つのモジュールで構成される。まず、等長浸漬カーネル学習に基づくリーマン特徴量生成器（RFG）が、固有の幾何学的情報を明示的に符号化するための点ごとのリーマン計量場を推定する。次に、学習されたリーマン特徴量を局所領域再構成（LRR）モジュールに注入して点ごとの表現を強化し、得られた幾何学的拡張再構成マッピングを、ホールドアウトされた局所表面領域で評価する。提携病院との協力により、眼義眼向けの臨床志向のデータセットを構築した。平均して、RF-PCLは局所再構成誤差を50%以上低減した。最も強力なベースラインと比較して、相対的な改善幅が最も大きかったのはMid領域であり、Tail領域の誤差も、周辺輪郭の保存度が高まるにつれて大幅に減少した。利用可能性と実装ソースコードはGitHubで公開されている：https://github.com/1yoki/RF-PCL。コードリリースv1.0.0はZenodoにアーカイブされている：https://doi.org/10.5281/zenodo.23060196。",
+      "answer_journal": "Bioinformatics",
+      "question_type": "published",
+      "options": [
+        "Allergy",
+        "Journal of immunology (Baltimore, Md. : 1950)",
+        "The American journal of clinical nutrition",
+        "Bioinformatics"
+      ]
     }
   ],
   "journal_catalog": [
@@ -9516,6 +10125,13 @@ window.PAPER_DATA = {
     },
     {
       "name": "Clinical pharmacokinetics",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Clinical psychology & psychotherapy",
       "scope": [
         "genomics",
         "microbiology"
@@ -13214,6 +13830,13 @@ window.PAPER_DATA = {
     },
     {
       "name": "Journal of inflammation research",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "Journal of inherited metabolic disease",
       "scope": [
         "genomics",
         "microbiology"
