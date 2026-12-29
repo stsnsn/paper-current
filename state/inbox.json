@@ -690288,5 +690288,222 @@
     "related_dois": [
       "10.1021/jacs.6c11538"
     ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2061880",
+    "title": "Genomic and functional profiling of Bifidobacterium breve M3-N-101 and immunomodulatory effects in macrophages and keratinocytes",
+    "abstract": "Bifidobacterium breve is a common member of the human gut microbiota, with strain-specific functional properties. We characterized human gut-derived B. breve M3-N-101 using genomic, gastrointestinal stress, biochemical, and in vitro immunomodulatory assays. Its 2.46-Mb draft genome (58.8 mol% G + C) contained 2,013 predicted protein-coding genes and 100 high-confidence carbohydrate-active enzyme annotations. OrthoANI (98.20%) and digital DNA–DNA hybridization (85.40%) supported species identification. M3-N-101 retained 65.23–94.11% relative optical density after acid exposure and exhibited CFU-based survival of 72.32–97.22% under pepsin-containing conditions and 81.74% following pancreatin–bile exposure. Neutralized cell-free supernatant (CFS) exhibited up to 31.55% apparent reduction in endpoint bacterial optical density, 46.51% DPPH radical-scavenging activity, up to 54.00% apparent α-amylase inhibition relative to matched Gifu Anaerobic Medium (GAM) controls, and 65.12% apparent inhibition of heat-induced albumin denaturation. In LPS-stimulated RAW264.7 macrophages, live M3-N-101 was associated with an approximately 66% reduction in the LPS-induced increase in nitrite-associated absorbance and 51–63% lower IL-6, TNF-α, IFN-γ, and IL-1β concentrations. In TNF-α/IFN-γ-stimulated HaCaT keratinocytes, 5 and 10% CFS reduced TARC/CCL17 by 46.6 and 52.1% and MDC/CCL22 by 47.5 and 61.3%, respectively, relative to concentration-matched GAM controls. In HaCaT cells treated with CFS, MTT-derived metabolic activity remained above 94% of untreated controls. Heat-killed preparations also yielded lower chemokine concentrations. Western blot analysis showed numerically lower p38 MAPK and NF-κB p65 phosphorylation ratios following 5% CFS treatment, but these differences were not statistically significant. These findings provide a strain-specific in vitro functional profile of M3-N-101 and support further mechanistic and physiological investigation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2061880",
+    "date": "2026-12-29",
+    "authors": "Jungmin Kim",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2061880",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "annotation",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7587,
+    "collected_at": "2026-12-29T11:05:51.129075+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.3389/fmicb.2026.2061880"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2033262",
+    "title": "Dietary Astragalus membranaceus by-product supplementation modulates rumen fermentation, microbiota, and meat quality in cull cows",
+    "abstract": "The development of sustainable feed resources is important for promoting the utilization of agricultural by-products and improving beef quality. Astragalus membranaceus by-product (ABP), generated during the processing of Astragalus membranaceus, may represent a potential feed resource; however, its effects on cull cows remain unclear. In this study, 48 Angus cull cows were randomly assigned to four dietary treatments supplemented with 0%, 3%, 6%, or 9% ABP. Dietary ABP supplementation did not significantly affect growth performance or apparent nutrient digestibility. However, it significantly increased serum immunoglobulin concentrations and total antioxidant capacity (T-AOC), while decreasing serum malondialdehyde (MDA) concentrations. In addition, ABP supplementation altered rumen fermentation parameters, including decreases in ammonia nitrogen (NH3-N) and increases in microbial crude protein (MCP), with significant differences in several volatile fatty acids among treatments. Meat quality analysis showed that ABP supplementation increased the redness (a*) value of longissimus dorsi muscle, while most other meat quality traits remained unchanged. Metagenomic sequencing revealed alterations in rumen microbial community composition and predicted functional profiles, including differences in carbohydrate metabolism-related pathways such as starch and sucrose metabolism. Overall, dietary ABP supplementation had limited effects on growth performance and apparent nutrient digestibility but was associated with changes in serum immune and antioxidant status, selected rumen fermentation parameters, rumen microbial profiles, and meat redness in Angus cull cows. These findings provide preliminary evidence supporting the potential use of ABP as a feed resource in beef cattle production.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2033262",
+    "date": "2026-12-29",
+    "authors": "Qiaoe Zhang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2033262",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7588,
+    "collected_at": "2026-12-29T11:05:51.129075+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.3389/fmicb.2026.2033262"
+    ]
+  },
+  {
+    "id": "10.3389/fmars.2026.1998785",
+    "title": "Spatiotemporal dynamics of microbial communities in Chinese coastal seawater",
+    "abstract": "Planktonic microorganisms are crucial components of the marine ecosystem and play a vital role in the marine food web and the biogeochemical cycle. However, the key drivers of microbial biogeography in Chinese coastal waters are not well-understood at a regional scale. A study was conducted in Chinese coastal seawater during summer and winter using 16S rRNA gene amplicon sequencing. The results revealed that rare taxa accounted for a large proportion of OTU richness but only a small fraction of total sequence abundance in the microbial community. The measured environmental factors explained a larger proportion of community variation than spatial factors for abundant, intermediate, and rare taxa, although a substantial fraction of variation-particularly for rare taxa-remained unexplained. Co-occurrence network analysis indicated that rare taxa shared more statistical associations with intermediate and abundant taxa in summer than in winter. The proportions of abundant, intermediate, and rare taxa in the neutral and non-neutral partitions differed, suggesting that the assembly of these groups is governed by different ecological processes. Our findings may provide insights into distribution patterns and potential microbial sources in marine ecosystems, contributing to the utilization of coastal resources.",
+    "journal": "Frontiers in Marine Science",
+    "doi": "10.3389/fmars.2026.1998785",
+    "date": "2026-12-29",
+    "authors": "Wei Hu",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1998785",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [
+          "marine",
+          "plankton",
+          "seawater"
+        ],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/marine-science/rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7589,
+    "collected_at": "2026-12-29T11:05:51.129075+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://www.frontiersin.org/journals/marine-science/rss"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.3389/fmars.2026.1998785"
+    ]
+  },
+  {
+    "id": "10.1111/1462-2920.70531",
+    "title": "State‐Dependent Microbial Interactions Organize Microbial Community Succession During Soil Development",
+    "abstract": "Microbial taxa followed different abundance trajectories during soil development and tended to peak under stronger and more positive interaction contexts. These taxon‐specific changes collectively constituted community succession and were accompanied by changes in the structure of the microbial interaction network.\n\nABSTRACT\nMicrobial community succession during soil development emerges from asynchronous changes in the abundances of individual taxa, yet the processes that organize these taxon‐specific trajectories remain poorly understood. Because interactions among microbial taxa can influence taxon abundances and vary with environmental and community states, we hypothesized that these state‐dependent interactions help organize taxon‐specific abundance trajectories during succession. We tested this hypothesis along a densely sampled, ordered 0‐ to 67‐year equivalent soil‐development gradient beneath a single clonal shrub in the Mu Us Desert, China. We resolved microbial community succession into individual taxon trajectories and inferred state‐dependent taxon–taxon interaction effects from quantitative absolute‐abundance dynamics using empirical dynamic modelling (EDM). Microbial community composition changed continuously along the soil‐development gradient, while individual taxa changed asynchronously and reached their relative‐abundance peaks at distinct developmental stages. Taxa experienced stronger and more positive interaction contexts around the stages at which their abundances peaked. Moreover, stronger interaction contexts predicted subsequent increases in taxon relative abundance, supporting a directional link from inferred interactions to taxon dynamics. Community interaction networks changed and explained variation in community succession. Together, our results suggest that state‐dependent interactions among microbial taxa help structure the asynchronous abundance trajectories underlying community succession during soil development beneath the focal shrub.\n\nMicrobial taxa followed different abundance trajectories during soil development and tended to peak under stronger and more positive interaction contexts. These taxon-specific changes collectively constituted community succession and were accompanied by changes in the structure of the microbial interaction network.\n\nABSTRACT\nMicrobial community succession during soil development emerges from asynchronous changes in the abundances of individual taxa, yet the processes that organize these taxon-specific trajectories remain poorly understood. Because interactions among microbial taxa can influence taxon abundances and vary with environmental and community states, we hypothesized that these state-dependent interactions help organize taxon-specific abundance trajectories during succession. We tested this hypothesis along a densely sampled, ordered 0- to 67-year equivalent soil-development gradient beneath a single clonal shrub in the Mu Us Desert, China. We resolved microbial community succession into individual taxon trajectories and inferred state-dependent taxon–taxon interaction effects from quantitative absolute-abundance dynamics using empirical dynamic modelling (EDM). Microbial community composition changed continuously along the soil-development gradient, while individual taxa changed asynchronously and reached their relative-abundance peaks at distinct developmental stages. Taxa experienced stronger and more positive interaction contexts around the stages at which their abundances peaked. Moreover, stronger interaction contexts predicted subsequent increases in taxon relative abundance, supporting a directional link from inferred interactions to taxon dynamics. Community interaction networks changed and explained variation in community succession. Together, our results suggest that state-dependent interactions among microbial taxa help structure the asynchronous abundance trajectories underlying community succession during soil development beneath the focal shrub.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70531",
+    "date": "2026-12-29",
+    "authors": "Yaping Liu, \nMasayuki Ushio, \nZhihua Bao, \nWeiyu Shi, \nNobuhito Ohte, \nShin Haruta, \nKazuo Isobe",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70531?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7590,
+    "collected_at": "2026-12-29T11:05:51.129075+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.1111/1462-2920.70531"
+    ]
   }
 ]

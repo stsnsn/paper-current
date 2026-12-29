@@ -1074,6 +1074,13 @@
     ]
   },
   {
+    "name": "Bioanalysis",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Biochemical and biophysical research communications",
     "scope": [
       "genomics",
@@ -1549,6 +1556,13 @@
     ]
   },
   {
+    "name": "BJS open",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Blood",
     "scope": [
       "genomics",
@@ -1785,6 +1799,13 @@
   },
   {
     "name": "British journal of pharmacology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "The British journal of surgery",
     "scope": [
       "genomics",
       "microbiology"
@@ -2164,6 +2185,13 @@
   },
   {
     "name": "Cellular signalling",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Cerebral cortex (New York, N.Y. : 1991)",
     "scope": [
       "genomics",
       "microbiology"
@@ -6504,6 +6532,13 @@
     ]
   },
   {
+    "name": "Journal of nuclear medicine : official publication, Society of Nuclear Medicine",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "The Journal of nutrition",
     "scope": [
       "genomics",
@@ -8991,6 +9026,13 @@
     ]
   },
   {
+    "name": "Physical review. E",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Physical review letters",
     "scope": [
       "ecology",
@@ -10650,6 +10692,13 @@
   },
   {
     "name": "Yi chuan = Hereditas",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Ying yong sheng tai xue bao = The journal of applied ecology",
     "scope": [
       "genomics",
       "microbiology"
