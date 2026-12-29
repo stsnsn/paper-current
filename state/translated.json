@@ -461319,5 +461319,314 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ウイルス性非コードRNAは、トランススプライシングを介して宿主のトランスクリプトームをリワイヤーする。",
     "abstract_ja": "ウイルス・宿主キメラRNAは多様なヒト疾患に関与しているが、その形成は主にウイルスゲノムの組み込みやキャップスナッチングによるものと考えられてきた。本研究では、エプスタイン・バーウイルス（EBV）再活性化モデルを用いたロングリード直接RNAシーケンシングおよびde novo転写産物再構築により、BHLF1が駆動する広範なトランススプライシングを明らかにした。BHLF1はウイルス非コードRNAであり、溶菌感染時に極めて豊富に存在するにもかかわらず、そのメカニズムは十分に解明されていなかった。単一のBHLF1スプライスアクセプターにより、環状RNAならびに多数のウイルス・ウイルス間および宿主・ウイルス間の融合転写産物が形成される。BHLF1は核斑に蓄積し、これらのRNAプロセシング区画を再編成する。このアクセプターを含むBHLF1 RNAを発現させるとトランススプライシングが再現され、融合形成はスプライソソーム阻害またはアクセプター部位の変異導入によって阻害される。ウイルス・宿主融合事象は顕著な細胞種特異性を示し、より高い転写産物アイソフォームの複雑性と関連しており、バーキットリンパ腫のMS4A1（CD20）や胃癌のMDM2といった疾患関連遺伝子を含み、それに伴い潜在的な腫瘍促進効果と一致するタンパク質変化が生じる。本研究の知見は、ウイルスがウイルスゲノムの組み込みとは独立して、宿主スプライソソームを利用して細胞RNAをリモデリングするという、これまで認識されていなかったメカニズムを明らかにするものである。"
+  },
+  {
+    "id": "10.64898/2026.12.22.775572",
+    "title": "ITS2 ribotyping and bioprospecting of fungal endophytes from horticultural plants (Lantana camara, Mangifera indica and Manilkara zapota)",
+    "abstract": "Plants have coevolved with microorganisms and host a variety of them to confer physiological and fitness benefits. Documenting the diversity of the microorganisms is vital to understand the plant-microbe interactions and also to scout for novel biomolecules from plant and microbial sources as a part of bioprospecting programs. Hence, we report an exploration of endophytic fungi from leaves of three horticultural plants (Lantana camara, Mangifera indica, Manilkara zapota). A total of 98 isolates were obtained, of which 33 morphotypes were shortlisted through the removal of isolates with redundant culture characteristics. Thirty-three morphotypes were identified through Internal Transcribed Spacer (ITS) sequence and ITS2 ribotyping-based phylogenetic analyses. They were ascertained to be members of Ascomycota, representing 12 genera and 17 species. They were further cultured in M1D broth and culture filtrates were screened for bioactive potentials. Dicholoromethane (DCM) extracts of the endophytic fungal (C. gloeosporioides EGJMP3, C. karstii EGJMP15 and P. hymenocallidicola EGMP42) culture filtrates exhibited good antibacterial potential against Escherichia coli, Klebsiella aerogenes, Salmonella typhi A, Streptococcus pneumoniae and Staphylococcus aureus and their minimal inhibitory concentration were recorded. Their total phenolics, flavonoids and antioxidant potentials were also documented. Also, they effectively controlled the proliferation of PC3 cells in-vitro at IC50 value (microgram/ml) of 414.36 +/- 8.67, 70.33 +/- 5.24 and 129.18 +/- 3.92 respectively. An increase of the cell population in the S stage of the cell cycle and Sub-G0 stages signaled the cell cycle arrest and cell death upon treatments. GC-MS analyses of the DCM extracts of culture (C. gloeosporioides EGJMP3, C. karstii EGJMP15 and P. hymenocallidicola EGMP42) filtrates proved the presence of quinones, anthracenes, fatty acids, glycosides esters which could be attributed to the observed activity. Further characterization of the bioactive metabolites from these fungal isolates, could result in potential therapeutic molecules.",
+    "journal": "",
+    "doi": "10.64898/2026.12.22.775572",
+    "date": "2026-12-28",
+    "authors": "Jagan, E. G., Sundaresan, N., Malathi, S., Rajapriya, P., Pandi, M.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775572v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "fungal",
+        "fungi",
+        "microbe",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7579,
+    "collected_at": "2026-12-29T02:34:38.984119+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.64898/2026.12.22.775572"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e15897b51a71fe72c4144772ca959b73ef70dd8821f2b0d7c2d4e16ab6228da3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T03:08:22.803458+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a79e309aed166afd83c45b8a8d63592102ad33b0117cce96b03f256a68bce3dc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T03:08:22.803458+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "園芸植物（Lantana camara, Mangifera indica および Manilkara zapota）の真菌内生菌のITS2リボタイピングおよびバイオプロスペクティング",
+    "abstract_ja": "植物は微生物と共進化し、生理的および適応度上の利点を得るために多様な微生物を宿している。微生物の多様性を記録することは、植物と微生物の相互作用を理解する上で不可欠であるとともに、バイオプロスペクティングプログラムの一環として、植物および微生物由来の新規生体分子を探索する上でも重要である。そこで本研究では、3種の園芸植物（Lantana camara, Mangifera indica, Manilkara zapota）の葉から得られた内生真菌の探索について報告する。計98株の分離株が得られ、その中から培養特性が重複する株を除外することで33の形態型を候補として絞り込んだ。33の形態型は、内部転写スペーサー（ITS）配列およびITS2リボタイピングに基づく系統解析によって同定された。これらは子嚢菌門に属し、12属17種であることが確認された。さらに、これらの菌株をM1D培地で培養し、培養濾液の生物活性能をスクリーニングした。内生真菌（C. gloeosporioides EGJMP3, C. karstii EGJMP15, P. hymenocallidicola EGMP42）の培養濾液のジクロロメタン（DCM）抽出物は、Escherichia coli, Klebsiella aerogenes, Salmonella typhi A, Streptococcus pneumoniaeおよびStaphylococcus aureusに対して良好な抗菌活性を示し、その最小発育阻止濃度が記録された。また、総フェノール類、フラボノイド、および抗酸化能についても記録した。さらに、in vitroにおいてPC3細胞の増殖を、IC50値（μg/ml）でそれぞれ414.36 ± 8.67, 70.33 ± 5.24, 129.18 ± 3.92という値で効果的に抑制した。細胞周期のS期およびSub-G0期における細胞数の増加は、処理による細胞周期停止および細胞死を示唆していた。培養（C. gloeosporioides EGJMP3, C. karstii EGJMP15, P. hymenocallidicola EGMP42）濾液のDCM抽出物を用いたGC-MS分析により、観察された活性に起因すると考えられるキノン類、アントラセン類、脂肪酸、配糖体エステルの存在が証明された。これらの真菌分離株由来の生物活性代謝物のさらなる特性解析は、潜在的な治療分子の発見につながる可能性がある。"
+  },
+  {
+    "id": "10.64898/2026.12.27.776959",
+    "title": "A reference genome assembly for Quercus pyrenaica Willd",
+    "abstract": "We present a chromosome-scale reference genome of Quercus pyrenaica (Fagaceae; Fagales; Magnoliopsida), assembled from 39x PacBio HiFi reads and reference-guided scaffolding. Each haplotype comprised 12 chromosomal pseudomolecules, spanning 816.0 Mb in haplotype 1 and 804.8 Mb in haplotype 2 with an additional 29.4 Mb and 11.1 Mb of further unplaced sequences, respectively. BUSCO completeness reached 98.3% and 98.2% for haplotypes 1 and 2, respectively. Structural annotation of the complete assemblies yielded 51,882 predicted proteins in haplotype 1 and 46,482 in haplotype 2. Transposable element annotations covered 54.35% of the chromosomal sequence of haplotype 1. We also assembled and annotated a 161,177-bp circular chloroplast genome. This assembly provides a resource for genomic and evolutionary studies of Q. pyrenaica, an understudied member of the hybridizing white oak species complex.",
+    "journal": "",
+    "doi": "10.64898/2026.12.27.776959",
+    "date": "2026-12-28",
+    "authors": "Couturier, F., Cravero, C., Lesur, I., Confais, J., Belmonte, E., Piat, L., marande, w., Christian, R., Valbuena Carabana, M., Saez-Laguna, E., Duvaux, L.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776959v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "assemblies",
+          "assembly",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7580,
+    "collected_at": "2026-12-29T02:34:38.984119+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.64898/2026.12.27.776959"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9d4040961d0794f2bb6f1388065f4052f93972ab85962a95d1ba7dbd8b61e890",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T03:08:22.803458+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "05f97c06407e6058e42063fedf0605be57f2054658e93a71b39cd0c3ec0e7dce",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T03:08:22.803458+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Quercus pyrenaica Willdのリファレンスゲノムアセンブリ",
+    "abstract_ja": "本研究では、39x PacBio HiFiリードおよびリファレンスガイド付きスキャフォールディングから構築した、Quercus pyrenaica（ブナ科；ブナ連；モクレン門）の染色体スケール参照ゲノムを提示する。各ハプロタイプは12個の染色体擬似分子から構成され、ハプロタイプ1では816.0 Mb、ハプロタイプ2では804.8 Mbに及び、さらにそれぞれ29.4 Mbおよび11.1 Mbの未配置配列が含まれていた。BUSCO完全性は、ハプロタイプ1で98.3%、ハプロタイプ2で98.2%に達した。完全なアセンブリの構造アノテーションにより、ハプロタイプ1では51,882個、ハプロタイプ2では46,482個の予測タンパク質が得られた。転移因子のアノテーションは、ハプロタイプ1の染色体配列の54.35%をカバーした。また、161,177 bpの環状葉緑体ゲノムをアセンブルし、アノテーションを行った。このアセンブリは、交雑するホワイトオーク種複合体の中で研究が進んでいないQ. pyrenaicaのゲノムおよび進化研究のためのリソースとなる。"
+  },
+  {
+    "id": "10.64898/2026.12.22.776184",
+    "title": "Annotrieve: unified access to eukaryotic genome annotations facilitates biodiversity genomics",
+    "abstract": "Availability of eukaryotic genomes is growing at an unprecedented scale. However, the capacity to learn the underlying biology depends on genome annotations: maps of the precise location of genes and transcripts. Today, genome annotations are produced through different unconnected pipelines. They are indexed and distributed by repositories that differ in file layout, naming conventions and search interfaces. As a consequence, assembling a comparable set of annotations for a species or a clade remains a manual, error-prone and time-consuming task. We present Annotrieve, a platform that centralises discovery, comparison and retrieval of eukaryotic genome annotations without duplicating the underlying resources. A weekly pipeline harvests GFF3 annotations from Ensembl, NCBI RefSeq, NCBI GenBank and the Community Registry, resolves each annotation to an INSDC assembly accession and an NCBI Taxonomy identifier, and extracts a uniform set of feature summaries and gene-, transcript- and BUSCO-level statistics. Thanks to Annotrieve, we assessed the amount and distribution of eukaryotic annotations, quantified their quality, revealed pipeline-associated differences and identified uneven representation of non-coding genes. As of December 2026, the platform collects 19,436 annotations for 9,210 species across 15,720 assemblies. Data are exposed through an API that serves a web application and a command-line interface. Annotrieve is open source under the MIT licence and available at https://genome.crg.cat/annotrieve.",
+    "journal": "",
+    "doi": "10.64898/2026.12.22.776184",
+    "date": "2026-12-28",
+    "authors": "Zanarello, F., Righi, E., Guigo, R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776184v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "genome",
+        "genomic",
+        "resource"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "assemblies",
+          "assembly",
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7581,
+    "collected_at": "2026-12-29T02:34:38.984119+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.64898/2026.12.22.776184"
+    ],
+    "translation": {
+      "title": {
+        "hash": "724d249fbabedeb3644bf18fdbe9144040f5a36135dc1b7ce237c98e6a3c820f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T03:08:22.803458+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "11b37d04d5b1ec4a674dadef9dccbd7d91647984df3eef557ba90ad01bf4f8f2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T03:08:22.803458+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アンノトリーヴ：真核生物ゲノムアノテーションへの統一的なアクセスが生物多様性ゲノミクスを促進する",
+    "abstract_ja": "真核生物ゲノムの利用可能性は、かつてない規模で拡大している。しかし、その基盤となる生物学的知見を得る能力は、遺伝子や転写産物の正確な位置を示すマップであるゲノムアノテーションに依存している。現在、ゲノムアノテーションは、互いに連携していないさまざまなパイプラインを通じて作成されている。これらはファイル構成、命名規則、検索インターフェースが異なるリポジトリによって索引付けおよび配布されている。その結果、ある種やクレードに対して比較可能なアノテーションセットを集約することは、依然として手作業による、誤りが発生しやすく時間のかかる作業となっている。本稿では、基盤となるリソースを重複させることなく、真核生物ゲノムアノテーションの発見、比較、および検索を一元化するプラットフォーム「Annotrieve」を提案する。週次のパイプラインが、Ensembl、NCBI RefSeq、NCBI GenBank、およびCommunity RegistryからGFF3アノテーションを収集し、各アノテーションをINSDCアセンブリアクセッションおよびNCBI Taxonomy識別子に紐付け、統一的な特徴サマリーならびに遺伝子、転写産物、およびBUSCOレベルの統計情報のセットを抽出する。Annotrieveを用いることで、真核生物アノテーションの量と分布を評価し、その品質を定量化し、パイプラインに関連する差異を明らかにするとともに、非コード遺伝子の不均等な代表性を特定した。2026年12月時点で、本プラットフォームは15,720のアセンブリにわたり、9,210種に対する19,436件のアノテーションを収集している。データは、ウェブアプリケーションおよびコマンドラインインターフェースを提供するAPIを通じて公開されている。AnnotrieveはMITライセンスに基づくオープンソースであり、https://genome.crg.cat/annotrieve で利用可能である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "preprint"
+    ],
+    "id": "10.21203/rs.3.rs-11596206/v1",
+    "title": "Feedback and Reconstruction in Learning with Generative AI: An Integrative Review and Proposed Framework for Unaided Performance",
+    "abstract": "Abstract  Generative artificial intelligence (GenAI) may help students produce higher-quality work; however, its effects on their future ability to work independently remain unclear. This integrative review examines this distinction by analysing research on feedback, metacognitive monitoring, cognitive offloading, and reconstructive learning activities. Targeted web searches and primary-source tracing informed a focused synthesis of adult learning studies and relevant foundational research. Three features may help explain variation in findings across studies: the information feedback conveys, the reasoning learners are expected to undertake and demonstrate, and the conditions under which learning is assessed. The proposed framework distinguishes between a regulatory pathway, in which feedback informs judgments and learning choices, and a practice pathway, in which reconstruction prompts relevant reasoning. This distinction helps explain why learners may become better calibrated without learning more, or learn more without becoming better calibrated. Feedback is expected to enhance the benefits of reconstruction when it improves engagement or reasoning quality, although its incremental benefit may be limited when the activity already provides comparable practice. Four conditional propositions describe these relationships and suggest comparisons that could help distinguish them from the effects of additional instruction, exposure, time, and motivation. The framework provides a foundation for testing when feedback and reconstruction support performance in the absence of assistance. The available evidence is not yet sufficient to establish the full causal pathways or lasting changes in capability, underscoring the value of delayed assessments, transfer tasks, and longitudinal research.",
+    "journal": "",
+    "doi": "10.21203/rs.3.rs-11596206/v1",
+    "date": "2026-11-03",
+    "authors": "Shafiq A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/PPR/PPR1356414",
+    "preprint": true,
+    "review": false,
+    "pmcid": "",
+    "pmid": "",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7562,
+    "collected_at": "2026-12-29T02:24:02.087928+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.21203/rs.3.rs-11596206/v1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "059de09dd136d6257022b4073b6a666fcf6cb41c67d4822f5334f4c5c78bd658",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T03:08:22.803458+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "36cba05bc1661a08b108cde94e0bd4801d0759d5b4acddd17db74e03d9fea47f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T03:08:22.803458+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "生成AIを用いた学習におけるフィードバックと再構成：統合的レビューと支援なしのパフォーマンスのための提案フレームワーク",
+    "abstract_ja": "要旨　生成人工知能（GenAI）は、学生がより質の高い成果物を作成する一助となる可能性があるが、将来的な自律的作業能力に及ぼす影響については依然として不明である。本統合的レビューでは、フィードバック、メタ認知的モニタリング、認知的オフローディング、および再構成的学習活動に関する研究を分析することで、この相違を検討する。的を絞ったウェブ検索と一次資料の追跡調査に基づき、成人学習研究および関連する基礎研究を重点的に統合した。研究間で見られる知見のばらつきを説明する要因として、情報フィードバックが伝える内容、学習者が行い実証することが期待される推論、および学習が評価される条件という3つの特徴が考えられる。提案するフレームワークでは、フィードバックが判断や学習上の選択に影響を与える「調節経路」と、再構成が関連する推論を促す「実践経路」を区別する。この区別は、学習者がさらなる学習なしに精度が向上する場合や、精度が向上することなく学習量が増える場合がある理由を説明する一助となる。フィードバックは、エンゲージメントや推論の質を向上させることで再構成の効果を高めると期待されるが、活動自体ですでに同等の練習が行われている場合、その増分的な効果は限定的となる可能性がある。4つの条件付き命題がこれらの関係を記述しており、追加的な指導、曝露、時間、および動機付けの影響とこれらを区別するのに役立つ比較案を提示する。本フレームワークは、支援がない状況でフィードバックと再構成がパフォーマンスを支える場合の検証に向けた基盤を提供する。利用可能なエビデンスは、完全な因果経路や能力の持続的な変化を立証するにはまだ不十分であり、遅延評価、転移課題、および縦断的研究の価値を強調するものである。"
   }
 ]
