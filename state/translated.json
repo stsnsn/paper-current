@@ -461035,5 +461035,289 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "生体内および体外HBV感染におけるほとんどの感染細胞でのcccDNAターンオーバーの不均衡とcccDNA負荷の軽減",
     "abstract_ja": "背景および目的：臨床的エビデンスにより、慢性感染においてHBV共有結合閉環DNA（cccDNA）のターンオーバーが頻繁に起こることが示されている。cccDNAのターンオーバーは喪失と補充のバランスを反映するため、喪失に見合わない補充が起こると、ターンオーバーの不均衡が生じ、cccDNA負荷が減少する。本研究では、in vivoおよびin vitroのHBV感染において、感染肝細胞が細胞あたり少なくとも1コピーのcccDNAを維持しているか否かを明らかにすることを目的とした。方法および結果：in vivoおよびin vitroのHBV感染肝細胞を、前方散乱（FSC）法およびウイルスマーカー染色を用いたフローサイトメトリーにより、単一細胞またはバルクで分取した。細胞性B型肝炎表面抗原（HBsAg）を平均蛍光強度で測定し、cccDNAをデジタルPCRにより定量した。不均衡なターンオーバーは、感染集団における平均cccDNAレベルが1コピー/細胞未満であることと定義した。FSC値が低い肝細胞の85%～92%に検出可能なcccDNAが含まれていたのに対し、FSC値が高い肝細胞の最大53%では、検出可能なcccDNAを伴わない緩和環状DNA（rcDNA）が検出された。さらに、cccDNAレベルは、FSC値が高くHBsAgレベルが高い細胞において、FSC値が低くHBsAgレベルが低い細胞よりも有意に低かった。ほとんどのHBsAg陽性、HBc陽性、および二重陽性集団において、平均cccDNAレベルは1コピー/細胞未満であった。結論：細胞内HBsAgレベルが高いHBsAg陽性細胞は、HBsAgレベルが低い細胞よりも、cccDNAのターンオーバーが大きい頻度で認められる。ほとんどの感染集団において平均cccDNAレベルが1コピー/細胞未満であったため、喪失後に細胞あたり1コピーを回復させるための補充が不十分であると考えられ、その結果、cccDNA負荷が低下している。この不均衡なターンオーバーは、cccDNAの枯渇を助長する生物学的脆弱性を表しており、HBV根治に向けた治療的探索の価値がある。"
+  },
+  {
+    "id": "10.64898/2026.12.28.777044",
+    "title": "Duplex DNA converts an antiviral reverse transcriptase into a dGTPase-RNase",
+    "abstract": "Defense-associated reverse transcriptases (DRTs) generate diverse DNA products for antiphage defense1, 2, yet how these DNA products are coupled to immunity remains largely unexplored. Here, we show DRT3, comprising two phylogenetically distinct reverse transcriptases (DRT3A and DRT3B) and a non-coding RNA1, protects bacteria through intracellular dGTP depletion and RNA cleavage via abortive infection. A phage-encoded RNA chaperone-like protein directly binds and activates DRT3. DRT3A and DRT3B independently synthesize complementary poly(GT) and poly(AC) single-stranded DNAs through ncRNA-templated and protein-templated mechanisms, respectively, which assemble into duplex DNA. Rather than functioning as an antiviral molecule, the duplex DNA acts as an allosteric switch that converts DRT3B from a reverse transcriptase into a dGTPase and GG-preferring RNase, resulting in intracellular dGTP depletion and RNA degradation. Cryo-EM structures in resting, elongation-intermediate, nucleotide-bound pre-activated and duplex DNA-activated states reveal conformational rearrangements upon duplex formation and an overlapping catalytic site for dGTP hydrolysis and RNA cleavage at the DRT3B interface. We further identify two routes of phage escape that prevent DRT3 activation or counteract its effector activities by restoring dGTP levels and inhibiting RNase activity. Together, our findings establish duplex DNA as an allosteric switch that reprograms bacterial reverse transcriptases beyond their canonical role in DNA synthesis.",
+    "journal": "",
+    "doi": "10.64898/2026.12.28.777044",
+    "date": "2026-12-28",
+    "authors": "Xia, Y., Qi, H., Song, X.-Y., Wei, X.-Y., Zhang, J.-T., Hu, W., Wei, W.-T., Liu, Y.-J., Jia, N.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777044v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "phage"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "phylogen",
+          "phylogenetic",
+          "transcript"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7575,
+    "collected_at": "2026-12-29T02:34:38.984119+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.64898/2026.12.28.777044"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6b59fb4d13c20e914c8c0b6dc18039ea8fc57d50dc398355b61155070f6b147e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T03:06:08.386162+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0fe9fdaba9d270e460ccb806f4bb74ccfda219948811987fdaa7e6a40ead248d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T03:06:08.386162+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "二本鎖DNAは抗ウイルス逆転写酵素をdGTPase-RNaseに変換する。",
+    "abstract_ja": "防御関連逆転写酵素（DRT）は、抗ファージ防御のために多様なDNA産物を生成するが1, 2、これらのDNA産物がどのように免疫と共役しているかについては、ほとんど解明されていない。本研究では、系統的に異なる2つの逆転写酵素（DRT3AおよびDRT3B）と非コードRNA1からなるDRT3が、細胞内dGTP枯渇および感染の中断を介したRNA切断によって細菌を保護することを示す。ファージがコードするRNAシャペロン様タンパク質は、DRT3に直接結合して活性化する。DRT3AとDRT3Bは、それぞれncRNAテンプレート型およびタンパク質テンプレート型の機構を介して、相補的なポリ(GT)およびポリ(AC)一本鎖DNAを独立して合成し、これらが集合して二本鎖DNAを形成する。この二本鎖DNAは、抗ウイルス分子として機能するのではなく、アロステリックスイッチとして作用し、DRT3Bを逆転写酵素からdGTPアーゼおよびGG優先型RNaseへと変換することで、細胞内dGTPの枯渇とRNA分解をもたらす。静止状態、伸長途中、ヌクレオチド結合型の事前活性化状態、および二本鎖DNA活性化状態におけるクライオ電子顕微鏡構造解析により、二本鎖形成時のコンフォメーション再編成と、DRT3B界面におけるdGTP加水分解とRNA切断のための重複した触媒部位が明らかになった。さらに、dGTPレベルを回復させRNase活性を抑制することで、DRT3の活性化を阻止したり、そのエフェクター活性に対抗したりする2つのファージ逃避経路を同定した。以上の知見を総合すると、二本鎖DNAは、DNA合成における正準的な役割を超えて細菌の逆転写酵素を再プログラミングするアロステリックスイッチであることが明らかとなった。"
+  },
+  {
+    "id": "10.64898/2026.12.22.775907",
+    "title": "Gut Microbial Phospholipids Associate with Protection from Airway Atopic Disease and Induce Antiviral Immunity in Urban Children",
+    "abstract": "Emerging evidence links infant gut microbiome perturbations and lipid dysfunction with childhood atopy and asthma development, yet gut microbiome features associated with airway protection in older children remain poorly characterized. To assess these relationships, we performed a cross-sectional gut microbiome and paired nasal epithelial transcriptomic study of 9-10 year-old children in an urban, predominantly low socioeconomic multicenter cohort (N=345) with previously defined respiratory endotypes. Fecal microbial phospholipids associated with low-atopy-associated respiratory endotypes with both phosphatidylcholines and lysophospholipids positively correlated with lung function and negatively associated with mucus secretion. Fecal phosphatidylethanolamines were positively correlated with nasal epithelial antiviral immunity. Ex vivo exposure of primary human bronchial epithelial cells to 1-palmitoyl-2-oleoyl-sn-glycero-3-phosphoethanolamine upregulated a program of type-I interferon-stimulated antiviral effector pathways and suppressed type 2 inflammatory genes, even upon rhinovirus C15 infection. These findings indicate that microbial cell wall phospholipids may promote airway antiviral immunity while suppressing allergic inflammation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.22.775907",
+    "date": "2026-12-28",
+    "authors": "Ozcam, M., Lin, D. L., McCauley, K. E., Tolson, D., Schachtschneider, C. S., Mandalaparthi, S., Devries, M., Sundaramurthy, P., Visness, C. M., Calatroni, A., Wheatley, L. M., Baloh, C. H., Sanda, S., Jones, S. M., Becker, P. M., Rivera-Spoljaric, K., Kattan, M., OConnor, G. T., Wood, R. A., Bacharier, L. B., Togias, A., Jackson, D. J., Altman, M. C., Gern, J. E., Lynch, S. V.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775907v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7576,
+    "collected_at": "2026-12-29T02:34:38.984119+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.64898/2026.12.22.775907"
+    ],
+    "translation": {
+      "title": {
+        "hash": "a461bcb2a49a7b4e61f3f616e59495b7f685428521c39aaf6dba9d588bd3c36c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T03:06:08.386162+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1bf4726ce8292fa1e216e3a55a9d667d2aaa06ed62d52e620ca1644a540b7b8a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T03:06:08.386162+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "腸内微生物のリン脂質は、都市部の小児において気道アトピー性疾患からの保護に関与し、抗ウイルス免疫を誘導する",
+    "abstract_ja": "乳児期の腸内マイクロバイオームの乱れや脂質機能不全が、小児期のアトピーや喘息の発症に関連していることが新たな知見により示されつつあるが、年長児における気道保護に関連する腸内マイクロバイオームの特徴については、依然として十分に解明されていない。これらの関連性を評価するため、我々は、呼吸器エンドタイプが事前に定義された、都市部の主に社会経済的地位の低い多施設コホート（N=345）の9～10歳児を対象に、腸内マイクロバイオームと鼻上皮トランスクリプトームのペアを横断的に解析した。低アトピー関連の呼吸器エンドタイプに関連する糞便微生物リン脂質（ホスファチジルコリンおよびリゾリン脂質の両方）は、肺機能と正の相関を示し、粘液分泌とは負の相関を示した。糞便ホスファチジルエタノールアミンは、鼻上皮の抗ウイルス免疫と正の相関を示した。ヒト初代気管支上皮細胞を1-パルミトイル-2-オレオイル-sn-グリセロ-3-ホスホエタノールアミンにex vivo曝露させたところ、ライノウイルスC15感染時においても、I型インターフェロン刺激性抗ウイルスエフェクター経路のプログラムが亢進し、II型炎症性遺伝子が抑制された。これらの知見は、微生物の細胞壁リン脂質が、アレルギー性炎症を抑制しつつ、気道の抗ウイルス免疫を促進する可能性を示唆している。"
+  },
+  {
+    "id": "10.64898/2026.12.22.776275",
+    "title": "Metabolic flexibility of diazotrophs and denitrifiers",
+    "abstract": "Nitrogen availability regulates primary production and Earth's climate, yet the metabolic architectures underlying biological nitrogen fixation and denitrification remain poorly understood. By mapping the metabolic potential of 10,872 high-quality unique genomes across cultured and uncultivated diazotrophs and denitrifiers, we found that nitrogen-cycling functions frequently extend beyond canonical guild boundaries: 7% of all genomes simultaneously encode nitrogen fixation, denitrification, and nitrogen recycling. Further, more than half of diazotrophs and denitrifiers encode nitrate reduction to ammonium, indicating widespread nitrogen recycling capacity across both guilds. In addition to nitrogen metabolism, 59% of diazotrophs and 24% of denitrifiers genomes encode at least one carbon fixation pathway, revealing widespread mixotrophic potential. Multifunctional and mixotrophic organisms were associated with higher bioenergetic investment, supporting a shift from taxonomy-defined to metabolically centered guilds. Our results reveal the metabolic plasticity of nitrogen-cycling microorganisms and its potential implications for global nitrogen and carbon fluxes.",
+    "journal": "",
+    "doi": "10.64898/2026.12.22.776275",
+    "date": "2026-12-28",
+    "authors": "Chowdhury, S., Church, M. J., Foster, R. A., Balint, S. J., Groffman, P. M., Capone, D. G., Segre, D., Fulweiler, R. W.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776275v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7577,
+    "collected_at": "2026-12-29T02:34:38.984119+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.64898/2026.12.22.776275"
+    ],
+    "translation": {
+      "title": {
+        "hash": "760bb8f8161f87941b4446fd480006c58d769fd59b0eef8fc4689aafafc13fa1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T03:06:08.386162+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0587851abececd05002e21c56e127bde07a8d0883786afa74268d57863b3c69a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T03:06:08.386162+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ジアゾトロフおよび脱窒菌の代謝柔軟性",
+    "abstract_ja": "窒素の利用可能性は一次生産と地球の気候を制御しているが、生物学的窒素固定および脱窒の基盤となる代謝構造については依然として十分に解明されていない。培養および未培養のジアゾトロフおよび脱窒菌にわたる10,872個の高品質な固有ゲノムの代謝ポテンシャルをマッピングした結果、窒素循環機能がしばしば典型的なギルドの境界を越えて存在していることが明らかとなった。全ゲノムの7%が、窒素固定、脱窒、および窒素リサイクルを同時にコードしている。さらに、ジアゾトロフおよび脱窒菌の半数以上が硝酸塩からアンモニウムへの還元をコードしており、両ギルドにわたって広範な窒素リサイクル能力が存在することが示された。窒素代謝に加え、ジアゾトロフの59%、脱窒菌の24%のゲノムが少なくとも1つの炭素固定経路をコードしており、広範な混合栄養能が明らかになった。多機能かつ混合栄養性の生物は、より高い生体エネルギー投資と関連しており、分類学的に定義されたギルドから代謝中心のギルドへの転換を裏付けている。本研究の結果は、窒素循環微生物の代謝可塑性と、地球規模の窒素および炭素フラックスに対する潜在的な影響を明らかにするものである。"
+  },
+  {
+    "id": "10.64898/2026.12.23.776345",
+    "title": "A viral noncoding RNA rewires the host transcriptome through trans-splicing",
+    "abstract": "Viral-host chimeric RNAs have been implicated in diverse human diseases, yet their formation has been largely attributed to viral genome integration or cap-snatching. Here, using long-read direct RNA sequencing and de novo transcript reconstruction across models of Epstein-Barr virus (EBV) reactivation, we uncover widespread trans-splicing driven by BHLF1, a viral noncoding RNA whose exceptional abundance during lytic infection has remained poorly understood. A single BHLF1 splice acceptor enables the formation of circular RNAs and numerous viral-viral and host-viral fusion transcripts. BHLF1 accumulates at nuclear speckles, reorganizing these RNA-processing compartments. Expression of a BHLF1 RNA containing this acceptor is sufficient to recapitulate trans-splicing, with fusion formation disrupted by spliceosome inhibition or acceptor-site mutagenesis. Viral-host fusion events exhibit marked cell-type specificity and are associated with greater transcript isoform complexity, encompassing disease-relevant genes such as MS4A1 (CD20) in Burkitt lymphoma and MDM2 in gastric carcinoma, with accompanying protein changes consistent with potential tumor-promoting effects. Our findings uncover a previously unrecognized mechanism by which viruses exploit the host spliceosome to remodel cellular RNA independently of viral genome integration.",
+    "journal": "",
+    "doi": "10.64898/2026.12.23.776345",
+    "date": "2026-12-28",
+    "authors": "Marino, M., Patterson, A., Reale, M., Zhou, P., Vladimirova, O., Soldan, S. S., Messick, T. E., Toptan, T., Abbott, A. R. N., Tang, H.-Y., Faustino, A., Wickramasinghe, J., Sarma, K., Moore, P. S., Chang, Y., Tsai, K., Price, A. M., Lieberman, P. M., Auslander, N.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776345v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7578,
+    "collected_at": "2026-12-29T02:34:38.984119+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.64898/2026.12.23.776345"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d4691168c27e7813d1d5e9671263a17ca2a7d3e7e2f2f87a0a3c71afb66347c3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T03:06:08.386162+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "49fe4494a92c425a02ac36ebcf0c03ea1b33ad1b15ef34342d96313171b5a01e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T03:06:08.386162+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ウイルス性非コードRNAは、トランススプライシングを介して宿主のトランスクリプトームをリワイヤーする。",
+    "abstract_ja": "ウイルス・宿主キメラRNAは多様なヒト疾患に関与しているが、その形成は主にウイルスゲノムの組み込みやキャップスナッチングによるものと考えられてきた。本研究では、エプスタイン・バーウイルス（EBV）再活性化モデルを用いたロングリード直接RNAシーケンシングおよびde novo転写産物再構築により、BHLF1が駆動する広範なトランススプライシングを明らかにした。BHLF1はウイルス非コードRNAであり、溶菌感染時に極めて豊富に存在するにもかかわらず、そのメカニズムは十分に解明されていなかった。単一のBHLF1スプライスアクセプターにより、環状RNAならびに多数のウイルス・ウイルス間および宿主・ウイルス間の融合転写産物が形成される。BHLF1は核斑に蓄積し、これらのRNAプロセシング区画を再編成する。このアクセプターを含むBHLF1 RNAを発現させるとトランススプライシングが再現され、融合形成はスプライソソーム阻害またはアクセプター部位の変異導入によって阻害される。ウイルス・宿主融合事象は顕著な細胞種特異性を示し、より高い転写産物アイソフォームの複雑性と関連しており、バーキットリンパ腫のMS4A1（CD20）や胃癌のMDM2といった疾患関連遺伝子を含み、それに伴い潜在的な腫瘍促進効果と一致するタンパク質変化が生じる。本研究の知見は、ウイルスがウイルスゲノムの組み込みとは独立して、宿主スプライソソームを利用して細胞RNAをリモデリングするという、これまで認識されていなかったメカニズムを明らかにするものである。"
   }
 ]
