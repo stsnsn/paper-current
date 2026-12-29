@@ -461628,5 +461628,290 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "生成AIを用いた学習におけるフィードバックと再構成：統合的レビューと支援なしのパフォーマンスのための提案フレームワーク",
     "abstract_ja": "要旨　生成人工知能（GenAI）は、学生がより質の高い成果物を作成する一助となる可能性があるが、将来的な自律的作業能力に及ぼす影響については依然として不明である。本統合的レビューでは、フィードバック、メタ認知的モニタリング、認知的オフローディング、および再構成的学習活動に関する研究を分析することで、この相違を検討する。的を絞ったウェブ検索と一次資料の追跡調査に基づき、成人学習研究および関連する基礎研究を重点的に統合した。研究間で見られる知見のばらつきを説明する要因として、情報フィードバックが伝える内容、学習者が行い実証することが期待される推論、および学習が評価される条件という3つの特徴が考えられる。提案するフレームワークでは、フィードバックが判断や学習上の選択に影響を与える「調節経路」と、再構成が関連する推論を促す「実践経路」を区別する。この区別は、学習者がさらなる学習なしに精度が向上する場合や、精度が向上することなく学習量が増える場合がある理由を説明する一助となる。フィードバックは、エンゲージメントや推論の質を向上させることで再構成の効果を高めると期待されるが、活動自体ですでに同等の練習が行われている場合、その増分的な効果は限定的となる可能性がある。4つの条件付き命題がこれらの関係を記述しており、追加的な指導、曝露、時間、および動機付けの影響とこれらを区別するのに役立つ比較案を提示する。本フレームワークは、支援がない状況でフィードバックと再構成がパフォーマンスを支える場合の検証に向けた基盤を提供する。利用可能なエビデンスは、完全な因果経路や能力の持続的な変化を立証するにはまだ不十分であり、遅延評価、転移課題、および縦断的研究の価値を強調するものである。"
+  },
+  {
+    "id": "10.1111/1462-2920.70531",
+    "title": "State‐Dependent Microbial Interactions Organize Microbial Community Succession During Soil Development",
+    "abstract": "Microbial taxa followed different abundance trajectories during soil development and tended to peak under stronger and more positive interaction contexts. These taxon‐specific changes collectively constituted community succession and were accompanied by changes in the structure of the microbial interaction network.\n\nABSTRACT\nMicrobial community succession during soil development emerges from asynchronous changes in the abundances of individual taxa, yet the processes that organize these taxon‐specific trajectories remain poorly understood. Because interactions among microbial taxa can influence taxon abundances and vary with environmental and community states, we hypothesized that these state‐dependent interactions help organize taxon‐specific abundance trajectories during succession. We tested this hypothesis along a densely sampled, ordered 0‐ to 67‐year equivalent soil‐development gradient beneath a single clonal shrub in the Mu Us Desert, China. We resolved microbial community succession into individual taxon trajectories and inferred state‐dependent taxon–taxon interaction effects from quantitative absolute‐abundance dynamics using empirical dynamic modelling (EDM). Microbial community composition changed continuously along the soil‐development gradient, while individual taxa changed asynchronously and reached their relative‐abundance peaks at distinct developmental stages. Taxa experienced stronger and more positive interaction contexts around the stages at which their abundances peaked. Moreover, stronger interaction contexts predicted subsequent increases in taxon relative abundance, supporting a directional link from inferred interactions to taxon dynamics. Community interaction networks changed and explained variation in community succession. Together, our results suggest that state‐dependent interactions among microbial taxa help structure the asynchronous abundance trajectories underlying community succession during soil development beneath the focal shrub.\n\nMicrobial taxa followed different abundance trajectories during soil development and tended to peak under stronger and more positive interaction contexts. These taxon-specific changes collectively constituted community succession and were accompanied by changes in the structure of the microbial interaction network.\n\nABSTRACT\nMicrobial community succession during soil development emerges from asynchronous changes in the abundances of individual taxa, yet the processes that organize these taxon-specific trajectories remain poorly understood. Because interactions among microbial taxa can influence taxon abundances and vary with environmental and community states, we hypothesized that these state-dependent interactions help organize taxon-specific abundance trajectories during succession. We tested this hypothesis along a densely sampled, ordered 0- to 67-year equivalent soil-development gradient beneath a single clonal shrub in the Mu Us Desert, China. We resolved microbial community succession into individual taxon trajectories and inferred state-dependent taxon–taxon interaction effects from quantitative absolute-abundance dynamics using empirical dynamic modelling (EDM). Microbial community composition changed continuously along the soil-development gradient, while individual taxa changed asynchronously and reached their relative-abundance peaks at distinct developmental stages. Taxa experienced stronger and more positive interaction contexts around the stages at which their abundances peaked. Moreover, stronger interaction contexts predicted subsequent increases in taxon relative abundance, supporting a directional link from inferred interactions to taxon dynamics. Community interaction networks changed and explained variation in community succession. Together, our results suggest that state-dependent interactions among microbial taxa help structure the asynchronous abundance trajectories underlying community succession during soil development beneath the focal shrub.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70531",
+    "date": "2026-12-29",
+    "authors": "Yaping Liu, \nMasayuki Ushio, \nZhihua Bao, \nWeiyu Shi, \nNobuhito Ohte, \nShin Haruta, \nKazuo Isobe",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70531?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7590,
+    "collected_at": "2026-12-29T11:05:51.129075+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.1111/1462-2920.70531"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f1883b03d91c8126fc0b3c8a68e81f20f2c8ddf349aebadb50a0aa3cf039e271",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T11:27:35.147100+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a8f921dabba11228b8c5ca8e5c86af4a77481c93b114f1a7dea0957db2e6e3ac",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T11:27:35.147100+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "州依存的な微生物間相互作用が土壌発達における微生物群集の遷移を制御する",
+    "abstract_ja": "微生物分類群は土壌発達過程において異なる存在量推移を辿り、より強く正の相互作用条件下でピークに達する傾向を示した。これらの分類群固有の変化は総じて群集遷移を構成しており、微生物相互作用ネットワークの構造変化を伴っていた。\n\n要旨\n土壌発達過程における微生物群集遷移は、個々の分類群の存在量の非同期的な変化から生じるが、これらの分類群固有の推移を組織化するプロセスについては十分に解明されていない。微生物分類群間の相互作用は分類群の存在量に影響を及ぼし、環境状態や群集状態に応じて変動するため、我々は、これらの状態依存的な相互作用が遷移過程における分類群固有の存在量推移の組織化に寄与しているという仮説を立てた。我々は、中国のムウス砂漠にある単一のクローン低木の下で、高密度にサンプリングされた秩序ある0〜67年相当の土壌発達勾配に沿ってこの仮説を検証した。微生物群集遷移を個々の分類群の推移に分解し、経験的動的モデリング（EDM）を用いて定量的な絶対存在量動態から状態依存的な分類群間相互作用効果を推定した。微生物群集組成は土壌発達勾配に沿って連続的に変化したが、個々の分類群は非同期的に変化し、それぞれ異なる発達段階で相対存在量のピークに達した。分類群は、存在量がピークに達した段階の周辺で、より強く正の相互作用条件下にあった。さらに、より強い相互作用条件は、その後の分類群の相対存在量の増加を予測し、推定された相互作用から分類群動態への方向性のある関連性を支持した。群集相互作用ネットワークは変化し、群集遷移の変動を説明した。以上の結果を総合すると、微生物分類群間の状態依存的な相互作用が、対象低木下の土壌発達過程における群集遷移の基盤となる非同期的な存在量推移の構造化に寄与していることが示唆される。\n\n微生物分類群は土壌発達過程において異なる存在量推移を辿り、より強く正の相互作用条件下でピークに達する傾向を示した。これらの分類群固有の変化は総じて群集遷移を構成しており、微生物相互作用ネットワークの構造変化を伴っていた。\n\n要旨\n土壌発達過程における微生物群集遷移は、個々の分類群の存在量の非同期的な変化から生じるが、これらの分類群固有の推移を組織化するプロセスについては十分に解明されていない。微生物分類群間の相互作用は分類群の存在量に影響を及ぼし、環境状態や群集状態に応じて変動するため、我々は、これらの状態依存的な相互作用が遷移過程における分類群固有の存在量推移の組織化に寄与しているという仮説を立てた。我々は、中国のムウス砂漠にある単一のクローン低木の下で、高密度にサンプリングされた秩序ある0〜67年相当の土壌発達勾配に沿ってこの仮説を検証した。微生物群集遷移を個々の分類群の推移に分解し、経験的動的モデリング（EDM）を用いて定量的な絶対存在量動態から状態依存的な分類群間相互作用効果を推定した。微生物群集組成は土壌発達勾配に沿って連続的に変化したが、個々の分類群は非同期的に変化し、それぞれ異なる発達段階で相対存在量のピークに達した。分類群は、存在量がピークに達した段階の周辺で、より強く正の相互作用条件下にあった。さらに、より強い相互作用条件は、その後の分類群の相対存在量の増加を予測し、推定された相互作用から分類群動態への方向性のある関連性を支持した。群集相互作用ネットワークは変化し、群集遷移の変動を説明した。以上の結果を総合すると、微生物分類群間の状態依存的な相互作用が、対象低木下の土壌発達過程における群集遷移の基盤となる非同期的な存在量推移の構造化に寄与していることが示唆される。"
+  },
+  {
+    "id": "10.3389/fmars.2026.1998785",
+    "title": "Spatiotemporal dynamics of microbial communities in Chinese coastal seawater",
+    "abstract": "Planktonic microorganisms are crucial components of the marine ecosystem and play a vital role in the marine food web and the biogeochemical cycle. However, the key drivers of microbial biogeography in Chinese coastal waters are not well-understood at a regional scale. A study was conducted in Chinese coastal seawater during summer and winter using 16S rRNA gene amplicon sequencing. The results revealed that rare taxa accounted for a large proportion of OTU richness but only a small fraction of total sequence abundance in the microbial community. The measured environmental factors explained a larger proportion of community variation than spatial factors for abundant, intermediate, and rare taxa, although a substantial fraction of variation-particularly for rare taxa-remained unexplained. Co-occurrence network analysis indicated that rare taxa shared more statistical associations with intermediate and abundant taxa in summer than in winter. The proportions of abundant, intermediate, and rare taxa in the neutral and non-neutral partitions differed, suggesting that the assembly of these groups is governed by different ecological processes. Our findings may provide insights into distribution patterns and potential microbial sources in marine ecosystems, contributing to the utilization of coastal resources.",
+    "journal": "Frontiers in Marine Science",
+    "doi": "10.3389/fmars.2026.1998785",
+    "date": "2026-12-29",
+    "authors": "Wei Hu",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmars.2026.1998785",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [
+          "marine",
+          "plankton",
+          "seawater"
+        ],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/marine-science/rss",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7589,
+    "collected_at": "2026-12-29T11:05:51.129075+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://www.frontiersin.org/journals/marine-science/rss"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.3389/fmars.2026.1998785"
+    ],
+    "translation": {
+      "title": {
+        "hash": "37da995053ade4fa25bd99eddd51cfcd2ccddb428e454e2d8c731c01e6ed1093",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T11:27:35.147100+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e2b2504068adcc357e65f4ec057d44b081926661a5606394e871417c63534428",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T11:27:35.147100+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "中国沿岸海水における微生物群集の時空間動態",
+    "abstract_ja": "プランクトン性微生物は海洋生態系の極めて重要な構成要素であり、海洋食物網および生物地球化学的循環において不可欠な役割を果たしている。しかし、中国沿岸海域における微生物生物地理学の主要な駆動要因については、地域的な規模では十分に解明されていない。本研究では、夏季および冬季の中国沿岸海水を対象に、16S rRNA遺伝子アンプリコンシーケンシングを用いて解析を行った。その結果、微生物群集において、希少分類群がOTU豊富度の大部分を占める一方で、全配列存在量に占める割合はわずかであることが明らかになった。豊富、中間、および希少分類群について、測定された環境要因は空間要因よりも群集変動のより大きな割合を説明できたが、変動の相当部分――特に希少分類群において――は依然として説明不能なままであった。共起ネットワーク解析の結果、希少分類群は冬季よりも夏季において、中間および豊富分類群とより多くの統計的関連性を示すことが示された。中性および非中性分割における豊富、中間、および希少分類群の割合には差異が認められ、これらの群の形成は異なる生態学的プロセスによって支配されていることが示唆された。本研究の知見は、海洋生態系における分布パターンや潜在的な微生物供給源に関する洞察を提供し、沿岸資源の利用に寄与する可能性がある。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2061880",
+    "title": "Genomic and functional profiling of Bifidobacterium breve M3-N-101 and immunomodulatory effects in macrophages and keratinocytes",
+    "abstract": "Bifidobacterium breve is a common member of the human gut microbiota, with strain-specific functional properties. We characterized human gut-derived B. breve M3-N-101 using genomic, gastrointestinal stress, biochemical, and in vitro immunomodulatory assays. Its 2.46-Mb draft genome (58.8 mol% G + C) contained 2,013 predicted protein-coding genes and 100 high-confidence carbohydrate-active enzyme annotations. OrthoANI (98.20%) and digital DNA–DNA hybridization (85.40%) supported species identification. M3-N-101 retained 65.23–94.11% relative optical density after acid exposure and exhibited CFU-based survival of 72.32–97.22% under pepsin-containing conditions and 81.74% following pancreatin–bile exposure. Neutralized cell-free supernatant (CFS) exhibited up to 31.55% apparent reduction in endpoint bacterial optical density, 46.51% DPPH radical-scavenging activity, up to 54.00% apparent α-amylase inhibition relative to matched Gifu Anaerobic Medium (GAM) controls, and 65.12% apparent inhibition of heat-induced albumin denaturation. In LPS-stimulated RAW264.7 macrophages, live M3-N-101 was associated with an approximately 66% reduction in the LPS-induced increase in nitrite-associated absorbance and 51–63% lower IL-6, TNF-α, IFN-γ, and IL-1β concentrations. In TNF-α/IFN-γ-stimulated HaCaT keratinocytes, 5 and 10% CFS reduced TARC/CCL17 by 46.6 and 52.1% and MDC/CCL22 by 47.5 and 61.3%, respectively, relative to concentration-matched GAM controls. In HaCaT cells treated with CFS, MTT-derived metabolic activity remained above 94% of untreated controls. Heat-killed preparations also yielded lower chemokine concentrations. Western blot analysis showed numerically lower p38 MAPK and NF-κB p65 phosphorylation ratios following 5% CFS treatment, but these differences were not statistically significant. These findings provide a strain-specific in vitro functional profile of M3-N-101 and support further mechanistic and physiological investigation.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2061880",
+    "date": "2026-12-29",
+    "authors": "Jungmin Kim",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2061880",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "annotation",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7587,
+    "collected_at": "2026-12-29T11:05:51.129075+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.3389/fmicb.2026.2061880"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8ac9a6ebaf5f72a032e7174df3c0ca3725e30fefc607640557e3aade776a6ac7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T11:27:35.147100+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6e1af64b7d9d406f1b78b7979133138e7ef14d5c8b34309f476af9101a956b71",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T11:27:35.147100+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Bifidobacterium breve M3-N-101のゲノムおよび機能プロファイリングとマクロファージおよびケラチノサイトにおける免疫調節作用",
+    "abstract_ja": "Bifidobacterium breveはヒト腸内細菌叢の一般的な構成菌であり、菌株特異的な機能的特性を有する。本研究では、ゲノム解析、消化管ストレス、生化学的解析、およびin vitro免疫調節アッセイを用いて、ヒト腸由来のB. breve M3-N-101の特性解析を行った。その2.46 Mbのドラフトゲノム（58.8 mol% G + C）には、2,013個の予測タンパク質コード遺伝子と100個の高信頼度の糖質活性酵素アノテーションが含まれていた。OrthoANI（98.20%）およびデジタルDNA-DNAハイブリダイゼーション（85.40%）により、種の同定が確認された。M3-N-101は、酸曝露後も65.23–94.11%の相対光学密度を維持し、ペプシン含有条件下で72.32–97.22%、パンクレアチン・胆汁曝露後で81.74%のCFUベースの生存率を示した。中和無細胞上清（CFS）は、対応するGifu嫌気性培地（GAM）対照と比較して、エンドポイントである細菌光学密度を最大31.55%見かけ上減少させ、DPPHラジカル消去活性を46.51%、α-アミラーゼ阻害を最大54.00%見かけ上抑制し、熱誘導性アルブミン変性を65.12%見かけ上抑制した。LPS刺激を受けたRAW264.7マクロファージにおいて、生菌のM3-N-101は、LPS誘導性の亜硝酸塩関連吸光度増加を約66%減少させ、IL-6、TNF-α、IFN-γ、およびIL-1β濃度を51–63%低下させた。TNF-α/IFN-γ刺激を受けたHaCaT角化細胞において、5%および10%のCFSは、濃度を一致させたGAM対照と比較して、TARC/CCL17をそれぞれ46.6%および52.1%、MDC/CCL22を47.5%および61.3%減少させた。CFS処理を施したHaCaT細胞では、MTT由来の代謝活性が未処理対照の94%超を維持していた。熱処理した調製物では、ケモカイン濃度も低下した。ウェスタンブロット解析では、5% CFS処理後にp38 MAPKおよびNF-κB p65のリン酸化比が数値的に低下したが、これらの差は統計的に有意ではなかった。これらの知見は、M3-N-101の菌株特異的なin vitro機能的プロファイルを提供するものであり、さらなる機序的および生理学的研究を支持するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2033262",
+    "title": "Dietary Astragalus membranaceus by-product supplementation modulates rumen fermentation, microbiota, and meat quality in cull cows",
+    "abstract": "The development of sustainable feed resources is important for promoting the utilization of agricultural by-products and improving beef quality. Astragalus membranaceus by-product (ABP), generated during the processing of Astragalus membranaceus, may represent a potential feed resource; however, its effects on cull cows remain unclear. In this study, 48 Angus cull cows were randomly assigned to four dietary treatments supplemented with 0%, 3%, 6%, or 9% ABP. Dietary ABP supplementation did not significantly affect growth performance or apparent nutrient digestibility. However, it significantly increased serum immunoglobulin concentrations and total antioxidant capacity (T-AOC), while decreasing serum malondialdehyde (MDA) concentrations. In addition, ABP supplementation altered rumen fermentation parameters, including decreases in ammonia nitrogen (NH3-N) and increases in microbial crude protein (MCP), with significant differences in several volatile fatty acids among treatments. Meat quality analysis showed that ABP supplementation increased the redness (a*) value of longissimus dorsi muscle, while most other meat quality traits remained unchanged. Metagenomic sequencing revealed alterations in rumen microbial community composition and predicted functional profiles, including differences in carbohydrate metabolism-related pathways such as starch and sucrose metabolism. Overall, dietary ABP supplementation had limited effects on growth performance and apparent nutrient digestibility but was associated with changes in serum immune and antioxidant status, selected rumen fermentation parameters, rumen microbial profiles, and meat redness in Angus cull cows. These findings provide preliminary evidence supporting the potential use of ABP as a feed resource in beef cattle production.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2033262",
+    "date": "2026-12-29",
+    "authors": "Qiaoe Zhang",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2033262",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7588,
+    "collected_at": "2026-12-29T11:05:51.129075+00:00",
+    "collected_date": "2026-12-29",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.3389/fmicb.2026.2033262"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b98d9e675221843de9be4dd91028bf1a3924ab24e674515d81b61882938aacc3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T11:27:35.147100+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e5cfaddbe55e9e7fb5237d1a7b5e9d18584d1bacd7d0b06fd68b2a25ec2847a4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T11:27:35.147100+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "飼料用アストラガルス・メンブラナセウス副産物の補給は、淘汰牛のルーメン発酵、微生物叢、および肉質を調節する。",
+    "abstract_ja": "持続可能な飼料資源の開発は、農業副産物の利用促進および牛肉の品質向上において重要である。Astragalus membranaceusの加工過程で生じる副産物（ABP）は、潜在的な飼料資源となり得るが、淘汰牛への影響については依然として不明である。本研究では、アンガス種の淘汰牛48頭を、0%、3%、6%、または9%のABPを添加した4つの飼料処理群に無作為に割り付けた。飼料へのABP添加は、発育成績および見かけの栄養消化率に有意な影響を及ぼさなかった。しかし、血清免疫グロブリン濃度および総抗酸化能（T-AOC）を有意に上昇させ、血清マロンジアルデヒド（MDA）濃度を低下させた。さらに、ABP添加はアンモニア態窒素（NH3-N）の減少や微生物粗タンパク質（MCP）の増加を含むルーメン発酵パラメータを変化させ、処理群間でいくつかの揮発性脂肪酸に有意な差が認められた。肉質分析の結果、ABP添加により最長背筋の赤み（a*）値が上昇したが、その他のほとんどの肉質形質に変化は認められなかった。メタゲノムシーケンシングにより、ルーメン微生物群集組成の変化および予測機能プロファイルが明らかになり、デンプンやスクロース代謝などの炭水化物代謝関連経路における差異が認められた。総じて、飼料へのABP添加が発育成績および見かけの栄養消化率に及ぼす影響は限定的であったが、アンガス種の淘汰牛において、血清免疫・抗酸化状態、選択されたルーメン発酵パラメータ、ルーメン微生物プロファイル、および肉の赤みの変化に関連していた。これらの知見は、肉牛生産における飼料資源としてのABPの潜在的な利用を支持する予備的な根拠となるものである。"
   }
 ]
