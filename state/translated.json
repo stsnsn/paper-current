@@ -460192,5 +460192,274 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "プラスミドは、原核生物における抗ウイルス防御システムの主要な媒介因子である。",
     "abstract_ja": "プラスミドは薬剤耐性の伝播で最もよく知られているが、今回の大規模解析により、多様な微生物免疫系もコードしていることが明らかになり、分類学的境界を越えて防御機構を拡散させる役割が浮き彫りとなった。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag977",
+    "title": "Improving Protein Remote Homology Alignment via Data Smoothing of Embedding Similarity Matrices",
+    "abstract": "AbstractMotivationProtein remote homology alignment remains a challenging problem in bioinformatics, particularly in low-identity settings where weak evolutionary signals often limit the reliability of conventional sequence-based methods. Recent protein language model–based approaches have improved sequence-only alignment by introducing embedding-derived residue similarity matrices, but these matrices can still be affected by score bias, local noise, and fragmented matching patterns, thereby constraining alignment quality.ResultsIn this study, we present SEBA (Smoothed Embedding-Based Alignment), an unsupervised sequence-only framework designed to refine residue-level similarity estimation for remote homology alignment. SEBA combines bidirectional Z-score normalization with repeated alignment-aware diagonal smoothing to refine embedding-derived similarity matrices by reducing score bias, suppressing isolated noisy responses, and enhancing locally continuous homologous signals before dynamic programming. Evaluations across multiple benchmarks show that SEBA improves residue-residue alignment performance over existing sequence-only baselines while preserving sensitivity to structural similarity. Thus, SEBA provides an effective and computationally simple refinement strategy for embedding-based residue-residue alignment in sequence-only remote homology analysis.Availability and ImplementationSEBA is freely available at GitHub (https://github.com/fanyuliuhua/SEBA) and Zenodo (doi.org/10.5281/zenodo.22268876).",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag977",
+    "date": "2026-12-29",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag977/9295522?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "alignment",
+        "framework",
+        "protein",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7593,
+    "collected_at": "2026-12-29T19:00:47.627250+00:00",
+    "collected_date": "2026-12-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.1093/bioinformatics/btag977"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0e75956ef0b65f2197a9c917a0b07b92946e0c7298d6db9b7d20649120be5ea7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T19:26:21.119187+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b6dc163038050baca816b7f619c0a18df96c2d4d274bdd2eed74fb2476db7087",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T19:26:21.119187+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "埋め込み類似度行列のデータ平滑化によるタンパク質リモートホモロジーアライメントの改善",
+    "abstract_ja": "要旨動機タンパク質のリモートホモロジーアライメントは、バイオインフォマティクスにおいて依然として困難な課題であり、特に進化シグナルが弱く、従来の配列ベースの手法の信頼性が制限されることが多い低同一性の設定において顕著である。近年のタンパク質言語モデルに基づくアプローチでは、埋め込み由来の残基類似度行列を導入することで配列のみのアライメントを改善しているが、これらの行列は依然としてスコアバイアス、局所的なノイズ、および断片化したマッチングパターンの影響を受けやすく、それがアライメントの品質を制約する要因となっている。結果本研究では、リモートホモロジーアライメントにおける残基レベルの類似度推定を精緻化するために設計された、教師なしの配列のみのフレームワークであるSEBA（Smoothed Embedding-Based Alignment）を提案する。SEBAは、双方向Zスコア正規化と繰り返しのアライメントを考慮した対角線スムージングを組み合わせることで、スコアバイアスを低減し、孤立したノイズ応答を抑制し、動的計画法に先立って局所的に連続的な相同シグナルを強化することにより、埋め込み由来の類似度行列を精緻化する。複数のベンチマークを用いた評価により、SEBAは構造的類似性に対する感度を維持しつつ、既存の配列のみのベースラインと比較して残基間アライメントの性能を向上させることが示された。したがって、SEBAは配列のみのリモートホモロジー解析における埋め込みベースの残基間アライメントのための、効果的かつ計算的にシンプルな精緻化戦略を提供する。利用可能性と実装SEBAは、GitHub (https://github.com/fanyuliuhua/SEBA) およびZenodo (doi.org/10.5281/zenodo.22268876) で無料で公開されている。"
+  },
+  {
+    "id": "10.1038/s41564-026-02555-5",
+    "title": "Human gut microbiome alterations during cancer chemotherapy are diet dependent",
+    "abstract": "Longitudinal follow-up of the diet and gut microbiome of patients undergoing treatment for colorectal cancer reveals diet as a major factor that alters the gut microbiome and may worsen therapy outcomes.",
+    "journal": "Nature Microbiology",
+    "doi": "10.1038/s41564-026-02555-5",
+    "date": "2026-12-24",
+    "authors": "Peter J. Turnbaugh",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.nature.com/articles/s41564-026-02555-5",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nmicrobiol.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7598,
+    "collected_at": "2026-12-29T19:00:47.627250+00:00",
+    "collected_date": "2026-12-30",
+    "sources": [
+      "https://www.nature.com/nmicrobiol.rss"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.1038/s41564-026-02555-5"
+    ],
+    "translation": {
+      "title": {
+        "hash": "579d57079b66641caf142a0b10cebe4834da72bda4d5c9dd9e494265e70b1d09",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T19:26:21.119187+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2b2ab27ecac212b5b03d5b75081a5d4bf5a187a69603f7c2cad208359fea6593",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T19:26:21.119187+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "がん化学療法中のヒト腸内細菌叢の変化は食事に依存する",
+    "abstract_ja": "大腸がん治療を受ける患者の食事と腸内細菌叢を縦断的に追跡した結果、食事が腸内細菌叢を変化させ、治療成績を悪化させる可能性のある主要な要因であることが明らかになった。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag975",
+    "title": "SSRA-MDA: A Multi-View Deep Learning Framework for Microbe-Disease Association Prediction via Structural-Semantic Representation Alignment",
+    "abstract": "AbstractMotivationAccurate identification of microbe–disease associations (MDAs) plays a crucial role in understanding disease mechanisms and guiding experimental validation. Though promising, most existing methods for MDA prediction are topology-driven and do not fully leverage curated semantic knowledge of microbes and diseases. In addition, they lack explicit alignment between structural and semantic representations, which may limit representation quality and reduce prediction performance.ResultsWe propose SSRA-MDA, a structural-semantic representation alignment framework for MDA prediction. SSRA-MDA integrates semantic knowledge learned from NCBI Taxonomy and MeSH databases, respectively, with structural patterns from a heterogeneous association network. Specifically, knowledge-derived textual descriptions are encoded using a pretrained text embedding model to obtain semantic representations of microbes and diseases, from which homogeneous similarity graphs are constructed. In parallel, a heterogeneous microbe-disease graph is used to capture latent structural patterns of MDAs. A multi-view learning framework is then employed to learn semantic-view and structural-view node representations, while a contrastive alignment module promotes consistency between the two views. Experiments on benchmark datasets, i.e., HMDAD and Disbiome, show that SSRA-MDA achieves the best overall performance among the compared methods. Ablation experiments support the contributions of semantic modeling and cross-view alignment, and case studies further demonstrate the ability of the model to prioritize biologically plausible MDAs.Availability and ImplementationThe datasets and source code are available at https://github.com/kelio-byte/SSRA-MDA.Supplementary informationSupplementary data are available online.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag975",
+    "date": "2026-12-29",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag975/9295521?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbe",
+        "microbes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7594,
+    "collected_at": "2026-12-29T19:00:47.627250+00:00",
+    "collected_date": "2026-12-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.1093/bioinformatics/btag975"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f4eb13a0b4b5bfd95379b5374b783c789940969e4ae2ab2312eeafd5bf1bd22c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T19:26:21.119187+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8c73fe559d6824df130ae6c1e2bc69ab5729d1f7acb9d425d449321dee4e497a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T19:26:21.119187+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "SSRA-MDA: 構造・意味表現アライメントによる微生物-疾患関連予測のためのマルチビュー深層学習フレームワーク",
+    "abstract_ja": "要旨動機微生物－疾患関連（MDA）の正確な同定は、疾患メカニズムの解明および実験的検証の指針において極めて重要な役割を果たす。MDA予測のための既存手法の多くは有望であるものの、その大半はトポロジー駆動型であり、微生物と疾患に関するキュレート済みの意味的知識を十分に活用できていない。さらに、構造表現と意味表現の間に明示的なアライメントが欠如しており、これが表現品質を制限し、予測性能を低下させる可能性がある。結果MDA予測のための構造・意味表現アライメントフレームワークであるSSRA-MDAを提案する。SSRA-MDAは、NCBI TaxonomyおよびMeSHデータベースからそれぞれ学習した意味的知識と、ヘテロジニアスな関連ネットワークの構造パターンを統合する。具体的には、知識から導出されたテキスト記述を事前学習済みテキスト埋め込みモデルを用いてエンコードすることで微生物と疾患の意味的表現を得て、そこから均質な類似度グラフを構築する。並行して、ヘテロジニアスな微生物－疾患グラフを用いてMDAの潜在的な構造パターンを捉える。その後、マルチビュー学習フレームワークを用いて意味ビューおよび構造ビューのノード表現を学習し、対照アライメントモジュールによってこれら2つのビュー間の一貫性を促進する。ベンチマークデータセットであるHMDADおよびDisbiomeを用いた実験により、SSRA-MDAが比較対象の手法の中で最高の総合性能を達成することが示された。アブレーション実験は、意味的モデリングとクロスビューアライメントの寄与を裏付けており、ケーススタディでは生物学的に妥当なMDAを優先するモデルの能力がさらに実証されている。利用可能性と実装データセットおよびソースコードは https://github.com/kelio-byte/SSRA-MDA で公開されている。補足情報補足データはオンラインで公開されている。"
+  },
+  {
+    "id": "10.1093/bioinformatics/btag965",
+    "title": "CellChatESS: efficient signal streaming for CellChat inference",
+    "abstract": "AbstractSummaryCellChatESS implements Efficient Signal Streaming in R and Rcpp to accelerate CellChat’s standard non-spatial triMean RNA workflow through selecting interaction-referenced genes before densification, adaptive quartile evaluation, direct bootstrap-label generation, cached on-demand bootstrap gene–group summaries and support-set pruning, while preserving the mathematical formulation and full probability and p-value arrays. Across 216 paired runs, the median paired CellChat 2.2.0.9001/CellChatESS 0.2.2 inference running-time ratio was 27.48 (95% confidence interval 22.31–38.47), with a maximum absolute probability difference of 1.11×10−16 and exact agreement in empirical p-values and aggregate counts.Availability and implementationCellChatESS is available under the GPL-3 license at https://github.com/Blake-Deng/CellChatESS. The repository provides a minimal example, benchmark scripts, input manifests and recorded results. Version 0.2.2 is archived at https://doi.org/10.5281/zenodo.24417212.Supplementary informationSupplementary data accompany this manuscript.",
+    "journal": "Bioinformatics",
+    "doi": "10.1093/bioinformatics/btag965",
+    "date": "2026-12-28",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag965/9288759?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7595,
+    "collected_at": "2026-12-29T19:00:47.627250+00:00",
+    "collected_date": "2026-12-30",
+    "sources": [
+      "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml"
+    ],
+    "first_seen": "2026-12-29",
+    "related_dois": [
+      "10.1093/bioinformatics/btag965"
+    ],
+    "translation": {
+      "title": {
+        "hash": "19bfdc308711dc84d3016315687ed25e07328a8b3439263f8470a4bfb9f2b66e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T19:26:21.119187+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ec555a676ec74a2ecbd3c6ac9d4b999cea6fb035027307b0b23dbd65599bfe20",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-29T19:26:21.119187+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "CellChatESS: CellChat推論のための効率的な信号ストリーミング",
+    "abstract_ja": "要旨CellChatESSは、RおよびRcppを用いて効率的なシグナルストリーミングを実装し、密度化前の相互作用参照遺伝子の選択、適応的四分位評価、直接的なブートストラップラベル生成、オンデマンドでキャッシュされたブートストラップ遺伝子・グループ要約、およびサポートセットのプルーニングを通じて、CellChatの標準的な非空間的triMean RNAワークフローを高速化する。その際、数学的定式化ならびに完全な確率値およびp値配列は維持される。216回のペア実行において、CellChat 2.2.0.9001/CellChatESS 0.2.2のペア推論実行時間の中央値比は27.48（95%信頼区間 22.31–38.47）であり、最大絶対確率差は1.11×10⁻¹⁶、経験的p値および集計カウントにおいて完全な一致が認められた。利用可能性と実装CellChatESSは、GPL-3ライセンスに基づき https://github.com/Blake-Deng/CellChatESS で公開されている。リポジトリには、最小限のサンプル、ベンチマークスクリプト、入力マニフェスト、および記録済みの結果が提供されている。バージョン0.2.2は https://doi.org/10.5281/zenodo.24417212 にアーカイブされている。補足情報補足データが本原稿に付随している。"
   }
 ]
