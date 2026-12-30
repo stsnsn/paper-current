@@ -452780,5 +452780,297 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ヒトおよびサルの脳の三次元ゲノム構造が明かすダークなゲノムトポロジー",
     "abstract_ja": "特定の染色体間相互作用は、嗅覚や免疫などの生物学的プロセスを駆動しているが、200年近くにわたり研究が困難なままであった。本研究では、この障壁を克服するために3つの手法を開発した。まず、de novoフェイジングを用いた二倍体染色体コンフォメーションキャプチャ（Dip-Novo）によりヒトおよびサルの脳の最初の3次元ゲノム構造を解明し、次に、相関のある染色体間相互作用群（インターグループ）を用いて脳および身体のアトラスにわたるパターンを系統的に同定し、最後に、ダークゲノムトポロジー（Dark-GT）を用いて反復DNAが関与するこれまでアクセス不能であった相互作用をプロファイリングした。我々は、ヒトニューロンにおいて出生前後にセントロメアが凝集し、この「Cコンパートメント」が一過性に強化されることを発見した。6本の染色体はヒトの小脳顆粒細胞において段階的に核中心へと沈み込み、ヘテロクロマチンコアを形成するが、これはサルやマウスでは起こらず、BコンパートメントとCコンパートメントを融合させる。遺伝的および化学的な摂動は、染色体間プログラムを双方向に調節する。本研究は、細胞種、年齢、および種にわたる染色体間相互作用、反復DNA、およびその組織化原理に関する統合的な視点を提供するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.18.775221",
+    "title": "Beyond Housekeeping Genes: Transcriptome-Guided Discovery of bepA and csdA for Precise RT-qPCR Normalization in Photodynamically Stressed Escherichia coli",
+    "abstract": "Quantitative PCR remains the standard method for targeted analysis of bacterial gene expression, but the reliability of results depends on normalization against reference genes whose expression is stable under the conditions studied. Reference genes established for Escherichia coli have been validated mainly in growth-related contexts, and their suitability for photodynamic treatments has been examined mostly for one condition at a time. We identified candidate reference genes directly from RNA-seq profiles of E. coli BW25113 exposed to five mechanistically distinct photodynamic and blue-light treatments. Genes were ranked using a composite stability score combining expression variability, genome-wide pairwise stability, systematic shifts between untreated and treated samples, and differentialexpression frequency. The fifteen top-ranked candidates and four conventional reference genes (cysG, gyrA, ihfB, rpoD) were evaluated by RT-qPCR across six treatment conditions. geNorm and NormFinder identified csdA, amiB, and bepA as the most stable genes and rpoD as the least stable of all nineteen. According to the geNorm pairwise variation criterion, two reference genes were sufficient for normalization across the conditions tested (V2/3 = 0.073). The ranking procedure is available as open-source code and a browser-based tool. In this experimental system, transcriptome-guided screening identified reference gene candidates that showed greater RT-qPCR stability than the four conventional genes evaluated. These findings highlight the importance of validating genes for normalization under each specific experimental condition and demonstrate the value of RNA-seq-based approaches as an effective strategy for identifying stable and reliable reference genes. We therefore recommend bepA and csdA as a normalization pair for RT-qPCR analysis of E. coli BW25113 under the tested photodynamic conditions.",
+    "journal": "",
+    "doi": "10.64898/2026.12.18.775221",
+    "date": "2026-12-30",
+    "authors": "Burzynska-Młotkowska, N., Wroblewska, A., Szczesniak, M., Grinholc, M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775221v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial",
+        "gene",
+        "normalization",
+        "transcriptome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7683,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.18.775221"
+    ],
+    "translation": {
+      "title": {
+        "hash": "48b125d5b3d05aa27fd050d61804d3c1a298fe93b470440797fa47c1020cee81",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:39:35.390494+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bf493ad51938711815d1e1e7116ea9f39c00f4f2a3bacc3650dd1714db214e25",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:39:35.390494+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ハウスキーピング遺伝子を超えて：光力学的ストレス負荷大腸菌における精密なRT-qPCR正規化のためのトランスクリプトーム誘導型bepAおよびcsdAの探索",
+    "abstract_ja": "定量PCRは、細菌の遺伝子発現の標的解析における標準的な手法であり続けているが、結果の信頼性は、検討した条件下で発現が安定している参照遺伝子に対する正規化に依存する。大腸菌（Escherichia coli）向けに確立された参照遺伝子は、主に増殖関連の条件下で検証されており、光力学的処理への適性については、概ね一度に一つの条件について検討されてきた。我々は、機構的に異なる5種類の光力学的処理および青色光処理に曝露した大腸菌BW25113のRNA-seqプロファイルから、候補参照遺伝子を直接同定した。遺伝子の順位付けには、発現変動性、ゲノムワイドなペアワイズ安定性、未処理サンプルと処理サンプル間の系統的なシフト、および発現変動頻度を組み合わせた複合安定性スコアを用いた。上位15個の候補遺伝子と4つの従来型参照遺伝子（cysG, gyrA, ihfB, rpoD）について、6つの処理条件下でRT-qPCRによる評価を行った。geNormおよびNormFinderにより、全19遺伝子の中でcsdA、amiB、bepAが最も安定な遺伝子であり、rpoDが最も不安定な遺伝子であると同定された。geNormのペアワイズ変動基準によれば、試験した条件間での正規化には2つの参照遺伝子で十分であった（V2/3 = 0.073）。順位付けの手順は、オープンソースコードおよびブラウザベースのツールとして公開されている。本実験系において、トランスクリプトームガイド付きスクリーニングにより、評価した4つの従来型遺伝子よりも高いRT-qPCR安定性を示す参照遺伝子候補が同定された。これらの知見は、各特定の実験条件下で正規化用の遺伝子を検証することの重要性を強調するものであり、安定かつ信頼性の高い参照遺伝子を同定するための有効な戦略として、RNA-seqベースのアプローチの有用性を示すものである。したがって、試験した光力学的条件下における大腸菌BW25113のRT-qPCR解析のための正規化ペアとして、bepAおよびcsdAを推奨する。"
+  },
+  {
+    "id": "10.64898/2026.12.28.777168",
+    "title": "Multiscale chromatin remodeling and structural protein redistribution during viral infection reshape genome structure-function relationships",
+    "abstract": "Viral infection induces extensive transcriptional reprogramming of host cells, yet the accompanying changes in three-dimensional genome organization and their relationships to gene regulation remain poorly understood. Here, we integrate Hi-C, CUT&Tag profiling of CTCF, RAD21, and LMNB1, RNA-seq, and 3D genome modeling to delineate host genome structure-function relationships during human coronavirus 229E infection. We observe progressive, multiscale chromatin reorganization particularly during late-stage infection. Chromatin contacts shift from shorter (10 kb-1 Mb) toward longer genomic distances (>25 Mb), accompanied by increased inter-chromosomal interactions (8.2% to 27.6%) and extensive A/B compartment switching. Although ~1% of chromatin loops are significantly remodeled, these loops preferentially associate with persistent differential gene expression. Structural proteins undergo widespread redistribution, with occupancy gains enriched at transcription start sites and protein-specific associations with loop strength and compartment identity. Transcriptional reprogramming affects nearly half of expressed genes, exhibiting nuanced, temporally dependent associations across genomic scales, protein identities, and stages of infection. Our findings demonstrate that coronavirus infection preferentially remodels higher-order chromatin architecture while selectively perturbing established genome structure-function relationships, highlighting genome organization as an important regulatory interface between viral infection and host transcriptional responses.",
+    "journal": "",
+    "doi": "10.64898/2026.12.28.777168",
+    "date": "2026-12-30",
+    "authors": "Roth, C. J. N., Small, E. M., Venu, V., Adikari, S. H., Banerjee, S., Bujack, R. B., Bacot, S., Starkenburg, S. R., Steadman, C. R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777168v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7684,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.28.777168"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b150829b2faae8835c3b12c36b032528071dd81b2d1c5ce40996c5f42f97d7af",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:39:35.390494+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9132fc2f07e9697d716c53d4dcfd8fea0c4662d80116a2136e0d8e231ebaec8d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:39:35.390494+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ウイルス感染に伴うマルチスケールなクロマチンリモデリングと構造タンパク質の再分配が、ゲノムの構造・機能関係を再構築する",
+    "abstract_ja": "ウイルス感染は宿主細胞に広範な転写リプログラミングを誘導するが、それに伴う三次元ゲノム構造の変化と遺伝子調節との関係については十分に解明されていない。本研究では、Hi-C、CTCF、RAD21、およびLMNB1のCUT&Tagプロファイリング、RNA-seq、および3Dゲノムモデリングを統合し、ヒトコロナウイルス229E感染時における宿主ゲノムの構造・機能関係を明らかにした。特に感染後期において、漸進的かつマルチスケールなクロマチン再編成が観察された。クロマチン接触は、より短い距離（10 kb～1 Mb）からより長いゲノム距離（>25 Mb）へと移行し、それに伴い染色体間相互作用の増加（8.2%～27.6%）と広範なA/Bコンパートメント切り替えが認められた。クロマチンループの約1%が有意にリモデリングされるが、これらのループは持続的な遺伝子発現の差異に優先的に関連している。構造タンパク質は広範な再分布を示し、転写開始部位での占有増加や、ループ強度およびコンパートメントアイデンティティとのタンパク質特異的な関連が認められた。転写リプログラミングは発現遺伝子のほぼ半数に影響を及ぼし、ゲノムスケール、タンパク質のアイデンティティ、および感染段階にわたって、時間的に依存した精緻な関連性を示した。本研究の結果は、コロナウイルス感染が高次クロマチン構造を優先的にリモデリングする一方で、確立されたゲノム構造・機能関係を選択的に撹乱することを実証しており、ゲノム構造がウイルス感染と宿主の転写応答との間の重要な調節インターフェースであることを浮き彫りにしている。"
+  },
+  {
+    "id": "10.64898/2026.12.26.776853",
+    "title": "A complete near-perfect diploid pig genome illuminates the function and evolution of previously inaccessible regions",
+    "abstract": "We provide Sscrofa_Du2.0, the first complete near-perfect diploid genome assembly of a non-primate mammal, generated from a naturally heterozygous male pig with a high quality value of 100 at k-mer 31. We discovered a 50-bp tandem repeats (TR50) as the natural barcodes within the highly complex rDNA regions, enabling the first complete reconstruction of all rDNA arrays using our novel toolkit HiCorr. Comparison studies across families within the Suina suborder revealed ~13.3 million years of TR50 conservation in the suid family and rDNA clustering by chromosomal locus in Sus but by species outside Sus. To elevate the Sscrofa_Du's application value, we performed epigenomic profiling over 150 tissues, revealing regulatory potential in 16.05% of newly resolved regions, which harbored thousands of expression-associated variants. Genome-wide association analyses of as many as 300 complex traits in 2,197 pigs identified 28 previously undetected loci, from which a novel gene ADAM6-2 was disclosed as a potential causative gene for sperm motility, a highly heritable male fertility trait but missed genetic loci in all previous GWASs. Evolutionary characterization of ADAM6-2 across Suina suborder suggested its birth specifically happened to the Sumatran wild boar lineage about 0.96 million years ago, which may associated with the global radiation of Sus scrofa species. This origination was accompanied by the amplification of neighboring immunoglobulin heavy-chain variable (IGHV) gene segments within a recombination suppression region.",
+    "journal": "",
+    "doi": "10.64898/2026.12.26.776853",
+    "date": "2026-12-30",
+    "authors": "Zhou, M., Wu, Z., Huang, Y., Zhang, Z., Zhang, M., Du, H., Chen, J., Gong, H., Chen, X., Hu, J., Li, N., Zhou, W., Lai, C., Yao, T., Liu, W., Sun, Y., Chen, Z., Chen, D., Tong, X., Ai, H., Zhang, Z., Huang, L., Zhu, J., Zhang, Y., Ling, C., Tang, S., Huang, Y., Xiong, S., Wei, X., Wu, Y., Wei, H., Huang, J., Zhang, X., Jiang, T.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776853v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "gene",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7685,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.26.776853"
+    ],
+    "translation": {
+      "title": {
+        "hash": "384adc64f9d3d59bb6d6141532075b13ac0247b33533403b833e9cc84be9ef92",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:39:35.390494+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ed7f395f1e9ab073f8bc0b23b3283f1973683d443483d263ed67529ba4e87e3e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:39:35.390494+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ほぼ完全な二倍体ブタゲノムの完成により、これまで解析不能であった領域の機能と進化が明らかになった。",
+    "abstract_ja": "我々は、非霊長類哺乳類として初の完全な準完全二倍体ゲノムアセンブリであるSscrofa_Du2.0を提供する。これは、k-mer 31において100という高品質な値を持つ、天然のヘテロ接合体雄豚から構築されたものである。我々は、極めて複雑なrDNA領域内に天然のバーコードとして50塩基のタンデムリピート（TR50）を発見し、我々の新規ツールキットHiCorrを用いて、すべてのrDNAアレイの初の完全な再構築を可能にした。Suina亜目内の系統群間における比較研究により、イノシシ科において約1,330万年にわたるTR50の保存性が明らかとなり、rDNAはSuina亜目内では染色体座位ごとにクラスターを形成する一方、Suina亜目外の種ではそうではないことが示された。Sscrofa_Duの応用価値を高めるため、我々は150の組織を対象にエピゲノムプロファイリングを実施し、新たに解析された領域の16.05%に調節能が存在することを明らかにした。これらの領域には、数千の発現関連バリアントが存在していた。2,197頭の豚における最大300の複雑な形質を対象としたゲノムワイド関連解析により、これまで検出されていなかった28の遺伝子座が同定され、その中から、極めて遺伝率の高い雄の生殖能形質でありながら過去のすべてのGWASで見逃されていた精子運動能の潜在的な原因遺伝子として、新規遺伝子ADAM6-2が明らかになった。Suina亜目におけるADAM6-2の進化的特性解析により、その誕生が具体的に約96万年前にスマトラ野生イノシシ系統で起こったことが示唆され、これはSus scrofa種の世界的な適応放散に関連している可能性がある。この起源に伴い、組換え抑制領域内で隣接する免疫グロブリン重鎖可変（IGHV）遺伝子セグメントの増幅が起こった。"
+  },
+  {
+    "id": "10.64898/2026.12.24.776716",
+    "title": "SPINE: A scalable distribution-aware eQTL mapping statistical framework for heterogeneous cellular differentiation systems",
+    "abstract": "Understanding genetic regulation across continuously evolving cellular states is fundamental to elucidating the molecular mechanisms underlying cellular differentiation. However, asynchronous cellular progression results in substantial heterogeneity in cellular-state composition across individuals, even in extensively sampled single-cell populations. Existing approaches for dynamic expression quantitative trait locus (eQTL) mapping often rely on pseudotime discretization, gene-specific expression trajectory reconstruction, or computationally intensive cell-level modeling, potentially compromising donor retention, temporal representation, or computational scalability. Here, we introduce SPINE (Similarity-based Pseudotime-Informed Nonparametric eQTL mapping), a distribution-aware statistical framework that integrates conventional and pseudotime-informed genetic association testing. Building upon a weighted U-statistic formulation, SPINE incorporates Wasserstein-based similarities between donor-specific empirical pseudotime distributions into rank-based genetic association testing, accommodating heterogeneous cellular-state coverage while preserving donors as independent units of inference. This formulation facilitates association discovery under diverse regulatory architectures without explicitly specifying the temporal functional form of genetic effects, while enabling computational scalability through reusable cellular-state similarities. Extensive simulations demonstrate favorable statistical calibration, competitive performance under static genetic regulation, and improved association recovery under complex dynamic regulatory architectures, particularly in the presence of uneven cellular sampling. Application to human heterogeneous differentiating cultures identified complementary genetic associations across cardiomyocyte and hepatocyte differentiation. Notably, SPINE-specific associations involving GSTO1 and SMDT1 identified distinct genotype-associated expression patterns across cardiomyocyte differentiation, while exploratory functional analyses highlighted mitochondrial calcium handling, a biologically relevant process in cardiac maturation. Together, these findings showcase SPINE as a scalable and flexible framework for investigating genetic regulation in heterogeneous and asynchronously evolving cellular populations. SPINE is implemented as an R package available at https://github.com/QuireMatics/SPINE.",
+    "journal": "",
+    "doi": "10.64898/2026.12.24.776716",
+    "date": "2026-12-30",
+    "authors": "Chatterjee, S., Meshram, S., Arunkumar, G., Fadikar, A., Li, M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776716v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "genetic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene",
+          "genetic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7686,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.24.776716"
+    ],
+    "translation": {
+      "title": {
+        "hash": "ab445f01c0c8d2cfd5646b6e2a9912f0ffc6e2d50304acf29ee8d6374d2e916d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:39:35.390494+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f1f57cca530e1f05783b2a60bed9308b67fb8ddc0b2e4cb95496a5c7527a9554",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:39:35.390494+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "SPINE: 異種細胞分化系のためのスケーラブルな分布考慮型eQTLマッピング統計フレームワーク",
+    "abstract_ja": "絶えず進化する細胞状態にわたる遺伝的制御の理解は、細胞分化の根底にある分子メカニズムを解明する上で不可欠である。しかし、非同期的な細胞進行により、広範にサンプリングされた単一細胞集団においてさえ、個体間で細胞状態の構成に著しい不均一性が生じる。動的発現定量形質遺伝子座（eQTL）マッピングの既存手法は、擬似時間離散化、遺伝子特異的な発現軌跡の再構築、あるいは計算負荷の高い細胞レベルのモデリングに依存することが多く、ドナーの保持、時間的表現、あるいは計算スケーラビリティを損なう可能性がある。本研究では、従来の遺伝的関連検定と擬似時間情報に基づく遺伝的関連検定を統合した、分布を考慮した統計的フレームワークであるSPINE（Similarity-based Pseudotime-Informed Nonparametric eQTL mapping）を提案する。重み付きU統計量の定式化に基づき、SPINEはドナー固有の経験的擬似時間分布間のWassersteinベースの類似度をランクベースの遺伝的関連検定に組み込むことで、ドナーを独立した推論単位として保持しつつ、不均一な細胞状態のカバー範囲に対応している。この定式化により、遺伝的効果の時間的機能形態を明示的に指定することなく、多様な制御アーキテクチャ下での関連発見が可能となり、同時に再利用可能な細胞状態の類似度を通じて計算スケーラビリティが実現される。広範なシミュレーションにより、良好な統計的キャリブレーション、静的な遺伝的制御下での競争力のある性能、および複雑な動的制御アーキテクチャ（特に細胞サンプリングが不均一な場合）における関連回復の向上が実証された。ヒトの不均一な分化培養への適用により、心筋細胞および肝細胞の分化にわたる相補的な遺伝的関連が同定された。特筆すべきは、GSTO1およびSMDT1が関与するSPINE特有の関連が、心筋細胞分化における異なる遺伝子型関連の発現パターンを同定したことであり、探索的な機能解析では、心臓成熟において生物学的に重要なプロセスであるミトコンドリアのカルシウム処理が浮き彫りになった。これらの知見を総合すると、SPINEは、不均一かつ非同期的に進化する細胞集団における遺伝的制御を調査するための、スケーラブルで柔軟なフレームワークであることが示される。SPINEはRパッケージとして実装されており、https://github.com/QuireMatics/SPINE で入手可能である。"
   }
 ]
