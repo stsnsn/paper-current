@@ -685038,5 +685038,262 @@
     "related_dois": [
       "10.1016/j.ultsonch.2026.108144"
     ]
+  },
+  {
+    "id": "10.1093/ismejo/wrag328",
+    "title": "Organic matter-associated microbial metabolic strategies and selenium mobilization in naturally Se-enriched soils",
+    "abstract": "AbstractThe bioavailability of soil elements is a key determinant of plant productivity and ecosystem functioning, yet how environmental conditions and microbial activity jointly shape elemental speciation and bioavailability remains poorly understood. Across three naturally Se-enriched regions of China (Xinjiang, Enshi and Hainan), we combined soil physicochemical analyses, selenium (Se) fractionation, 16S rRNA gene sequencing and metagenomic profiling, and complemented these analyses with soil microcosm experiments. In each region, soil organic matter (OM) was the strongest environmental predictor of organically bound Se (OM-Se) concentrations and was closely associated with bacterial community composition. Metagenomic analysis revealed differences in genomic traits and metabolic potential among bacterial taxa with contrasting responses to OM and OM-Se. Taxa whose abundances correlated positively with both OM and OM-Se generally had smaller genomes. Their functional profiles showed relative enrichment of pathways involved in carbohydrate and amino acid metabolism, particularly pyruvate metabolism, which is closely linked to organic acid metabolism. Soil microcosm experiments showed that isolates from these taxa mobilized Se by releasing low-molecular-weight organic acids. The resulting acidification promoted Se release from relatively stable OM-Se fractions and increased bioavailable Se concentrations. Co-occurring microorganisms consumed or transformed these acids, potentially shortening their persistence in soil and thereby attenuating Se mobilization. These findings suggest that microbial interactions shaped by environmental heterogeneity can alter soil Se speciation and partitioning. They offer a microbial ecological perspective on trace element cycling in Se-rich soils and may inform strategies for managing Se bioavailability in agroecosystems.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag328",
+    "date": "2026-12-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag328/9302895?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7649,
+    "collected_at": "2026-12-30T16:15:33.060125+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.1093/ismejo/wrag328"
+    ]
+  },
+  {
+    "id": "10.1093/femsec/fiag145",
+    "title": "From Northwest Passage shores to molecular pathways: Comparative transcriptomic responses of a novel Arctic marine fuel-degrading Flavobacterium sp.",
+    "abstract": "AbstractSea-ice decline is increasing Arctic shipping activity and elevating the risk of marine fuel spills in remote ecosystems where extreme cold and remoteness limit cleanup options. Microbial biodegradation represents the primary natural attenuation process, yet the metabolic strategies of abundant polar taxa remain poorly understood, particularly those lacking canonical degradation genes. We investigated the response of Flavobacterium sp. strain R2B_3I, a psychrotolerant isolate from high Arctic beach sediments (Resolute Bay, Nunavut, Canada), during three-month incubations with ultra-low sulfur fuel oil at 4°C. Transcriptomic analyses revealed coordinated upregulation of diverse non-canonical oxidoreductases, fatty acid transporters, β-oxidation pathways, and stress response systems, including membrane remodeling, cold-shock, and oxidative stress defenses. Notably, hydrocarbon transformation occurred without induction of alkB-type alkane hydroxylases, suggesting the involvement of alternative dynamic regulation of gene clusters associated with the degradation of complex petroleum mixtures under environmentally relevant conditions. Given the ecological prominence of Flavobacterium in Arctic marine microbial communities, such non-canonical pathways may contribute to hydrocarbon turnover in cold environments. More broadly, these findings suggest that reliance on canonical functional markers alone may underestimate the metabolic diversity underlying oil degradation in marine microbial communities.",
+    "journal": "FEMS Microbiology Ecology",
+    "doi": "10.1093/femsec/fiag145",
+    "date": "2026-12-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/femsec/advance-article/doi/10.1093/femsec/fiag145/9302868?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7650,
+    "collected_at": "2026-12-30T16:15:33.060125+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.1093/femsec/fiag145"
+    ]
+  },
+  {
+    "id": "10.1093/nargab/lqag156",
+    "title": "ribofootPrinter: a precision python toolbox for analysis of ribosome profiling data",
+    "abstract": "AbstractRibosome profiling is a valuable methodology for measuring changes in a cell’s translational program. The technique can report how efficiently mRNA coding sequences are translated and pinpoint positions along mRNAs where ribosomes slow down or arrest. It can also reveal when translation takes place outside coding regions, often with important regulatory consequences. While many useful software tools have emerged to facilitate analysis of these data, packages can become complex and challenging to adapt to specialized needs. Moreover, these tools usually do not collate these functions in one place. We therefore introduce ribofootPrinter, a suite of Python tools designed to offer an accessible and modifiable set of code for analysis of data from ribosome profiling and related types of small RNA sequencing experiments. Read alignments are made to a simplified transcriptome to keep the code intuitive. Multiple normalization options help facilitate interpretation of data, particularly outside coding regions. We also demonstrate how the length of reads that map to the transcriptome affects the frequency of matches to multiple sites and we provide multimapper identifier files to highlight these regions. Overall, this tool has the capability to carry out sophisticated analyses while maintaining enough simplicity to make it readily understandable and adaptable.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag156",
+    "date": "2026-12-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag156/9302842?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7651,
+    "collected_at": "2026-12-30T16:15:33.060125+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.1093/nargab/lqag156"
+    ]
+  },
+  {
+    "id": "10.1093/nargab/lqag154",
+    "title": "FoldZyme: DNAzyme engineering for cleaving folded RNA substrates",
+    "abstract": "AbstractDespite the broad utility of RNA-cleaving DNAzymes, their rational design remains limited by the lack of accurate computational tools. Existing in silico approaches primarily target short, unstructured RNA fragments and rely on sequence complementarity, while largely neglecting local RNA unfolding energetics, DNAzyme folding itself, and cleavage-product folding. Building on our previous experimental findings, we developed FoldZyme, a thermodynamics-guided web application for the automated design of 10–23 DNAzymes targeting structured RNA. FoldZyme ranks candidate cleavage sites based on RNA accessibility and generates DNAzyme candidates with different binding-arm lengths. It evaluates their thermodynamic properties, including DNAzyme–RNA association free energies, local RNA unfolding free energies, DNAzyme folding and self-dimerization free energies, cleavage-product folding and dissociation free energies, and concentration-dependent binding equilibria. The left- and right-binding-arm lengths that satisfy the experimentally established thresholds for cleavage-product dissociation free energies are then selected. To independently evaluate the algorithm, we used FoldZyme to analyze previously published data for 15 DNAzymes targeting HPV16 E6/E7 RNA. The observed negative correlation between calculated association free energy and cleavage efficiency suggests that FoldZyme may provide a useful computational tool for assessing relative DNAzyme cleavage efficiency. In addition to automated DNAzyme design, FoldZyme includes a standalone module for evaluating RNA–DNA duplex stability using experimentally determined nearest-neighbor thermodynamic parameters reported previously. The web application is freely accessible at https://www.dnazymehub.com/FoldZyme.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag154",
+    "date": "2026-12-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag154/9302835?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7652,
+    "collected_at": "2026-12-30T16:15:33.060125+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.1093/nargab/lqag154"
+    ]
+  },
+  {
+    "id": "10.1073/iti5226123",
+    "title": "In This Issue",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/iti5226123",
+    "date": "2026-12-29",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.pnas.org/doi/abs/10.1073/iti5226123?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.pnas.org/action/showFeed?type=etoc&feed=rss&jc=pnas",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7653,
+    "collected_at": "2026-12-30T16:15:33.060125+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://www.pnas.org/action/showFeed?type=etoc&feed=rss&jc=pnas"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.1073/iti5226123"
+    ]
   }
 ]

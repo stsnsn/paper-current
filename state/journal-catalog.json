@@ -799,6 +799,13 @@
     ]
   },
   {
+    "name": "AoB PLANTS",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "APL bioengineering",
     "scope": [
       "genomics",
@@ -1279,6 +1286,13 @@
     "name": "Biology letters",
     "scope": [
       "ecology",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Biology of reproduction",
+    "scope": [
+      "genomics",
       "microbiology"
     ]
   },
@@ -3173,6 +3187,13 @@
     ]
   },
   {
+    "name": "Drug and alcohol review",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Drug delivery",
     "scope": [
       "genomics",
@@ -4449,6 +4470,13 @@
   },
   {
     "name": "Helicobacter",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Hematological oncology",
     "scope": [
       "genomics",
       "microbiology"
@@ -6013,6 +6041,7 @@
     "name": "Journal of functional biomaterials",
     "scope": [
       "ecology",
+      "genomics",
       "microbiology"
     ]
   },
