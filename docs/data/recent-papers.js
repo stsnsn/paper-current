@@ -22601,5 +22601,82 @@ window.PAPER_RECENT_DATA = [
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "scUSALT: scRNA-seqからscATAC-seqへのラベル転送のための統一的な構造・アライメント認識フレームワーク",
     "abstract_ja": "要旨動機シングルセルATACシーケンシング（scATAC-seq）データの正確な細胞種アノテーションは、その本質的な極端なスパース性と高次元性により、長年の課題となっている。対照的に、scRNA-seqの細胞種アノテーションは、豊富かつ適切にアノテーションされたリファレンスアトラスに支えられ、比較的成熟している。したがって、これらの高品質なscRNA-seqリファレンスから未ラベルのscATAC-seq細胞へアノテーションを転移させることは、極めて実用的かつ有望な戦略となる。結果我々は、scRNA-seqからscATAC-seqへのクロスモーダルラベル転移に特化して設計された、構造およびアライメントを考慮した統一フレームワーク「scUSALT」を提案する。scUSALTは、埋め込み正則化、2レベルのクロスモーダルアンカーアライメント、ドメイン敵対的アライメント、ATAC細胞特化型グラフ対照学習、およびリファレンスラベル誘導型scRNA埋め込み最適化を統合的に用いることで、共有潜在空間を学習する。ペアデータ、非ペアデータ、およびクロスプラットフォームデータセットを用いた広範な実験により、scUSALTが6つの代表的な最先端ベースラインと比較して、同等または優れた性能を達成することが実証された。利用可能性と実装scUSALTのソースコードは、https://github.com/chenxin1232/scUSALT および https://doi.org/10.5281/zenodo.24136541 で公開されている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "letter",
+      "journal article"
+    ],
+    "id": "10.1093/bib/bbag620",
+    "title": "Response to comments on \"SpatialDG: a novel spatial domain identification method for spatially resolved transcriptomics data based on dual-graph neural network\".",
+    "abstract": "We respond to concerns regarding reference-label-informed epoch selection in SpatialDG. We acknowledge this limitation and report a matched DLPFC reevaluation of SpatialDG and Spatial-MGCN under the same reference-label-independent checkpoint-selection rule, in which SpatialDG achieved the higher three-seed mean ARI on all 12 slices.",
+    "journal": "Briefings in Bioinformatics",
+    "doi": "10.1093/bib/bbag620",
+    "date": "2026-11-01",
+    "authors": "Wu J, Oshinjo A, Izzi V.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42993782",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13742128",
+    "pmid": "42993782",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "data base",
+        "method",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7620,
+    "collected_at": "2026-12-30T07:54:07.379605+00:00",
+    "collected_date": "2026-12-30",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.1093/bib/bbag620"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0878bdcf24fe620fa439bf684efb3f988886b342117c7bf9afb8bbeec3710e2e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T08:27:34.313497+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f3b289e8b6f63adfa90e35ff5b99715ad8547e3eb219a9bf6d798518d0f0cb84",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T08:27:34.313497+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "「SpatialDG: a novel spatial domain identification method for spatially resolved transcriptomics data based on dual-graph neural network」に対するコメントへの回答。",
+    "abstract_ja": "SpatialDGにおける参照ラベルに基づくエポック選択に関する懸念について述べる。我々はこの限界を認識しており、同一の参照ラベル非依存のチェックポイント選択ルールの下でSpatialDGおよびSpatial-MGCNのDLPFCを再評価した結果、SpatialDGが全12スライスにおいてより高い3シード平均ARIを達成したことを報告する。"
   }
 ];

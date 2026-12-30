@@ -6,136 +6,6 @@ window.PAPER_DATA = {
     "addition_tracking_since": "2026-11-08T16:41:37.586944+09:00",
     "addition_history": [
       {
-        "at": "2026-12-28T06:30:25.345061+09:00",
-        "papers": [
-          {
-            "id": "10.12688/wellcomeopenres.28177.1",
-            "preprint": true
-          },
-          {
-            "id": "10.20944/preprints202610.2348.v1",
-            "preprint": true
-          },
-          {
-            "id": "10.12688/wellcomeopenres.28181.1",
-            "preprint": true
-          },
-          {
-            "id": "10.12688/wellcomeopenres.28180.1",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.20.26366028",
-            "preprint": true
-          },
-          {
-            "id": "10.20944/preprints202610.2341.v1",
-            "preprint": true
-          },
-          {
-            "id": "10.12688/wellcomeopenres.28183.1",
-            "preprint": true
-          },
-          {
-            "id": "10.12688/wellcomeopenres.28178.1",
-            "preprint": true
-          },
-          {
-            "id": "10.21203/rs.3.rs-11237647/v1",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.21.26366142",
-            "preprint": true
-          },
-          {
-            "id": "10.12688/wellcomeopenres.28179.1",
-            "preprint": true
-          },
-          {
-            "id": "10.12688/wellcomeopenres.28182.1",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.10.21.26365949",
-            "preprint": true
-          },
-          {
-            "id": "10.21203/rs.3.rs-11322575/v1",
-            "preprint": true
-          },
-          {
-            "id": "10.1038/s41467-026-78492-y",
-            "preprint": false
-          },
-          {
-            "id": "10.1038/s41467-026-78600-y",
-            "preprint": false
-          },
-          {
-            "id": "10.21203/rs.3.rs-11446615/v1",
-            "preprint": true
-          },
-          {
-            "id": "10.21203/rs.3.rs-10997012/v1",
-            "preprint": true
-          }
-        ]
-      },
-      {
-        "at": "2026-12-28T10:46:58.979841+09:00",
-        "papers": [
-          {
-            "id": "10.1111/1758-2229.70498",
-            "preprint": false
-          },
-          {
-            "id": "10.20944/preprints202610.1802.v1",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.17.774932",
-            "preprint": true
-          },
-          {
-            "id": "10.12688/f1000research.187908.2",
-            "preprint": true
-          },
-          {
-            "id": "10.1111/1758-2229.70507",
-            "preprint": false
-          },
-          {
-            "id": "10.12688/wellcomeopenres.28023.1",
-            "preprint": true
-          },
-          {
-            "id": "10.1111/1758-2229.70499",
-            "preprint": false
-          },
-          {
-            "id": "10.21203/rs.3.rs-11105581/v1",
-            "preprint": true
-          },
-          {
-            "id": "10.1093/bioinformatics/btag924",
-            "preprint": false
-          },
-          {
-            "id": "10.21203/rs.3.rs-10972189/v1",
-            "preprint": true
-          },
-          {
-            "id": "10.1111/1758-2229.70500",
-            "preprint": false
-          },
-          {
-            "id": "10.21203/rs.3.rs-11274228/v1",
-            "preprint": true
-          }
-        ]
-      },
-      {
         "at": "2026-12-28T17:44:43.366390+09:00",
         "papers": [
           {
@@ -375,22 +245,24 @@ window.PAPER_DATA = {
             "preprint": false
           }
         ]
+      },
+      {
+        "at": "2026-12-30T17:29:45.031972+09:00",
+        "papers": [
+          {
+            "id": "10.1093/bib/bbag620",
+            "preprint": false
+          }
+        ]
       }
     ],
     "date": "2026-12-28",
     "publication_mode": "daily",
-    "updated_at": "2026-12-30T04:29:53.250923+09:00",
-    "daily_updated_at": "2026-12-30T04:29:53.250923+09:00",
+    "updated_at": "2026-12-30T17:29:45.031972+09:00",
+    "daily_updated_at": "2026-12-30T17:29:45.031972+09:00",
     "week_ends_at": "2027-01-04T00:00:00+09:00",
     "added_ids": [
-      "10.1038/s41564-026-02578-y",
-      "10.1093/bioinformatics/btag965",
-      "10.1093/bioinformatics/btag975",
-      "10.1093/bioinformatics/btag982",
-      "10.1093/bioinformatics/btag977",
-      "10.1038/s41564-026-02550-w",
-      "10.1038/s41564-026-02555-5",
-      "10.1093/bioinformatics/btag981"
+      "10.1093/bib/bbag620"
     ],
     "added_date": "2026-12-30"
   },
@@ -7618,6 +7490,91 @@ window.PAPER_DATA = {
         "The American journal of clinical nutrition",
         "Bioinformatics"
       ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC bioinformatics",
+          "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "letter",
+        "journal article"
+      ],
+      "id": "10.1093/bib/bbag620",
+      "title": "Response to comments on \"SpatialDG: a novel spatial domain identification method for spatially resolved transcriptomics data based on dual-graph neural network\".",
+      "abstract": "We respond to concerns regarding reference-label-informed epoch selection in SpatialDG. We acknowledge this limitation and report a matched DLPFC reevaluation of SpatialDG and Spatial-MGCN under the same reference-label-independent checkpoint-selection rule, in which SpatialDG achieved the higher three-seed mean ARI on all 12 slices.",
+      "journal": "Briefings in Bioinformatics",
+      "doi": "10.1093/bib/bbag620",
+      "date": "2026-11-01",
+      "authors": "Wu J, Oshinjo A, Izzi V.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/MED/42993782",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13742128",
+      "pmid": "42993782",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "data base",
+          "method",
+          "transcriptomic"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 7620,
+      "collected_at": "2026-12-30T07:54:07.379605+00:00",
+      "collected_date": "2026-12-30",
+      "sources": [
+        "Europe PMC bioinformatics"
+      ],
+      "first_seen": "2026-12-30",
+      "related_dois": [
+        "10.1093/bib/bbag620"
+      ],
+      "translation": {
+        "title": {
+          "hash": "0878bdcf24fe620fa439bf684efb3f988886b342117c7bf9afb8bbeec3710e2e",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-30T08:27:34.313497+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "f3b289e8b6f63adfa90e35ff5b99715ad8547e3eb219a9bf6d798518d0f0cb84",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-30T08:27:34.313497+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "「SpatialDG: a novel spatial domain identification method for spatially resolved transcriptomics data based on dual-graph neural network」に対するコメントへの回答。",
+      "abstract_ja": "SpatialDGにおける参照ラベルに基づくエポック選択に関する懸念について述べる。我々はこの限界を認識しており、同一の参照ラベル非依存のチェックポイント選択ルールの下でSpatialDGおよびSpatial-MGCNのDLPFCを再評価した結果、SpatialDGが全12スライスにおいてより高い3シード平均ARIを達成したことを報告する。",
+      "answer_journal": "Briefings in Bioinformatics",
+      "question_type": "published",
+      "options": [
+        "Life (Basel, Switzerland)",
+        "Nano letters",
+        "Briefings in Bioinformatics",
+        "International journal of food microbiology"
+      ]
     }
   ],
   "journal_catalog": [
@@ -14303,6 +14260,13 @@ window.PAPER_DATA = {
     },
     {
       "name": "Journal of phycology",
+      "scope": [
+        "genomics",
+        "microbiology"
+      ]
+    },
+    {
+      "name": "The journal of physical chemistry. A",
       "scope": [
         "genomics",
         "microbiology"
