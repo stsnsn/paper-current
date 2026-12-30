@@ -453653,5 +453653,147 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "同一研究室内の実験間における食事介入に対する齧歯類腸内細菌叢の応答再現性の低さ：当該分野における課題",
     "abstract_ja": "再現性の欠如は、齧歯類モデルを含む腸内マイクロバイオーム研究における主要な欠点としてしばしば指摘されてきた。こうした不一致は、マイクロバイオーム研究におけるこれらのモデルの有用性に対する信頼を損なう可能性がある。したがって、結果を解釈し、不一致を軽減するためには、異なる齧歯類を用いた実験間における腸内微生物叢の変動の性質と原因をより深く理解することが極めて重要である。本研究では、可能な限り類似かつ比較可能な設計とした4つの独立した研究において、Charles River社から提供されたSprague-Dawleyラットに施した栄養介入について、腸内微生物叢組成の類似点または相違点を明らかにするための後方視的組合せ解析を行った。これらの研究において、ラットには10% w/wのペクチン、または対照食であるセルロース（5% w/wまたは10% w/w）を給餌した。本研究の結果、個々の実験間でラットの腸内微生物叢の応答に有意な差が認められ、一部の細菌（例：Allobaculum fili、Bacteroides ovatus、Bacteroides caecimuris、およびBacteroides intestinalis）は、ある研究では豊富に応答を示した一方で、別の研究では検出されなかった。観察された微生物応答の乖離は、個々のマイクロバイオーム実験から知見を一般化する際に慎重な対応が必要であることを浮き彫りにしている。また、齧歯類において不一致が生じ、食事やその他の課題に対するマイクロバイオームベースの応答を研究する上で誤解を招きかねない要因についても検討する。"
+  },
+  {
+    "id": "10.64898/2026.12.23.776515",
+    "title": "Complete Long Fragment Read (cLFR): A method for analyzing millions of single molecule full-length mRNA transcripts",
+    "abstract": "Accurate full-length transcript sequencing is critical for understanding alternative splicing, gene-fusions, transcript editing, and other elements of gene expression. Currently, there are few systems or methods that can generate this type of data in a high throughput, high accuracy, and low cost per base manner. Here we describe a novel sequencing library preparation method, Complete Long Fragment Read (cLFR), that provides cost-effective full-length single cDNA molecule data utilizing high-accuracy low-cost MPS reads. This is achieved through an automated process of unique molecular identifier (UMI) barcoding and amplifying full-length cDNA molecules followed by rare random fragmenting, circularization, and then controlled extension. The result is a series of 600-800 base pair molecules, each covering different portions of the original transcript, and all sharing the same barcode (co-barcoding). After sequence analysis on a CoolMPS 600 platform it is possible to use the barcode information to assemble over 60 million full-length transcripts from a single flowcell. Importantly, up to 16 samples (~4 million transcripts per sample) can easily be multiplexed per library making the process very flexible and efficient. In this study we describe the method and generate high-quality full-length transcriptome data for the Universal Human Reference RNA (UHRR), Genome in a Bottle (GIAB) sample HG002, and the External RNA Controls Consortium (ERCC) mix.",
+    "journal": "",
+    "doi": "10.64898/2026.12.23.776515",
+    "date": "2026-12-29",
+    "authors": "Zhang, X., Cai, Y., Liang, S., Drmanac, S., Drmanac, R., Peters, B.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776515v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "method",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7689,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.23.776515"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c05562696a0ad5aea292235ea2d6de80223e2df8b53a08b1b1be7a5777380d57",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:47:35.743276+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "72f155f9e138854d60d152022ddd92e1d9ffee76669e60727b13dc18f2c2f416",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:47:35.743276+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "完全長断片リード（cLFR）：数百万本の単一分子全長mRNA転写産物を解析する手法",
+    "abstract_ja": "正確な全長トランスクリプトシーケンシングは、選択的スプライシング、遺伝子融合、トランスクリプト編集、および遺伝子発現のその他の要素を理解する上で極めて重要である。現在、このようなデータをハイスループットかつ高精度で、かつ塩基あたりの低コストで生成できるシステムや手法はほとんどない。本稿では、高精度かつ低コストなMPSリードを利用して、費用対効果の高い全長単一cDNA分子データを提供する新規シーケンシングライブラリ調製法「Complete Long Fragment Read (cLFR)」について述べる。これは、一意の分子識別子（UMI）のバーコーディングおよび全長cDNA分子の増幅に続き、希少なランダム断片化、環状化、そして制御された伸長を行う自動化プロセスによって実現される。その結果、元のトランスクリプトの異なる領域をそれぞれカバーし、かつすべて同一のバーコードを共有する600～800塩基対の分子群が生成される（共バーコーディング）。CoolMPS 600プラットフォーム上で配列解析を行った後、バーコード情報を用いて、単一のフローセルから6,000万件以上の全長トランスクリプトをアセンブルすることが可能である。特筆すべきは、1つのライブラリあたり最大16サンプル（1サンプルあたり約400万トランスクリプト）を容易にマルチプレックス化できるため、本プロセスが非常に柔軟かつ効率的である点である。本研究では、この手法について述べ、Universal Human Reference RNA (UHRR)、Genome in a Bottle (GIAB) サンプルHG002、およびExternal RNA Controls Consortium (ERCC) ミックスについて、高品質な全長トランスクリプトームデータを生成した。"
+  },
+  {
+    "id": "10.64898/2026.12.23.776343",
+    "title": "A near-chromosome-scale genome assembly of the polyphagous moth Thysanoplusia intermixta",
+    "abstract": "Thysanoplusia intermixta (Lepidoptera: Noctuidae) is a polyphagous moth and a natural host of the polyembryonic parasitoid wasp Copidosoma floridanum. Genomic resources for this species remain limited, although they could facilitate molecular analyses of its adaptation to host plants and its parasitoid-host interactions. Therefore, we generated a genome assembly of T. intermixta using PacBio high-fidelity sequencing and Hi-C scaffolding. The assembled genome was 442.3 Mb in size. Benchmarking Universal Single-Copy Orthologs (BUSCO) analysis revealed high completeness (98.4%). Furthermore, BRAKER4 predicted 19,638 protein-coding genes. The Hi-C contact map supported the near-chromosome-scale assembly. Synteny analysis of Bombyx mori and four noctuid species (Spodoptera frugiperda, Helicoverpa zea, Mythimna loreyi, and Phlogophora meticulosa) further showed that T. intermixta scaffolds exhibited broadly similar syntenic patterns to the chromosome-level assemblies of these species. This genomic resource will help elucidate the molecular mechanisms underlying the biology of this pest insect and its interactions with parasitoids. This will contribute to the improvement of pest management strategies.",
+    "journal": "",
+    "doi": "10.64898/2026.12.23.776343",
+    "date": "2026-12-29",
+    "authors": "Toga, K., Sakamoto, T., Kanda, M., Tabunoki, H., Bono, H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776343v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "assembly",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7690,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.23.776343"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6c3c9d3ad485bd81e081b668193a8ec4e1a9454f0852d83c93d3abebe6176707",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:47:35.743276+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "445df0b9efef181b705012192ad708319a6131d168f759ddc13040f0dffc9af4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:47:35.743276+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "広食性ガ Thysanoplusia intermixta のほぼ染色体規模のゲノムアセンブリ",
+    "abstract_ja": "Thysanoplusia intermixta（鱗翅目：ヤガ科）は広食性のガであり、多胚性寄生蜂Copidosoma floridanumの自然宿主である。本種のゲノム資源は依然として限られているが、宿主植物への適応や寄生蜂－宿主間の相互作用の分子解析を促進する可能性がある。そこで、PacBio高忠実度シーケンシングとHi-Cスキャフォールディングを用いてT. intermixtaのゲノムアセンブリを行った。アセンブルされたゲノムのサイズは442.3 Mbであった。Benchmarking Universal Single-Copy Orthologs（BUSCO）解析により、高い完全性（98.4%）が認められた。さらに、BRAKER4は19,638個のタンパク質コード遺伝子を予測した。Hi-Cコンタクトマップは、ほぼ染色体スケールのアセンブリを裏付けた。Bombyx moriおよび4種のヤガ（Spodoptera frugiperda、Helicoverpa zea、Mythimna loreyi、Phlogophora meticulosa）のシンテニー解析により、T. intermixtaのスキャフォールドが、これらの種の染色体レベルのアセンブリと概ね同様のシンテニーパターンを示すことがさらに明らかになった。このゲノム資源は、本害虫の生物学および寄生蜂との相互作用の根底にある分子メカニズムの解明に役立つだろう。これは、害虫管理戦略の改善に寄与する。"
   }
 ]
