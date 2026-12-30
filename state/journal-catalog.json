@@ -1685,6 +1685,13 @@
     ]
   },
   {
+    "name": "BMJ open",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "BMJ open sport & exercise medicine",
     "scope": [
       "genomics",
@@ -2192,6 +2199,13 @@
   },
   {
     "name": "Cellular immunology",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Cellular & molecular immunology",
     "scope": [
       "genomics",
       "microbiology"
@@ -4379,6 +4393,13 @@
     "name": "Global change biology",
     "scope": [
       "ecology",
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Global spine journal",
+    "scope": [
       "genomics",
       "microbiology"
     ]
@@ -7369,6 +7390,13 @@
     ]
   },
   {
+    "name": "Medical & biological engineering & computing",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
     "name": "Medical engineering & physics",
     "scope": [
       "genomics",
@@ -9791,6 +9819,13 @@
   },
   {
     "name": "Revista espanola de salud publica",
+    "scope": [
+      "genomics",
+      "microbiology"
+    ]
+  },
+  {
+    "name": "Revue de l'infirmiere",
     "scope": [
       "genomics",
       "microbiology"

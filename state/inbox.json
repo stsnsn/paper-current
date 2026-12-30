@@ -686202,5 +686202,941 @@
     "related_dois": [
       "10.2174/0109298673505267261022075914"
     ]
+  },
+  {
+    "id": "10.64898/2026.12.28.777133",
+    "title": "Metabolic analysis of HIV-1 infection in primary human CD4+ T cells",
+    "abstract": "Human immunodeficiency virus type 1 (HIV-1) infection is accompanied by extensive changes in host cellular metabolism that can influence viral replication and immune cell function. However, high-resolution quantitative metabolic profiling of HIV-1 infected primary CD4+ T cells remains limited. Here, we used targeted liquid chromatography-tandem mass spectrometry (LC-MS/MS) to quantify intracellular metabolites of primary human CD4+ T cells isolated from healthy donors following productive infection with a replication-competent HIV-1 reporter virus or mock infection. We identified and profiled 160 distinct metabolites spanning central carbon, amino acid, and nucleotide metabolism. Analysis of the 94 metabolites detected in both experimental batches identified six significantly altered metabolites (five increased and one decreased in abundance), whereas analysis of all 160 detected metabolites identified 31 significantly altered metabolites (17 increased and 14 decreased in abundance). HIV-1 infected samples showed increased abundance levels of glycolytic intermediates (fructose-1,6-bisphosphate, glyceraldehyde-3-phosphate, and pyruvate) and conditionally essential amino acids (glutamine, serine), accompanied by reduced abundance of dinucleotide cofactors (NAD+, NADP+, NADPH) and pyrimidine metabolites (dTTP, dCDP, CDP, and dihydroorotate). Integration with existing HIV-human protein-protein interaction networks and genome-wide CRISPR screens in primary human CD4+ T cells identified connections between altered metabolites and host factors involved in HIV-1 infection, including a potential link between NAD+ depletion and the anti-viral factor CD38. Together, these findings expand our understanding of the metabolic landscape of HIV-1 infection in primary human CD4 T cells and identify metabolic pathways and candidate host factors for further mechanistic investigation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.28.777133",
+    "date": "2026-12-30",
+    "authors": "Winn, E. A., Jose, G., Venna, G., Ummadi, M., Lao, R., Dugan, E., Bennett, M. I., Polacco, B. J., Baniasadi, H. R., Rathore, U., Kaake, R. M., Krogan, N. J., Sanchez, E. L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777133v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7674,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.28.777133"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.24.776447",
+    "title": "Systematic CRISPRi profiling of the Candida albicans genome across metabolic environments",
+    "abstract": "Despite the clinical importance of the human fungal pathogen Candida albicans, over half of its predicted genes remain functionally uncharacterized. Here, we establish genome-scale pooled CRISPR interference (CRISPRi) in C. albicans, enabling systematic interrogation of gene function across its diploid genome. From a portable plasmid library targeting 96% of annotated open reading frames, we generated approximately 11,000 distinct CRISPRi strains encompassing 83% of annotated genes through a single pooled transformation. Screening across diverse metabolic environments revealed over 1,000 genetic determinants of fitness, including 206 shared across all conditions and numerous previously uncharacterized genes. Analysis of sgRNAs across several conditions helped to identify two key sgRNA design features, targeting location and sequence, that influence sgRNA efficacy in C. albicans. Together, this work provides a scalable and transferable functional genomic resource for dissecting the genetic basis of fungal fitness across diverse environmental conditions and genetic backgrounds.",
+    "journal": "",
+    "doi": "10.64898/2026.12.24.776447",
+    "date": "2026-12-30",
+    "authors": "Fogal, M., Hendriks, A., Wensing, L. F., Despres, P. C., Gervais, N. C., Shapiro, R. S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776447v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Candida",
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7675,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.24.776447"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.25.776710",
+    "title": "Genome mining predicts diverse antiphage defense systems and biosynthetic gene clusters in Streptomyces deccanensis AA431",
+    "abstract": "Streptomyces species are well-known producers of bioactive secondary metabolites; however, genomic literature on Streptomyces deccanensis remains limited, with only a single type strain genome (KCTC 19241) previously characterized. Here, genome analysis of Streptomyces deccanensis AA431, isolated from soil, comprising 10.19 Mbp across two contigs, is reported. Digital DNA-DNA hybridization (dDDH) and average nucleotide identity (ANI) values against S. deccanensis KCTC 1924; were 85.6% and 97.7%, respectively, confirming species assignment. Annotation predicted 8,879 protein-coding genes; 15.66% were putative transporters, and 353 were carbohydrate-active enzymes (CAZymes). Genome mining identified 33 biosynthetic gene clusters (BGCs), including 14 orphan singletons with no MIBiG 4.0 matches, while others resembled clusters predicted to encode lipopeptide rotihibin A, the lasso peptide citrulassin D, and siderophores (desferrioxamin B and scabichelin). DefenseFinder identified 19 candidate antiphage defense loci (12 complete, 7 partial), including two defense islands, three CBASS, and six abortive-infection loci, alongside partial Type IV candidates (McrBC, Other Type IV). However, no CRISPR-Cas or Type I-III restriction-modification systems were found. Five IS200/IS605-associated tnpB genes were also found. Comparative genomics with type strain KCTC 19241 revealed a similar CAZyme repertoire and BGCs for geosmin, hopene, desferrioxamin B, and rotihibin A, but differed in a few BGCs and predicted defense systems; only the type strain carried a Type I-E CRISPR-Cas system.",
+    "journal": "",
+    "doi": "10.64898/2026.12.25.776710",
+    "date": "2026-12-29",
+    "authors": "Kumari, S., Maurya, A., Sharma, R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776710v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Streptomyces"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "annotation",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7676,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.25.776710"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.24.776603",
+    "title": "Bacterial Cell Age and Antimicrobial Persistence",
+    "abstract": "Antibiotic persistence allows genetically susceptible bacteria to survive antimicrobial treatments, yet the physiological origins of this phenotypic heterogeneity remain poorly understood. Here, we investigate how cellular aging and parental physiological history shape persistence in Escherichia coli using a Baby Bell Column to isolate synchronized populations of newly divided daughter cells. Persisters were rarely detectable in newborn daughters derived from exponentially growing populations but emerged as these populations developed. By contrast, newborn daughters derived from stationary phase populations consistently exhibited persistence, despite their comparable chronological age, suggesting that persistence-associated physiological states are transmitted across bacterial generations. Although supplementation with MOPS reduced persistence in parental populations, it did not prevent its emergence in daughter populations, indicating that additional mechanisms beyond protein aggregation contribute to this phenotype. Comparative transcriptomics revealed distinct signatures of respiratory metabolism associated with persistence, including differential expression of the NADH dehydrogenase I (nuo) operon. Consistent with a contribution of respiratory metabolism, Zn2+ supplementation reduced persistence in parental populations. Together, our findings identify cellular aging and parental physiological history as determinants of bacterial population heterogeneity and implicate respiratory metabolism in the emergence of antibiotic persistence. These results establish a conceptual link between asymmetric cell division, physiological inheritance and antimicrobial survival, providing a new framework for understanding the origins of bacterial persistence as well as a target for anti-persister treatments.",
+    "journal": "",
+    "doi": "10.64898/2026.12.24.776603",
+    "date": "2026-12-29",
+    "authors": "Murphy, R. A., Zanchi, C., Rodriguez-Rojas, A., Rolff, J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776603v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7677,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.24.776603"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.28.777222",
+    "title": "Treponema pedicariei sp. nov., a spirochete isolated from bovine digital dermatitis",
+    "abstract": "Bovine digital dermatitis (BDD) is an infectious hoof disease characterized by ulcerative lesions and is a leading cause of lameness in cattle. BDD is a polybacterial disease strongly associated with an overabundance of Treponema species. In this study, we describe a novel spirochete, designated strain HNW1, isolated from BDD lesions of dairy cattle in South Korea. Morphological analysis via field-emission scanning electron microscopy revealed that strain HNW1 was smaller than previously characterized BDD-associated Treponema spp. The API ZYM enzymatic profile of HNW1 most closely resembled that of Treponema socranskii subsp. socranskii. Phylogenetic analysis based on 16S rRNA gene sequences demonstrated that strain HNW1 was closely related to OMZ797-associated sequences and clustered with Treponema maltophilum, Treponema lecithinolyticum, and Treponema brennaborense. The complete genome of strain HNW1 consisted of 2,809,884 bp, with a DNA G+C content of 44.5% and 2,624 predicted genes. Average nucleotide identity (ANI) analysis showed values of 74.7%, 72.7%, and 68.7% between strain HNW1 and T. maltophilum, T. lecithinolyticum, and T. brennaborense, respectively, all of which were well below the accepted species-level threshold. Based on its morphological, biochemical, phylogenetic, and genomic characteristics, strain HNW1 represents a novel species within the genus Treponema, for which the name Treponema pedicariei sp. nov. is proposed. The type strain is HNW1 (= KCTC 25966 = JCM 37602). The genome and 16S rRNA gene sequences have been deposited in GenBank under accession numbers CP144459 and PV565512, respectively.",
+    "journal": "",
+    "doi": "10.64898/2026.12.28.777222",
+    "date": "2026-12-29",
+    "authors": "Espiritu, H., Valete, E. J., Kwon, S., Lee, G., Mamuad, L., Jung, M., Jin, S., Lee, S., Cho, Y.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777222v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7678,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.28.777222"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.29.777263",
+    "title": "Interplay between co-resident prophages shapes prophage replication programs and promotes host genome reorganization",
+    "abstract": "Bacterial genomes frequently harbor multiple bacteriophages integrated in their chromosomes. These prophages are major drivers of bacterial evolution as they can carry genes that improve bacterial fitness and adaptation to hosts and environments. Upon stress, prophages can be induced to enter the lytic cycle; however, the extent to which co-resident prophages cooperate or compete during this process remains poorly understood. Here, we investigated the concomitant activation of the Gifsy-1 and Gifsy-3 prophages in Salmonella enterica serovar Typhimurium by inducing expression of their shared antirepressor, AntG, independently of DNA damage. Using genomics, fluorescence microscopy and flow cytometry, we examined the replication programs of these prophages and uncovered a competitive interaction between them. While Gifsy-3 actively regulates the replication program and abundance of Gifsy-1, the two prophages also affect each other's excision dynamics. Hi-C analyses revealed that prophage induction elicits extensive changes in Salmonella chromosome architecture, accompanied by physical interactions between the chromosome and the replicating prophage DNA. Altogether, our findings uncover a competitive cross-talk between co-resident prophages that balances lytic development and impacts bacterial chromosome organization during induction.",
+    "journal": "",
+    "doi": "10.64898/2026.12.29.777263",
+    "date": "2026-12-29",
+    "authors": "Ponndara, S., Delhaye, N., Czarnecki, J., Bury-Mone, S. G., Koszul, R., Cournac, A., Figueroa-Bossi, N., Boccard, F., Bossi, L., Lioy, V. S.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777263v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "bacteriophages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7679,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.29.777263"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.23.776395",
+    "title": "The distribution and diversity of plasmid-encoded defense systems vary with plasmid taxonomy and ecology",
+    "abstract": "Plasmids drive bacterial evolution by spreading adaptive genes, such as virulence and antimicrobial resistance genes. Recent studies revealed that plasmids also frequently encode defense systems, shaping bacterial immunity. Here, we analyzed over 60,000 plasmids to investigate how the distribution and diversity of defense systems vary with plasmid lineage, mobility and host range. More than one third of all plasmids encode defense systems. Yet, their prevalence and diversity vary considerably across plasmid lineages. Defense systems are more frequent in large, mobile plasmids and are preferentially associated with plasmid of intermediate host range, in contrast to antimicrobial resistance genes, which are preferentially associated with plasmids of broad host range. Despite these differences, plasmid lineages enriched in antimicrobial resistance genes are three times as likely to be enriched in defense systems as other lineages. Our findings suggest that plasmid lineages differ in their potential to disseminate adaptive traits, and that these differences depend on the trait under selection.",
+    "journal": "",
+    "doi": "10.64898/2026.12.23.776395",
+    "date": "2026-12-29",
+    "authors": "Jamora, A., Contarin, R., Coluzzi, C., Chevallereau, A.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776395v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7680,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.23.776395"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.23.776508",
+    "title": "Poor reproducibility of rodent gut microbiota response to dietary interventions across experiments in the same lab: a challenge for the field",
+    "abstract": "Lack of reproducibility has often been identified as a major drawback in gut microbiome research, including in rodent models. These inconsistencies can undermine confidence in the utility of these models in microbiome research. Therefore, a better understanding of the nature and causes of the variability in the gut microbiota across different rodent-based experiments is crucial to interpret results and mitigate inconsistencies. Here, we conducted a retrospective combinatorial analysis of nutritional interventions in Sprague-Dawley rats supplied by Charles River for four separate studies, which were designed to be as similar and comparable as possible, to determine similarities or differences in their gut microbiota composition. In these studies, rats were fed either 10% w/w pectin or control diets of cellulose (5% w/w or 10% w/w). Our studies revealed significant differences in the response of the gut microbiota of rats across the separate experiments, with some bacteria (e.g., Allobaculum fili, Bacteroides ovatus, Bacteroides caecimuris, and Bacteroides intestinalis) being abundant responders in some studies but undetected in others. The observed divergence in microbial responses highlights the need for caution when generalising findings from individual microbiome experiments. We also examine potentially confounding factors that can cause rodents to be inconsistent and potentially misleading models to study microbiome-based responses to diet and other challenges.",
+    "journal": "",
+    "doi": "10.64898/2026.12.23.776508",
+    "date": "2026-12-29",
+    "authors": "Shallangwa, S., Walker, A. W., Ross, A., Morgan, P.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776508v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [
+          "river"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7681,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.23.776508"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.25.776715",
+    "title": "Three-dimensional genome structure of human and monkey brains reveals dark genome topology",
+    "abstract": "Specific interchromosomal interactions drive biological processes such as olfaction and immunity, but remain challenging to study for nearly 200 years. Here we developed three methods to overcome this hurdle: We solved the first 3D genome structures of human and monkey brains using diploid chromosome conformation capture with de novo phasing (Dip-Novo), systematically identified patterns across brain and body atlases using correlated interchromosomal interaction groups (intergroups), and profiled previously inaccessible interactions involving repetitive DNA using dark genome topology (Dark-GT). We discovered that centromeres aggregate in human neurons around birth, transiently strengthening this \"C compartment.\" Six chromosomes progressively sink to the nuclear center and form a heterochromatic core in human, but not monkey or mouse, cerebellar granule cells, fusing B and C compartments. Genetic and chemical perturbations bidirectionally modulate interchromosomal programs. Our work provides an integrated view of interchromosomal interactions, repetitive DNA, and their organizational principles across cell types, ages, and species.",
+    "journal": "",
+    "doi": "10.64898/2026.12.25.776715",
+    "date": "2026-12-30",
+    "authors": "Chan, L. X., Parasar, B., Schultz, D. T., Takenawa, S., Venkatesh, A. R., Shi, J., Danoff, J. S., Gaspert, A., Reilly, E., Chambers, M., Liu, Y. C., Newman, J., Hooper, J. E., Haroush, K., Monahan, K., Boettiger, A. N., Li, H., Tan, L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776715v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "genome",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7682,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.25.776715"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.18.775221",
+    "title": "Beyond Housekeeping Genes: Transcriptome-Guided Discovery of bepA and csdA for Precise RT-qPCR Normalization in Photodynamically Stressed Escherichia coli",
+    "abstract": "Quantitative PCR remains the standard method for targeted analysis of bacterial gene expression, but the reliability of results depends on normalization against reference genes whose expression is stable under the conditions studied. Reference genes established for Escherichia coli have been validated mainly in growth-related contexts, and their suitability for photodynamic treatments has been examined mostly for one condition at a time. We identified candidate reference genes directly from RNA-seq profiles of E. coli BW25113 exposed to five mechanistically distinct photodynamic and blue-light treatments. Genes were ranked using a composite stability score combining expression variability, genome-wide pairwise stability, systematic shifts between untreated and treated samples, and differentialexpression frequency. The fifteen top-ranked candidates and four conventional reference genes (cysG, gyrA, ihfB, rpoD) were evaluated by RT-qPCR across six treatment conditions. geNorm and NormFinder identified csdA, amiB, and bepA as the most stable genes and rpoD as the least stable of all nineteen. According to the geNorm pairwise variation criterion, two reference genes were sufficient for normalization across the conditions tested (V2/3 = 0.073). The ranking procedure is available as open-source code and a browser-based tool. In this experimental system, transcriptome-guided screening identified reference gene candidates that showed greater RT-qPCR stability than the four conventional genes evaluated. These findings highlight the importance of validating genes for normalization under each specific experimental condition and demonstrate the value of RNA-seq-based approaches as an effective strategy for identifying stable and reliable reference genes. We therefore recommend bepA and csdA as a normalization pair for RT-qPCR analysis of E. coli BW25113 under the tested photodynamic conditions.",
+    "journal": "",
+    "doi": "10.64898/2026.12.18.775221",
+    "date": "2026-12-30",
+    "authors": "Burzynska-Młotkowska, N., Wroblewska, A., Szczesniak, M., Grinholc, M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775221v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial",
+        "gene",
+        "normalization",
+        "transcriptome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7683,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.18.775221"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.28.777168",
+    "title": "Multiscale chromatin remodeling and structural protein redistribution during viral infection reshape genome structure-function relationships",
+    "abstract": "Viral infection induces extensive transcriptional reprogramming of host cells, yet the accompanying changes in three-dimensional genome organization and their relationships to gene regulation remain poorly understood. Here, we integrate Hi-C, CUT&Tag profiling of CTCF, RAD21, and LMNB1, RNA-seq, and 3D genome modeling to delineate host genome structure-function relationships during human coronavirus 229E infection. We observe progressive, multiscale chromatin reorganization particularly during late-stage infection. Chromatin contacts shift from shorter (10 kb-1 Mb) toward longer genomic distances (>25 Mb), accompanied by increased inter-chromosomal interactions (8.2% to 27.6%) and extensive A/B compartment switching. Although ~1% of chromatin loops are significantly remodeled, these loops preferentially associate with persistent differential gene expression. Structural proteins undergo widespread redistribution, with occupancy gains enriched at transcription start sites and protein-specific associations with loop strength and compartment identity. Transcriptional reprogramming affects nearly half of expressed genes, exhibiting nuanced, temporally dependent associations across genomic scales, protein identities, and stages of infection. Our findings demonstrate that coronavirus infection preferentially remodels higher-order chromatin architecture while selectively perturbing established genome structure-function relationships, highlighting genome organization as an important regulatory interface between viral infection and host transcriptional responses.",
+    "journal": "",
+    "doi": "10.64898/2026.12.28.777168",
+    "date": "2026-12-30",
+    "authors": "Roth, C. J. N., Small, E. M., Venu, V., Adikari, S. H., Banerjee, S., Bujack, R. B., Bacot, S., Starkenburg, S. R., Steadman, C. R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777168v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7684,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.28.777168"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.26.776853",
+    "title": "A complete near-perfect diploid pig genome illuminates the function and evolution of previously inaccessible regions",
+    "abstract": "We provide Sscrofa_Du2.0, the first complete near-perfect diploid genome assembly of a non-primate mammal, generated from a naturally heterozygous male pig with a high quality value of 100 at k-mer 31. We discovered a 50-bp tandem repeats (TR50) as the natural barcodes within the highly complex rDNA regions, enabling the first complete reconstruction of all rDNA arrays using our novel toolkit HiCorr. Comparison studies across families within the Suina suborder revealed ~13.3 million years of TR50 conservation in the suid family and rDNA clustering by chromosomal locus in Sus but by species outside Sus. To elevate the Sscrofa_Du's application value, we performed epigenomic profiling over 150 tissues, revealing regulatory potential in 16.05% of newly resolved regions, which harbored thousands of expression-associated variants. Genome-wide association analyses of as many as 300 complex traits in 2,197 pigs identified 28 previously undetected loci, from which a novel gene ADAM6-2 was disclosed as a potential causative gene for sperm motility, a highly heritable male fertility trait but missed genetic loci in all previous GWASs. Evolutionary characterization of ADAM6-2 across Suina suborder suggested its birth specifically happened to the Sumatran wild boar lineage about 0.96 million years ago, which may associated with the global radiation of Sus scrofa species. This origination was accompanied by the amplification of neighboring immunoglobulin heavy-chain variable (IGHV) gene segments within a recombination suppression region.",
+    "journal": "",
+    "doi": "10.64898/2026.12.26.776853",
+    "date": "2026-12-30",
+    "authors": "Zhou, M., Wu, Z., Huang, Y., Zhang, Z., Zhang, M., Du, H., Chen, J., Gong, H., Chen, X., Hu, J., Li, N., Zhou, W., Lai, C., Yao, T., Liu, W., Sun, Y., Chen, Z., Chen, D., Tong, X., Ai, H., Zhang, Z., Huang, L., Zhu, J., Zhang, Y., Ling, C., Tang, S., Huang, Y., Xiong, S., Wei, X., Wu, Y., Wei, H., Huang, J., Zhang, X., Jiang, T.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776853v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "gene",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly",
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7685,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.26.776853"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.24.776716",
+    "title": "SPINE: A scalable distribution-aware eQTL mapping statistical framework for heterogeneous cellular differentiation systems",
+    "abstract": "Understanding genetic regulation across continuously evolving cellular states is fundamental to elucidating the molecular mechanisms underlying cellular differentiation. However, asynchronous cellular progression results in substantial heterogeneity in cellular-state composition across individuals, even in extensively sampled single-cell populations. Existing approaches for dynamic expression quantitative trait locus (eQTL) mapping often rely on pseudotime discretization, gene-specific expression trajectory reconstruction, or computationally intensive cell-level modeling, potentially compromising donor retention, temporal representation, or computational scalability. Here, we introduce SPINE (Similarity-based Pseudotime-Informed Nonparametric eQTL mapping), a distribution-aware statistical framework that integrates conventional and pseudotime-informed genetic association testing. Building upon a weighted U-statistic formulation, SPINE incorporates Wasserstein-based similarities between donor-specific empirical pseudotime distributions into rank-based genetic association testing, accommodating heterogeneous cellular-state coverage while preserving donors as independent units of inference. This formulation facilitates association discovery under diverse regulatory architectures without explicitly specifying the temporal functional form of genetic effects, while enabling computational scalability through reusable cellular-state similarities. Extensive simulations demonstrate favorable statistical calibration, competitive performance under static genetic regulation, and improved association recovery under complex dynamic regulatory architectures, particularly in the presence of uneven cellular sampling. Application to human heterogeneous differentiating cultures identified complementary genetic associations across cardiomyocyte and hepatocyte differentiation. Notably, SPINE-specific associations involving GSTO1 and SMDT1 identified distinct genotype-associated expression patterns across cardiomyocyte differentiation, while exploratory functional analyses highlighted mitochondrial calcium handling, a biologically relevant process in cardiac maturation. Together, these findings showcase SPINE as a scalable and flexible framework for investigating genetic regulation in heterogeneous and asynchronously evolving cellular populations. SPINE is implemented as an R package available at https://github.com/QuireMatics/SPINE.",
+    "journal": "",
+    "doi": "10.64898/2026.12.24.776716",
+    "date": "2026-12-30",
+    "authors": "Chatterjee, S., Meshram, S., Arunkumar, G., Fadikar, A., Li, M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776716v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "gene",
+        "genetic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene",
+          "genetic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7686,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.24.776716"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.26.776836",
+    "title": "Repeat Enrichment Analysis of sequencing Datasets (READs) identifies transcription and repair dynamics of human satellites",
+    "abstract": "Nearly half the human genome comprises DNA repeats, yet multimapping and annotation ambiguity hinder systematic analysis. We developed READs (Repeat Enrichment Analysis of sequencing Datasets), a multimapping-aware pipeline quantifying repeat-associated enrichment in short-read sequencing datasets using curated linear annotations spanning the human repeatome and gene-associated compartments. READs resolves >96% of aligned reads into unique annotation labels, enabling repeats' genome- and chromosome-level profiling. Across public datasets spanning diverse omics, READs detected repeat-specific DNA damage responses. HSat1A and HSat1B emerge as damage hotspots with opposite dynamics of breaks signaling and repair kinetics. Nascent RNA profiling with READs revealed relative mitotic persistence of repeat transcription preceding distinct G1 trajectories across HSats, alpha-satellites and terminal repeats. READs' chromatin state assessment uncovered uncharacterized CENPA-gamma-satellite association and JQ1-induced BRD4 accumulation at HSat1B and extended findings of subtelomeric CTCF enrichment through orthogonal haplotype-specific, locus-resolved profiling using the matched RPE1 genome. Altogether, READs provides a discovery framework for systematic human repeatome interrogation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.26.776836",
+    "date": "2026-12-30",
+    "authors": "Marselli, V., Corda, L., Black, E., Colantoni, A., Giunta, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776836v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "gene",
+        "pipeline",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "annotation",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7687,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.26.776836"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.24.772771",
+    "title": "Accurate detection of 8-oxoguanosine from nanopore direct RNA sequencing using an attention-based neural network",
+    "abstract": "Nanopore direct RNA sequencing offers a promising approach for detecting oxidative RNA damage, yet dedicated models for identifying 8-oxo-7,8-dihydroguanosine (8-oxo-rG/O8rG) from nanopore RNA signals remain underdeveloped. Here, we present PoreFormer-RNA, a dual-branch attention-based neural network that integrates current waveforms with basecaller-derived sequence, quality and event features for read-level classification. To generate labelled training data, we engineered RNA adapters containing guanosine (rG) or O8rG at a defined position flanked by randomized nucleotides, with labels assigned according to adapter source. Trained on the first sequencing batch, PoreFormer-RNA achieved 98.64% balanced accuracy on held-out reads from that batch and 97.93% on 2.44 million eligible reads from a second batch, compared with 96.62% for a current-only model. Per-window current normalization improved cross-batch transfer across all six evaluated basecalling settings. On a fixed holdout set from the second batch, incorporating target-batch reads into training increased balanced accuracy from 97.94% to 98.19%. These findings demonstrate that integrating complementary waveform and event representations supports accurate read-level discrimination of rG- and O8rG-containing RNA adapters across two sequencing batches with distinct current distributions.",
+    "journal": "",
+    "doi": "10.64898/2026.12.24.772771",
+    "date": "2026-12-30",
+    "authors": "Shi, Z.-X., Wu, S., Zhou, H.-X., Ou, Q.-K., Zheng, Y.-F., Zhang, F., Ju, Z.-Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.24.772771v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "classification",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "RNA",
+          "classification",
+          "sequence"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7688,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.24.772771"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.23.776515",
+    "title": "Complete Long Fragment Read (cLFR): A method for analyzing millions of single molecule full-length mRNA transcripts",
+    "abstract": "Accurate full-length transcript sequencing is critical for understanding alternative splicing, gene-fusions, transcript editing, and other elements of gene expression. Currently, there are few systems or methods that can generate this type of data in a high throughput, high accuracy, and low cost per base manner. Here we describe a novel sequencing library preparation method, Complete Long Fragment Read (cLFR), that provides cost-effective full-length single cDNA molecule data utilizing high-accuracy low-cost MPS reads. This is achieved through an automated process of unique molecular identifier (UMI) barcoding and amplifying full-length cDNA molecules followed by rare random fragmenting, circularization, and then controlled extension. The result is a series of 600-800 base pair molecules, each covering different portions of the original transcript, and all sharing the same barcode (co-barcoding). After sequence analysis on a CoolMPS 600 platform it is possible to use the barcode information to assemble over 60 million full-length transcripts from a single flowcell. Importantly, up to 16 samples (~4 million transcripts per sample) can easily be multiplexed per library making the process very flexible and efficient. In this study we describe the method and generate high-quality full-length transcriptome data for the Universal Human Reference RNA (UHRR), Genome in a Bottle (GIAB) sample HG002, and the External RNA Controls Consortium (ERCC) mix.",
+    "journal": "",
+    "doi": "10.64898/2026.12.23.776515",
+    "date": "2026-12-29",
+    "authors": "Zhang, X., Cai, Y., Liang, S., Drmanac, S., Drmanac, R., Peters, B.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776515v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "method",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7689,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.23.776515"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.23.776343",
+    "title": "A near-chromosome-scale genome assembly of the polyphagous moth Thysanoplusia intermixta",
+    "abstract": "Thysanoplusia intermixta (Lepidoptera: Noctuidae) is a polyphagous moth and a natural host of the polyembryonic parasitoid wasp Copidosoma floridanum. Genomic resources for this species remain limited, although they could facilitate molecular analyses of its adaptation to host plants and its parasitoid-host interactions. Therefore, we generated a genome assembly of T. intermixta using PacBio high-fidelity sequencing and Hi-C scaffolding. The assembled genome was 442.3 Mb in size. Benchmarking Universal Single-Copy Orthologs (BUSCO) analysis revealed high completeness (98.4%). Furthermore, BRAKER4 predicted 19,638 protein-coding genes. The Hi-C contact map supported the near-chromosome-scale assembly. Synteny analysis of Bombyx mori and four noctuid species (Spodoptera frugiperda, Helicoverpa zea, Mythimna loreyi, and Phlogophora meticulosa) further showed that T. intermixta scaffolds exhibited broadly similar syntenic patterns to the chromosome-level assemblies of these species. This genomic resource will help elucidate the molecular mechanisms underlying the biology of this pest insect and its interactions with parasitoids. This will contribute to the improvement of pest management strategies.",
+    "journal": "",
+    "doi": "10.64898/2026.12.23.776343",
+    "date": "2026-12-29",
+    "authors": "Toga, K., Sakamoto, T., Kanda, M., Tabunoki, H., Bono, H.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776343v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "assembly",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7690,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.23.776343"
+    ]
   }
 ]
