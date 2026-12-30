@@ -452215,5 +452215,284 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "「SpatialDG: a novel spatial domain identification method for spatially resolved transcriptomics data based on dual-graph neural network」に対するコメントへの回答。",
     "abstract_ja": "SpatialDGにおける参照ラベルに基づくエポック選択に関する懸念について述べる。我々はこの限界を認識しており、同一の参照ラベル非依存のチェックポイント選択ルールの下でSpatialDGおよびSpatial-MGCNのDLPFCを再評価した結果、SpatialDGが全12スライスにおいてより高い3シード平均ARIを達成したことを報告する。"
+  },
+  {
+    "id": "10.1093/femsec/fiag145",
+    "title": "From Northwest Passage shores to molecular pathways: Comparative transcriptomic responses of a novel Arctic marine fuel-degrading Flavobacterium sp.",
+    "abstract": "AbstractSea-ice decline is increasing Arctic shipping activity and elevating the risk of marine fuel spills in remote ecosystems where extreme cold and remoteness limit cleanup options. Microbial biodegradation represents the primary natural attenuation process, yet the metabolic strategies of abundant polar taxa remain poorly understood, particularly those lacking canonical degradation genes. We investigated the response of Flavobacterium sp. strain R2B_3I, a psychrotolerant isolate from high Arctic beach sediments (Resolute Bay, Nunavut, Canada), during three-month incubations with ultra-low sulfur fuel oil at 4°C. Transcriptomic analyses revealed coordinated upregulation of diverse non-canonical oxidoreductases, fatty acid transporters, β-oxidation pathways, and stress response systems, including membrane remodeling, cold-shock, and oxidative stress defenses. Notably, hydrocarbon transformation occurred without induction of alkB-type alkane hydroxylases, suggesting the involvement of alternative dynamic regulation of gene clusters associated with the degradation of complex petroleum mixtures under environmentally relevant conditions. Given the ecological prominence of Flavobacterium in Arctic marine microbial communities, such non-canonical pathways may contribute to hydrocarbon turnover in cold environments. More broadly, these findings suggest that reliance on canonical functional markers alone may underestimate the metabolic diversity underlying oil degradation in marine microbial communities.",
+    "journal": "FEMS Microbiology Ecology",
+    "doi": "10.1093/femsec/fiag145",
+    "date": "2026-12-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/femsec/advance-article/doi/10.1093/femsec/fiag145/9302868?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7650,
+    "collected_at": "2026-12-30T16:15:33.060125+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://academic.oup.com/rss/site_5383/advanceAccess_3244.xml"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.1093/femsec/fiag145"
+    ],
+    "translation": {
+      "title": {
+        "hash": "64beccda65834da142ff7cc726f96439884c15d901293c95334482e2eb395eee",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T16:37:38.025844+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "72cdc3119d11b6b3e6989ed960c8e6753c899a414b1e85b42e5f698eabda55cc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T16:37:38.025844+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "北西航路沿岸から分子経路まで：北極海の新規海洋性燃料分解菌Flavobacterium sp.の比較トランスクリプトーム応答",
+    "abstract_ja": "要旨 海氷の減少により北極圏の海運活動が活発化しており、極寒かつ遠隔地であるため浄化手段が制限される遠隔生態系において、船舶燃料の流出リスクが高まっている。微生物による生分解が主要な自然減衰プロセスであるが、豊富に存在する極地分類群の代謝戦略、特に正準分解遺伝子を欠く分類群の戦略については、依然として十分に解明されていない。本研究では、高北極圏の海岸堆積物（カナダ・ヌナブト準州レゾリュート湾）から分離された耐低温性分離株であるFlavobacterium sp. strain R2B_3Iについて、4°Cの超低硫黄燃料油を用いた3か月間のインキュベーションにおける応答を調査した。トランスクリプトーム解析の結果、多様な非正準酸化還元酵素、脂肪酸トランスポーター、β酸化経路、および膜リモデリング、コールドショック、酸化ストレス防御を含むストレス応答系の協調的な発現上昇が認められた。特筆すべきは、alkB型アルカン水酸化酵素の誘導を伴わずに炭化水素変換が起こったことであり、これは環境的に関連のある条件下における複雑な石油混合物の分解に関連する遺伝子クラスターの、代替的な動的調節が関与していることを示唆している。北極圏の海洋微生物群集においてFlavobacteriumが生態学的に重要な位置を占めていることを踏まえると、こうした非正準経路が寒冷環境における炭化水素のターンオーバーに寄与している可能性がある。より広範には、これらの知見は、正準機能マーカーのみに依存すると、海洋微生物群集における石油分解の根底にある代謝多様性を過小評価する可能性があることを示唆している。"
+  },
+  {
+    "id": "10.1093/nargab/lqag156",
+    "title": "ribofootPrinter: a precision python toolbox for analysis of ribosome profiling data",
+    "abstract": "AbstractRibosome profiling is a valuable methodology for measuring changes in a cell’s translational program. The technique can report how efficiently mRNA coding sequences are translated and pinpoint positions along mRNAs where ribosomes slow down or arrest. It can also reveal when translation takes place outside coding regions, often with important regulatory consequences. While many useful software tools have emerged to facilitate analysis of these data, packages can become complex and challenging to adapt to specialized needs. Moreover, these tools usually do not collate these functions in one place. We therefore introduce ribofootPrinter, a suite of Python tools designed to offer an accessible and modifiable set of code for analysis of data from ribosome profiling and related types of small RNA sequencing experiments. Read alignments are made to a simplified transcriptome to keep the code intuitive. Multiple normalization options help facilitate interpretation of data, particularly outside coding regions. We also demonstrate how the length of reads that map to the transcriptome affects the frequency of matches to multiple sites and we provide multimapper identifier files to highlight these regions. Overall, this tool has the capability to carry out sophisticated analyses while maintaining enough simplicity to make it readily understandable and adaptable.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag156",
+    "date": "2026-12-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag156/9302842?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7651,
+    "collected_at": "2026-12-30T16:15:33.060125+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.1093/nargab/lqag156"
+    ],
+    "translation": {
+      "title": {
+        "hash": "13b7315d89eb56300285d5b0cbea2ff8983d1d67a6e21bc34ea687e2c05c49e9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T16:37:38.025844+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "dd134f78f5bc2bd9c3a4c6b57d3e2632a045289110bc58d2202136e1030939d9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T16:37:38.025844+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ribofootPrinter: リボソームプロファイリングデータ解析のための高精度なPythonツールボックス",
+    "abstract_ja": "要旨リボソームプロファイリングは、細胞の翻訳プログラムにおける変化を測定するための有用な手法である。この手法により、mRNAコーディング配列がどの程度効率的に翻訳されているかを報告できるほか、リボソームの速度低下や停止が生じるmRNA上の位置を特定することが可能である。また、翻訳がコーディング領域外で起こっている場合を明らかにすることもでき、これはしばしば重要な調節上の影響を及ぼす。これらのデータ解析を容易にする有用なソフトウェアツールが数多く登場しているが、パッケージが複雑になり、特殊なニーズへの適応が困難になることがある。さらに、これらのツールは通常、これらの機能を一箇所に集約していない。そこで我々は、リボソームプロファイリングおよび関連する種類のsmall RNAシーケンシング実験のデータ解析のために、アクセスしやすく改変可能なコードセットを提供することを目的としたPythonツールスイート「ribofootPrinter」を提案する。コードの直感的な理解を維持するため、リードアライメントは簡略化されたトランスクリプトームに対して行われる。複数の正規化オプションにより、特にコーディング領域外におけるデータの解釈が容易になる。また、トランスクリプトームにマッピングされるリードの長さが、複数の部位への一致頻度にどのように影響するかを実証し、これらの領域を強調するためのマルチマッパー識別子ファイルを提供する。総じて、本ツールは、高度な解析を実行できる能力を備えつつ、容易に理解し適応させることができる十分な簡便性を維持している。"
+  },
+  {
+    "id": "10.1093/ismejo/wrag328",
+    "title": "Organic matter-associated microbial metabolic strategies and selenium mobilization in naturally Se-enriched soils",
+    "abstract": "AbstractThe bioavailability of soil elements is a key determinant of plant productivity and ecosystem functioning, yet how environmental conditions and microbial activity jointly shape elemental speciation and bioavailability remains poorly understood. Across three naturally Se-enriched regions of China (Xinjiang, Enshi and Hainan), we combined soil physicochemical analyses, selenium (Se) fractionation, 16S rRNA gene sequencing and metagenomic profiling, and complemented these analyses with soil microcosm experiments. In each region, soil organic matter (OM) was the strongest environmental predictor of organically bound Se (OM-Se) concentrations and was closely associated with bacterial community composition. Metagenomic analysis revealed differences in genomic traits and metabolic potential among bacterial taxa with contrasting responses to OM and OM-Se. Taxa whose abundances correlated positively with both OM and OM-Se generally had smaller genomes. Their functional profiles showed relative enrichment of pathways involved in carbohydrate and amino acid metabolism, particularly pyruvate metabolism, which is closely linked to organic acid metabolism. Soil microcosm experiments showed that isolates from these taxa mobilized Se by releasing low-molecular-weight organic acids. The resulting acidification promoted Se release from relatively stable OM-Se fractions and increased bioavailable Se concentrations. Co-occurring microorganisms consumed or transformed these acids, potentially shortening their persistence in soil and thereby attenuating Se mobilization. These findings suggest that microbial interactions shaped by environmental heterogeneity can alter soil Se speciation and partitioning. They offer a microbial ecological perspective on trace element cycling in Se-rich soils and may inform strategies for managing Se bioavailability in agroecosystems.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag328",
+    "date": "2026-12-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag328/9302895?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7649,
+    "collected_at": "2026-12-30T16:15:33.060125+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.1093/ismejo/wrag328"
+    ],
+    "translation": {
+      "title": {
+        "hash": "e5afd42936983a150496b03fbb20d8f846a414506f1ae99c42a6ae28056d09af",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T16:37:38.025844+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "56148cf81f2082c281bf270ed43fea293c32addae4ead4d3370749f54ff03dd5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T16:37:38.025844+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "天然のセレン富化土壌における有機物関連微生物代謝戦略とセレン動員",
+    "abstract_ja": "要旨 土壌元素の生物利用能は、植物の生産性および生態系機能の重要な決定要因であるが、環境条件と微生物活性がいかにして元素の化学種分化と生物利用能を共同で形成するのかについては、依然として十分に解明されていない。中国の天然のセレン富化地域3か所（新疆、恩施、海南）において、土壌の物理化学的分析、セレン（Se）分画、16S rRNA遺伝子シーケンシングおよびメタゲノムプロファイリングを組み合わせ、さらに土壌マイクロコスム実験によってこれらの分析を補完した。各地域において、土壌有機物（OM）は有機結合型Se（OM-Se）濃度の最も強力な環境予測因子であり、細菌群集組成と密接に関連していた。メタゲノム解析により、OMおよびOM-Seに対して対照的な応答を示す細菌分類群間で、ゲノム特性および代謝能に差異があることが明らかになった。OMおよびOM-Seの双方に対して正の相関を示す存在量を持つ分類群は、一般にゲノムサイズが小さかった。その機能プロファイルからは、炭水化物およびアミノ酸代謝、特に有機酸代謝と密接に関連するピルビン酸代謝に関与する経路の相対的な濃縮が認められた。土壌マイクロコスム実験では、これらの分類群から単離された分離株が、低分子量有機酸を放出することでSeを動員することが示された。その結果生じた酸性化により、比較的安定なOM-Se画分からのSe放出が促進され、生物利用可能Se濃度が上昇した。共存する微生物がこれらの酸を消費または変換したことで、土壌中での滞留時間が短縮され、それによってSeの動員が減弱した可能性がある。これらの知見は、環境の不均一性によって形成される微生物間相互作用が、土壌中のSeの化学種分化および分配を変化させ得ることを示唆している。本研究は、セレン富化土壌における微量元素循環に関する微生物生態学的な視点を提供するものであり、農業生態系におけるSeの生物利用能管理戦略に資するものである。"
+  },
+  {
+    "id": "10.1093/nargab/lqag154",
+    "title": "FoldZyme: DNAzyme engineering for cleaving folded RNA substrates",
+    "abstract": "AbstractDespite the broad utility of RNA-cleaving DNAzymes, their rational design remains limited by the lack of accurate computational tools. Existing in silico approaches primarily target short, unstructured RNA fragments and rely on sequence complementarity, while largely neglecting local RNA unfolding energetics, DNAzyme folding itself, and cleavage-product folding. Building on our previous experimental findings, we developed FoldZyme, a thermodynamics-guided web application for the automated design of 10–23 DNAzymes targeting structured RNA. FoldZyme ranks candidate cleavage sites based on RNA accessibility and generates DNAzyme candidates with different binding-arm lengths. It evaluates their thermodynamic properties, including DNAzyme–RNA association free energies, local RNA unfolding free energies, DNAzyme folding and self-dimerization free energies, cleavage-product folding and dissociation free energies, and concentration-dependent binding equilibria. The left- and right-binding-arm lengths that satisfy the experimentally established thresholds for cleavage-product dissociation free energies are then selected. To independently evaluate the algorithm, we used FoldZyme to analyze previously published data for 15 DNAzymes targeting HPV16 E6/E7 RNA. The observed negative correlation between calculated association free energy and cleavage efficiency suggests that FoldZyme may provide a useful computational tool for assessing relative DNAzyme cleavage efficiency. In addition to automated DNAzyme design, FoldZyme includes a standalone module for evaluating RNA–DNA duplex stability using experimentally determined nearest-neighbor thermodynamic parameters reported previously. The web application is freely accessible at https://www.dnazymehub.com/FoldZyme.",
+    "journal": "NAR Genomics and Bioinformatics",
+    "doi": "10.1093/nargab/lqag154",
+    "date": "2026-12-30",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://academic.oup.com/nargab/article/doi/10.1093/nargab/lqag154/9302835?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6220/4033.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 7652,
+    "collected_at": "2026-12-30T16:15:33.060125+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://academic.oup.com/rss/site_6220/4033.xml"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.1093/nargab/lqag154"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bd80dbc4d48713176026bc36726f70bff3a800407f6b1512fb203c03c84ef107",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T16:37:38.025844+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "45004a2e3c05a5b89ea909dab0d92597006c845c618e3049412e3e5e02937d4f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T16:37:38.025844+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "FoldZyme: フォールディングRNA基質切断のためのDNAzymeエンジニアリング",
+    "abstract_ja": "要旨RNA切断型DNAザイムは広範な有用性を有するものの、その合理的設計は高精度な計算ツールの不足により依然として制約を受けている。既存のin silicoアプローチは主に短鎖の非構造化RNA断片を標的としており、配列相補性に依存する一方で、局所的なRNA展開のエネルギー論、DNAザイム自体のフォールディング、および切断産物のフォールディングを概ね無視している。我々は、これまでの実験的知見に基づき、構造化RNAを標的とする10～23種類のDNAザイムを自動設計するための熱力学誘導型ウェブアプリケーション「FoldZyme」を開発した。FoldZymeは、RNAアクセシビリティに基づいて切断候補部位をランク付けし、異なる結合アーム長を持つDNAザイム候補を生成する。また、DNAザイム－RNA会合自由エネルギー、局所的なRNA展開自由エネルギー、DNAザイムのフォールディングおよび自己二量体化自由エネルギー、切断産物のフォールディングおよび解離自由エネルギー、ならびに濃度依存的な結合平衡を含む熱力学的特性を評価する。その後、切断産物解離自由エネルギーについて実験的に確立された閾値を満たす左および右結合アーム長が選択される。本アルゴリズムを独立して評価するため、FoldZymeを用いてHPV16 E6/E7 RNAを標的とする15種類のDNAザイムに関する既報データを解析した。算出された会合自由エネルギーと切断効率との間に観察された負の相関は、FoldZymeがDNAザイムの相対的な切断効率を評価するための有用な計算ツールとなり得ることを示唆している。自動DNAザイム設計に加え、FoldZymeには、既報の実験的に決定された最近接熱力学パラメータを用いてRNA－DNA二本鎖の安定性を評価するスタンドアロンモジュールが含まれている。本ウェブアプリケーションは、https://www.dnazymehub.com/FoldZyme で無料で利用可能である。"
   }
 ]
