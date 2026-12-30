@@ -453072,5 +453072,290 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "SPINE: 異種細胞分化系のためのスケーラブルな分布考慮型eQTLマッピング統計フレームワーク",
     "abstract_ja": "絶えず進化する細胞状態にわたる遺伝的制御の理解は、細胞分化の根底にある分子メカニズムを解明する上で不可欠である。しかし、非同期的な細胞進行により、広範にサンプリングされた単一細胞集団においてさえ、個体間で細胞状態の構成に著しい不均一性が生じる。動的発現定量形質遺伝子座（eQTL）マッピングの既存手法は、擬似時間離散化、遺伝子特異的な発現軌跡の再構築、あるいは計算負荷の高い細胞レベルのモデリングに依存することが多く、ドナーの保持、時間的表現、あるいは計算スケーラビリティを損なう可能性がある。本研究では、従来の遺伝的関連検定と擬似時間情報に基づく遺伝的関連検定を統合した、分布を考慮した統計的フレームワークであるSPINE（Similarity-based Pseudotime-Informed Nonparametric eQTL mapping）を提案する。重み付きU統計量の定式化に基づき、SPINEはドナー固有の経験的擬似時間分布間のWassersteinベースの類似度をランクベースの遺伝的関連検定に組み込むことで、ドナーを独立した推論単位として保持しつつ、不均一な細胞状態のカバー範囲に対応している。この定式化により、遺伝的効果の時間的機能形態を明示的に指定することなく、多様な制御アーキテクチャ下での関連発見が可能となり、同時に再利用可能な細胞状態の類似度を通じて計算スケーラビリティが実現される。広範なシミュレーションにより、良好な統計的キャリブレーション、静的な遺伝的制御下での競争力のある性能、および複雑な動的制御アーキテクチャ（特に細胞サンプリングが不均一な場合）における関連回復の向上が実証された。ヒトの不均一な分化培養への適用により、心筋細胞および肝細胞の分化にわたる相補的な遺伝的関連が同定された。特筆すべきは、GSTO1およびSMDT1が関与するSPINE特有の関連が、心筋細胞分化における異なる遺伝子型関連の発現パターンを同定したことであり、探索的な機能解析では、心臓成熟において生物学的に重要なプロセスであるミトコンドリアのカルシウム処理が浮き彫りになった。これらの知見を総合すると、SPINEは、不均一かつ非同期的に進化する細胞集団における遺伝的制御を調査するための、スケーラブルで柔軟なフレームワークであることが示される。SPINEはRパッケージとして実装されており、https://github.com/QuireMatics/SPINE で入手可能である。"
+  },
+  {
+    "id": "10.64898/2026.12.26.776836",
+    "title": "Repeat Enrichment Analysis of sequencing Datasets (READs) identifies transcription and repair dynamics of human satellites",
+    "abstract": "Nearly half the human genome comprises DNA repeats, yet multimapping and annotation ambiguity hinder systematic analysis. We developed READs (Repeat Enrichment Analysis of sequencing Datasets), a multimapping-aware pipeline quantifying repeat-associated enrichment in short-read sequencing datasets using curated linear annotations spanning the human repeatome and gene-associated compartments. READs resolves >96% of aligned reads into unique annotation labels, enabling repeats' genome- and chromosome-level profiling. Across public datasets spanning diverse omics, READs detected repeat-specific DNA damage responses. HSat1A and HSat1B emerge as damage hotspots with opposite dynamics of breaks signaling and repair kinetics. Nascent RNA profiling with READs revealed relative mitotic persistence of repeat transcription preceding distinct G1 trajectories across HSats, alpha-satellites and terminal repeats. READs' chromatin state assessment uncovered uncharacterized CENPA-gamma-satellite association and JQ1-induced BRD4 accumulation at HSat1B and extended findings of subtelomeric CTCF enrichment through orthogonal haplotype-specific, locus-resolved profiling using the matched RPE1 genome. Altogether, READs provides a discovery framework for systematic human repeatome interrogation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.26.776836",
+    "date": "2026-12-30",
+    "authors": "Marselli, V., Corda, L., Black, E., Colantoni, A., Giunta, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776836v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "gene",
+        "pipeline",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "annotation",
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7687,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.26.776836"
+    ],
+    "translation": {
+      "title": {
+        "hash": "51ba6cacba591cf343841817896102ce4901bad47fcf1e72a48bb81c9103924c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:42:24.437909+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0202113df2a24ec8b46b1ed75de2278c8f64140543ee66df22b5b9e774d85f7c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:42:24.437909+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "シーケンシングデータセット（READs）の反復エンリッチメント解析により、ヒトサテライトの転写および修復動態が明らかになる",
+    "abstract_ja": "ヒトゲノムのほぼ半分はDNAリピートで構成されているが、マルチマッピングやアノテーションの曖昧さが系統的な解析の妨げとなっている。我々は、ヒトリピートームおよび遺伝子関連コンパートメントを網羅するキュレート済みの線形アノテーションを用いて、ショートリードシーケンシングデータセットにおけるリピート関連の濃縮を定量化する、マルチマッピング対応パイプライン「READs（Repeat Enrichment Analysis of sequencing Datasets）」を開発した。READsは、アライメント済みリードの96%以上を一意のアノテーションラベルに解決し、リピートのゲノムおよび染色体レベルのプロファイリングを可能にする。多様なオミクス領域にわたる公開データセットにおいて、READsはリピート特異的なDNA損傷応答を検出した。HSat1AおよびHSat1Bは、切断シグナル伝達と修復動態において相反するダイナミクスを示す損傷ホットスポットとして浮上した。READsを用いた新生RNAプロファイリングにより、HSat、α-サテライト、および末端リピートにわたる異なるG1軌跡に先立つ、リピート転写の相対的な有糸分裂持続性が明らかになった。READsによるクロマチン状態評価では、HSat1Bにおける未解明のCENPA-γ-サテライト関連およびJQ1誘導性BRD4蓄積が明らかになり、さらにマッチさせたRPE1ゲノムを用いた直交的なハプロタイプ特異的・遺伝子座分解プロファイリングを通じて、サブテロメアCTCF濃縮の知見が拡張された。総じて、READsは系統的なヒトリピートーム解析のためのディスカバリーフレームワークを提供する。"
+  },
+  {
+    "id": "10.64898/2026.12.24.772771",
+    "title": "Accurate detection of 8-oxoguanosine from nanopore direct RNA sequencing using an attention-based neural network",
+    "abstract": "Nanopore direct RNA sequencing offers a promising approach for detecting oxidative RNA damage, yet dedicated models for identifying 8-oxo-7,8-dihydroguanosine (8-oxo-rG/O8rG) from nanopore RNA signals remain underdeveloped. Here, we present PoreFormer-RNA, a dual-branch attention-based neural network that integrates current waveforms with basecaller-derived sequence, quality and event features for read-level classification. To generate labelled training data, we engineered RNA adapters containing guanosine (rG) or O8rG at a defined position flanked by randomized nucleotides, with labels assigned according to adapter source. Trained on the first sequencing batch, PoreFormer-RNA achieved 98.64% balanced accuracy on held-out reads from that batch and 97.93% on 2.44 million eligible reads from a second batch, compared with 96.62% for a current-only model. Per-window current normalization improved cross-batch transfer across all six evaluated basecalling settings. On a fixed holdout set from the second batch, incorporating target-batch reads into training increased balanced accuracy from 97.94% to 98.19%. These findings demonstrate that integrating complementary waveform and event representations supports accurate read-level discrimination of rG- and O8rG-containing RNA adapters across two sequencing batches with distinct current distributions.",
+    "journal": "",
+    "doi": "10.64898/2026.12.24.772771",
+    "date": "2026-12-30",
+    "authors": "Shi, Z.-X., Wu, S., Zhou, H.-X., Ou, Q.-K., Zheng, Y.-F., Zhang, F., Ju, Z.-Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.24.772771v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "classification",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "RNA",
+          "classification",
+          "sequence"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7688,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.24.772771"
+    ],
+    "translation": {
+      "title": {
+        "hash": "0510bc73dc0816cbc664a76e875292cd8526c79d499b0e32edc33efcacd899e9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:42:24.437909+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "79f15155185f80794867367493f2a3ce3ccad43bfcb7eb3c83d5ef639113e159",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:42:24.437909+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アテンションベースニューラルネットワークを用いたナノポア直接RNAシーケンシングによる8-オキソグアノシンの高精度検出",
+    "abstract_ja": "ナノポア直接RNAシーケンシングは、酸化的RNA損傷を検出するための有望な手法であるが、ナノポアRNAシグナルから8-オキソ-7,8-ジヒドログアノシン（8-oxo-rG/O8rG）を同定するための専用モデルは未だ十分に開発されていない。本研究では、現在の波形とベースコーラー由来の配列・品質・イベント特徴量を統合してリードレベルの分類を行う、デュアルブランチアテンションベースのニューラルネットワーク「PoreFormer-RNA」を提案する。ラベル付き学習データを生成するため、ランダム化されたヌクレオチドに挟まれた所定の位置にグアノシン（rG）またはO8rGを含むRNAアダプターを設計し、アダプターの由来に応じてラベルを割り当てた。第1バッチのシーケンシングデータで学習させたPoreFormer-RNAは、当該バッチのホールドアウトリードにおいて98.64%のバランス正解率を、第2バッチの適格リード244万件において97.93%のバランス正解率を達成し、現行データのみを用いたモデルの96.62%を上回った。ウィンドウごとのカレント正規化により、評価した6つのベースコーリング設定すべてにおいて、バッチ間の転移性能が向上した。第2バッチの固定ホールドアウトセットにおいて、ターゲットバッチのリードを学習に組み込んだところ、バランス正解率は97.94%から98.19%に向上した。これらの知見は、相補的な波形表現とイベント表現を統合することで、異なるカレント分布を持つ2つのシーケンシングバッチ間において、rGおよびO8rG含有RNAアダプターの正確なリードレベル識別が可能であることを示している。"
+  },
+  {
+    "id": "10.64898/2026.12.25.776710",
+    "title": "Genome mining predicts diverse antiphage defense systems and biosynthetic gene clusters in Streptomyces deccanensis AA431",
+    "abstract": "Streptomyces species are well-known producers of bioactive secondary metabolites; however, genomic literature on Streptomyces deccanensis remains limited, with only a single type strain genome (KCTC 19241) previously characterized. Here, genome analysis of Streptomyces deccanensis AA431, isolated from soil, comprising 10.19 Mbp across two contigs, is reported. Digital DNA-DNA hybridization (dDDH) and average nucleotide identity (ANI) values against S. deccanensis KCTC 1924; were 85.6% and 97.7%, respectively, confirming species assignment. Annotation predicted 8,879 protein-coding genes; 15.66% were putative transporters, and 353 were carbohydrate-active enzymes (CAZymes). Genome mining identified 33 biosynthetic gene clusters (BGCs), including 14 orphan singletons with no MIBiG 4.0 matches, while others resembled clusters predicted to encode lipopeptide rotihibin A, the lasso peptide citrulassin D, and siderophores (desferrioxamin B and scabichelin). DefenseFinder identified 19 candidate antiphage defense loci (12 complete, 7 partial), including two defense islands, three CBASS, and six abortive-infection loci, alongside partial Type IV candidates (McrBC, Other Type IV). However, no CRISPR-Cas or Type I-III restriction-modification systems were found. Five IS200/IS605-associated tnpB genes were also found. Comparative genomics with type strain KCTC 19241 revealed a similar CAZyme repertoire and BGCs for geosmin, hopene, desferrioxamin B, and rotihibin A, but differed in a few BGCs and predicted defense systems; only the type strain carried a Type I-E CRISPR-Cas system.",
+    "journal": "",
+    "doi": "10.64898/2026.12.25.776710",
+    "date": "2026-12-29",
+    "authors": "Kumari, S., Maurya, A., Sharma, R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776710v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Streptomyces"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "annotation",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7676,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.25.776710"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7eb039a21a7550904267977f286071e0adca94f5d19158826b4de5d9b5825033",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:42:24.437909+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f1c670c7444b1f9cd9f3e7e13bc0bfd21c333388e8347953758ae53d9aa4ac1a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:42:24.437909+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ゲノムマイニングにより、Streptomyces deccanensis AA431における多様な抗ファージ防御システムと生合成遺伝子クラスターが予測された",
+    "abstract_ja": "ストレプトマイセス属菌は生理活性二次代謝産物の主要な産生菌としてよく知られているが、Streptomyces deccanensisに関するゲノム文献は依然として限られており、これまで特性解析されたタイプ株ゲノムは単一株（KCTC 19241）のみである。本報では、土壌から単離された、2つのコンティグにわたる10.19 MbpのStreptomyces deccanensis AA431のゲノム解析について報告する。S. deccanensis KCTC 1924に対するデジタルDNA-DNAハイブリダイゼーション（dDDH）および平均塩基同一性（ANI）値は、それぞれ85.6%および97.7%であり、種の同定が確認された。アノテーションにより8,879個のタンパク質コード遺伝子が予測され、そのうち15.66%が推定トランスポーター、353個が糖質活性酵素（CAZymes）であった。ゲノムマイニングにより、MIBiG 4.0の一致例がない14個のオーファンシングルトンを含む33個の生合成遺伝子クラスター（BGCs）が同定され、その他はリポペプチドのrotihibin A、ラッソペプチドのcitrulassin D、およびシデロフォア（desferrioxamin Bおよびscabichelin）をコードすると予測されるクラスターに類似していた。DefenseFinderでは、2つの防御アイランド、3つのCBAS、および6つの感染不全遺伝子座に加え、部分的なType IV候補（McrBC、Other Type IV）を含む19個の抗ファージ防御候補遺伝子座（完全なものが12個、部分的なものが7個）が同定された。しかし、CRISPR-CasまたはType I-III制限修飾系は認められなかった。また、5個のIS200/IS605関連tnpB遺伝子も同定された。タイプ株KCTC 19241との比較ゲノミクスにより、geosmin、hopene、desferrioxamin B、およびrotihibin Aに対する同様のCAZymeレパートリーおよびBGCsが明らかになったが、少数のBGCおよび予測防御系において相違が認められた。Type I-E CRISPR-Cas系を保持していたのはタイプ株のみであった。"
+  },
+  {
+    "id": "10.64898/2026.12.24.776603",
+    "title": "Bacterial Cell Age and Antimicrobial Persistence",
+    "abstract": "Antibiotic persistence allows genetically susceptible bacteria to survive antimicrobial treatments, yet the physiological origins of this phenotypic heterogeneity remain poorly understood. Here, we investigate how cellular aging and parental physiological history shape persistence in Escherichia coli using a Baby Bell Column to isolate synchronized populations of newly divided daughter cells. Persisters were rarely detectable in newborn daughters derived from exponentially growing populations but emerged as these populations developed. By contrast, newborn daughters derived from stationary phase populations consistently exhibited persistence, despite their comparable chronological age, suggesting that persistence-associated physiological states are transmitted across bacterial generations. Although supplementation with MOPS reduced persistence in parental populations, it did not prevent its emergence in daughter populations, indicating that additional mechanisms beyond protein aggregation contribute to this phenotype. Comparative transcriptomics revealed distinct signatures of respiratory metabolism associated with persistence, including differential expression of the NADH dehydrogenase I (nuo) operon. Consistent with a contribution of respiratory metabolism, Zn2+ supplementation reduced persistence in parental populations. Together, our findings identify cellular aging and parental physiological history as determinants of bacterial population heterogeneity and implicate respiratory metabolism in the emergence of antibiotic persistence. These results establish a conceptual link between asymmetric cell division, physiological inheritance and antimicrobial survival, providing a new framework for understanding the origins of bacterial persistence as well as a target for anti-persister treatments.",
+    "journal": "",
+    "doi": "10.64898/2026.12.24.776603",
+    "date": "2026-12-29",
+    "authors": "Murphy, R. A., Zanchi, C., Rodriguez-Rojas, A., Rolff, J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776603v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7677,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.24.776603"
+    ],
+    "translation": {
+      "title": {
+        "hash": "124281beabdfdbd7625cc544edc671dc5bb0170253c049e127d6894d7317056d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:42:24.437909+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d269cfd189135c669570e7dc6bf3cea472abb333366aaee0bfa5b42b9e549862",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:42:24.437909+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "細菌細胞の老化と抗菌薬の持続性",
+    "abstract_ja": "抗生物質耐性により、遺伝的に感受性のある細菌が抗菌薬治療を生き延びることができるが、この表現型の不均一性の生理学的起源については十分に解明されていない。本研究では、Baby Bellカラムを用いて新たに分裂した娘細胞の同期集団を単離し、細胞の老化と親世代の生理学的履歴が大腸菌（Escherichia coli）の耐性をどのように形作るかを調査した。指数増殖集団に由来する新生娘細胞において耐性菌が検出されることは稀であったが、これらの集団が発達するにつれて出現した。対照的に、定常期集団に由来する新生娘細胞は、暦年齢が同等であるにもかかわらず一貫して耐性を示し、耐性に関連する生理学的状態が細菌の世代間で伝播することが示唆された。MOPSの添加は親集団の耐性を低下させたが、娘集団における耐性の出現を防ぐことはできず、タンパク質凝集以外の追加的なメカニズムがこの表現型に寄与していることが示された。比較トランスクリプトミクスにより、NADH脱水素酵素I（nuo）オペロンの発現変動を含む、耐性に関連する呼吸代謝の明確なシグネチャーが明らかになった。呼吸代謝の寄与と一致して、Zn2+の添加は親集団の耐性を低下させた。以上の知見を総合すると、細胞の老化と親世代の生理学的履歴が細菌集団の不均一性の決定要因であり、呼吸代謝が抗生物質耐性の出現に関与していることが特定された。これらの結果は、非対称細胞分裂、生理学的継承、および抗菌薬耐性生存の間の概念的な関連性を確立するものであり、細菌耐性の起源を理解するための新たな枠組みを提供するとともに、抗耐性治療の標的を提示するものである。"
   }
 ]
