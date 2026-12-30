@@ -453357,5 +453357,301 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "細菌細胞の老化と抗菌薬の持続性",
     "abstract_ja": "抗生物質耐性により、遺伝的に感受性のある細菌が抗菌薬治療を生き延びることができるが、この表現型の不均一性の生理学的起源については十分に解明されていない。本研究では、Baby Bellカラムを用いて新たに分裂した娘細胞の同期集団を単離し、細胞の老化と親世代の生理学的履歴が大腸菌（Escherichia coli）の耐性をどのように形作るかを調査した。指数増殖集団に由来する新生娘細胞において耐性菌が検出されることは稀であったが、これらの集団が発達するにつれて出現した。対照的に、定常期集団に由来する新生娘細胞は、暦年齢が同等であるにもかかわらず一貫して耐性を示し、耐性に関連する生理学的状態が細菌の世代間で伝播することが示唆された。MOPSの添加は親集団の耐性を低下させたが、娘集団における耐性の出現を防ぐことはできず、タンパク質凝集以外の追加的なメカニズムがこの表現型に寄与していることが示された。比較トランスクリプトミクスにより、NADH脱水素酵素I（nuo）オペロンの発現変動を含む、耐性に関連する呼吸代謝の明確なシグネチャーが明らかになった。呼吸代謝の寄与と一致して、Zn2+の添加は親集団の耐性を低下させた。以上の知見を総合すると、細胞の老化と親世代の生理学的履歴が細菌集団の不均一性の決定要因であり、呼吸代謝が抗生物質耐性の出現に関与していることが特定された。これらの結果は、非対称細胞分裂、生理学的継承、および抗菌薬耐性生存の間の概念的な関連性を確立するものであり、細菌耐性の起源を理解するための新たな枠組みを提供するとともに、抗耐性治療の標的を提示するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.28.777222",
+    "title": "Treponema pedicariei sp. nov., a spirochete isolated from bovine digital dermatitis",
+    "abstract": "Bovine digital dermatitis (BDD) is an infectious hoof disease characterized by ulcerative lesions and is a leading cause of lameness in cattle. BDD is a polybacterial disease strongly associated with an overabundance of Treponema species. In this study, we describe a novel spirochete, designated strain HNW1, isolated from BDD lesions of dairy cattle in South Korea. Morphological analysis via field-emission scanning electron microscopy revealed that strain HNW1 was smaller than previously characterized BDD-associated Treponema spp. The API ZYM enzymatic profile of HNW1 most closely resembled that of Treponema socranskii subsp. socranskii. Phylogenetic analysis based on 16S rRNA gene sequences demonstrated that strain HNW1 was closely related to OMZ797-associated sequences and clustered with Treponema maltophilum, Treponema lecithinolyticum, and Treponema brennaborense. The complete genome of strain HNW1 consisted of 2,809,884 bp, with a DNA G+C content of 44.5% and 2,624 predicted genes. Average nucleotide identity (ANI) analysis showed values of 74.7%, 72.7%, and 68.7% between strain HNW1 and T. maltophilum, T. lecithinolyticum, and T. brennaborense, respectively, all of which were well below the accepted species-level threshold. Based on its morphological, biochemical, phylogenetic, and genomic characteristics, strain HNW1 represents a novel species within the genus Treponema, for which the name Treponema pedicariei sp. nov. is proposed. The type strain is HNW1 (= KCTC 25966 = JCM 37602). The genome and 16S rRNA gene sequences have been deposited in GenBank under accession numbers CP144459 and PV565512, respectively.",
+    "journal": "",
+    "doi": "10.64898/2026.12.28.777222",
+    "date": "2026-12-29",
+    "authors": "Espiritu, H., Valete, E. J., Kwon, S., Lee, G., Mamuad, L., Jung, M., Jin, S., Lee, S., Cho, Y.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777222v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7678,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.28.777222"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b7b8d4534d81d71d25beda2afa0e0d0f61e74b8b6fdd19bb2af48f19b1293eca",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:45:03.396527+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "20628124b2a3c60e4878f175db304028ac9f13286258a8edd0eeffd2761f7527",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:45:03.396527+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ウシ指皮膚炎から分離されたスピロヘータ Treponema pedicariei sp. nov.",
+    "abstract_ja": "牛デジタル皮膚炎（BDD）は、潰瘍性病変を特徴とする感染性蹄疾患であり、牛の跛行の主要な原因である。BDDは、トレポネーマ属菌の過剰存在と強く関連する多菌種性疾患である。本研究では、韓国の乳牛のBDD病変から分離された新規スピロヘータ（指定株HNW1）について報告する。電界放出型走査電子顕微鏡による形態学的解析の結果、株HNW1は、これまでに特性解析されたBDD関連トレポネーマ属菌よりも小型であることが明らかになった。HNW1のAPI ZYM酵素プロファイルは、Treponema socranskii subsp. socranskiiのそれと最も類似していた。16S rRNA遺伝子配列に基づく系統解析により、株HNW1はOMZ797関連配列と近縁であり、Treponema maltophilum、Treponema lecithinolyticum、およびTreponema brennaborenseとクラスターを形成することが示された。株HNW1の全ゲノムは2,809,884 bpからなり、DNA G+C含量は44.5%、予測遺伝子数は2,624個であった。平均塩基同一性（ANI）解析の結果、株HNW1とT. maltophilum、T. lecithinolyticum、およびT. brennaborenseの間でそれぞれ74.7%、72.7%、68.7%の値が得られ、いずれも認められている種レベルの閾値を十分に下回っていた。形態学的、生化学的、系統学的、およびゲノム学的特性に基づき、株HNW1はトレポネーマ属内の新種であり、Treponema pedicariei sp. nov.という名称を提案する。タイプ株はHNW1（= KCTC 25966 = JCM 37602）である。ゲノムおよび16S rRNA遺伝子配列は、それぞれアクセッション番号CP144459およびPV565512としてGenBankに寄託されている。"
+  },
+  {
+    "id": "10.64898/2026.12.29.777263",
+    "title": "Interplay between co-resident prophages shapes prophage replication programs and promotes host genome reorganization",
+    "abstract": "Bacterial genomes frequently harbor multiple bacteriophages integrated in their chromosomes. These prophages are major drivers of bacterial evolution as they can carry genes that improve bacterial fitness and adaptation to hosts and environments. Upon stress, prophages can be induced to enter the lytic cycle; however, the extent to which co-resident prophages cooperate or compete during this process remains poorly understood. Here, we investigated the concomitant activation of the Gifsy-1 and Gifsy-3 prophages in Salmonella enterica serovar Typhimurium by inducing expression of their shared antirepressor, AntG, independently of DNA damage. Using genomics, fluorescence microscopy and flow cytometry, we examined the replication programs of these prophages and uncovered a competitive interaction between them. While Gifsy-3 actively regulates the replication program and abundance of Gifsy-1, the two prophages also affect each other's excision dynamics. Hi-C analyses revealed that prophage induction elicits extensive changes in Salmonella chromosome architecture, accompanied by physical interactions between the chromosome and the replicating prophage DNA. Altogether, our findings uncover a competitive cross-talk between co-resident prophages that balances lytic development and impacts bacterial chromosome organization during induction.",
+    "journal": "",
+    "doi": "10.64898/2026.12.29.777263",
+    "date": "2026-12-29",
+    "authors": "Ponndara, S., Delhaye, N., Czarnecki, J., Bury-Mone, S. G., Koszul, R., Cournac, A., Figueroa-Bossi, N., Boccard, F., Bossi, L., Lioy, V. S.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777263v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacteriophage",
+        "bacteriophages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7679,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.29.777263"
+    ],
+    "translation": {
+      "title": {
+        "hash": "84b880e7d30499082de4cc3e2bfbeb6571218ab8218eba022ae4d7f8c692a1e3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:45:03.396527+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0edcce72d274a2740db777ef29052f05d2d5381b1327a556b2be5d995cf43ec6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:45:03.396527+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "共棲プロファージ間の相互作用がプロファージ複製プログラムを形成し、宿主ゲノムの再編成を促進する。",
+    "abstract_ja": "細菌ゲノムには、染色体に組み込まれた複数のバクテリオファージが存在することが多い。これらのプロファージは、細菌の適応度や宿主および環境への適応性を向上させる遺伝子を担えるため、細菌進化の主要な原動力となっている。ストレス下では、プロファージは溶菌サイクルへと誘導され得るが、この過程において共存するプロファージがどの程度協調あるいは競合するのかについては、十分に解明されていない。本研究では、DNA損傷とは独立して、Salmonella enterica serovar Typhimuriumにおける共通のアンチレプレッサーであるAntGの発現を誘導することで、Gifsy-1およびGifsy-3プロファージの同時活性化について検討した。ゲノミクス、蛍光顕微鏡法、およびフローサイトメトリーを用いてこれらのプロファージの複製プログラムを解析し、両者間の競合的相互作用を明らかにした。Gifsy-3はGifsy-1の複製プログラムと存在量を積極的に調節する一方で、これら2つのプロファージは互いの切除動態にも影響を及ぼし合う。Hi-C解析により、プロファージの誘導がSalmonellaの染色体構造に広範な変化をもたらし、それに伴い染色体と複製中のプロファージDNAとの間に物理的相互作用が生じることが明らかになった。以上の知見は、共存するプロファージ間の競合的な相互作用を明らかにするものであり、これが誘導過程における溶菌の進行と細菌染色体の構成のバランスを調節している。"
+  },
+  {
+    "id": "10.64898/2026.12.23.776395",
+    "title": "The distribution and diversity of plasmid-encoded defense systems vary with plasmid taxonomy and ecology",
+    "abstract": "Plasmids drive bacterial evolution by spreading adaptive genes, such as virulence and antimicrobial resistance genes. Recent studies revealed that plasmids also frequently encode defense systems, shaping bacterial immunity. Here, we analyzed over 60,000 plasmids to investigate how the distribution and diversity of defense systems vary with plasmid lineage, mobility and host range. More than one third of all plasmids encode defense systems. Yet, their prevalence and diversity vary considerably across plasmid lineages. Defense systems are more frequent in large, mobile plasmids and are preferentially associated with plasmid of intermediate host range, in contrast to antimicrobial resistance genes, which are preferentially associated with plasmids of broad host range. Despite these differences, plasmid lineages enriched in antimicrobial resistance genes are three times as likely to be enriched in defense systems as other lineages. Our findings suggest that plasmid lineages differ in their potential to disseminate adaptive traits, and that these differences depend on the trait under selection.",
+    "journal": "",
+    "doi": "10.64898/2026.12.23.776395",
+    "date": "2026-12-29",
+    "authors": "Jamora, A., Contarin, R., Coluzzi, C., Chevallereau, A.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776395v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7680,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.23.776395"
+    ],
+    "translation": {
+      "title": {
+        "hash": "91385bed3302f13a6785f13f59fdbf7ec6ddbf92d4d18de560320cb6a92c95dc",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:45:03.396527+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e8dc13cea17db9086be4d7f74a57ff2b47ba77cf2c172e8c2cb52d7637919426",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:45:03.396527+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "プラスミドがコードする防御システムの分布と多様性は、プラスミドの分類や生態によって異なる。",
+    "abstract_ja": "プラスミドは、病原性遺伝子や薬剤耐性遺伝子などの適応遺伝子を拡散させることで、細菌の進化を駆動する。近年の研究により、プラスミドが防御システムを頻繁にコードし、細菌の免疫を形成していることが明らかになった。本研究では、6万株以上のプラスミドを解析し、防御システムの分布と多様性がプラスミドの系統、可動性、および宿主範囲によってどのように異なるかを調査した。全プラスミドの3分の1以上が防御システムをコードしている。しかし、その頻度と多様性はプラスミドの系統によって大きく異なる。防御システムは、大型で可動性の高いプラスミドに多く見られ、薬剤耐性遺伝子が広範な宿主範囲を持つプラスミドに優先的に関連しているのとは対照的に、中間的な宿主範囲を持つプラスミドに優先的に関連している。こうした相違があるにもかかわらず、薬剤耐性遺伝子が豊富なプラスミド系統は、他の系統に比べて防御システムが豊富である確率が3倍高い。我々の知見は、プラスミド系統が適応形質を伝播させる能力において異なり、こうした差異は選択対象となる形質に依存することを示唆している。"
+  },
+  {
+    "id": "10.64898/2026.12.23.776508",
+    "title": "Poor reproducibility of rodent gut microbiota response to dietary interventions across experiments in the same lab: a challenge for the field",
+    "abstract": "Lack of reproducibility has often been identified as a major drawback in gut microbiome research, including in rodent models. These inconsistencies can undermine confidence in the utility of these models in microbiome research. Therefore, a better understanding of the nature and causes of the variability in the gut microbiota across different rodent-based experiments is crucial to interpret results and mitigate inconsistencies. Here, we conducted a retrospective combinatorial analysis of nutritional interventions in Sprague-Dawley rats supplied by Charles River for four separate studies, which were designed to be as similar and comparable as possible, to determine similarities or differences in their gut microbiota composition. In these studies, rats were fed either 10% w/w pectin or control diets of cellulose (5% w/w or 10% w/w). Our studies revealed significant differences in the response of the gut microbiota of rats across the separate experiments, with some bacteria (e.g., Allobaculum fili, Bacteroides ovatus, Bacteroides caecimuris, and Bacteroides intestinalis) being abundant responders in some studies but undetected in others. The observed divergence in microbial responses highlights the need for caution when generalising findings from individual microbiome experiments. We also examine potentially confounding factors that can cause rodents to be inconsistent and potentially misleading models to study microbiome-based responses to diet and other challenges.",
+    "journal": "",
+    "doi": "10.64898/2026.12.23.776508",
+    "date": "2026-12-29",
+    "authors": "Shallangwa, S., Walker, A. W., Ross, A., Morgan, P.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776508v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [
+          "river"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7681,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.23.776508"
+    ],
+    "translation": {
+      "title": {
+        "hash": "76025b2251873db22d1704cc4e7236cc089035b600cd34a13db465df649619c7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:45:03.396527+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "eb9a307b9c6246444f66cefeb018bb9ee424f6d070265814af2e98edc76a0441",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:45:03.396527+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "同一研究室内の実験間における食事介入に対する齧歯類腸内細菌叢の応答再現性の低さ：当該分野における課題",
+    "abstract_ja": "再現性の欠如は、齧歯類モデルを含む腸内マイクロバイオーム研究における主要な欠点としてしばしば指摘されてきた。こうした不一致は、マイクロバイオーム研究におけるこれらのモデルの有用性に対する信頼を損なう可能性がある。したがって、結果を解釈し、不一致を軽減するためには、異なる齧歯類を用いた実験間における腸内微生物叢の変動の性質と原因をより深く理解することが極めて重要である。本研究では、可能な限り類似かつ比較可能な設計とした4つの独立した研究において、Charles River社から提供されたSprague-Dawleyラットに施した栄養介入について、腸内微生物叢組成の類似点または相違点を明らかにするための後方視的組合せ解析を行った。これらの研究において、ラットには10% w/wのペクチン、または対照食であるセルロース（5% w/wまたは10% w/w）を給餌した。本研究の結果、個々の実験間でラットの腸内微生物叢の応答に有意な差が認められ、一部の細菌（例：Allobaculum fili、Bacteroides ovatus、Bacteroides caecimuris、およびBacteroides intestinalis）は、ある研究では豊富に応答を示した一方で、別の研究では検出されなかった。観察された微生物応答の乖離は、個々のマイクロバイオーム実験から知見を一般化する際に慎重な対応が必要であることを浮き彫りにしている。また、齧歯類において不一致が生じ、食事やその他の課題に対するマイクロバイオームベースの応答を研究する上で誤解を招きかねない要因についても検討する。"
   }
 ]
