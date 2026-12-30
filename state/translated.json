@@ -452494,5 +452494,291 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "FoldZyme: フォールディングRNA基質切断のためのDNAzymeエンジニアリング",
     "abstract_ja": "要旨RNA切断型DNAザイムは広範な有用性を有するものの、その合理的設計は高精度な計算ツールの不足により依然として制約を受けている。既存のin silicoアプローチは主に短鎖の非構造化RNA断片を標的としており、配列相補性に依存する一方で、局所的なRNA展開のエネルギー論、DNAザイム自体のフォールディング、および切断産物のフォールディングを概ね無視している。我々は、これまでの実験的知見に基づき、構造化RNAを標的とする10～23種類のDNAザイムを自動設計するための熱力学誘導型ウェブアプリケーション「FoldZyme」を開発した。FoldZymeは、RNAアクセシビリティに基づいて切断候補部位をランク付けし、異なる結合アーム長を持つDNAザイム候補を生成する。また、DNAザイム－RNA会合自由エネルギー、局所的なRNA展開自由エネルギー、DNAザイムのフォールディングおよび自己二量体化自由エネルギー、切断産物のフォールディングおよび解離自由エネルギー、ならびに濃度依存的な結合平衡を含む熱力学的特性を評価する。その後、切断産物解離自由エネルギーについて実験的に確立された閾値を満たす左および右結合アーム長が選択される。本アルゴリズムを独立して評価するため、FoldZymeを用いてHPV16 E6/E7 RNAを標的とする15種類のDNAザイムに関する既報データを解析した。算出された会合自由エネルギーと切断効率との間に観察された負の相関は、FoldZymeがDNAザイムの相対的な切断効率を評価するための有用な計算ツールとなり得ることを示唆している。自動DNAザイム設計に加え、FoldZymeには、既報の実験的に決定された最近接熱力学パラメータを用いてRNA－DNA二本鎖の安定性を評価するスタンドアロンモジュールが含まれている。本ウェブアプリケーションは、https://www.dnazymehub.com/FoldZyme で無料で利用可能である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC bioinformatics",
+        "query": "((TITLE_ABS:sequence* OR TITLE_ABS:sequencing* OR TITLE_ABS:genome* OR TITLE_ABS:genomic* OR TITLE_ABS:metagenome* OR TITLE_ABS:metagenomic* OR TITLE_ABS:pangenome* OR TITLE_ABS:pangenomic* OR TITLE_ABS:transcriptome* OR TITLE_ABS:transcriptomic* OR TITLE_ABS:proteome* OR TITLE_ABS:proteomic* OR TITLE_ABS:protein* OR TITLE_ABS:nucleotide* OR TITLE_ABS:\"amino acid\" OR TITLE_ABS:DNA* OR TITLE_ABS:RNA* OR TITLE_ABS:phylogenetic* OR TITLE_ABS:phylogeny* OR TITLE_ABS:bioinformatics* OR TITLE_ABS:\"biological data\" OR TITLE_ABS:gene* OR TITLE_ABS:genetic* OR TITLE_ABS:metabolome* OR TITLE_ABS:metabolomic* OR TITLE_ABS:epigenome* OR TITLE_ABS:epigenomic* OR TITLE_ABS:chromatin* OR TITLE_ABS:\"metabolic pathway\" OR TITLE_ABS:\"molecular interaction\" OR TITLE_ABS:\"biological network\") AND (TITLE_ABS:algorithm* OR TITLE_ABS:software* OR TITLE_ABS:tool* OR TITLE_ABS:method* OR TITLE_ABS:framework* OR TITLE_ABS:workflow* OR TITLE_ABS:pipeline* OR TITLE_ABS:database* OR TITLE_ABS:\"data base\" OR TITLE_ABS:knowledgebase* OR TITLE_ABS:\"knowledge base\" OR TITLE_ABS:\"web server\" OR TITLE_ABS:webserver* OR TITLE_ABS:resource* OR TITLE_ABS:benchmark* OR TITLE_ABS:assembly* OR TITLE_ABS:assembler* OR TITLE_ABS:alignment* OR TITLE_ABS:aligner* OR TITLE_ABS:annotation* OR TITLE_ABS:binning* OR TITLE_ABS:clustering* OR TITLE_ABS:classification* OR TITLE_ABS:\"error correction\" OR TITLE_ABS:\"batch correction\" OR TITLE_ABS:\"quality assessment\" OR TITLE_ABS:\"quality control\" OR TITLE_ABS:\"functional prediction\" OR TITLE_ABS:prediction* OR TITLE_ABS:predictor* OR TITLE_ABS:simulation* OR TITLE_ABS:inference* OR TITLE_ABS:normalization* OR TITLE_ABS:imputation* OR TITLE_ABS:visualization* OR TITLE_ABS:\"dimensionality reduction\")) AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41586-026-11195-y",
+    "title": "Connectome simulations identify a central pattern generator for fly walking.",
+    "abstract": "Animal locomotion relies on rhythmic body movements driven by central pattern generators (CPGs): neural circuits that produce oscillating output without oscillating input. However, the circuit structure of a CPG for walking is not known in any animal1,2. To identify the cells and synapses that underlie rhythmic leg movement in walking flies, we developed dynamic simulations of the Drosophila ventral nerve cord connectomes3-6. A computational activation screen of descending neurons from the central brain identified DNg100-a known command neuron for walking-as the strongest driver of rhythmic leg motor activity. Simulated network pruning isolated a minimal rhythm-generating circuit consisting of one inhibitory and two excitatory interneurons; this three-neuron circuit was necessary and sufficient for motor rhythms across all six legs and in four connectome datasets. Simulations also predicted that a separate descending pathway (DNb08) drives rhythmic leg movements, which we confirmed experimentally using optogenetics in behaving flies. Our results reveal the cellular identity and synaptic structure of a putative CPG circuit for walking and other rhythmic leg movements in flies.",
+    "journal": "Nature",
+    "doi": "10.1038/s41586-026-11195-y",
+    "date": "2026-10-28",
+    "authors": "Pugliese SM, Chou GM, Abe ETT, Turcu D, Lancaster JK, Tuthill JC, Brunton BW.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42951971",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42951971",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "simulation"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "simulation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7665,
+    "collected_at": "2026-12-30T22:04:37.136563+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC bioinformatics"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.1038/s41586-026-11195-y"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1e647720cd3067a9ca60246b7556c59817610b79676a37ec6c3f2b33b348347e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:37:06.532887+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "efdacf198bb0993756f63b60d45c160ff48420d0e42074b6d597308fc86679e0",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:37:06.532887+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "コネクトームシミュレーションにより、ハエの歩行における中枢性パターンジェネレータが同定された。",
+    "abstract_ja": "動物の移動は、中枢性パターン生成器（CPG）――振動入力なしに振動出力を生成する神経回路――によって駆動されるリズム性の身体運動に依存している。しかし、歩行におけるCPGの回路構造は、いかなる動物においても解明されていない1,2。ショウジョウバエの歩行におけるリズム性脚運動の基盤となる細胞およびシナプスを同定するため、我々はショウジョウバエの腹側神経索コネクトームの動的シミュレーションを開発した3-6。中枢脳の下行性ニューロンを対象とした計算論的活性化スクリーニングにより、歩行の既知の指令ニューロンであるDNg100-aが、リズム性脚運動活性の最強の駆動因子として同定された。シミュレーションによるネットワークプルーニングにより、1つの抑制性介在ニューロンと2つの興奮性介在ニューロンからなる最小限のリズム生成回路が単離された。この3ニューロン回路は、全6脚および4つのコネクトームデータセットにおいて、運動リズムの必要十分条件であった。また、シミュレーションでは、別の下行性経路（DNb08）がリズム性脚運動を駆動することが予測され、我々は行動中のショウジョウバエを用いた光遺伝学的手法によりこれを実験的に確認した。本研究の結果は、ショウジョウバエの歩行およびその他のリズム性脚運動における推定CPG回路の細胞アイデンティティとシナプス構造を明らかにするものである。"
+  },
+  {
+    "id": "10.64898/2026.12.28.777133",
+    "title": "Metabolic analysis of HIV-1 infection in primary human CD4+ T cells",
+    "abstract": "Human immunodeficiency virus type 1 (HIV-1) infection is accompanied by extensive changes in host cellular metabolism that can influence viral replication and immune cell function. However, high-resolution quantitative metabolic profiling of HIV-1 infected primary CD4+ T cells remains limited. Here, we used targeted liquid chromatography-tandem mass spectrometry (LC-MS/MS) to quantify intracellular metabolites of primary human CD4+ T cells isolated from healthy donors following productive infection with a replication-competent HIV-1 reporter virus or mock infection. We identified and profiled 160 distinct metabolites spanning central carbon, amino acid, and nucleotide metabolism. Analysis of the 94 metabolites detected in both experimental batches identified six significantly altered metabolites (five increased and one decreased in abundance), whereas analysis of all 160 detected metabolites identified 31 significantly altered metabolites (17 increased and 14 decreased in abundance). HIV-1 infected samples showed increased abundance levels of glycolytic intermediates (fructose-1,6-bisphosphate, glyceraldehyde-3-phosphate, and pyruvate) and conditionally essential amino acids (glutamine, serine), accompanied by reduced abundance of dinucleotide cofactors (NAD+, NADP+, NADPH) and pyrimidine metabolites (dTTP, dCDP, CDP, and dihydroorotate). Integration with existing HIV-human protein-protein interaction networks and genome-wide CRISPR screens in primary human CD4+ T cells identified connections between altered metabolites and host factors involved in HIV-1 infection, including a potential link between NAD+ depletion and the anti-viral factor CD38. Together, these findings expand our understanding of the metabolic landscape of HIV-1 infection in primary human CD4 T cells and identify metabolic pathways and candidate host factors for further mechanistic investigation.",
+    "journal": "",
+    "doi": "10.64898/2026.12.28.777133",
+    "date": "2026-12-30",
+    "authors": "Winn, E. A., Jose, G., Venna, G., Ummadi, M., Lao, R., Dugan, E., Bennett, M. I., Polacco, B. J., Baniasadi, H. R., Rathore, U., Kaake, R. M., Krogan, N. J., Sanchez, E. L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777133v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral",
+        "virus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7674,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.28.777133"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d62c4fae93ee289b3c7030f25ee08bf7b238ccd0a39e4db7f01e53a64780c914",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:37:06.532887+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3d9c766de6a9a6f6d2e4362159ce7718fd9cbff8c1d07e60f8d19e9b7d916d4c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:37:06.532887+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヒト初代CD4+ T細胞におけるHIV-1感染の代謝解析",
+    "abstract_ja": "ヒト免疫不全ウイルス1型（HIV-1）感染に伴い、宿主細胞の代謝に広範な変化が生じ、それがウイルスの複製や免疫細胞の機能に影響を及ぼし得る。しかし、HIV-1感染初代CD4+ T細胞の高分解能定量代謝プロファイリングは依然として限られている。本研究では、標的液体クロマトグラフィー-タンデム質量分析法（LC-MS/MS）を用い、複製能を有するHIV-1レポーターウイルスによる実感染または擬似感染後に健常ドナーから単離した初代ヒトCD4+ T細胞の細胞内代謝物を定量した。中心炭素代謝、アミノ酸代謝、およびヌクレオチド代謝にわたる160種類の個別の代謝物を同定し、そのプロファイルを解析した。2つの実験バッチの両方で検出された94種類の代謝物を解析した結果、有意に変化した代謝物が6種類（増加5種類、減少1種類）同定された一方、検出された全160種類の代謝物を解析した結果、有意に変化した代謝物が31種類（増加17種類、減少14種類）同定された。HIV-1感染サンプルでは、解糖系中間体（フルクトース-1,6-ビスリン酸、グリセルアルデヒド-3-リン酸、ピルビン酸）および条件付き必須アミノ酸（グルタミン、セリン）の存在量が増加し、それに伴いジヌクレオチド補因子（NAD+、NADP+、NADPH）およびピリミジン代謝物（dTTP、dCDP、CDP、ジヒドロオロチン酸）の存在量が減少していた。既存のHIV-ヒトタンパク質間相互作用ネットワークおよび初代ヒトCD4+ T細胞におけるゲノムワイドCRISPRスクリーニングとの統合解析により、変化した代謝物とHIV-1感染に関与する宿主因子との関連性が同定され、NAD+枯渇と抗ウイルス因子CD38との潜在的な関連が示された。以上の知見を総合すると、初代ヒトCD4 T細胞におけるHIV-1感染の代謝ランドスケープに関する理解が深まり、さらなる機序的解析に向けた代謝経路および候補宿主因子が特定された。"
+  },
+  {
+    "id": "10.64898/2026.12.24.776447",
+    "title": "Systematic CRISPRi profiling of the Candida albicans genome across metabolic environments",
+    "abstract": "Despite the clinical importance of the human fungal pathogen Candida albicans, over half of its predicted genes remain functionally uncharacterized. Here, we establish genome-scale pooled CRISPR interference (CRISPRi) in C. albicans, enabling systematic interrogation of gene function across its diploid genome. From a portable plasmid library targeting 96% of annotated open reading frames, we generated approximately 11,000 distinct CRISPRi strains encompassing 83% of annotated genes through a single pooled transformation. Screening across diverse metabolic environments revealed over 1,000 genetic determinants of fitness, including 206 shared across all conditions and numerous previously uncharacterized genes. Analysis of sgRNAs across several conditions helped to identify two key sgRNA design features, targeting location and sequence, that influence sgRNA efficacy in C. albicans. Together, this work provides a scalable and transferable functional genomic resource for dissecting the genetic basis of fungal fitness across diverse environmental conditions and genetic backgrounds.",
+    "journal": "",
+    "doi": "10.64898/2026.12.24.776447",
+    "date": "2026-12-30",
+    "authors": "Fogal, M., Hendriks, A., Wensing, L. F., Despres, P. C., Gervais, N. C., Shapiro, R. S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.24.776447v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Candida",
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7675,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.24.776447"
+    ],
+    "translation": {
+      "title": {
+        "hash": "202d72ce2fb453722ec81ab356cc4bb96f8eb3b1a85ba245c3719c6ecd80bb72",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:37:06.532887+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "351cd2cdfe69de44e5053e41aeeac3caa69634c549f95ea4f735b7e95c3fa94f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:37:06.532887+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "代謝環境におけるCandida albicansゲノムの系統的CRISPRiプロファイリング",
+    "abstract_ja": "ヒト真菌病原体であるCandida albicansは臨床的に重要であるにもかかわらず、予測される遺伝子の半数以上が機能的に未解明のままである。本研究では、C. albicansにおいてゲノムスケールのプール型CRISPR干渉（CRISPRi）を確立し、二倍体ゲノム全体にわたる遺伝子機能の系統的な解析を可能にした。アノテーション済みオープンリーディングフレームの96%を標的とするポータブルなプラスミドライブラリを用い、単一のプール化形質転換により、アノテーション済み遺伝子の83%を網羅する約11,000株の個別のCRISPRi株を作製した。多様な代謝環境にわたるスクリーニングにより、全条件で共有される206個の遺伝子や、これまで未解明であった多数の遺伝子を含む、1,000個以上の適応度決定因子が明らかになった。複数の条件下でsgRNAを解析した結果、C. albicansにおけるsgRNAの有効性に影響を与える2つの主要なsgRNA設計上の特徴、すなわち標的部位と配列を特定することができた。以上の成果を総合すると、本研究は、多様な環境条件や遺伝的背景における真菌の適応度の遺伝的基盤を解析するための、拡張可能かつ転用可能な機能的ゲノムリソースを提供するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.25.776715",
+    "title": "Three-dimensional genome structure of human and monkey brains reveals dark genome topology",
+    "abstract": "Specific interchromosomal interactions drive biological processes such as olfaction and immunity, but remain challenging to study for nearly 200 years. Here we developed three methods to overcome this hurdle: We solved the first 3D genome structures of human and monkey brains using diploid chromosome conformation capture with de novo phasing (Dip-Novo), systematically identified patterns across brain and body atlases using correlated interchromosomal interaction groups (intergroups), and profiled previously inaccessible interactions involving repetitive DNA using dark genome topology (Dark-GT). We discovered that centromeres aggregate in human neurons around birth, transiently strengthening this \"C compartment.\" Six chromosomes progressively sink to the nuclear center and form a heterochromatic core in human, but not monkey or mouse, cerebellar granule cells, fusing B and C compartments. Genetic and chemical perturbations bidirectionally modulate interchromosomal programs. Our work provides an integrated view of interchromosomal interactions, repetitive DNA, and their organizational principles across cell types, ages, and species.",
+    "journal": "",
+    "doi": "10.64898/2026.12.25.776715",
+    "date": "2026-12-30",
+    "authors": "Chan, L. X., Parasar, B., Schultz, D. T., Takenawa, S., Venkatesh, A. R., Shi, J., Danoff, J. S., Gaspert, A., Reilly, E., Chambers, M., Liu, Y. C., Newman, J., Hooper, J. E., Haroush, K., Monahan, K., Boettiger, A. N., Li, H., Tan, L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.25.776715v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "genome",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 7682,
+    "collected_at": "2026-12-30T22:15:16.819908+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-30",
+    "related_dois": [
+      "10.64898/2026.12.25.776715"
+    ],
+    "translation": {
+      "title": {
+        "hash": "72ccdc6a42e3c29969f727e5301cf2813537684d802d2a493d738cf4d2857072",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:37:06.532887+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "faa121692078af1b2401b916dfef5ac6e4741b8cf11025a4c3475a22c43d2bf2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-30T22:37:06.532887+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヒトおよびサルの脳の三次元ゲノム構造が明かすダークなゲノムトポロジー",
+    "abstract_ja": "特定の染色体間相互作用は、嗅覚や免疫などの生物学的プロセスを駆動しているが、200年近くにわたり研究が困難なままであった。本研究では、この障壁を克服するために3つの手法を開発した。まず、de novoフェイジングを用いた二倍体染色体コンフォメーションキャプチャ（Dip-Novo）によりヒトおよびサルの脳の最初の3次元ゲノム構造を解明し、次に、相関のある染色体間相互作用群（インターグループ）を用いて脳および身体のアトラスにわたるパターンを系統的に同定し、最後に、ダークゲノムトポロジー（Dark-GT）を用いて反復DNAが関与するこれまでアクセス不能であった相互作用をプロファイリングした。我々は、ヒトニューロンにおいて出生前後にセントロメアが凝集し、この「Cコンパートメント」が一過性に強化されることを発見した。6本の染色体はヒトの小脳顆粒細胞において段階的に核中心へと沈み込み、ヘテロクロマチンコアを形成するが、これはサルやマウスでは起こらず、BコンパートメントとCコンパートメントを融合させる。遺伝的および化学的な摂動は、染色体間プログラムを双方向に調節する。本研究は、細胞種、年齢、および種にわたる染色体間相互作用、反復DNA、およびその組織化原理に関する統合的な視点を提供するものである。"
   }
 ]
