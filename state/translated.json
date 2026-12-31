@@ -455492,5 +455492,234 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "Rhinosporidium seeberiのドラフトゲノムアセンブリにより、そのゲノムランドスケープと系統ゲノム上の位置付けに関する知見が得られた。",
     "abstract_ja": "Rhinosporidium seeberiは、ヒトにおける慢性粘膜感染症であるライノスポルディオーシスを引き起こす。しかし、in vitro培養系、動物感染モデル、およびリファレンスゲノムが欠如しているため、その生活環と病態生物学は依然として十分に解明されていない。本報では、R. seeberiの初のドラフトゲノムアセンブリを報告し、そのゲノム構造、機能レパートリー、および進化的関係を明らかにする。我々は、組織病理学的に確定したライノスポルディオーシス症例の胞子嚢から単離したDNAを用い、ショートリードおよびロングリードシーケンシングデータからハイブリッドアセンブリを構築した。20.4 Mbのアセンブリは45個のコンティグからなり、N50は933.2 kb、Benchmarking Universal Single-Copy Orthologs (BUSCOs) の網羅率は95.3%であった。R. seeberiは、解析した9つのイクチオスポア属ゲノムの中で最小のゲノムを有していた。アノテーションにより7,737個のタンパク質符号化遺伝子が同定され、イントロンの少ないコンパクトなゲノム構造が明らかになった。散在反復配列はゲノムのわずか1%を占め、主にLTR/Gypsy要素であった一方、タンデム反復領域は27.18%を占めていた。予測されたタンパク質は、高分子代謝プロセスの調節およびオルガネラ構成に富んでいた。代謝再構築の結果、中心的な炭素、ヌクレオチド、および脂質代謝は完全であった一方、アミノ酸、補因子、および糖鎖の生合成経路は不完全であった。また、本アセンブリでは、翻訳、RNAプロセシング、およびリボ核タンパク質機能に関連する保存された非コードRNAや、セレノシステイン取り込みに関連する構成要素が認められた。118個のシングルコピーオーソログを用いた17の後生動物分類群の系統ゲノム解析により、R. seeberiはイクチオスポア属において、自由生活性のChromosphaera perkinsiiの姉妹系統として位置付けられ、100%の超高速ブートストラップ支持が得られた。これらの知見は、R. seeberiに関する初のゲノムスケールのリソースを確立するものであり、そのゲノム構成、代謝能、進化史、および病態生物学に関する今後の研究のための枠組みを提供するものである。"
+  },
+  {
+    "id": "10.64898/2026.12.23.776366",
+    "title": "How phylogeny shapes what a DNA language model learns about coding sequence syntax in fungi",
+    "abstract": "DNA language models learn to predict nucleotides from surrounding context and can capture complex genomic features without prior annotation. However, it remains unclear how the evolutionary composition of training data shapes what these models learn and how well they generalize, especially to understudied lineages. Using fungi as a test case, we fine-tuned a compact DNA language model (GPN) on four datasets spanning phylogenetic scopes from a single class to the entire kingdom, and compared prediction confidence and embedding spaces across functional genomic regions in seen and unseen species. Phylogenetic scope had little effect on prediction confidence in most regions, but a pronounced effect at start codons and splice sites, where generalization depended critically on having closely related species in the training data. Notably, start codons of Saccharomyces cerevisiae were confidently predicted only by models trained with other Saccharomycotina genomes. In contrast, embedding spaces were similarly organized across models, suggesting that scope influences which lineage-specific features are captured rather than the nature of learned features. Generalization patterns thus provide insight into the conservation and divergence of syntactic features across fungi. Training data lacking a target lineage may bias variant effect predictions at functionally critical loci in non-model organisms.",
+    "journal": "",
+    "doi": "10.64898/2026.12.23.776366",
+    "date": "2026-12-30",
+    "authors": "Glad, H., Feurtey, A., Baril, T., Croll, D.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776366v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Saccharomyces",
+        "fungi"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "annotation",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic",
+          "phylogeny"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary",
+          "phylogeny",
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 8040,
+    "collected_at": "2026-12-31T18:54:03.077512+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.64898/2026.12.23.776366"
+    ],
+    "translation": {
+      "title": {
+        "hash": "919f8805917446c592d220808d8a164ab864eae01ffc872652ec54028a3921bd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T19:22:16.026329+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a15f303b02ca687c3af047282da01bbfd55ba6726d0574a4fe09639ceec0fb92",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T19:22:16.026329+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "系統発生が、真菌におけるコーディング配列の構文についてDNA言語モデルが学習する内容をどのように形作るか",
+    "abstract_ja": "DNA言語モデルは、周囲の文脈からヌクレオチドを予測することを学習し、事前のアノテーションなしに複雑なゲノム特徴を捉えることができる。しかし、学習データの進化的構成が、これらのモデルの学習内容や汎化性能（特に研究が進んでいない系統群に対する汎化性能）にどのように影響するのかは依然として不明である。本研究では、真菌をテストケースとして、単一の綱から界全体にわたる系統学的範囲をカバーする4つのデータセットを用いてコンパクトなDNA言語モデル（GPN）をファインチューニングし、既知種および未知種における機能的ゲノム領域間の予測信頼度と埋め込み空間を比較した。ほとんどの領域において、系統学的範囲が予測信頼度に与える影響は軽微であったが、開始コドンやスプライス部位では顕著な影響が見られ、汎化性能は学習データに近縁種が含まれているかどうかに決定的に依存していた。特筆すべきは、Saccharomyces cerevisiaeの開始コドンは、他のSaccharomycotina属のゲノムで学習させたモデルによってのみ確実に予測されたことである。対照的に、埋め込み空間はモデル間で同様に構成されており、これは範囲が学習される特徴の性質ではなく、どの系統特異的な特徴が捉えられるかに影響を与えることを示唆している。したがって、汎化パターンは、真菌における統語的特徴の保存と分岐に関する知見を与える。標的系統を欠く学習データは、モデル外の生物における機能的に重要な遺伝子座での変異効果の予測にバイアスをもたらす可能性がある。"
+  },
+  {
+    "id": "10.64898/2026.12.28.777121",
+    "title": "How Do Language Models Generalize from Raw DNA?",
+    "abstract": "General-purpose language models are beginning to exhibit the ability to interpret biological information directly from raw DNA. How far does this ability generalize across genes and evolutionary lineages? Evolution leaves characteristic patterns and information in DNA sequences. We introduce DNA-1000, a benchmark designed to investigate whether language models can extract evolutionary information from raw DNA. DNA-1000 comprises 1,000 complete coding sequences from 20 housekeeping gene families shared by 50 species spanning all three domains of life. Given a single DNA sequence and a list of candidate species, Astra 6.3 and Opus 5.6 achieve species identification accuracies of 46.7% and 84.1%, respectively. Both models consistently recognize broad evolutionary lineages across genes and preferentially select close relatives when they misidentify a species. Codon usage bias alone cannot fully explain this ability. Our findings suggest that general-purpose language models can extract evolutionary information directly from raw DNA, revealing an emerging capacity to understand DNA.",
+    "journal": "",
+    "doi": "10.64898/2026.12.28.777121",
+    "date": "2026-12-30",
+    "authors": "Zhang, J., Jin, Y.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777121v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "benchmark"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 8041,
+    "collected_at": "2026-12-31T18:54:03.077512+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.64898/2026.12.28.777121"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b298caff85d3aa19366a7416b4a0781207396ff1f1fe75a2a2615e16289ff043",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T19:22:16.026329+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bd605f9bf012bac8a690e041d67931e9e9f7824b54757b8dea5b1de449221cc4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T19:22:16.026329+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "言語モデルは生のDNAからどのように汎化するのか？",
+    "abstract_ja": "汎用言語モデルは、生のDNAから直接生物学的情報を解釈する能力を示し始めている。この能力は、遺伝子や進化系統にわたってどの程度一般化できるのだろうか。進化はDNA配列に特徴的なパターンや情報を残す。我々は、言語モデルが生のDNAから進化情報を抽出できるかを調べるために設計されたベンチマークであるDNA-1000を提案する。DNA-1000は、生命の3つのドメインすべてにわたる50種に共通する20のハウスキーピング遺伝子ファミリーの1,000の完全なコーディング配列で構成されている。単一のDNA配列と候補種のリストが与えられた場合、Astra 6.3とOpus 5.6はそれぞれ46.7%と84.1%の種同定精度を達成した。両モデルは一貫して遺伝子を横断して広範な進化系統を認識し、種を誤同定した場合には近縁種を優先的に選択する。コドン使用バイアスだけでは、この能力を完全に説明することはできない。我々の知見は、汎用言語モデルが生のDNAから直接進化情報を抽出できることを示唆しており、DNAを理解する新たな能力が芽生えつつあることを明らかにしている。"
+  },
+  {
+    "id": "10.64898/2026.12.19.774085",
+    "title": "Revisiting cancer genomes with T2T-aware somatic variant calling",
+    "abstract": "A more complete human reference genome could reveal somatic mutations missed in existing cancer sequencing data, but established callers and filters require validation and recalibration for this reference. We adapted standard single-nucleotide variant (SNV), indel and structural variant (SV) somatic callers to the telomere-to-telomere (T2T) CHM13 assembly, benchmarking calls in cancer cell lines against long-read supported variants. A Random Forest refinement of T2T somatic SNVs and indels, and decision tree refinement for T2T SVs greatly improved discrimination of benchmark-supported calls. Compared with GRCh38 workflows, the T2T-adapted pipelines recovered additional well-supported variants, both in sequence unique to T2T and in sequence shared between assemblies. Applied to >100 lung, ovarian and uterine cancer WGS, the T2T-private somatic mutation calls commonly comprised approximately 2-10% of additional coding SNVs and indels. Reference-specific calls included small variants and structural alterations affecting cancer driver genes. We provide T2T-adapted Strelka and Manta workflows for SNV, indel and structural variant calling, enabling reanalysis of archived short-read cancer genomes without additional sequencing. These results establish the value of combining a more complete reference with tailored machine learning refinement for somatic variant discovery.",
+    "journal": "",
+    "doi": "10.64898/2026.12.19.774085",
+    "date": "2026-12-30",
+    "authors": "Modrego-Bravo, A., Munteanu, M., Naro, D., Supek, F.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.19.774085v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genome",
+        "sequencing",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "assembly",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 8042,
+    "collected_at": "2026-12-31T18:54:03.077512+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.64898/2026.12.19.774085"
+    ],
+    "translation": {
+      "title": {
+        "hash": "dc1c92517c0584075aedd4527fb9c749efef1266c9ef217abbf88c147d17a9fa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T19:22:16.026329+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0be45ed0550838a7310e3990cb194d2520edc11d42a89de564bfb98cb026c501",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T19:22:16.026329+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "T2Tを考慮した体細胞変異コールによるがんゲノムの再検討",
+    "abstract_ja": "より完全なヒトリファレンスゲノムが得られれば、既存のがんシーケンシングデータで見逃された体細胞変異を明らかにできる可能性があるが、確立されたコールおよびフィルターをこのリファレンスに適用するには、検証と再較正が必要となる。我々は、標準的な一塩基変異（SNV）、インデル、および構造変異（SV）の体細胞コールをテロメア間（T2T）CHM13アセンブリに適応させ、がん細胞株におけるコールをロングリードで支持された変異とベンチマークした。T2T体細胞SNVおよびインデルに対するランダムフォレストによる精緻化と、T2T SVに対する決定木による精緻化により、ベンチマークで支持されたコールの識別精度が大幅に向上した。GRCh38のワークフローと比較して、T2T適応パイプラインは、T2T固有の配列およびアセンブリ間で共有される配列の両方において、十分に支持された追加の変異を検出した。100例以上の肺がん、卵巣がん、および子宮がんのWGSに適用したところ、T2Tプライベートの体細胞変異コールは、追加のコーディングSNVおよびインデルの約2～10%を占めることが一般的であった。リファレンス固有のコールには、がんドライバー遺伝子に影響を与える小さな変異や構造変化が含まれていた。我々は、SNV、インデル、および構造変異のコールのためのT2T適応版StrelkaおよびMantaワークフローを提供し、追加のシーケンシングを行うことなく、アーカイブされたショートリードがんゲノムの再解析を可能にする。これらの結果は、体細胞変異の発見において、より完全なリファレンスと個別の機械学習による精緻化を組み合わせることの有用性を実証するものである。"
   }
 ]
