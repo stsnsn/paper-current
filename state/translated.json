@@ -454674,5 +454674,305 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "<i>Plasmodium</i>属の検出におけるmiLab MAL AI駆動型自動デジタル顕微鏡システムと標準顕微鏡の診断性能の比較",
     "abstract_ja": "薄塗片および厚塗片を用いたマラリア原虫（Plasmodium spp.）の顕微鏡的検出は、依然としてマラリア診断のゴールドスタンダードであるが、その性能は染色品質と顕微鏡医の熟練度に大きく依存する。近年、人工知能（AI）ベースの技術により、マラリア診断における検査室の性能が向上している。本研究では、薄塗片を用いてマラリア原虫を検出するために設計されたAI支援顕微鏡システムであるmiLab MAL（Noul, Inc.、大韓民国）の性能を評価することを目的とした。6か月間にわたり、マラリアが疑われる患者または治療後のフォローアップを受けている患者から採取した162検体の血液サンプルを、従来の診断法を用いて前向きに解析し、miLab MALの結果と比較した。従来の手法では陽性検体が83検体、陰性検体が79検体と同定されたのに対し、miLab MALでは陽性検体が76検体、陰性検体が86検体と同定された。ループ媒介等温増幅法（LAMP）および／または厚塗片と比較して、miLab MALは感度90.4%、特異度98.7%、コーエンのカッパ値0.89を示した。薄塗片顕微鏡法単独と比較した場合、感度は97.4%に上昇し、特異度は97.7%、カッパ値は0.95であった。種同定に関しては、11例のP. falciparumが種レベルで正しく同定されず、2例のP. ovaleと1例のP. malariaeがmiLab MALによってP. vivaxと誤同定された。全体として、miLab MALは寄生虫血症を過小評価する傾向があった。フランスにおけるmiLab MALのこの初の評価は、マラリア原虫検出において有望な性能を示しているが、種の判別および寄生虫血症の定量化には改善が必要である。さらなる最適化により、この手法は資源が限られた環境や高負荷環境におけるマラリア診断の有用なツールとなる可能性がある。重要性人工知能（AI）支援顕微鏡法は、特に顕微鏡技術の専門知識が限られている検査室において、マラリア診断の一貫性と精度を向上させる有望なアプローチである。本研究では、臨床検体におけるマラリア原虫の迅速検出および同定のために開発されたAI支援デジタル顕微鏡システムであるmiLab MALの性能を評価した。本システムはマラリア原虫検出において高い感度と特異度を示し、日常的な検査室環境における診断支援ツールとしての潜在的な有用性が示唆された。しかし、種レベルの同定および寄生虫の定量化において限界が認められた。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/aac.00160-26",
+    "title": "Dual-stage inhibition of <i>Plasmodium falciparum</i> by a <i>Skeletocutis</i>-derived fungal metabolite targeting pyruvate kinase II.",
+    "abstract": "Plasmodium falciparum resistance to current first-line treatments is threatening at-risk populations and underscores the urgent need for novel therapeutic targets and drugs. P. falciparum pyruvate kinases I and II are two essential enzymes with distinct roles and subcellular localizations within the parasite. PfPyrKI is cytosolic, while PfPyrKII is found in the apicoplast, a specific organelle of Apicomplexa, where it is required for the production of (d)NTPs essential for apicoplast maintenance. We identify skeletocutin E, a basidiomycete-derived metabolite, as a specific inhibitor of PfPyrKII. Skeletocutin E inhibits in vitro the activity of PfPyrKII with an IC50 of 0.52 ± 0.08 µM through a mixed inhibition mechanism and does not affect the activities of three human pyruvate kinases. Structure-activity relationship analyses using synthetic skeletocutin E analogs allowed us to identify the molecular determinants of this inhibition. Furthermore, determination of the quaternary structure of PfPyrKII by mass photometry showed that skeletocutin E does not alter the distribution of the complexes, indicating that it does not interact at the subunit interfaces. We addressed the expression of PfPyrKII in liver stages and confirmed its apicoplast localization. Importantly, skeletocutin E inhibits P. falciparum growth in both blood and liver stages, with IC₅₀ values of 3.56 ± 0.50 µM in red blood cells and 3.70 ± 0.74 µM in primary human hepatocytes. Together, these findings establish PfPyrKII as a druggable antimalarial target and identify skeletocutin E as a promising lead compound for the rational development of dual-stage antimalarial therapies.",
+    "journal": "Antimicrobial Agents and Chemotherapy",
+    "doi": "10.1128/aac.00160-26",
+    "date": "2026-10-20",
+    "authors": "Hervé L, Amanzougaghene N, Amand S, Achache S, Blaud M, Coppée R, Fourati Z, Franetich J-F, Goor Q, Houzé S, Lohezic M, Patat M, Sarrasin V, Toure S, Zelie E, Soulard V, Mann S, Merckx A.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42900023",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13825999",
+    "pmid": "42900023",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8019,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1128/aac.00160-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "14f69a65c6403c47aab5c24c994aa4abd082e3973f0b79c8d92892e44a3a03ee",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:35:07.117091+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1c8a3c35f53f30ddeaeb8ccc4b6713e194357aebec43dfd28ffe30024419c31a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:35:07.117091+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ピルビン酸キナーゼIIを標的とする<i>Skeletocutis</i>由来真菌代謝物による<i>Plasmodium falciparum</i>の二段階阻害",
+    "abstract_ja": "熱帯熱マラリア原虫（P. falciparum）の現行の第一選択治療薬に対する耐性は、リスク集団を脅かしており、新規治療標的および薬剤の緊急の必要性を浮き彫りにしている。P. falciparumのピルビン酸キナーゼIおよびIIは、寄生虫内でそれぞれ異なる役割と細胞内局在を持つ2つの必須酵素である。PfPyrKIは細胞質に存在し、一方でPfPyrKIIはアピコンプレックス門の特異的な細胞小器官であるアピコプラストに存在し、そこではアピコプラストの維持に不可欠な(d)NTPの産生に必要である。我々は、担子菌類由来の代謝物であるスケレトクチンEを、PfPyrKIIの特異的阻害剤として同定した。スケレトクチンEは、混合阻害機構を介してin vitroでPfPyrKIIの活性をIC50 0.52 ± 0.08 µMで阻害し、ヒトの3種類のピルビン酸キナーゼの活性には影響を及ぼさない。合成スケレトクチンEアナログを用いた構造活性相関解析により、この阻害の分子決定因子を同定することができた。さらに、質量光度法によるPfPyrKIIの四次構造決定により、スケレトクチンEは複合体の分布を変化させないことが示され、サブユニット界面では相互作用しないことが明らかになった。我々は、肝ステージにおけるPfPyrKIIの発現を検討し、そのアピコプラスト局在を確認した。重要な点として、スケレトクチンEは血液および肝ステージの両方でP. falciparumの増殖を阻害し、IC₅₀値は赤血球で3.56 ± 0.50 µM、ヒト初代肝細胞で3.70 ± 0.74 µMであった。以上の知見を総合すると、PfPyrKIIは創薬可能な抗マラリア薬標的として確立され、スケレトクチンEは二段階抗マラリア療法の合理的開発に向けた有望なリード化合物として同定された。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1946332",
+    "title": "MiGenPro: a linked data workflow for phenotype-genotype prediction of microbial traits using machine learning",
+    "abstract": "The availability of microbial genomic data and the development of machine learning methods make it possible to establish associations between genetic information and phenotypes. Here, we introduce a computational workflow for Microbial Genome Prospecting (MiGenPro) that combines phenotypic and genomic information. MiGenPro is a workflow for training machine learning models to predict microbial traits from annotated genomes. Microbial genomes were consistently annotated, and the features were stored in a semantic framework that can be queried using the SPARQL Protocol and Resource Description Framework (RDF) Query Language (SPARQL). The data were used to train machine learning models, which successfully predicted microbial traits relating to motility, Gram stain, oxygen requirement, temperature preference, and sporulation capabilities. Feature selection, oversampling and hyperparameters were tuned in a nested cross-validation, and the models were evaluated on five train-test splits grouped by species. Classification can be further explored using feature importance characterization to identify biologically relevant genomic features. MiGenPro provides an interoperable workflow to build and validate models to predict phenotypes from microbes based on their annotated genome.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1946332",
+    "date": "2026-12-31",
+    "authors": "Jasper J. Koehorst",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1946332",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genome",
+        "genomic",
+        "microbe",
+        "microbes",
+        "microbial",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 8026,
+    "collected_at": "2026-12-31T11:01:02.775473+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.3389/fmicb.2026.1946332"
+    ],
+    "translation": {
+      "title": {
+        "hash": "57e3c47473f4e7224a9e97829f85017032896e0b66e13c638f1cd2fe1af369c3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:35:07.117091+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2b49846ccc226078929f136c1061c228c47e952fa8a7af7e15acee1f45d304f7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:35:07.117091+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "MiGenPro: 機械学習を用いた微生物形質の表現型・遺伝子型予測のためのリンクドデータワークフロー",
+    "abstract_ja": "微生物ゲノムデータの利用可能性と機械学習手法の開発により、遺伝情報と表現型との関連性を確立することが可能となっている。本稿では、表現型情報とゲノム情報を組み合わせたMicrobial Genome Prospecting（MiGenPro）の計算ワークフローを紹介する。MiGenProは、アノテーション済みゲノムから微生物の形質を予測するための機械学習モデルを学習させるワークフローである。微生物ゲノムは一貫してアノテーションされており、その特徴量はSPARQLプロトコルおよびリソース記述フレームワーク（RDF）クエリ言語（SPARQL）を用いてクエリ可能なセマンティックフレームワークに格納されていた。これらのデータを用いて機械学習モデルを学習させた結果、運動性、グラム染色、酸素要求性、温度選好性、および胞子形成能に関連する微生物の形質の予測に成功した。特徴量選択、オーバーサンプリング、およびハイパーパラメータは入れ子型交差検証を用いて調整され、モデルは種ごとにグループ化された5つの訓練・テスト分割で評価された。分類については、特徴量重要度の特性評価を用いて、生物学的に関連のあるゲノム特徴量を特定することでさらに検討することが可能である。MiGenProは、アノテーション済みゲノムに基づいて微生物の表現型を予測するモデルを構築・検証するための、相互運用可能なワークフローを提供する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/iai.00239-26",
+    "title": "The role of integrins in T cell-mediated resistance to <i>Cryptosporidium parvum</i>.",
+    "abstract": "Cryptosporidium is a protozoan that infects epithelial cells of the small intestine and is a cause of diarrhea and death in immunocompromised individuals and malnourished children. Immunity to this parasite is mediated by an intestinal T cell response, which is generated in gut-associated lymphoid tissues and dependent on type 1 conventional dendritic cells (cDC1s). The initial priming of T cells is accompanied by changes in integrin expression and subsequent trafficking to the site of infection. The role of specific integrins in trafficking to the ileum during cryptosporidiosis is largely unknown. The development of a transgenic Cryptosporidium strain that expresses Major Histocompatibility Complex (MHC) Class I- and II-restricted model antigens provides the ability to track T cell responses to this parasite. Our studies in this system revealed marked changes in the integrin profile of parasite-specific T cells as they are activated and traffic to the gut, and demonstrate that cDC1s contribute to the expression of the integrins ⍺4, β7, β1, and ⍺L. Surprisingly, blockade of the canonical gut-homing integrin ⍺4β7 does not impact the ability of parasite-specific T cells to access the gut. However, blockade of integrin ⍺L decreases the parasite-specific T cell frequency at the site of infection and delays parasite control. These datasets highlight an ⍺4β7-independent mechanism of T cell trafficking to the small intestine and indicate that ⍺L is an integrin required for T cell-mediated resistance to Cryptosporidium.",
+    "journal": "Infection and Immunity",
+    "doi": "10.1128/iai.00239-26",
+    "date": "2026-11-04",
+    "authors": "Merolle M, Haskins BE, Engiles J, Hart A, Cohn IS, Howard C, O'Dea K, Banerjee E, Assenmacher C-A, Obot TI, Byerly J, Sheridan BS, Christian D, Striepen B, Hunter CA.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42980613",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13846604",
+    "pmid": "42980613",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 7989,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1128/iai.00239-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "411903930900aecf726ad9e7b5feaad853de4978aba6036d2e4ea72ab23fd2e2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:35:07.117091+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c37e4679d0ad2ea272627d08d54b65bad02ea8d468d7a92c834dd079bbed223d",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:35:07.117091+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "<i>Cryptosporidium parvum</i>に対するT細胞介在性抵抗性におけるインテグリンの役割。",
+    "abstract_ja": "クリプトスポリジウムは、小腸の上皮細胞に感染する原虫であり、免疫不全者や栄養不良児において下痢や死亡の原因となる。本寄生虫に対する免疫は、腸管関連リンパ組織で誘導され、1型従来型樹状細胞（cDC1）に依存する腸管T細胞応答によって媒介される。T細胞の初期プライミングには、インテグリン発現の変化と、それに続く感染部位への輸送が伴う。クリプトスポリジウム症における回腸への輸送における特異的インテグリンの役割は、大部分が未解明である。主要組織適合性複合体（MHC）クラスIおよびII制限モデル抗原を発現するトランスジェニッククリプトスポリジウム株の開発により、本寄生虫に対するT細胞応答を追跡することが可能となった。本系を用いた我々の研究により、寄生虫特異的T細胞が活性化され腸管へ輸送される過程でインテグリンプロファイルに顕著な変化が生じることが明らかになり、cDC1がインテグリン⍺4、β7、β1、および⍺Lの発現に寄与していることが示された。驚くべきことに、正準な腸管誘導性インテグリン⍺4β7を遮断しても、寄生虫特異的T細胞の腸管到達能に影響は見られなかった。しかし、インテグリン⍺Lを遮断すると、感染部位における寄生虫特異的T細胞の頻度が低下し、寄生虫の制御が遅れる。これらのデータセットは、小腸へのT細胞輸送における⍺4β7非依存的な機序を浮き彫りにし、⍺Lがクリプトスポリジウムに対するT細胞介在性抵抗性に必須のインテグリンであることを示している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article",
+      "research support, n.i.h., extramural"
+    ],
+    "id": "10.1038/s41467-026-79213-1",
+    "title": "Cryo-EM reveals conserved baseplate-architecture and distinct accessory-protein assemblies in mycobacteriophages Claus, Corndog and Mysterious.",
+    "abstract": "Mycobacteriophages, viruses infecting mycobacteria, hold therapeutic promise against antibiotic-resistant mycobacterial infections. Although thousands of mycobacteriophages have been isolated, high-resolution baseplate structures have been reported for only two, highlighting a gap in understanding phage-host interactions. Most mycobacteriophages are siphophages with four structural components: capsid, connector, non-contractile tail, and baseplate. The baseplate plays a critical role in host recognition, adsorption, and genome delivery. Here, we present atomic-resolution cryo-EM baseplate structures of three mycobacteriophages, Claus, Corndog, and Mysterious. These exhibit distinct inverted crown-, barrel-, and cage-like architectures, respectively, yet share a conserved architecture with a 6:6:3 stoichiometry of homohexameric tail tube proteins (TTPs), distal tail proteins (DTPs), and homotrimeric baseplate hub proteins (BHPs). The baseplate core is formed by DTPs and BHPs, with terminal TTPs making direct proximal contacts with DTPs and contributing to overall structure. While the central core is conserved, the exterior domains diverge across the phages. Surrounding the conserved cores are diverse baseplate accessory proteins (BAPs), including upper baseplate proteins (BppUs), central fiber proteins (CFPs), and others, which assemble into distinct peripheral architectures and give rise to two baseplate-opening mechanisms. These structures reveal a conserved baseplate core complex diversified by BAPs, a feature potentially shared across mycobacteriophage siphophage families.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79213-1",
+    "date": "2026-11-10",
+    "authors": "Tewary SK, Wang CH, Lin MC, Shen MC, Tsai LA, Maharana J, Perez RJ, Mou CE, Hatfull GF, Lowary TL, Ho MC.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43223918",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13893754",
+    "pmid": "43223918",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "phage",
+        "phages",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8021,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1038/s41467-026-79213-1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "163a5e9e78b8f713c1316dbab16dafbebb74a46a7cf73b74f5315dd289189855",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:35:07.117091+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b5184a176a70ba4a5b19b0470f5ae2b1f99e621daf5c195eb627f7f7abc4e8d1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:35:07.117091+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "クライオ電子顕微鏡法により、マイコバクテリオファージのClaus、Corndog、およびMysteriousにおいて、保存されたベースプレート構造と特徴的な補助タンパク質アセンブリが明らかになった。",
+    "abstract_ja": "マイコバクテリアに感染するウイルスであるマイコバクテリオファージは、抗生物質耐性マイコバクテリア感染症に対する治療上の有望性を有している。数千種類のマイコバクテリオファージが単離されてきたが、高分解能のベースプレート構造が報告されているのはわずか2種類に留まっており、ファージと宿主の相互作用に関する理解に空白があることが浮き彫りになっている。ほとんどのマイコバクテリオファージは、カプシド、コネクタ、非収縮性テール、およびベースプレートという4つの構造成分からなるシフォファージである。ベースプレートは、宿主認識、吸着、およびゲノム伝達において重要な役割を果たす。本報では、3種類のマイコバクテリオファージ（Claus、Corndog、およびMysterious）の原子分解能クライオ電子顕微鏡によるベースプレート構造を提示する。これらは、それぞれ異なる逆冠型、樽型、およびケージ型の構造を示すが、ホモヘキサマー型テールチューブタンパク質（TTP）、遠位テールタンパク質（DTP）、およびホモ三量体ベースプレートハブタンパク質（BHP）の6:6:3の化学量論比を持つ保存された構造を共有している。ベースプレートコアはDTPとBHPによって形成され、末端のTTPがDTPと直接近接接触することで全体の構造に寄与している。中心コアは保存されているが、外側ドメインはファージ間で異なっている。保存されたコアの周囲には、上部ベースプレートタンパク質（BppU）、中心繊維タンパク質（CFP）などの多様なベースプレート補助タンパク質（BAP）が存在し、これらが個別の周辺構造へと組み上がることで、2つのベースプレート開口機構が形成される。これらの構造は、BAPによって多様化した保存的なベースプレートコア複合体を明らかにしており、この特徴はマイコバクテリオファージのシフォファージファミリー間で共有されている可能性がある。"
   }
 ]
