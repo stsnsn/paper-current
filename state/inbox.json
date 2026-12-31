@@ -688399,5 +688399,615 @@
     "related_dois": [
       "10.1038/s41467-026-79213-1"
     ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2003428",
+    "title": "Limited gut microbiota alterations following a dual-channel communication-based behavioral intervention in hypertensive patients: a controlled prospective study with within-patient sampling",
+    "abstract": "BackgroundThe gut microbiota has been implicated in hypertension, and communication-based behavioral interventions such as motivational interviewing lower blood pressure, but their effect on the gut microbiota is unknown. We characterized gut microbial diversity, community structure, taxonomic composition, and predicted functional potential in hypertensive patients before and after a 12-week dual-channel communication-based behavioral intervention, compared with hypertensive patients receiving usual care.MethodsWe analyzed 177 fecal samples from patients with a clinical diagnosis of hypertension: 113 from the intervention group (56 before and 57 after the intervention, obtained from 58 unique participants, 53 of whom contributed a matched Pre–Post pair) and 64 from patients receiving usual community care (Control). The V3–V4 region of the 16S rRNA gene was sequenced on the Illumina NovaSeq 6,000 platform. Alpha and beta diversity, differential abundance (LEfSe, Kruskal–Wallis, and Wilcoxon tests), and predicted function (PICRUSt2) were assessed, with intervention-related comparisons performed as paired analyses.ResultsNo alpha diversity index changed between the Pre and Post samples (paired Wilcoxon signed-rank test, all FDR-adjusted p ≥ 0.705), community composition did not differ by timepoint (paired PERMANOVA R2 = 0.005, p = 0.968), and no genus differed after FDR correction. Compared with the Control group, the intervention group had lower richness and phylogenetic diversity at both timepoints (observed species, Chao1, ACE, and Faith’s PD; FDR-adjusted p = 0.0013 to 0.0029 before and 0.016 to 0.023 after the intervention; rank-biserial r − 0.28 to −0.40), a difference already present at baseline. Nineteen genera differed among the three groups after correction, 18 of them most abundant in the Control group; Alloprevotella was the only genus enriched in the Post group (LEfSe FDR = 0.0003), whereas Muribaculaceae, the Eubacterium xylanophilum group, and Desulfovibrio were enriched in the Control group. One predicted pathway, chloroalkane and chloroalkene degradation, survived correction (Control-enriched, FDR = 0.0026).ConclusionA 12-week communication-based behavioral intervention was not associated with measurable change in gut microbial diversity, community structure, or genus-level composition; the between-group differences in richness and phylogenetic diversity pre-dated the intervention and were not modified by it. Behavioral interventions alone may therefore produce only subtle microbial effects, supporting combined behavioral and dietary approaches.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2003428",
+    "date": "2026-12-31",
+    "authors": "Bo Bian",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2003428",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16s rrna",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 8022,
+    "collected_at": "2026-12-31T11:01:02.775473+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.3389/fmicb.2026.2003428"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2085789",
+    "title": "Editorial: Dynamics of the human skin microbiota",
+    "abstract": "",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2085789",
+    "date": "2026-12-31",
+    "authors": "Enea Gino Di Domenico",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2085789",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 8023,
+    "collected_at": "2026-12-31T11:01:02.775473+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.3389/fmicb.2026.2085789"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1953119",
+    "title": "Functional constraints and mobile genetic elements jointly shape the evolutionary success of ermA, ermB, and ermC across diverse bacterial hosts",
+    "abstract": "IntroductionErythromycin ribosome methylase (erm) genes are among the most prevalent determinants of resistance to macrolide, lincosamide, and streptogramin B (MLSB) antibiotics. Although the molecular basis of Erm-mediated resistance is well established, the evolutionary processes driving the diversification, persistence, and dissemination of major erm determinants remain poorly understood. This study aimed to investigate molecular evolution, structural constraints, and horizontal transfer potential of ermA, ermB, and ermC.MethodsA total of 270 ermA, 3.077 ermB, and 257 ermC coding sequences from diverse bacterial hosts in GenBank were analyzed. For these genes, we assessed nucleotide substitutions, genetic diversity, neutrality and selection patterns (using dN-dS, Tajima’s D, Fu and Li’s tests, FUBAR, MEME, and aBSREL), linkage disequilibrium, conserved functional domains, and the structural effects of amino acid substitutions in the encoded proteins. Genetic recombination, as well as allelic diversity and distribution of ermA, ermB, and ermC across plasmids, insertion sequences, and transposons were also evaluated.ResultsAll three genes exhibited a strong transition bias, particularly G: C → A: T substitutions, alongside distinct patterns of nucleotide and haplotype diversity. Strong purifying selection predominated across all genes, preserving key functional domains, whereas only a limited number of sites showed evidence of positive selection. Most adaptive amino acid substitutions had minimal predicted effects on the stability of proteins encoded by most common ermB alleles. Notably, ErmB displayed the broadest host range and greatest mobility through diverse plasmids and transposons, including the Tn916/Tn1545 family, facilitating extensive intergeneric transfer. In contrast, ermA exhibited intermediate population structuring with a dominant mobile allele, whereas ermC remained largely confined to staphylococci and was primarily associated with small plasmids and insertion sequences.ConclusionThe evolutionary success of the targeted erm genes is driven largely by mobile genetic element-mediated horizontal transfer operating under strong functional constraints. Purifying selection maintains essential methyltransferase functions, while limited adaptive diversification, most evident in ermB, supports persistence of these genes across diverse bacterial hosts. Collectively, these findings provide a comprehensive framework for understanding the long-term maintenance and global spread of ermA, ermB, and ermC across natural bacterial populations.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1953119",
+    "date": "2026-12-31",
+    "authors": "Mamuka Kotetishvili",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1953119",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 8024,
+    "collected_at": "2026-12-31T11:01:02.775473+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.3389/fmicb.2026.1953119"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2002505",
+    "title": "Rapid detection of influenza A (H1N1) via an improved one-pot RT-RPA-Cas13a assay",
+    "abstract": "IntroductionInfluenza A (H1N1) remains a persistent public health threat, highlighting the need for rapid, sensitive and user-friendly diagnostic tools suitable for resource-limited settings.MethodsHere, we developed an improved one-pot reverse transcription recombinase polymerase amplification (RT-RPA)-CRISPR-associated protein 13a (Cas13a) assay for H1N1 detection. The assay uses an antisense-targeting CRISPR RNA (crRNA) that recognizes the T7-transcribed antisense RNA rather than the input viral RNA, thereby preventing Cas13a-mediated cleavage of the input template before reverse transcription. An AGAAG sequence inserted downstream of the T7 promoter enhances T7 transcription and accelerates reaction kinetics. The original assay, the improved assay and real-time quantitative polymerase chain reaction (RT-qPCR) were evaluated for analytical sensitivity at 1–1000 copies/reaction, and the improved assay was further tested in 92 clinical samples (34 RT-qPCR-confirmed H1N1-positive and 58 negative).ResultsThe improved assay reached the threshold 2.2–3.7 min earlier than the original assay at 25–100 copies/reaction and lowered the 95% limit of detection (LoD95) from 30.9 to 17.8 copies/reaction within a 30-min incubation, with concordant results between real-time fluorescence and visual readouts. It showed no cross-reactivity with other influenza A subtypes (H3N2, H5N1, H7N9), influenza B virus, or common human respiratory viruses (human adenovirus, respiratory syncytial virus, human parainfluenza virus and human rhinovirus). In 92 clinical samples, visual readout showed 100% sensitivity and 100% specificity relative to RT-qPCR.DiscussionRequiring only a metal heater and a blue-light source, the improved assay is well suited to point-of-care H1N1 testing in resource-limited settings.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2002505",
+    "date": "2026-12-31",
+    "authors": "Zhaohui Sun",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2002505",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "method",
+        "protein",
+        "resource",
+        "tool",
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 8025,
+    "collected_at": "2026-12-31T11:01:02.775473+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.3389/fmicb.2026.2002505"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.1946332",
+    "title": "MiGenPro: a linked data workflow for phenotype-genotype prediction of microbial traits using machine learning",
+    "abstract": "The availability of microbial genomic data and the development of machine learning methods make it possible to establish associations between genetic information and phenotypes. Here, we introduce a computational workflow for Microbial Genome Prospecting (MiGenPro) that combines phenotypic and genomic information. MiGenPro is a workflow for training machine learning models to predict microbial traits from annotated genomes. Microbial genomes were consistently annotated, and the features were stored in a semantic framework that can be queried using the SPARQL Protocol and Resource Description Framework (RDF) Query Language (SPARQL). The data were used to train machine learning models, which successfully predicted microbial traits relating to motility, Gram stain, oxygen requirement, temperature preference, and sporulation capabilities. Feature selection, oversampling and hyperparameters were tuned in a nested cross-validation, and the models were evaluated on five train-test splits grouped by species. Classification can be further explored using feature importance characterization to identify biologically relevant genomic features. MiGenPro provides an interoperable workflow to build and validate models to predict phenotypes from microbes based on their annotated genome.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1946332",
+    "date": "2026-12-31",
+    "authors": "Jasper J. Koehorst",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1946332",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genome",
+        "genomic",
+        "microbe",
+        "microbes",
+        "microbial",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 8026,
+    "collected_at": "2026-12-31T11:01:02.775473+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.3389/fmicb.2026.1946332"
+    ]
+  },
+  {
+    "id": "10.3389/fmicb.2026.2022248",
+    "title": "From PFAS-contaminated environments to bacterial cells: physiological state shapes fluorotelomer alcohol and perfluorohexanesulfonate sensitivity",
+    "abstract": "Per- and polyfluoroalkyl substances (PFAS) have attracted growing attention due to their widespread contamination and potential risks to human and environmental health. Few studies have investigated the toxic effects of these compounds on microbial cells. In this study, bacterial communities in PFAS-contaminated environmental matrices (soil, groundwater and spent granular activated carbon) collected from a disused industrial site were analyzed by metabarcoding to assess their composition, and bacterial isolates were obtained to further investigate their tolerance to PFAS. The results showed that Alcaligenaceae and Pseudomonadaceae were the most abundant families in contaminated soil, while Gallionellaceae and Sphingomonadaceae were the dominant families in spent granular activated carbon and groundwater, respectively. Twenty-four bacterial isolates were obtained through enrichment cultures with two fluorotelomer alcohols (8:2FTOH and 6:2FTOH) and perfluorohexanesulfonate (PFHxS) as the sole added carbon and energy source. The toxic effects of PFAS on the bacterial isolates – that belonged mainly to the genera Achromobacter and Pseudomonas – were then assessed. The objective was to assess the effects of different functional groups (PFHxS vs. 6:2FTOH) and chain-length (6:2FTOH vs. 8:2FTOH) on the bacterial isolates. Toxicity tests revealed that bacterial cells exhibited different levels of sensitivity to PFAS depending on whether cells were actively growing or in resting phase. Transmission electron microscopy revealed membrane damage, fluorescence microscopy showed oxidative stress in sensitive strains, whereas zeta potential analyses indicated a shift toward a more negative cell surface charge in tolerant strains. Overall, this study expands current knowledge of bacterial communities inhabiting highly PFAS-contaminated environments and provides new insights into the toxic effects of these compounds on bacterial cells.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2022248",
+    "date": "2026-12-31",
+    "authors": "Silvia Lampis",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2022248",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 8027,
+    "collected_at": "2026-12-31T11:01:02.775473+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.3389/fmicb.2026.2022248"
+    ]
+  },
+  {
+    "id": "10.1111/1462-2920.70534",
+    "title": "Gene Expression in Rhizobium leguminosarum From Rhizosphere to Mature Nitrogen‐Fixing Bacteroids",
+    "abstract": "The soil‐dwelling bacterium Rhizobium leguminosarum bv. viciae 3841 forms a nitrogen‐fixing symbiosis with peas, forming terminally differentiated bacteroids housed in root nodules. We examined gene expression using RNA‐seq at four distinct stages: unattached root‐influenced bacteria, rhizoplane‐attached bacteria, rhizoplane‐colonising bacteria and mature bacteroids. By following changes in gene expression, it is clear that transition from free‐living bacteria to mature nitrogen‐fixing bacteroids involves adaptation to a variety of environmental challenges and different growth‐stage requirements.\n\nABSTRACT\nThe soil‐dwelling bacterium Rhizobium leguminosarum bv. viciae 3841 forms a nitrogen‐fixing symbiosis with peas, forming terminally differentiated bacteroids housed in root nodules. Transition to mature nitrogen‐fixing bacteroids requires adaptation to a variety of challenges. We examined gene expression at four distinct stages: unattached root‐influenced bacteria, rhizoplane‐attached bacteria, rhizoplane‐colonising bacteria and mature bacteroids. New methodology for bacterial RNA purification from plant material had the inadvertent effect of reducing oxygen tension. In rapidly growing free‐living bacteria this results in significant differential expression of oxygen‐regulated genes. Induction of Nod factor synthesis was observed only in root‐influenced unattached bacteria. Rhizoplane‐attached and ‐colonising bacteria show downregulation of motility and chemotaxis genes. Induction of solute uptake systems reflects environment and growth stage, with unattached bacteria, relying solely on soluble small molecules for survival, having the largest number and variety of transporters induced. The carbohydrates sucrose and dextrin/glucose are metabolised by attached bacteria, with ribose having a bigger role in colonisation. Dealing with osmotic and other stresses is apparent at each stage. The transcriptome of bacteroids is most distinct, with upregulation of nitrogen fixation genes for symbiosis. The large overlap with oxygen‐regulated genes and those upregulated in bacteroids is not unexpected as nodules are a low‐oxygen environment.\n\nThe soil-dwelling bacterium Rhizobium leguminosarum bv. viciae 3841 forms a nitrogen-fixing symbiosis with peas, forming terminally differentiated bacteroids housed in root nodules. We examined gene expression using RNA-seq at four distinct stages: unattached root-influenced bacteria, rhizoplane-attached bacteria, rhizoplane-colonising bacteria and mature bacteroids. By following changes in gene expression, it is clear that transition from free-living bacteria to mature nitrogen-fixing bacteroids involves adaptation to a variety of environmental challenges and different growth-stage requirements.\n\nABSTRACT\nThe soil-dwelling bacterium Rhizobium leguminosarum bv. viciae 3841 forms a nitrogen-fixing symbiosis with peas, forming terminally differentiated bacteroids housed in root nodules. Transition to mature nitrogen-fixing bacteroids requires adaptation to a variety of challenges. We examined gene expression at four distinct stages: unattached root-influenced bacteria, rhizoplane-attached bacteria, rhizoplane-colonising bacteria and mature bacteroids. New methodology for bacterial RNA purification from plant material had the inadvertent effect of reducing oxygen tension. In rapidly growing free-living bacteria this results in significant differential expression of oxygen-regulated genes. Induction of Nod factor synthesis was observed only in root-influenced unattached bacteria. Rhizoplane-attached and -colonising bacteria show downregulation of motility and chemotaxis genes. Induction of solute uptake systems reflects environment and growth stage, with unattached bacteria, relying solely on soluble small molecules for survival, having the largest number and variety of transporters induced. The carbohydrates sucrose and dextrin/glucose are metabolised by attached bacteria, with ribose having a bigger role in colonisation. Dealing with osmotic and other stresses is apparent at each stage. The transcriptome of bacteroids is most distinct, with upregulation of nitrogen fixation genes for symbiosis. The large overlap with oxygen-regulated genes and those upregulated in bacteroids is not unexpected as nodules are a low-oxygen environment.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70534",
+    "date": "2026-12-31",
+    "authors": "Clare R. Cocker, \nJavier Pardo‐Diaz, \nBeatriz Jorrin, \nIsidro Abreu Sanchez, \nRaphael Ledermann, \nAlison K. East, \nPhilip S. Poole",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70534?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacterium"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 8028,
+    "collected_at": "2026-12-31T11:01:02.775473+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1111/1462-2920.70534"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.30.777554",
+    "title": "Detection of influenza A virus subtype H3N2 in a swine herd in Great Britain for the first time in almost three decades",
+    "abstract": "Influenza A viruses circulating in pigs contribute to porcine respiratory disease and present opportunities for interspecies transmission at the human-swine interface. Swine-adapted H3N2 influenza A virus has not been detected in pigs in Great Britain (GB) since 1997, although human seasonal influenza viruses are periodically introduced into swine populations globally through reverse-zoonotic transmission. In 2026, influenza A virus was detected in a breeding-to-weaning pig herd in northern England following reports of respiratory disease. Samples were collected through the UK Government-funded passive surveillance programme for swine influenza. Molecular subtyping and whole-genome sequencing identified the co-circulation of H3N2 and enzootic H1N2 (1B.1.1.1) viruses. Phylogenetic analysis demonstrated that the H3 haemagglutinin and N2 neuraminidase were closely related to human seasonal viruses (HA clade 2b, subclade G.2; NA clade A.2.2.2), which had been reported in humans during 2022. All six internal gene segments were derived from the A(H1N1)pdm09 lineage and clustered with contemporary influenza A viruses circulating in GB pigs. This genomic constellation is consistent with human-to-swine transmission of a seasonal H3N2 virus, followed by reassortment with enzootic swine influenza viruses. The H3N2 virus was genetically distinct from the H3N2 component of the currently licensed UK swine influenza vaccine. The timing and location of the reassortment event, duration of circulation in pigs and extent of onward transmission remain unresolved. The implications of the detection of this H3N2 subtype in GB pigs for the first time in three decades, are discussed in the context of antigenicity, reverse-zoonotic transmission, diversification in swine and One Health.",
+    "journal": "",
+    "doi": "10.64898/2026.12.30.777554",
+    "date": "2026-12-31",
+    "authors": "Mollett, B., Moores, A., Scott, C., Burns, C., Ramsay, A. M., van Diemen, P. M., Neal, R., Byrne, A. M., Lofts, A., Harvey, R., Lewis, N. S., Lewis, T., Banyard, A. C., James, J. C., Everett, H. E.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777554v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 8029,
+    "collected_at": "2026-12-31T11:01:02.775473+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.64898/2026.12.30.777554"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.29.777136",
+    "title": "Multi-cohort analysis of gut microbiota in patients with ischaemic stroke reveals independent associations with outcome",
+    "abstract": "Gut microbiota disruption has been associated with ischaemic stroke (IS) and functional outcome, but the reproducibility of these associations across populations and their independence from stroke risk factors remain unclear. To identify consistent microbial signatures of outcome and disentangle stroke-driven from risk-factor-driven microbiome alterations, we performed a multi-cohort meta-analysis of 13 datasets comprising 1288 16S rRNA and 428 shotgun metagenomic (MGX) profiles, using a harmonised computational workflow and machine-learning framework. Using this approach, we identified specific microbial taxa associated with IS functional outcome at 90 days, such as Eggerthella lenta, Anaerobutyricum hallii and Lachnospira eligens. These associations remained robust after adjustment for age, sex and stroke severity. However, microbiome profiles did not improve outcome prediction beyond established clinical variables. We additionally demonstrate that stroke-associated compositional changes were highly heterogeneous and overlapped with those of major risk factors, particularly ageing. Nevertheless, we show that stroke mediates the strongest impact on microbial composition amongst recorded clinical and demographic variables. Together, this work provides the most comprehensive insight into IS microbiota thus far and identifies potential microbial targets, providing a foundation for future mechanistic studies investigating the contribution of gut microbiota to stroke outcome.",
+    "journal": "",
+    "doi": "10.64898/2026.12.29.777136",
+    "date": "2026-12-30",
+    "authors": "Sorbie, A., Villatoro Gonzalez, P., Lledos, M., Castillo Gonzalez, J., Haak, B. W., Xu, K., Hammond, T. C., Houlden, A., Westendorp, W. F., van de Beek, D., Brouwer, M. C., Nederkoorn, P. J., Wiersinga, W. J., Liao, Y., Huang, L. a., Leng, X., Yin, J., Zhou, H., Lin, A.-L., Banczerowski, P., Denes, A., Hirt, L., Fernandez Cadenas, I., Benakis, C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777136v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 8030,
+    "collected_at": "2026-12-31T11:01:02.775473+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.64898/2026.12.29.777136"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.30.776127",
+    "title": "Overlooked Phytobacter populations (Enterobacteriaceae)in hospital water systems constitute dynamic reservoirs of antibiotic and metal resistance plasmids",
+    "abstract": "Hospital water systems are recognised reservoirs of opportunistic pathogens and antimicrobial resistance (AMR), yet the contribution of less-characterised Enterobacteriaceae remains poorly understood. We investigated Phytobacter population structure and plasmidome dynamics through five years of sampling (2019-2024) in a 14-room intensive care unit and additional sampling in emergency waiting rooms and the clinical microbiology laboratory, targeting sink surfaces, drains and P-traps. 687 Phytobacter isolates were recovered from 184 of 2,586 samples (7.1%). Diverse populations of P. diazotrophicus and P. ursingii coexisted and persisted despite changes in ward occupancy and clinical use. Three P. diazotrophicus pulsotypes persisted for 3-5 years across 3-7 sink systems, whereas P. ursingii showed greater temporal variation. Genomic characterisation of 66 representative isolates (33 with hybrid assemblies) revealed contrasting intralineage diversity and identified 132 plasmids, encompassing classical incompatibility groups, multireplicon configurations, and unclassified elements. Both species harboured extensive metal resistomes, including conserved copper-silver loci and diverse mercury and arsenic operons. Metal resistance modules were widespread in plasmids with and without antibiotic resistance genes. Plasmid-borne blaDHA-7 in P. diazotrophicus and blaVIM in P. ursingii occurred in platforms widely described in other Enterobacteriaceae. Longitudinal analysis revealed persistence of a multidrug- and metal-resistance plasmid scaffold within a dominant lineage despite variation in accessory regions, structurally diverse rep_2283-carrying plasmids across lineages and species, and heterogeneous plasmid repertoires among closely related isolates. These partially decoupled dynamics of bacterial lineages, plasmid platforms and accessory resistance modules highlight how overlooked Phytobacter populations may contribute to the long-term maintenance of AMR in hospital water systems.",
+    "journal": "",
+    "doi": "10.64898/2026.12.30.776127",
+    "date": "2026-12-30",
+    "authors": "Guerra-Pinto, N., Cobo-Simon, M., Lopez-Lopez, C., Serrano-Calleja, S., Fernandez-de-Bobadilla, M. D., Aracil-Gisbert, S., Baquero, F., Lanza, V. F., Coque, T. M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.776127v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbiology"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 8031,
+    "collected_at": "2026-12-31T11:01:02.775473+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.64898/2026.12.30.776127"
+    ]
+  },
+  {
+    "id": "10.64898/2026.12.30.777508",
+    "title": "Large plasmids of haloarchaea are reservoirs for antiviral defense systems",
+    "abstract": "Cellular organisms are in a continuous arms race with their viruses. Both bacteria and archaea harbor diverse antiviral defense systems to counteract viral infection. However, investigations of defense systems have been primarily focused on bacteria, in part due to the scarcity of genetically tractable archaeal virus-host systems. Here, we established a platform for studying archaeal defense systems using two haloarchaeal species, Natrinema gari J7 and Haloarcula hispanica ATCC 33960, and their viruses. We find that the large plasmid pJ7-1 of N. gari J7-2 harbors six putative defense systems and demonstrate that the plasmid-borne type V BREX and Hachiman systems display antiviral activities. Phylogenetic, sequence and structural modeling analyses suggest that the type V BREX systems are predominantly present in archaea, whereas the Hachiman system displays distinct features compared to the bacterial counterparts. Analysis of the available archaeal genomes and mobilomes further revealed that many putative archaeal defense systems are enriched in large plasmids, especially in haloarchaea, suggesting that large plasmids are reservoirs of antiviral defense systems in archaea. Overall, our study paves the way for the identification and in-depth mechanistic investigation of archaeal defense systems in haloarchaea.",
+    "journal": "",
+    "doi": "10.64898/2026.12.30.777508",
+    "date": "2026-12-30",
+    "authors": "Wang, Y., Li, S., Wang, Q., Chen, J., Xiang, J., An, K., Lan, Z., Krupovic, M., Wu, F., Chen, X., Du, S.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777508v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "archaeal",
+        "bacteria",
+        "bacterial",
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 8032,
+    "collected_at": "2026-12-31T11:01:02.775473+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.64898/2026.12.30.777508"
+    ]
   }
 ]
