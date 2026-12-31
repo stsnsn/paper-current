@@ -322549,15 +322549,15 @@
   {
     "id": "10.1101/gr.281873.126",
     "title": "Engineering genome instability at repetitive elements reveals distinct roles for balanced rearrangements and ploidy in adaptation of a human fungal pathogen",
-    "abstract": "Genome plasticity is a ubiquitous feature of eukaryotic life, yet how different forms of genome variation contribute to biological adaptation remains poorly understood. Fungal pathogens exploit genome instability for adapting rapidly to stress. In the human fungal pathogen Candida albicans, structural variation frequently arises at repetitive DNA elements and generates balanced chromosomal rearrangements, loss of heterozygosity and aneuploidy. Because these genome alterations often coexist in clinical isolates, their individual contributions to adaptation remain difficult to resolve. Here, we describe Repetitive Element-Directed Cas9 (RED-Cas9), a genome engineering approach that introduces targeted double-strand breaks at two major C. albicans repeat families. By generating multiple classes of structural variation within the same genetic background, RED-Cas9 enables the direct comparison of their biological consequences, avoiding the confounding effects of unrelated genetic variation present in clinical isolates. We show that balanced rearrangements, which rearrange chromosomes without altering gene dosage, produced minimal transcriptional changes and no large-effect phenotypes. In contrast, ploidy variation triggered widespread gene dosage-linked transcriptional reprogramming and distinct phenotypic outcomes, including fluconazole resistance, impaired filamentation, and reduced virulence. These findings establish RED-Cas9 as a platform to dissect the functional consequences of distinct classes of structural variation and demonstrate that balanced chromosomal rearrangements and chromosome copy-number changes make fundamentally different contributions to genome plasticity and adaptation in a human fungal pathogen.",
+    "abstract": "Genome plasticity is a ubiquitous feature of eukaryotic life, yet how different forms of genome variation contribute to biological adaptation remains poorly understood. Fungal pathogens exploit genome instability for adapting rapidly to stress. In the human fungal pathogen Candida albicans, structural variation frequently arises at repetitive DNA elements and generates balanced chromosomal rearrangements, loss of heterozygosity, and copy number variation. Because these genome alterations often coexist in clinical isolates, their individual contributions to adaptation remain difficult to resolve. Here, we describe repetitive element–directed Cas9 (RED-Cas9), a genome engineering approach that introduces targeted double-strand breaks at two major C. albicans repeat families. By generating multiple classes of structural variation within the same genetic background, RED-Cas9 enables the direct comparison of their biological consequences, avoiding the confounding effects of unrelated genetic variation present in clinical isolates. We show that balanced rearrangements, which rearrange chromosomes without altering gene dosage, produced minimal transcriptional changes and no large-effect phenotypes. In contrast, copy number variation triggered widespread gene dosage–linked transcriptional reprogramming and distinct phenotypic outcomes, including reduced fluconazole sensitivity, impaired filamentation, and reduced virulence. These findings establish RED-Cas9 as a platform to dissect the functional consequences of distinct classes of structural variation and demonstrate that balanced chromosomal rearrangements and chromosome copy number changes make fundamentally different contributions to genome plasticity and adaptation in a human fungal pathogen.",
     "journal": "Genome Research",
     "doi": "10.1101/gr.281873.126",
-    "date": "2026-11-24",
-    "authors": "Matt Shaw1",
+    "date": "2026-12-28",
+    "authors": "Matthew Shaw1",
     "tags": [
       "微生物ゲノミクス"
     ],
-    "source_url": "https://genome.cshlp.org/content/early/2026/11/24/gr281873126",
+    "source_url": "https://genome.cshlp.org/content/early/2026/12/28/gr281873126",
     "abstract_source": "rss",
     "preprint": false,
     "topic_filter": {
@@ -322607,15 +322607,15 @@
         "format": "pfml3-ja-v1"
       },
       "abstract": {
-        "hash": "1eeab540cd87318c31fe11a1d10069e6f160cdf451cf63174bbca5be88b15b8d",
+        "hash": "db472ac5953f7072db4d29e7d64ad9561b9c254d3d8d6406904631246a087f40",
         "model": "plamo-3-translate-2b",
-        "date": "2026-11-27T12:46:48.369602+00:00",
+        "date": "2026-12-31T19:15:52.595216+00:00",
         "format": "pfml3-ja-v1"
       }
     },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "反復配列におけるゲノム不安定性の解析により、ヒト真菌病原体の適応におけるバランスの取れた再編成と倍数性の明確な役割が明らかになった。",
-    "abstract_ja": "ゲノム可塑性は真核生物の普遍的な特徴であるが、ゲノム変異の異なる形態が生物学的適応にどのように寄与しているかについては、依然として十分に解明されていない。真菌病原体は、ストレスに迅速に適応するためにゲノム不安定性を利用する。ヒト真菌病原体であるCandida albicansでは、反復DNAエレメントにおいて構造変異が頻繁に生じ、均衡型染色体再編成、ヘテロ接合性の喪失、および異数性が引き起こされる。これらのゲノム改変は臨床分離株においてしばしば共存するため、適応に対する個々の寄与を明らかにすることは依然として困難である。本研究では、C. albicansの2つの主要な反復ファミリーに標的型二本鎖切断を導入するゲノム工学的手法である反復エレメント指向型Cas9（RED-Cas9）について述べる。同一の遺伝的背景内で複数クラスの構造変異を作製することで、RED-Cas9はそれらの生物学的帰結の直接的な比較を可能にし、臨床分離株に見られる無関係な遺伝的変異による交絡効果を回避する。我々は、遺伝子量を変化させずに染色体を再編成する均衡型再編成が、最小限の転写変化しか引き起こさず、大きな影響を及ぼす表現型も示さないことを明らかにした。対照的に、倍数性変異は、広範な遺伝子量依存的な転写リプログラミングと、フルコナゾール耐性、フィラメント形成障害、および病原性の低下を含む異なる表現型の結果を誘発した。これらの知見は、RED-Cas9を異なるクラスの構造変異の機能的帰結を解析するためのプラットフォームとして確立するものであり、均衡型染色体再編成と染色体コピー数の変化が、ヒト真菌病原体におけるゲノム可塑性と適応に対して根本的に異なる寄与をしていることを実証している。"
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "abstract_ja": "ゲノム可塑性は真核生物の普遍的な特徴であるが、ゲノム変異の異なる形態が生物学的適応にどのように寄与しているかについては、依然として十分に解明されていない。真菌病原体は、ストレスに迅速に適応するためにゲノム不安定性を利用する。ヒト真菌病原体であるCandida albicansでは、反復DNAエレメントにおいて構造変異が頻繁に生じ、均衡型染色体再編成、ヘテロ接合性の喪失、およびコピー数変異が引き起こされる。これらのゲノム変化は臨床分離株においてしばしば共存するため、適応に対する個々の寄与を明らかにすることは依然として困難である。本研究では、C. albicansの2つの主要な反復ファミリーに標的型二本鎖切断を導入するゲノム工学的アプローチである、反復エレメント指向型Cas9（RED-Cas9）について述べる。同一の遺伝的背景内で複数クラスの構造変異を作製することで、RED-Cas9はそれらの生物学的帰結の直接的な比較を可能にし、臨床分離株に見られる無関係な遺伝的変異による交絡効果を回避する。我々は、遺伝子量を変化させずに染色体を再編成する均衡型再編成が、最小限の転写変化しか引き起こさず、大きな影響を及ぼす表現型も示さないことを明らかにした。対照的に、コピー数変異は、広範な遺伝子量関連の転写リプログラミングと、フルコナゾール感受性の低下、フィラメント形成の障害、および病原性の低下を含む異なる表現型の結果を誘発した。これらの知見は、RED-Cas9を異なるクラスの構造変異の機能的帰結を解析するためのプラットフォームとして確立するものであり、また、均衡型染色体再編成と染色体コピー数の変化が、ヒト真菌病原体におけるゲノム可塑性と適応に対して根本的に異なる寄与をしていることを実証するものである。"
   },
   {
     "id": "10.1111/1462-2920.70473",
@@ -454954,5 +454954,230 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ハロアーキアの大型プラスミドは抗ウイルス防御システムのリザーバーである",
     "abstract_ja": "細胞生物は、自らのウイルスと絶え間ない軍拡競争を繰り広げている。細菌と古細菌はともに、ウイルス感染に対抗するための多様な抗ウイルス防御系を有している。しかし、防御系の研究は主に細菌を対象としてきた。これは、遺伝学的に解析可能な古細菌のウイルス-宿主系が乏しいことが一因である。本研究では、2種のハロアーキア（Haloarchaea）であるNatrinema gari J7およびHaloarcula hispanica ATCC 33960とそのウイルスを用いて、古細菌の防御系を研究するためのプラットフォームを構築した。その結果、N. gari J7-2の大型プラスミドpJ7-1が6つの推定防御系を保有していることを見出し、プラスミド担持型のタイプV BREX系およびHachiman系が抗ウイルス活性を示すことを実証した。系統解析、配列解析、および構造モデリング解析の結果、タイプV BREX系は主に古細菌に認められる一方、Hachiman系は細菌の対応系とは異なる特徴を示すことが示唆された。利用可能な古細菌のゲノムおよびモジュロームの解析により、多くの推定古細菌防御系が大型プラスミド、特にハロアーキアにおいて豊富に存在することが明らかになり、大型プラスミドが古細菌における抗ウイルス防御系のリザーバーであることが示唆された。総じて、本研究はハロアーキアにおける古細菌防御系の同定および詳細な機構的解析への道を開くものである。"
+  },
+  {
+    "id": "10.64898/2026.12.30.777533",
+    "title": "Seed mycobiota assembly in common bean is shaped by generation-specific environmental context rather than host genotype or drought",
+    "abstract": "Seeds serve as both the endpoint of parental microbiota assembly and as a primary inoculum of the progeny. However, the processes driving the seed mycobiota assembly and its transgenerational stability as a whole remain poorly known. We explored this in Phaseolus vulgaris using a full factorial experimental design including two watering treatments and two genotypes and over two generations. We tested whether, H1) seed fungal communities were influenced by genotypes and environmental conditions, H2) a core fraction was stable across generations and, H3) the seed mycobiota primarily originate from the phyllosphere (leaves/stems) due to physical tissue connectivity and proximity rather than root/rhizosphere pools. We found that the bean seed mycobiota was marginally affected by genotype and drought while they were strongly modified between generations. Although displaying clear generation signatures, it was dominated by 4 ASVs accounting on average for 44% of the reads. Abundant seed ASVs were detected across all plant compartments (rhizosphere, roots, stems and leaves) and could not be formally sourced but stems harbored the most seed-similar mycobiota. The generation-specific sensitivity of seed mycobiota assembly to environmental context, rather than host genotype or drought, adds critical nuance to our understanding of microbial inheritance and its ecological role.",
+    "journal": "",
+    "doi": "10.64898/2026.12.30.777533",
+    "date": "2026-12-31",
+    "authors": "Lafont Rapnouil, T., Shade, A., Marolleau, B., Fouille, A., Boureau, T., BARRET, M., Simonin, M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777533v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "fungal",
+        "gene",
+        "microbial",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assembly"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 8033,
+    "collected_at": "2026-12-31T18:54:03.077512+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.64898/2026.12.30.777533"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3695576e09d9b3cbc5fc0dcb2796235a5f9870ab617ba74c685f09b158b2e0c5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T19:15:52.595216+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "75f9e61d8967c883511da39c7898d450fad74900d8570140cff762f67d56818f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T19:15:52.595216+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "インゲンマメにおける種子菌叢の形成は、宿主の遺伝子型や干ばつではなく、世代固有の環境条件によって規定される。",
+    "abstract_ja": "種子は、親微生物叢の構築における終着点であると同時に、後代の主要な接種源としても機能する。しかし、種子菌叢の構築およびそれ全体の世代間安定性を駆動するプロセスについては、依然として十分に解明されていない。我々は、2種類の灌水処理と2つの遺伝子型を用い、2世代にわたる全要因実験デザインにより、Phaseolus vulgarisにおいてこの点を検討した。具体的には、H1) 種子の真菌群集が遺伝子型や環境条件の影響を受けるか、H2) コア分画が世代間で安定しているか、および H3) 種子菌叢が根や根圏プールではなく、物理的な組織連通性と近接性により、主に葉圏（葉／茎）に由来するかを検証した。その結果、マメ科種子の菌叢は遺伝子型や干ばつによる影響をわずかに受ける一方、世代間では強く変化することが明らかになった。明確な世代特性を示したものの、リードの平均44%を占める4つのASVが支配的であった。豊富な種子ASVはすべての植物構成要素（根圏、根、茎、葉）で検出され、正式な由来の特定はできなかったが、茎において種子に類似した菌叢が最も多く認められた。宿主の遺伝子型や干ばつではなく、環境コンテキストに対する種子菌叢構築の世代特異的な感受性は、微生物の遺伝とその生態学的役割に関する我々の理解に、極めて重要なニュアンスを加えるものである。"
+  },
+  {
+    "id": "10.64898/2026.12.30.777468",
+    "title": "Gene-family variation at a predicted integron in Stutzerimonas balearica recovered from a mangrove-derived microalgal culture",
+    "abstract": "Aims. To determine how the choice of comparator regions affects estimates of gene-family variation at a predicted integron in Stutzerimonas balearica. Methods and Results. We recovered a 4.18-Mb metagenome-assembled genome from the non-axenic microalgal culture CCAH0201 from the Can Gio Mangrove Forest. A screen for rare protein families identified H001, a region containing a predicted integron. Within genome pairs, we matched accessory regions for length and coding-sequence count. Relative to 13 highly variable regions, the mean difference in Jaccard residual was +0.094 across 121 pairs drawn from 17 genomes and 13 BioProjects (genome-level 95% bootstrap interval -0.028 to 0.210). H001 exceeded the most dissimilar comparator in 9 of 153 pairs (5.9%). In the same 61 matched pairs, the difference was +0.213 against the 13 variable regions and +0.477 against 44 broadly selected regions. Across all 64 pairs matched to the broader set, it was +0.480. Two eligible reselections based on protein-family rarity yielded positive contrasts. Exploratory external comparisons differed in sign. None of 79 public assemblies yielded an independent panel meeting the prespecified criteria. Conclusions. In the same genome pairs, the estimated contrast was smaller against highly variable regions. Too few candidate cassette families were shared to assess cassette order.",
+    "journal": "",
+    "doi": "10.64898/2026.12.30.777468",
+    "date": "2026-12-31",
+    "authors": "Nguyen, T.-L., Nguyen-Ho, T.-T., Nguyen, T.-N., Tran, H.-D.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777468v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenome",
+        "microalgal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 8034,
+    "collected_at": "2026-12-31T18:54:03.077512+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.64898/2026.12.30.777468"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7e93b2512e51476be4f5238b9e5b59504f4f6a528894174b555148ff95fb9b5f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T19:15:52.595216+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "17a3a1f230f3941754c2761223b3b9593459ff0595d4280d7eeb1b77a353b9b4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T19:15:52.595216+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "マングローブ由来の微細藻類培養物から回収されたStutzerimonas balearicaの予測インテグロンにおける遺伝子ファミリー変異",
+    "abstract_ja": "目的。Stutzerimonas balearicaにおける予測インテグロンでの遺伝子ファミリー変異の推定値に、比較領域の選択がどのように影響するかを明らかにすること。方法および結果。Can Gioマングローブ林の非軸性微細藻類培養物CCAH0201から、4.18 Mbのメタゲノムアセンブルゲノムを回収した。希少タンパク質ファミリーのスクリーニングにより、予測インテグロンを含む領域H001を同定した。ゲノムペア内において、補助領域の長さおよびコーディング配列数を照合した。変動性の高い13領域と比較して、17のゲノムおよび13のBioProjectから抽出した121ペアにおけるJaccard残差の平均差は+0.094であった（ゲノムレベルの95%ブートストラップ区間：-0.028～0.210）。H001は、153ペア中9ペア（5.9%）において、最も非類似な比較領域を上回った。同一の61ペアの照合において、変動性の高い13領域に対する差は+0.213、広範に選択された44領域に対する差は+0.477であった。より広範なセットに照合した全64ペアでは、+0.480であった。タンパク質ファミリーの希少性に基づく2回の適格な再選択により、正のコントラストが得られた。探索的な外部比較では、符号が異なっていた。79の公開アセンブリのいずれにおいても、事前に規定した基準を満たす独立したパネルは得られなかった。結論。同一のゲノムペアにおいて、推定コントラストは変動性の高い領域に対してより小さかった。カセット順序を評価するための共通候補カセットファミリーが少なすぎた。"
+  },
+  {
+    "id": "10.64898/2026.12.30.776175",
+    "title": "Geology-driven regionalization of the deep virosphere across the Andean Southern Volcanic Zone",
+    "abstract": "Viruses in deeply-sourced hydrothermal systems shape microbial population dynamics and biogeochemical cycling through host lysis and auxiliary metabolic genes (AMGs). However, whether large-scale subduction-zone tectonics govern the spatial organization and metabolic potential of the deep virosphere, most of this information still remains largely unexplored. Here, we report data from 18 unamplified metagenomes from 12 deeply-sourced hydrothermal manifestations across the Andean Southern Volcanic Zone (ASVZ). These Volcanic Arc data are compared to the geochemically distinct Forearc, which has been the focus of previous studies. We recovered 302 high-confidence viral operational taxonomic units (vOTUs, [≥]5 kb), the vast majority representing unclassified \"viral dark matter\" and characterized viral community composition, genomic architectures, metabolic potential, and virus-host interaction networks. Viral community structure partitioned between the Volcanic Arc and Forearc (PERMANOVA R2 = 0.172, p = 0.001), mirroring the geology-driven regionalization of their microbial hosts. This geology-driven regionalization extended to viral genomic architecture with significantly higher GC content in the volcanic Arc (median = 52.46%) and larger genome sizes in the Forearc (median = 48.95 kb and 25.46 kb in the Arc). In contrast, community-level AMG functional profiles remained conserved across tectonic domains, anchored by a shared core of nucleotide biosynthesis (nrdA/nrdB) and phosphate acquisition (phoH) genes carried by distinct, domain-specific viral lineages. Consensus network analyses linked ASVZ viruses to 25 high-quality host metagenome-assembled genomes (MAGs), identifying key chemolithoautotrophic primary producers. Most notably the thermoacidophilic archaeal order Sulfolobales (genus Stygiolobus) and bacterial Thiomicrospirales appeared as major targets of viral infection, with metagenome-derived virus-to-host ratios generally below 1.0 across both regions, though significantly higher in the Volcanic Arc than in the Forearc.. Together, these findings demonstrate that regional and geochemical gradients structure the ecology, genomic traits, and host interactions of the deep virosphere while preserving a core auxiliary metabolic repertoire across convergent-margin hydrothermal systems.",
+    "journal": "",
+    "doi": "10.64898/2026.12.30.776175",
+    "date": "2026-12-31",
+    "authors": "Tapia Zuniga, J. N., Giovannelli, D. N., H. Barry, P., J de Moor, M., Blamey, J., Lloyd, K. G., Jessen, G. L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.776175v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "archaeal",
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenome",
+        "metagenomes",
+        "microbial",
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 8035,
+    "collected_at": "2026-12-31T18:54:03.077512+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.64898/2026.12.30.776175"
+    ],
+    "translation": {
+      "title": {
+        "hash": "4583ac5d3d6eddea30a68040235a44c59e6c07d13a0be26c7fc03ba6a0955e34",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T19:15:52.595216+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c111a2a6b3516a36a21f9377e2e99e13bae06ea617b145f31b014bb3519f2e5a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T19:15:52.595216+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "アンデス南部火山帯における地質学的要因による深部ウイルス圏の地域区分",
+    "abstract_ja": "深部起源の熱水系におけるウイルスは、宿主の溶解および補助代謝遺伝子（AMGs）を介して、微生物集団の動態と生物地球化学的循環を形作っている。しかし、大規模な沈み込み帯テクトニクスが深部ウイルス圏の空間的組織化や代謝ポテンシャルを支配しているか否かについては、その情報の大部分が依然としてほとんど解明されていない。本研究では、アンデス南部火山帯（ASVZ）全域の12箇所の深部起源熱水地形から得られた、増幅処理を施していない18個のメタゲノムのデータを報告する。これらの火山弧のデータは、先行研究の焦点となってきた、地球化学的に異なる前弧（Forearc）と比較された。我々は、302個の高信頼度ウイルス運用分類単位（vOTUs, [≥]5 kb）を回収し、その大部分は未分類の「ウイルス暗黒物質」であり、ウイルス群集の組成、ゲノム構造、代謝ポテンシャル、およびウイルス・宿主相互作用ネットワークを特性評価した。ウイルス群集構造は火山弧と前弧の間で分かれており（PERMANOVA R2 = 0.172, p = 0.001）、これは微生物宿主の地質学的要因による地域化を反映している。この地質学的要因による地域化はウイルスのゲノム構造にも及び、火山弧ではGC含有量が有意に高く（中央値 = 52.46%）、前弧ではゲノムサイズがより大きかった（中央値 = 火山弧で48.95 kb、前弧で25.46 kb）。対照的に、群集レベルのAMG機能プロファイルはテクトニクス領域間で保存されており、これは異なる領域特異的なウイルス系統が保持する、ヌクレオチド生合成（nrdA/nrdB）およびリン酸獲得（phoH）遺伝子の共通コアに支えられていた。コンセンサスネットワーク解析により、ASVZのウイルスはメタゲノムから構築された25個の高品質な宿主メタゲノムアセンブリゲノム（MAGs）に関連付けられ、主要な化学合成独立栄養一次生産者が同定された。特に、好熱好酸性古細菌目のSulfolobales（Stygiolobus属）および細菌のThiomicrospiralesがウイルス感染の主要な標的であると考えられ、メタゲノム由来のウイルス・宿主比は両領域で概ね1.0未満であったが、火山弧では前弧よりも有意に高かった。以上の知見を総合すると、地域的および地球化学的な勾配が深部ウイルス圏の生態、ゲノム特性、および宿主相互作用を構造化する一方で、収束縁熱水系全体にわたって中核となる補助代謝レパートリーが維持されていることが示される。"
   }
 ]
