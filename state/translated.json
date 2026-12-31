@@ -454974,5 +454974,303 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "クライオ電子顕微鏡法により、マイコバクテリオファージのClaus、Corndog、およびMysteriousにおいて、保存されたベースプレート構造と特徴的な補助タンパク質アセンブリが明らかになった。",
     "abstract_ja": "マイコバクテリアに感染するウイルスであるマイコバクテリオファージは、抗生物質耐性マイコバクテリア感染症に対する治療上の有望性を有している。数千種類のマイコバクテリオファージが単離されてきたが、高分解能のベースプレート構造が報告されているのはわずか2種類に留まっており、ファージと宿主の相互作用に関する理解に空白があることが浮き彫りになっている。ほとんどのマイコバクテリオファージは、カプシド、コネクタ、非収縮性テール、およびベースプレートという4つの構造成分からなるシフォファージである。ベースプレートは、宿主認識、吸着、およびゲノム伝達において重要な役割を果たす。本報では、3種類のマイコバクテリオファージ（Claus、Corndog、およびMysterious）の原子分解能クライオ電子顕微鏡によるベースプレート構造を提示する。これらは、それぞれ異なる逆冠型、樽型、およびケージ型の構造を示すが、ホモヘキサマー型テールチューブタンパク質（TTP）、遠位テールタンパク質（DTP）、およびホモ三量体ベースプレートハブタンパク質（BHP）の6:6:3の化学量論比を持つ保存された構造を共有している。ベースプレートコアはDTPとBHPによって形成され、末端のTTPがDTPと直接近接接触することで全体の構造に寄与している。中心コアは保存されているが、外側ドメインはファージ間で異なっている。保存されたコアの周囲には、上部ベースプレートタンパク質（BppU）、中心繊維タンパク質（CFP）などの多様なベースプレート補助タンパク質（BAP）が存在し、これらが個別の周辺構造へと組み上がることで、2つのベースプレート開口機構が形成される。これらの構造は、BAPによって多様化した保存的なベースプレートコア複合体を明らかにしており、この特徴はマイコバクテリオファージのシフォファージファミリー間で共有されている可能性がある。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2022248",
+    "title": "From PFAS-contaminated environments to bacterial cells: physiological state shapes fluorotelomer alcohol and perfluorohexanesulfonate sensitivity",
+    "abstract": "Per- and polyfluoroalkyl substances (PFAS) have attracted growing attention due to their widespread contamination and potential risks to human and environmental health. Few studies have investigated the toxic effects of these compounds on microbial cells. In this study, bacterial communities in PFAS-contaminated environmental matrices (soil, groundwater and spent granular activated carbon) collected from a disused industrial site were analyzed by metabarcoding to assess their composition, and bacterial isolates were obtained to further investigate their tolerance to PFAS. The results showed that Alcaligenaceae and Pseudomonadaceae were the most abundant families in contaminated soil, while Gallionellaceae and Sphingomonadaceae were the dominant families in spent granular activated carbon and groundwater, respectively. Twenty-four bacterial isolates were obtained through enrichment cultures with two fluorotelomer alcohols (8:2FTOH and 6:2FTOH) and perfluorohexanesulfonate (PFHxS) as the sole added carbon and energy source. The toxic effects of PFAS on the bacterial isolates – that belonged mainly to the genera Achromobacter and Pseudomonas – were then assessed. The objective was to assess the effects of different functional groups (PFHxS vs. 6:2FTOH) and chain-length (6:2FTOH vs. 8:2FTOH) on the bacterial isolates. Toxicity tests revealed that bacterial cells exhibited different levels of sensitivity to PFAS depending on whether cells were actively growing or in resting phase. Transmission electron microscopy revealed membrane damage, fluorescence microscopy showed oxidative stress in sensitive strains, whereas zeta potential analyses indicated a shift toward a more negative cell surface charge in tolerant strains. Overall, this study expands current knowledge of bacterial communities inhabiting highly PFAS-contaminated environments and provides new insights into the toxic effects of these compounds on bacterial cells.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2022248",
+    "date": "2026-12-31",
+    "authors": "Silvia Lampis",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2022248",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Pseudomonas",
+        "bacteria",
+        "bacterial",
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 8027,
+    "collected_at": "2026-12-31T11:01:02.775473+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.3389/fmicb.2026.2022248"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1371cd071a4ce66ae46f5e3a52c6cad0cee2edf095b87e4d84db47a130d96a6e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:38:20.291554+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8d789a54308311536a0a574e2219f3f691ff4269446af3e59c80a88d706c7c74",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:38:20.291554+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "PFAS汚染環境から細菌細胞まで：生理的状態がフルオロテロマーアルコールおよびペルフルオロヘキサンスルホネートに対する感受性を規定する",
+    "abstract_ja": "ペルフルオロアルキル化合物およびポリフルオロアルキル化合物（PFAS）は、広範な汚染とヒトおよび環境の健康に対する潜在的なリスクから、ますます注目を集めている。これらの化合物が微生物細胞に及ぼす毒性影響を調査した研究は少ない。本研究では、廃工業跡地から採取したPFAS汚染環境マトリックス（土壌、地下水、および使用済み粒状活性炭）中の細菌群集をメタバーコーディングにより解析して組成を評価し、PFAS耐性をさらに調査するために細菌分離株を得た。その結果、汚染土壌ではAlcaligenaceae属とPseudomonadaceae属が最も豊富に存在し、使用済み粒状活性炭ではGallionellaceae属が、地下水ではSphingomonadaceae属がそれぞれ優占的であることが判明した。2種類のフルオロテロマーアルコール（8:2FTOHおよび6:2FTOH）と、唯一の炭素源およびエネルギー源としてペルフルオロヘキサンスルホナート（PFHxS）を用いた濃縮培養により、24株の細菌分離株を得た。次いで、主にAchromobacter属およびPseudomonas属に属するこれらの細菌分離株に対するPFASの毒性影響を評価した。その目的は、異なる官能基（PFHxS vs. 6:2FTOH）および鎖長（6:2FTOH vs. 8:2FTOH）が細菌分離株に及ぼす影響を評価することであった。毒性試験の結果、細菌細胞は、活発に増殖しているか、あるいは静止期にあるかによって、PFASに対する感受性レベルが異なることが明らかになった。透過型電子顕微鏡観察では膜損傷が認められ、蛍光顕微鏡観察では感受性株に酸化ストレスが認められた一方、ゼータ電位解析では、耐性株において細胞表面電荷がより負の値へとシフトしていることが示された。総じて、本研究はPFAS高度に汚染された環境に生息する細菌群集に関する現在の知見を拡充し、これらの化合物が細菌細胞に及ぼす毒性影響について新たな知見を提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/nar/gkag1398",
+    "title": "eTRex reveals oncogenic transcriptional regulatory programs across human cancers.",
+    "abstract": "Transcriptional regulators (TRs) are essential proteins that regulate gene transcription, and their dysregulation defines the oncogenic transcriptional regulatory programs that drive tumor-specific gene expression. Existing pan-cancer resources summarize these programs by aggregating signals across individual datasets, potentially obscuring context-specific regulatory features underlying cancer heterogeneity. By developing a variational Bayesian hierarchical model named eTRex (epigenomics-based Transcriptional Regulator explorer) and applying it to 4819 cancer-related ATAC-seq datasets derived from cell-line models across 19 cancer types, we constructed a pan-cancer atlas of functional TR profiles that preserve the context-specific features of each dataset and support the prioritization of candidate TR-cancer associations. Across cancers, eTRex identified broadly shared regulatory systems involving AP-1 factors, SWI/SNF chromatin remodelers, and CTCF/cohesin-associated chromatin architecture, while also recovering context-specific programs that distinguish cancer types, cell lineages, and molecular subtypes. These included established cancer-associated and pioneer regulators, as well as understudied TRs representing candidates for further investigation. We further evaluated the biological relevance of eTRex-identified TRs using independent CRISPR/Cas9 screening, somatic mutation, and transcriptomic datasets. Collectively, eTRex and the pan-cancer atlas provide a scalable, biologically interpretable framework and resource for investigating shared and context-specific transcriptional regulatory programs across human cancers, freely accessible through an interactive web portal.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1398",
+    "date": "2026-11-01",
+    "authors": "Lu Z, Yang Y, Gao F, Lal JC, Castoe TA, Lal D, Xu L, Wang X.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43256956",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43256956",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7830,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1093/nar/gkag1398"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f31f89fbd226f6bbfc55be8b42eac94ac996b95173b783b5b289d7f286cf13d1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:38:20.291554+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0858bb452c24e9fa19a90811c36dfa7796679f46b671229efde1d43361fe1976",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:38:20.291554+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "eTRexは、ヒトがんにおける発がん性転写調節プログラムを明らかにする。",
+    "abstract_ja": "転写調節因子（TR）は遺伝子転写を調節する必須タンパク質であり、その調節異常は、腫瘍特異的な遺伝子発現を駆動する発がん性転写調節プログラムを規定する。既存の汎がんリソースは、個々のデータセットにわたるシグナルを集約することでこれらのプログラムをまとめており、がんの不均一性の根底にあるコンテキスト特異的な調節特性を覆い隠してしまう可能性がある。我々は、eTRex（エピゲノミクスに基づく転写調節因子エクスプローラー）と名付けた変分ベイズ階層モデルを開発し、19種類のがん種にわたる細胞株モデル由来の4,819件のがん関連ATAC-seqデータセットに適用することで、各データセットのコンテキスト特異的な特徴を保持し、候補となるTR-がん関連の優先順位付けを支援する、機能的TRプロファイルの汎がんアトラスを構築した。がん種間において、eTRexはAP-1因子、SWI/SNFクロマチンリモデル因子、およびCTCF/コヒーシン関連クロマチン構造が関与する広範に共通する調節系を同定すると同時に、がん種、細胞系譜、および分子サブタイプを区別するコンテキスト特異的なプログラムも抽出した。これらには、確立されたがん関連調節因子や先駆的調節因子に加え、さらなる調査の候補となる研究不十分なTRが含まれていた。さらに、独立したCRISPR/Cas9スクリーニング、体細胞変異、およびトランスクリプトームデータセットを用いて、eTRexが同定したTRの生物学的関連性を評価した。総じて、eTRexおよび汎がんアトラスは、ヒトがんにおける共通およびコンテキスト特異的な転写調節プログラムを調査するための、スケーラブルで生物学的に解釈可能なフレームワークおよびリソースを、インタラクティブなウェブポータルを通じて自由に利用可能にするものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/nar/gkag1412",
+    "title": "A novel sRNA MarS promotes meropenem adaptive resistance and virulence in Acinetobacter baumannii.",
+    "abstract": "Carbapenem-resistant Acinetobacter baumannii is a critical-priority pathogen owing to its extensive drug resistance and limited therapeutic options. However, the molecular mechanisms governing the transition from carbapenem susceptibility to resistance remain poorly understood. Small RNAs (sRNAs) enable rapid bacterial adaptation to environmental stresses by modulating gene expression. Here, we annotated 145 sRNAs in A. baumannii AB5116 through computational prediction and integration of previously reported sRNAs from strains ATCC 17978 and AB5075. Among these, we identified MarS as an Hfq-dependent sRNA downregulated by subinhibitory concentrations of meropenem (MEM), thereby contributing to MEM adaptive resistance. RNA antisense purification (RAP) mapped the MarS interactome, identifying Ata as a target. MarS represses Ata expression post-transcriptionally by recognizing a specific motif within its 5'-untranslated region (5'-UTR). Consequently, MEM-induced downregulation of MarS alleviates this inhibition, resulting in increased Ata expression and enhanced MEM adaptation and virulence in A. baumannii. Mechanistically, MEM exposure suppresses the EnvZ/OmpR two-component system, thereby attenuating its transactivation of the MarS promoter, suggesting that EnvZ/OmpR may sense membrane-associated MEM stress and transduce the signal intracellularly. This work elucidates a novel EnvZ/OmpR-MarS-Ata regulatory circuit governing MEM adaptation and virulence in A. baumannii and provides mechanistic insight into the post-transcriptional regulation underlying evolutionary resistance.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1412",
+    "date": "2026-11-01",
+    "authors": "Zhang S, Yu R, Zhang J, Xue Y, Song B, Liu X, Liu S, Yao H, Chen X, Cheng S, Xue L, Han B, Wen Y, Chen Y, Yang E, Xun M, Chao Y, Han L.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43256957",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43256957",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 7832,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1093/nar/gkag1412"
+    ],
+    "translation": {
+      "title": {
+        "hash": "481199d911948e58d48c56bf9f5ec2bd344717f87de3cb98f5a6e14680fa6dc1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:38:20.291554+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "394f085885aededcf6371f14d8809962ebc08d36f7d99e80587b42a974802115",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:38:20.291554+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "新規sRNA MarSは、Acinetobacter baumanniiにおけるメロペネム適応耐性および病原性を促進する。",
+    "abstract_ja": "カルバペネム耐性Acinetobacter baumanniiは、広範な薬剤耐性と限られた治療選択肢を有するため、最優先の病原体である。しかし、カルバペネム感受性から耐性への移行を制御する分子機構については、依然として十分に解明されていない。小分子RNA（sRNA）は、遺伝子発現を調節することで、細菌が環境ストレスに迅速に適応することを可能にする。本研究では、計算予測およびATCC 17978株およびAB5075株から既報のsRNAを統合することにより、A. baumannii AB5116株における145種類のsRNAをアノテーションした。このうち、MarSを、メロペネム（MEM）の亜阻害濃度によって発現が低下するHfq依存性sRNAとして同定し、これがMEM適応耐性に寄与していることを明らかにした。RNAアンチセンス精製（RAP）によりMarSの相互作用マップを作製し、Ataを標的として同定した。MarSは、その5'-非翻訳領域（5'-UTR）内の特定のモチーフを認識することで、転写後的にAtaの発現を抑制する。その結果、MEM誘導性のMarS発現低下がこの抑制を緩和し、Ataの発現増加ならびにA. baumanniiにおけるMEM適応および病原性の増強をもたらす。機構的には、MEMへの曝露がEnvZ/OmpR二成分系を抑制し、それによってMarSプロモーターのトランス活性化を減弱させる。このことは、EnvZ/OmpRが膜関連のMEMストレスを感知し、そのシグナルを細胞内で伝達している可能性を示唆している。本研究は、A. baumanniiにおけるMEM適応および病原性を制御する新規のEnvZ/OmpR-MarS-Ata調節回路を解明し、進化的耐性の基盤となる転写後調節に関する機序的な知見を提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/nar/gkag1413",
+    "title": "Yeast replisome autonomously traverses G-quadruplexes on lagging-strand template by extra Okazaki fragment synthesis.",
+    "abstract": "G-quadruplexes (G4s), stable secondary structures formed in guanine-rich DNA, impede replication and threaten genomic stability. While the CMG helicase resolves G4s on leading-strand template, it ignores those on lagging-strand template in eukaryotes, leaving their traversal mechanism unknown. Here, we map DNA polymerase δ (Pol δ) distribution and Okazaki fragment (OKF) dynamics across G4s on lagging-strand template to elucidate this process in yeast (S. cerevisiae). We found that replisome-G4 encounters stall Pol δ progression and OKF extension, inducing extra RNA priming to fire multiple OKF syntheses toward the G4 for G4 traversal. OKFs that traverse G4s originate from the extra priming region, where G4-intercepted OKFs are followed by longer OKFs, causally linking extra priming to G4 traversal. These signatures strengthen with G-tract length, confirming their G4 dependence. Together, we uncover a previously unrecognized helicase-independent pathway for lagging-strand replication to traverse G4s through sequential events of Pol δ-G4 confrontation, extra priming, and iterative synthesis of OKFs toward the barriers. Due to its helicase-independence, this mechanism may broadly resolve other secondary-structure impediments during lagging-strand replication, with implications for genome metabolism and therapeutics.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1413",
+    "date": "2026-11-01",
+    "authors": "Tan Z.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43256959",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43256959",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7834,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1093/nar/gkag1413"
+    ],
+    "translation": {
+      "title": {
+        "hash": "39c0890cd7a591e37c55283ef4d9f90350a9c011cd0fe6c164169441c9012ce8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:38:20.291554+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6623351c475023bffd46773fdfd90adb0634247d052f209a81fe3736c8d681e3",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:38:20.291554+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "酵母レプリソームは、追加の岡崎フラグメント合成により、ラギングストランド鋳型上のG四重鎖を自律的に横断する。",
+    "abstract_ja": "グアニンリッチDNAに形成される安定な二次構造であるG-四重鎖（G4）は、複製を妨げ、ゲノム安定性を脅かす。CMGヘリカーゼは、リーディング鎖テンプレート上のG4を解消するが、真核生物ではラギング鎖テンプレート上のG4を無視するため、その通過機構は不明なままである。本研究では、酵母（S. cerevisiae）におけるこのプロセスを解明するため、ラギング鎖テンプレート上のG4におけるDNAポリメラーゼδ（Pol δ）の分布と岡崎フラグメント（OKF）の動態をマッピングした。その結果、レプリソーム-G4の遭遇がPol δの進行とOKFの伸長を停滞させ、追加のRNAプライミングを誘導することで、G4通過に向けて複数のOKF合成をG4方向へ開始させることが分かった。G4を通過するOKFは追加プライミング領域に由来し、そこではG4によって捕捉されたOKFに続いてより長いOKFが形成され、追加プライミングとG4通過が因果的に結びついている。これらのシグネチャーはG-トラクト長とともに強まり、G4依存性が確認された。以上により、Pol δ-G4の遭遇、追加プライミング、および障壁方向へのOKFの反復合成という一連の事象を通じてG4を通過する、従来認識されていなかったラギング鎖複製のヘリカーゼ非依存的経路を明らかにした。この機構はヘリカーゼ非依存的であるため、ラギング鎖複製における他の二次構造による障害も広範に解消する可能性があり、ゲノム代謝や治療への示唆を与える。"
   }
 ]
