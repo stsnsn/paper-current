@@ -454086,5 +454086,302 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "TREM2は、<i>Cryptococcus neoformans</i>に対する単球由来マクロファージ応答を誘導する。",
     "abstract_ja": "Cryptococcus neoformansは、肺への侵入後に肺および中枢神経系の感染症を引き起こす可能性のある日和見真菌である。我々は以前、アダプタータンパク質DAP12を介したシグナル伝達が、単球由来マクロファージの抗真菌応答を抑制し、C. neoformans感染後のマウスの生存率を悪化させることを明らかにした。しかし、クリプトコッカス症においてDAP12シグナル伝達が開始される分子機構については、いまだ十分に解明されていない。本研究では、骨髄系細胞2（TREM2）に発現するトリガー受容体を、C. neoformans感染に応答してマウスの単球および肺間質マクロファージで誘導されるDAP12関連受容体として同定した。TREM2はその後、単球由来マクロファージによる真菌の取り込みおよびM1極性化を抑制する。in vitro結合アッセイを用いた結果、マウスおよびヒトのTREM2はいずれもC. neoformansに直接結合可能であり、クリプトコッカス細胞壁抗原β-1,6-グルカンの欠如がこれらの相互作用を阻害することが判明した。総じて、我々の知見は、TREM2-DAP12経路がマクロファージの活性化および真菌細胞の貪食を妨げることで、クリプトコッカス感染に対する宿主免疫応答において重要な抑制的役割を果たしていることを示唆している。また、TREM2がC. neoformansの直接的な真菌感知に関与する受容体であることも明らかにした。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "brief-report",
+      "journal article"
+    ],
+    "id": "10.1128/aac.00905-26",
+    "title": "Activity of oral β-lactams, tebipenem and ceftibuten, combined with novel oral β-lactamase inhibitors against broad-spectrum β-lactamase-producing <i>Escherichia coli</i>.",
+    "abstract": "Oral ceftibuten and tebipenem, alone or combined with avibactam, ledaborbactam, or xeruborbactam, were evaluated against recombinant Escherichia coli producing 57 acquired β-lactamases. Tebipenem showed greater intrinsic activity than ceftibuten against extended-spectrum β-lactamase (ESBL) and AmpC producers. Whereas avibactam and ledaborbactam remained inactive against metallo-β-lactamases, xeruborbactam restored activity against most class B producers. Tebipenem-xeruborbactam demonstrated the broadest inhibitory spectrum and the lowest MIC values overall. This combination may represent a promising oral option for complicated urinary tract infections.",
+    "journal": "Antimicrobial Agents and Chemotherapy",
+    "doi": "10.1128/aac.00905-26",
+    "date": "2026-10-21",
+    "authors": "Le Terrier C, Aubonney E, Nordmann P, Poirel L.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42905399",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13826006",
+    "pmid": "42905399",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8016,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1128/aac.00905-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "dd06e434855fbc1f7aa24543a85736d83d7ace95f463ddcfb40937b3d0ba959b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:27:26.740914+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0efb8b0943e54f7d122896e3f28ed8de61579607639d239b4e02fdd4f7272bf7",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:27:26.740914+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "広域β-ラクタマーゼ産生<i>Escherichia coli</i>に対する経口β-ラクタム系薬剤テビペネムおよびセフチブテンと、新規経口β-ラクタマーゼ阻害剤の併用効果",
+    "abstract_ja": "経口セフチブテンおよびテビペネムを単独、あるいはアビバクタム、レダボルバクタム、またはゼルボルバクタムと併用し、57種類の獲得性β-ラクタマーゼを産生する組換え大腸菌に対して評価を行った。テビペネムは、広域β-ラクタマーゼ（ESBL）およびAmpC産生菌に対して、セフチブテンよりも高い固有活性を示した。アビバクタムおよびレダボルバクタムはメタロβ-ラクタマーゼに対して不活性であった一方、ゼルボルバクタムはほとんどのクラスB産生菌に対して活性を回復させた。テビペネム・ゼルボルバクタムは、全体として最も広い阻害スペクトルと最も低いMIC値を示した。この併用療法は、複雑性尿路感染症に対する有望な経口治療選択肢となり得る。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.1953119",
+    "title": "Functional constraints and mobile genetic elements jointly shape the evolutionary success of ermA, ermB, and ermC across diverse bacterial hosts",
+    "abstract": "IntroductionErythromycin ribosome methylase (erm) genes are among the most prevalent determinants of resistance to macrolide, lincosamide, and streptogramin B (MLSB) antibiotics. Although the molecular basis of Erm-mediated resistance is well established, the evolutionary processes driving the diversification, persistence, and dissemination of major erm determinants remain poorly understood. This study aimed to investigate molecular evolution, structural constraints, and horizontal transfer potential of ermA, ermB, and ermC.MethodsA total of 270 ermA, 3.077 ermB, and 257 ermC coding sequences from diverse bacterial hosts in GenBank were analyzed. For these genes, we assessed nucleotide substitutions, genetic diversity, neutrality and selection patterns (using dN-dS, Tajima’s D, Fu and Li’s tests, FUBAR, MEME, and aBSREL), linkage disequilibrium, conserved functional domains, and the structural effects of amino acid substitutions in the encoded proteins. Genetic recombination, as well as allelic diversity and distribution of ermA, ermB, and ermC across plasmids, insertion sequences, and transposons were also evaluated.ResultsAll three genes exhibited a strong transition bias, particularly G: C → A: T substitutions, alongside distinct patterns of nucleotide and haplotype diversity. Strong purifying selection predominated across all genes, preserving key functional domains, whereas only a limited number of sites showed evidence of positive selection. Most adaptive amino acid substitutions had minimal predicted effects on the stability of proteins encoded by most common ermB alleles. Notably, ErmB displayed the broadest host range and greatest mobility through diverse plasmids and transposons, including the Tn916/Tn1545 family, facilitating extensive intergeneric transfer. In contrast, ermA exhibited intermediate population structuring with a dominant mobile allele, whereas ermC remained largely confined to staphylococci and was primarily associated with small plasmids and insertion sequences.ConclusionThe evolutionary success of the targeted erm genes is driven largely by mobile genetic element-mediated horizontal transfer operating under strong functional constraints. Purifying selection maintains essential methyltransferase functions, while limited adaptive diversification, most evident in ermB, supports persistence of these genes across diverse bacterial hosts. Collectively, these findings provide a comprehensive framework for understanding the long-term maintenance and global spread of ermA, ermB, and ermC across natural bacterial populations.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.1953119",
+    "date": "2026-12-31",
+    "authors": "Mamuka Kotetishvili",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.1953119",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 8024,
+    "collected_at": "2026-12-31T11:01:02.775473+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.3389/fmicb.2026.1953119"
+    ],
+    "translation": {
+      "title": {
+        "hash": "03b960415b094f9a48cc64deefd859ba6496a30f09b3fdbf8b056a53ae2b831a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:27:26.740914+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "76c0701144c2f8475700e984f92885847088e724c1421bbfaaafbf295d48ac73",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:27:26.740914+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "機能的制約と可動性遺伝要素が相まって、多様な細菌宿主におけるermA、ermB、およびermCの進化的成功を形作っている。",
+    "abstract_ja": "はじめにエリスロマイシンリボソームメチル化酵素（erm）遺伝子は、マクロライド系、リンコサミド系、およびストレプトグラミンB（MLSB）系抗生物質に対する耐性の最も一般的な決定因子の一つである。Erm介在性耐性の分子基盤は十分に確立されているが、主要なerm決定因子の多様化、持続、および拡散を駆動する進化プロセスについては、依然として十分に解明されていない。本研究では、ermA、ermB、およびermCの分子進化、構造的制約、および水平伝播能を調査することを目的とした。方法GenBankに登録された多様な細菌宿主由来のermA 270、ermB 3,077、およびermC 257のコーディング配列を解析した。これらの遺伝子について、ヌクレオチド置換、遺伝的多様性、中立性および選択パターン（dN-dS、Tajima’s D、Fu and Li’s検定、FUBAR、MEME、およびaBSRELを使用）、連鎖不平衡、保存された機能ドメイン、およびコードタンパク質におけるアミノ酸置換の構造的影響を評価した。また、遺伝的組換え、ならびにプラスミド、挿入配列、およびトランスポゾンにおけるermA、ermB、およびermCのアレル多様性と分布についても評価した。結果3つの遺伝子すべてにおいて強い遷移バイアス、特にG: C → A: T置換が認められ、それに伴いヌクレオチドおよびハプロタイプの多様性に明確なパターンが観察された。すべての遺伝子において強い純化選択が支配的であり、主要な機能ドメインが維持されていた一方で、正の選択の証拠が認められた部位は限定的であった。ほとんどの適応的アミノ酸置換は、一般的なermBアレルがコードするタンパク質の安定性に対して、予測される影響が最小限であった。特筆すべきは、ErmBが最も広範な宿主範囲を示し、Tn916/Tn1545ファミリーを含む多様なプラスミドやトランスポゾンを通じて最大の可動性を有しており、広範な属間伝播を促進していたことである。対照的に、ermAは可動性アレルが優位な中間的な集団構造を示したが、ermCは主にブドウ球菌に限定されており、主に小型プラスミドや挿入配列に関連していた。結論標的となったerm遺伝子の進化的成功は、主に強力な機能的制約の下で機能する可動性遺伝要素を介した水平伝播によってもたらされている。純化選択が不可欠なメチルトランスフェラーゼ機能を維持する一方で、ermBに最も顕著に見られる限定的な適応的多様化が、多様な細菌宿主におけるこれらの遺伝子の持続を支えている。総じて、これらの知見は、自然細菌集団におけるermA、ermB、およびermCの長期的な維持と世界的な拡散を理解するための包括的な枠組みを提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/iai.00553-26",
+    "title": "<i>Mycoplasma pneumoniae</i> CARDS toxin hijacks annexin A2 to enhance clathrin-mediated endocytosis and induce a cytopathic effect.",
+    "abstract": "Mycoplasma pneumoniae is a primary cause of bacterial community-acquired pneumonia. One of its key virulence factors, the community-acquired respiratory distress syndrome (CARDS) toxin, replicates most clinical symptoms of the infection. Although CARDS toxin exhibits multi-receptor binding affinity, the mechanisms governing its cellular entry remain poorly understood. In this study, we characterized the toxin entry pathway mediated by the host protein annexin A2 (AnxA2). Using flow cytometry and biotinylated membrane protein analysis, we demonstrate that CARDS toxin induces a rapid, transient translocation of AnxA2 to the plasma membrane, peaking at 15 min post-exposure. This recruitment occurs via a phosphorylation-independent mechanism, distinguishing it from the Src-dependent recruitment typically observed in other physiological contexts. Co-immunoprecipitation (co-IP) of the clathrin heavy chain revealed an enhanced AnxA2-clathrin association that accelerates clathrin-mediated endocytosis of toxin. Endosomal fractionation, immunofluorescence, and co-IP studies confirmed the time-dependent co-localization and physical interaction of CARDS toxin with AnxA2 within early endosomes. Furthermore, CRISPR/Cas9-mediated knockout of AnxA2 in A549 cells demonstrated that this protein is essential for the internalization of CARDS toxin; its absence not only reduces the toxin binding but also effectively impairs the rapid cellular uptake required to trigger the downstream cytopathic effects and vacuolation. These results establish that CARDS toxin modulates host surface remodeling through AnxA2 cell surface translocation to facilitate efficient cellular entry, identifying a rate-limiting step in M. pneumoniae pathogenesis.",
+    "journal": "Infection and Immunity",
+    "doi": "10.1128/iai.00553-26",
+    "date": "2026-11-09",
+    "authors": "Lin Y-D, Adel F, Kirkpatrick A, Molotsky D, Thorndyke H, Pandranki L, Kannan TR.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43002103",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13846602",
+    "pmid": "43002103",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 7975,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1128/iai.00553-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "c8fbd02bb5bcbdae67f1ca7dd00f6028a19db016f25dc3d4330c1ecd0e9480aa",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:27:26.740914+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "efaaa8200c9c5c62634ea24d5a2a095ae7a0c873d31458f8f64c25e5a6ef2519",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:27:26.740914+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "<i>Mycoplasma pneumoniae</i>のCARDS毒素は、アネキシンA2を乗っ取ることでクラスリン介在性エンドサイトーシスを亢進させ、細胞傷害作用を誘導する。",
+    "abstract_ja": "Mycoplasma pneumoniaeは、細菌性市中肺炎の主要な原因菌である。その主要な病原因子の一つである市中呼吸器窮迫症候群（CARDS）毒素は、本感染症の臨床症状の大部分を再現する。CARDS毒素は多受容体結合親和性を示すが、その細胞内侵入を制御する機構については十分に解明されていない。本研究では、宿主タンパク質アネキシンA2（AnxA2）を介した毒素侵入経路を特性解析した。フローサイトメトリーおよびビオチン化膜タンパク質解析を用いて、CARDS毒素がAnxA2の細胞膜への迅速かつ一過性の移行を誘導し、曝露後15分でピークに達することを実証した。この動員はリン酸化非依存的な機構によって起こり、他の生理学的状況で通常観察されるSrc依存的な動員とは区別される。クラスリン重鎖の共免疫沈降（co-IP）により、AnxA2とクラスリンの結合が増強され、毒素のクラスリン介在性エンドサイトーシスが促進されることが明らかになった。エンドソーム分画、免疫蛍光法、およびco-IP研究により、初期エンドソーム内におけるCARDS毒素とAnxA2の時間依存的な共局在および物理的相互作用が確認された。さらに、A549細胞におけるCRISPR/Cas9介在性のAnxA2ノックアウトにより、このタンパク質がCARDS毒素の内部化に必須であることが示された。このタンパク質が欠損すると、毒素結合が減少するだけでなく、下流の細胞病原性効果および空胞化を誘発するために必要な迅速な細胞内取り込みが効果的に阻害される。これらの結果は、CARDS毒素がAnxA2の細胞表面移行を介して宿主表面のリモデリングを調節し、効率的な細胞内侵入を促進することを立証するものであり、M. pneumoniaeの病態形成における律速段階を特定するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "evaluation study",
+      "journal article"
+    ],
+    "id": "10.1128/jcm.01053-26",
+    "title": "Evaluation of the <i>Strongyloides stercoralis</i> VirClia IgG monotest for the diagnosis of strongyloidiasis in a diverse clinical cohort.",
+    "abstract": "Strongyloides stercoralis is an intestinal nematode with the capacity for lifelong autoinfection and potentially fatal hyperinfection in immunocompromised patients. In non-or-low-endemic settings, serology is central to diagnosis, but most current assays are batch-dependent, labor-intensive, and restricted to referral centers. There is an unmet need for a rapid, robust, random-access screening test. To evaluate the clinical and diagnostic performance of the Strongyloides VirClia IgG monotest, a CE-IVD chemiluminescent immunoassay (Vircell), in a non-endemic setting, we tested stored sera from microbiologically confirmed strongyloidiasis cases, external quality assessment samples, healthy controls, and a broad disease-control panel covering viral, bacterial, protozoal, and other helminth infections. All samples were tested on the VirClia Lotus analyzer and compared with a previously published in-house enzyme-linked immunosorbent assay. A total of 69 confirmed cases and 210 controls (171 disease controls, 39 healthy controls) were analyzed. Sensitivity was 98.6% (68/69; 95% confidence interval [CI] 92.2%-99.7%), and specificity was 98.1% (206/210; 95% CI 95.2%-99.3%). The area under the receiver operating characteristic curve was 0.985 (95% CI 0.961-1.000), with a high positive (LR+ = 52) and near-perfect negative (LR- = 0.015) likelihood ratio. All four false positives occurred in patients with concurrent parasitic infections; cross-reactivity was otherwise only sporadic. Inter-laboratory comparison showed comparable results. The Strongyloides VirClia IgG monotest showed excellent diagnostic accuracy in a diverse, clinically relevant cohort. Combined with its random-access format and short turnaround time, the assay is well suited as a first-line screening tool for strongyloidiasis in non-endemic settings.IMPORTANCEStrongyloides stercoralis is an intestinal roundworm with a substantial global disease burden. Infection is typically chronic and largely asymptomatic, but in severely immunocompromised patients-such as those on immunosuppressive therapy or with hematological malignancies-it can progress to a hyperinfection syndrome, carrying a high risk of complications and mortality. As immunosuppressant use rises and treatment options for hematological malignancies expand, the at-risk population for Strongyloides hyperinfection syndrome continues to grow. Medical microbiological laboratories therefore need a reliable and sensitive strongyloidiasis screening assay with a short turnaround time. In this study, we show that the S. stercoralis VirClia IgG monotest can meet this need, with high diagnostic accuracy in a relevant and diverse clinical cohort. These findings support adoption by other laboratories after local verification, without the need for an extensive in-house validation as presented here.",
+    "journal": "Journal of Clinical Microbiology",
+    "doi": "10.1128/jcm.01053-26",
+    "date": "2026-11-02",
+    "authors": "Schuurman AR, Slavenburg S, Hodiamont C, Bastiaens GJH, Moesker FM, Zonneveld R.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42969358",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13850126",
+    "pmid": "42969358",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbiological",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 7991,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1128/jcm.01053-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3733d05a3bddcca609d8d5927f50b5de0ad97cd00f4bdb568332a7d7f2c40b50",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:27:26.740914+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "691b9004bb0a950b3a683e7315b391c9a06de7de9b69cca4f63a120b24249a6c",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:27:26.740914+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "多様な臨床コホートにおける強線虫症診断のための<i>Strongyloides stercoralis</i> VirClia IgGモノテストの評価",
+    "abstract_ja": "Strongyloides stercoralisは、生涯にわたる自己感染能と、免疫不全患者における致死的な可能性のある過剰感染を引き起こす腸管線虫である。非流行地域または低流行地域においては、血清学的検査が診断の中核となるが、現行の検査法の多くはロット依存的で手間がかかり、紹介センターに限定されている。迅速かつ堅牢で、ランダムアクセス可能なスクリーニング検査への未充足のニーズが存在する。非流行地域において、Strongyloides VirClia IgGモノテスト（CE-IVD化学発光免疫測定法：Vircell）の臨床的および診断的性能を評価するため、微生物学的に確定診断された強線虫症症例の保存血清、外部品質評価サンプル、健常対照群、およびウイルス、細菌、原虫、その他の蠕虫感染症を網羅する広範な疾患対照パネルを用いて試験を行った。すべてのサンプルをVirClia Lotus分析装置で検査し、既報の院内酵素結合免疫吸着法と比較した。計69例の確定症例と210例の対照群（疾患対照群171例、健常対照群39例）を解析した。感度は98.6%（68/69；95%信頼区間［CI］92.2%-99.7%）、特異度は98.1%（206/210；95% CI 95.2%-99.3%）であった。受信者動作特性曲線下面積は0.985（95% CI 0.961-1.000）であり、陽性尤度比は高く（LR+ = 52）、陰性尤度比はほぼ完璧であった（LR- = 0.015）。4例の偽陽性はすべて寄生虫感染症を併発していた患者で認められ、それ以外の交差反応は散発的であった。施設間比較においても同等の結果が得られた。Strongyloides VirClia IgGモノテストは、多様で臨床的に意義のあるコホートにおいて優れた診断精度を示した。ランダムアクセス形式と短い処理時間を兼ね備えた本アッセイは、非流行地域における強線虫症の一次スクリーニングツールとして適している。重要性Strongyloides stercoralisは、世界的に相当な疾患負荷をもたらす腸管回虫である。感染は通常慢性的で大部分は無症状であるが、免疫抑制療法を受けている患者や血液悪性腫瘍患者などの重度の免疫不全患者では、過剰感染症候群へと進行し、合併症や死亡の高いリスクを伴う。免疫抑制剤の使用が増加し、血液悪性腫瘍の治療選択肢が拡大するにつれ、Strongyloides過剰感染症候群のリスク集団は拡大し続けている。したがって、臨床微生物検査室には、短い処理時間で信頼性と感度の高い強線虫症スクリーニングアッセイが必要である。本研究では、S. stercoralis VirClia IgGモノテストが、適切かつ多様な臨床コホートにおいて高い診断精度をもってこのニーズを満たし得ることを示す。これらの知見は、本研究で提示したような広範な院内バリデーションを必要とせず、現地での検証を経て他の検査室でも導入されることを支持するものである。"
   }
 ]
