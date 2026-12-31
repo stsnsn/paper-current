@@ -455179,5 +455179,318 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "アンデス南部火山帯における地質学的要因による深部ウイルス圏の地域区分",
     "abstract_ja": "深部起源の熱水系におけるウイルスは、宿主の溶解および補助代謝遺伝子（AMGs）を介して、微生物集団の動態と生物地球化学的循環を形作っている。しかし、大規模な沈み込み帯テクトニクスが深部ウイルス圏の空間的組織化や代謝ポテンシャルを支配しているか否かについては、その情報の大部分が依然としてほとんど解明されていない。本研究では、アンデス南部火山帯（ASVZ）全域の12箇所の深部起源熱水地形から得られた、増幅処理を施していない18個のメタゲノムのデータを報告する。これらの火山弧のデータは、先行研究の焦点となってきた、地球化学的に異なる前弧（Forearc）と比較された。我々は、302個の高信頼度ウイルス運用分類単位（vOTUs, [≥]5 kb）を回収し、その大部分は未分類の「ウイルス暗黒物質」であり、ウイルス群集の組成、ゲノム構造、代謝ポテンシャル、およびウイルス・宿主相互作用ネットワークを特性評価した。ウイルス群集構造は火山弧と前弧の間で分かれており（PERMANOVA R2 = 0.172, p = 0.001）、これは微生物宿主の地質学的要因による地域化を反映している。この地質学的要因による地域化はウイルスのゲノム構造にも及び、火山弧ではGC含有量が有意に高く（中央値 = 52.46%）、前弧ではゲノムサイズがより大きかった（中央値 = 火山弧で48.95 kb、前弧で25.46 kb）。対照的に、群集レベルのAMG機能プロファイルはテクトニクス領域間で保存されており、これは異なる領域特異的なウイルス系統が保持する、ヌクレオチド生合成（nrdA/nrdB）およびリン酸獲得（phoH）遺伝子の共通コアに支えられていた。コンセンサスネットワーク解析により、ASVZのウイルスはメタゲノムから構築された25個の高品質な宿主メタゲノムアセンブリゲノム（MAGs）に関連付けられ、主要な化学合成独立栄養一次生産者が同定された。特に、好熱好酸性古細菌目のSulfolobales（Stygiolobus属）および細菌のThiomicrospiralesがウイルス感染の主要な標的であると考えられ、メタゲノム由来のウイルス・宿主比は両領域で概ね1.0未満であったが、火山弧では前弧よりも有意に高かった。以上の知見を総合すると、地域的および地球化学的な勾配が深部ウイルス圏の生態、ゲノム特性、および宿主相互作用を構造化する一方で、収束縁熱水系全体にわたって中核となる補助代謝レパートリーが維持されていることが示される。"
+  },
+  {
+    "id": "10.64898/2026.12.30.777664",
+    "title": "Large serine recombinase-associated integrative elements shape genomes of episymbiotic bacteria",
+    "abstract": "Integrative elements shape microbial genome structure and drive adaptation and evolution. We developed Finddel to reconstruct large insertions and deletions (indels) from long-read metagenomes, identifying 17,556 indels across 1,926 genomes. Episymbiont genomes feature more indels than other prokaryotic genomes. Large serine recombinase (LSR)-bearing indels are most frequent in Candidate Phyla Radiation (CPR) genomes, where insertions typically occur within tRNA genes. CPR genomes contain novel tandemly arranged LSR-bearing indels that can be bounded by inverted repeats and can encode a CPR-specific noncoding RNA or type IV secretion system components. Indels shared by CPR and non-CPR taxa imply episymbiont-host associations, and indels within Omnitrophota genes suggest a mechanism for giant gene evolution. Finddel thus reveals the sequences, insertion sites and prevalence of integrative elements in uncultivated microbes.",
+    "journal": "",
+    "doi": "10.64898/2026.12.30.777664",
+    "date": "2026-12-31",
+    "authors": "Wang, S., Kim, J., Repizo, G., West-Roberts, J. A., Yan, M., Mullen, S., Valentin Alvarado, L. E., Diamond, S., Guitor, A. K., Miloslavich, L., Sachdeva, R., Banfield, J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777664v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "metagenom",
+        "metagenomes",
+        "microbe",
+        "microbes",
+        "microbial",
+        "prokaryotic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 8036,
+    "collected_at": "2026-12-31T18:54:03.077512+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.64898/2026.12.30.777664"
+    ],
+    "translation": {
+      "title": {
+        "hash": "7c2eb1f5aaca140aa2eedae84e689cd390a7e22356db63cfa6069ab2a08e4e58",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T19:19:13.433859+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d607667fdb2c9844dd7c557366c17876987154594812d4259c42eab302c256d2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T19:19:13.433859+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "大型セリンリコンビナーゼ関連統合エレメントがエピ共生細菌のゲノムを形作る",
+    "abstract_ja": "統合要素は微生物ゲノム構造を形成し、適応と進化を駆動する。我々は、ロングリードメタゲノムから大規模な挿入および欠失（インデル）を再構築するためにFinddelを開発し、1,926個のゲノムにわたって17,556個のインデルを同定した。エピシンビオンゲノムは、他の原核生物ゲノムよりも多くのインデルを有している。大型セリンリコンビナーゼ（LSR）含有インデルは、候補放散系統群（CPR）ゲノムにおいて最も頻繁に認められ、そこでは通常、tRNA遺伝子内に挿入が生じる。CPRゲノムには、逆反復配列によって境界付けられ、CPR特異的な非コードRNAやタイプIV分泌系の構成要素をコードし得る、新規のタンデム配置LSR含有インデルが存在する。CPRと非CPR分類群に共通するインデルはエピシンビオンと宿主の共生関係を示唆し、Omnitrophota遺伝子内のインデルは巨大遺伝子進化のメカニズムを示唆している。したがって、Finddelは未培養微生物における統合要素の配列、挿入部位、および存在頻度を明らかにする。"
+  },
+  {
+    "id": "10.64898/2026.12.30.777298",
+    "title": "GeneLACE predicts inter-individual expression variation at held-out genes by modeling local linkage disequilibrium",
+    "abstract": "Predicting inter-individual variation in gene expression remains challenging for genes not seen during training. We introduce GeneLACE, which combines personal sequence embeddings, local linkage disequilibrium (LD) and regulatory annotations to learn a shared rule for weighting cis variants across genes. On genes selected for genetic predictability, GeneLACE outperformed six sequence-based models in GEUVADIS and retained this advantage in an independent cohort, MAGE. Our results suggest that accounting for local LD can improve the ability of sequence-based models to predict expression variation at previously unseen genes.",
+    "journal": "",
+    "doi": "10.64898/2026.12.30.777298",
+    "date": "2026-12-31",
+    "authors": "Hu, Z., Hong, J., Dai, L., Wang, S., Zhou, D., Cao, C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777298v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "annotation",
+        "gene",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 8037,
+    "collected_at": "2026-12-31T18:54:03.077512+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.64898/2026.12.30.777298"
+    ],
+    "translation": {
+      "title": {
+        "hash": "6dce69fa1471411f997c12d202bc4029d899962702350861338b4751f2413be2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T19:19:13.433859+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "385292639571e3fa0b4e33e75a901018a5a5d99c2d7643f501ba8200f62a54ab",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T19:19:13.433859+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "GeneLACEは、局所的な連鎖不平衡をモデル化することで、ホールドアウト遺伝子における個体間の発現変動を予測する。",
+    "abstract_ja": "学習時に観測されていない遺伝子における遺伝子発現の個体間変動を予測することは、依然として困難な課題である。本研究では、パーソナルシーケンス埋め込み、局所連鎖不平衡（LD）、および調節アノテーションを組み合わせ、遺伝子間のシスバリアントに重み付けを行う共通ルールを学習するGeneLACEを提案する。遺伝的予測可能性に基づいて選定した遺伝子において、GeneLACEはGEUVADISで6つの配列ベースモデルを上回る性能を示し、独立したコホートであるMAGEにおいてもこの優位性を維持した。本結果は、局所LDを考慮することで、配列ベースモデルによる未観測遺伝子における発現変動の予測能力を向上させられることを示唆している。"
+  },
+  {
+    "id": "10.64898/2026.12.29.777320",
+    "title": "Bidirectional shifts in prokaryotic genome composition are associated with mutation bias and MutY-mediated DNA repair",
+    "abstract": "The capacity of prokaryotic genomes to undergo rapid shifts in nucleotide composition reflects their evolutionary plasticity, yet the genetic determinants of these transitions remain poorly understood. Here, we survey 901,341 bacterial and archaeal genome assemblies representing 199,923 species clusters and identify 1,587 candidate evolutionary shifts, including 694 associated with changes of at least 10 percentage points and concordant changes across conserved genes. Across 79 shifts with sufficient population-level data, changes in rare-variantinferred mutational equilibrium correspond to 51% of the magnitude of GC losses and 59% of that of GC gains on a logit scale. Among 2,800 gene families, the oxidative DNA damage repair gene mutY shows the strongest bidirectional association with compositional shifts. This association recurs in a held-out set and alternative annotation datasets, and outgroup comparisons localize the predominant GC change to lineages with inferred mutY gain or loss. Conserved protein composition changes approximately threefold more than in divergencematched comparisons, and GC loss accompanies elevated protein divergence. These findings link the evolution of DNA maintenance machinery to recurrent, bidirectional reorganization of prokaryotic genome composition.",
+    "journal": "",
+    "doi": "10.64898/2026.12.29.777320",
+    "date": "2026-12-31",
+    "authors": "Georgakopoulos-Soares, I.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777320v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "archaeal",
+        "bacteria",
+        "bacterial",
+        "prokaryotic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "annotation",
+          "assemblies",
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 8038,
+    "collected_at": "2026-12-31T18:54:03.077512+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.64898/2026.12.29.777320"
+    ],
+    "translation": {
+      "title": {
+        "hash": "fb21ec7e1ed81e18e3c847e361bb55c88d21ef91345045983f9cded1939fa30e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T19:19:13.433859+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f1ba14454727d6f47f31cf93b0055df994699f1a9053ecbcbbbfcd6bf545cda8",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T19:19:13.433859+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "原核生物のゲノム組成における双方向的なシフトは、変異バイアスおよびMutY介在性DNA修復に関連している。",
+    "abstract_ja": "原核生物ゲノムがヌクレオチド組成の急速な変化を起こし得ることは、その進化的可塑性を反映しているが、こうした遷移の遺伝的決定要因については依然として十分に解明されていない。本研究では、199,923種のクラスターを代表する901,341個の細菌および古細菌ゲノムアセンブリを調査し、1,587件の進化的遷移候補を同定した。このうち694件は、少なくとも10パーセントポイントの変化、および保存遺伝子にわたる一致した変化に関連していた。集団レベルのデータが十分に得られた79件の遷移において、希少バリアントから推定された変異平衡の変化は、ロジット尺度でGC喪失量の51％、GC獲得量の59％に相当した。2,800個の遺伝子ファミリーのうち、酸化的DNA損傷修復遺伝子mutYは、組成変化と最も強い双方向的な関連を示した。この関連は、ホールドアウトセットおよび代替アノテーションデータセットにおいても認められ、外群比較により、主要なGC変化はmutYの獲得または喪失が推定される系統に局在することが明らかになった。保存タンパク質の組成は、分岐一致比較において約3倍多く変化しており、GC喪失はタンパク質の分岐の増大を伴う。これらの知見は、DNA維持機構の進化を、原核生物ゲノム組成の反復的な双方向的再編成に結びつけるものである。"
+  },
+  {
+    "id": "10.64898/2026.12.29.777437",
+    "title": "Draft genome assembly of Rhinosporidium seeberi provides insights into its genomic landscape and phylogenomic placement",
+    "abstract": "Rhinosporidium seeberi causes rhinosporidiosis, a chronic mucosal infection in humans. But its life cycle and pathobiology remain poorly understood, owing to the lack of an in vitro culture system, an animal infection model, and a reference genome. Here, we report the first draft genome assembly of R. seeberi and characterise its genomic architecture, functional repertoire and evolutionary relationships. We generated a hybrid assembly from short- and long-read sequencing data using DNA isolated from sporangia of a histopathologically confirmed rhinosporidiosis case. The 20.4 Mb assembly comprises 45 contigs, with an N50 of 933.2 kb and 95.3% complete Benchmarking Universal Single-Copy Orthologs (BUSCOs). R. seeberi had the smallest genome among the nine ichthyosporean genomes examined. Annotation identified 7,737 protein-coding genes and revealed a compact, intron-poor genome architecture. Interspersed repeats accounted for only 1% of the genome, with predominantly LTR/Gypsy elements, whereas tandem-repeat regions covered 27.18%. The predicted proteins were enriched for regulation of macromolecule metabolic processes and organelle organisation. Metabolic reconstruction showed complete central carbon, nucleotide and lipid metabolism, alongside incomplete amino acid, cofactor, and glycan biosynthetic pathways. The assembly also showed conserved non-coding RNAs associated with translation, RNA processing and ribonucleoprotein function and components associated with selenocysteine incorporation. Phylogenomic analysis of 17 opisthokont taxa using 118 single-copy orthologues placed R. seeberi within Ichthyosporea as the sister lineage to the free-living Chromosphaera perkinsii, with 100% ultrafast bootstrap support. These findings establish the first genome-scale resource for R. seeberi, providing a framework for future investigations into its genomic organisation, metabolic potential, evolutionary history and pathobiology.",
+    "journal": "",
+    "doi": "10.64898/2026.12.29.777437",
+    "date": "2026-12-30",
+    "authors": "James, S., Balan, S., Vasanthakumari, S. C., Manakkadan, A., Chandran, R. S., Hariharan, S. V., Somaraj, S., Sasidharan, S. P.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777437v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "genome",
+        "genomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "annotation",
+          "assembly",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenomic"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 8039,
+    "collected_at": "2026-12-31T18:54:03.077512+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.64898/2026.12.29.777437"
+    ],
+    "translation": {
+      "title": {
+        "hash": "bd5885c26b84cd9e5a5583801f3fad0a29e2191f5698a0f14c7d2205af6e3ac2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T19:19:13.433859+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8b76756d214ce487bb9c984e34a7471618af0cc9940eef5905eb8f487e6ece5a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T19:19:13.433859+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Rhinosporidium seeberiのドラフトゲノムアセンブリにより、そのゲノムランドスケープと系統ゲノム上の位置付けに関する知見が得られた。",
+    "abstract_ja": "Rhinosporidium seeberiは、ヒトにおける慢性粘膜感染症であるライノスポルディオーシスを引き起こす。しかし、in vitro培養系、動物感染モデル、およびリファレンスゲノムが欠如しているため、その生活環と病態生物学は依然として十分に解明されていない。本報では、R. seeberiの初のドラフトゲノムアセンブリを報告し、そのゲノム構造、機能レパートリー、および進化的関係を明らかにする。我々は、組織病理学的に確定したライノスポルディオーシス症例の胞子嚢から単離したDNAを用い、ショートリードおよびロングリードシーケンシングデータからハイブリッドアセンブリを構築した。20.4 Mbのアセンブリは45個のコンティグからなり、N50は933.2 kb、Benchmarking Universal Single-Copy Orthologs (BUSCOs) の網羅率は95.3%であった。R. seeberiは、解析した9つのイクチオスポア属ゲノムの中で最小のゲノムを有していた。アノテーションにより7,737個のタンパク質符号化遺伝子が同定され、イントロンの少ないコンパクトなゲノム構造が明らかになった。散在反復配列はゲノムのわずか1%を占め、主にLTR/Gypsy要素であった一方、タンデム反復領域は27.18%を占めていた。予測されたタンパク質は、高分子代謝プロセスの調節およびオルガネラ構成に富んでいた。代謝再構築の結果、中心的な炭素、ヌクレオチド、および脂質代謝は完全であった一方、アミノ酸、補因子、および糖鎖の生合成経路は不完全であった。また、本アセンブリでは、翻訳、RNAプロセシング、およびリボ核タンパク質機能に関連する保存された非コードRNAや、セレノシステイン取り込みに関連する構成要素が認められた。118個のシングルコピーオーソログを用いた17の後生動物分類群の系統ゲノム解析により、R. seeberiはイクチオスポア属において、自由生活性のChromosphaera perkinsiiの姉妹系統として位置付けられ、100%の超高速ブートストラップ支持が得られた。これらの知見は、R. seeberiに関する初のゲノムスケールのリソースを確立するものであり、そのゲノム構成、代謝能、進化史、および病態生物学に関する今後の研究のための枠組みを提供するものである。"
   }
 ]
