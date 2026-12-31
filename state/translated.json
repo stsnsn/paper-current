@@ -455571,5 +455571,230 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "英国の豚群において約30年ぶりにA型インフルエンザウイルス亜型H3N2を検出",
     "abstract_ja": "豚の間で流行しているA型インフルエンザウイルスは、豚呼吸器疾患の一因となっており、ヒト・豚間の接点における種間伝播の機会をもたらしている。英国（GB）では、ヒトの季節性インフルエンザウイルスが逆人獣共通感染を通じて世界的に豚集団に周期的に導入されているにもかかわらず、1997年以降、豚適応型H3N2型A型インフルエンザウイルスは検出されていない。2026年、呼吸器疾患の報告を受け、イングランド北部の繁殖期から離乳期の豚群においてA型インフルエンザウイルスが検出された。検体は、英国政府が資金提供する豚インフルエンザの受動的サーベイランスプログラムを通じて採取された。分子サブタイピングおよび全ゲノムシーケンシングにより、H3N2型とエンゾティックH1N2型（1B.1.1.1）ウイルスの共流行が同定された。系統解析の結果、H3ヘマグルチニンおよびN2ノイラミニダーゼは、2022年にヒトで報告されたヒト季節性ウイルス（HAクレード2b、サブクレードG.2；NAクレードA.2.2.2）と近縁であることが示された。6つの内部遺伝子セグメントはすべてA(H1N1)pdm09系統に由来し、GBの豚で流行している同時期のA型インフルエンザウイルスとクラスターを形成していた。このゲノム構成は、季節性H3N2型ウイルスのヒトから豚への伝播と、それに続くエンゾティック豚インフルエンザウイルスとの再組換えと整合している。H3N2型ウイルスは、現在認可されている英国の豚インフルエンザワクチンのH3N2成分とは遺伝的に異なっていた。再組換え事象の時期と場所、豚における流行期間、およびさらなる伝播の程度については、依然として解明されていない。30年ぶりにGBの豚でこのH3N2サブタイプが検出されたことの意義について、抗原性、逆人獣共通感染、豚における多様化、およびワンヘルスの観点から考察する。"
+  },
+  {
+    "id": "10.64898/2026.12.29.777136",
+    "title": "Multi-cohort analysis of gut microbiota in patients with ischaemic stroke reveals independent associations with outcome",
+    "abstract": "Gut microbiota disruption has been associated with ischaemic stroke (IS) and functional outcome, but the reproducibility of these associations across populations and their independence from stroke risk factors remain unclear. To identify consistent microbial signatures of outcome and disentangle stroke-driven from risk-factor-driven microbiome alterations, we performed a multi-cohort meta-analysis of 13 datasets comprising 1288 16S rRNA and 428 shotgun metagenomic (MGX) profiles, using a harmonised computational workflow and machine-learning framework. Using this approach, we identified specific microbial taxa associated with IS functional outcome at 90 days, such as Eggerthella lenta, Anaerobutyricum hallii and Lachnospira eligens. These associations remained robust after adjustment for age, sex and stroke severity. However, microbiome profiles did not improve outcome prediction beyond established clinical variables. We additionally demonstrate that stroke-associated compositional changes were highly heterogeneous and overlapped with those of major risk factors, particularly ageing. Nevertheless, we show that stroke mediates the strongest impact on microbial composition amongst recorded clinical and demographic variables. Together, this work provides the most comprehensive insight into IS microbiota thus far and identifies potential microbial targets, providing a foundation for future mechanistic studies investigating the contribution of gut microbiota to stroke outcome.",
+    "journal": "",
+    "doi": "10.64898/2026.12.29.777136",
+    "date": "2026-12-30",
+    "authors": "Sorbie, A., Villatoro Gonzalez, P., Lledos, M., Castillo Gonzalez, J., Haak, B. W., Xu, K., Hammond, T. C., Houlden, A., Westendorp, W. F., van de Beek, D., Brouwer, M. C., Nederkoorn, P. J., Wiersinga, W. J., Liao, Y., Huang, L. a., Leng, X., Yin, J., Zhou, H., Lin, A.-L., Banczerowski, P., Denes, A., Hirt, L., Fernandez Cadenas, I., Benakis, C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777136v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "16S rRNA",
+        "16s rrna",
+        "metagenom",
+        "metagenomic",
+        "microbial",
+        "microbiome",
+        "microbiota"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 8030,
+    "collected_at": "2026-12-31T11:01:02.775473+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.64898/2026.12.29.777136"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f925c3e902ab338cf5d8a9b4b1e6099e5e7184c63bf2bb0c6d55553fb3d42343",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:44:41.322138+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "471d12b4070aa058c9153e064b71650a255fc8c93eb0031f06d8cb7599b8cc79",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:44:41.322138+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "虚血性脳卒中患者における腸内細菌叢の多コホート解析により、転帰との独立した関連が明らかになった。",
+    "abstract_ja": "腸内細菌叢の乱れは、虚血性脳卒中（IS）および機能的転帰との関連が指摘されているが、集団間におけるこれらの関連性の再現性や、脳卒中リスク因子からの独立性については依然として不明である。転帰に一貫した微生物シグネチャーを同定し、脳卒中起因のマイクロバイオーム変化とリスク因子起因の変化を切り分けるため、我々は調和された計算ワークフローと機械学習フレームワークを用い、1,288件の16S rRNAおよび428件のショットガンメタゲノム（MGX）プロファイルからなる13のデータセットを対象にマルチコホートメタ解析を実施した。この手法により、90日時点のIS機能的転帰に関連する特定の微生物分類群として、Eggerthella lenta、Anaerobutyricum hallii、およびLachnospira eligensを同定した。これらの関連性は、年齢、性別、および脳卒中の重症度で調整した後でも頑健に維持された。しかし、マイクロバイオームプロファイルは、確立された臨床変数を超えて転帰予測能を向上させることはなかった。さらに、脳卒中に関連する組成変化は極めて不均一であり、主要なリスク因子、特に加齢による変化と重複していることを実証した。それにもかかわらず、記録された臨床的・人口統計学的変数の中で、脳卒中が微生物組成に最も強い影響を及ぼすことを示した。総じて、本研究はIS微生物叢に関するこれまでで最も包括的な知見を提供し、潜在的な微生物標的を同定することで、腸内細菌叢の脳卒中転帰への寄与を調査する今後の機序研究の基盤となるものである。"
+  },
+  {
+    "id": "10.64898/2026.12.30.776127",
+    "title": "Overlooked Phytobacter populations (Enterobacteriaceae)in hospital water systems constitute dynamic reservoirs of antibiotic and metal resistance plasmids",
+    "abstract": "Hospital water systems are recognised reservoirs of opportunistic pathogens and antimicrobial resistance (AMR), yet the contribution of less-characterised Enterobacteriaceae remains poorly understood. We investigated Phytobacter population structure and plasmidome dynamics through five years of sampling (2019-2024) in a 14-room intensive care unit and additional sampling in emergency waiting rooms and the clinical microbiology laboratory, targeting sink surfaces, drains and P-traps. 687 Phytobacter isolates were recovered from 184 of 2,586 samples (7.1%). Diverse populations of P. diazotrophicus and P. ursingii coexisted and persisted despite changes in ward occupancy and clinical use. Three P. diazotrophicus pulsotypes persisted for 3-5 years across 3-7 sink systems, whereas P. ursingii showed greater temporal variation. Genomic characterisation of 66 representative isolates (33 with hybrid assemblies) revealed contrasting intralineage diversity and identified 132 plasmids, encompassing classical incompatibility groups, multireplicon configurations, and unclassified elements. Both species harboured extensive metal resistomes, including conserved copper-silver loci and diverse mercury and arsenic operons. Metal resistance modules were widespread in plasmids with and without antibiotic resistance genes. Plasmid-borne blaDHA-7 in P. diazotrophicus and blaVIM in P. ursingii occurred in platforms widely described in other Enterobacteriaceae. Longitudinal analysis revealed persistence of a multidrug- and metal-resistance plasmid scaffold within a dominant lineage despite variation in accessory regions, structurally diverse rep_2283-carrying plasmids across lineages and species, and heterogeneous plasmid repertoires among closely related isolates. These partially decoupled dynamics of bacterial lineages, plasmid platforms and accessory resistance modules highlight how overlooked Phytobacter populations may contribute to the long-term maintenance of AMR in hospital water systems.",
+    "journal": "",
+    "doi": "10.64898/2026.12.30.776127",
+    "date": "2026-12-30",
+    "authors": "Guerra-Pinto, N., Cobo-Simon, M., Lopez-Lopez, C., Serrano-Calleja, S., Fernandez-de-Bobadilla, M. D., Aracil-Gisbert, S., Baquero, F., Lanza, V. F., Coque, T. M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.776127v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbiology"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 8031,
+    "collected_at": "2026-12-31T11:01:02.775473+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.64898/2026.12.30.776127"
+    ],
+    "translation": {
+      "title": {
+        "hash": "b996d384b83643cdd8922e51c56f8b95f149d1215b3a9549b5adc5a29425e7c5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:44:41.322138+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "3cb27210717e9a562af72a77f4d64f5cde46790446bb734239645fc45a04688e",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:44:41.322138+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "病院の給水システムにおいて見過ごされてきたフィトバクター群集（腸内細菌科）は、抗生物質および金属耐性プラスミドの動的なリザーバーとなっている。",
+    "abstract_ja": "病院の給水システムは、日和見病原体や薬剤耐性（AMR）の温床として認識されているが、十分に特性解析されていない腸内細菌科（Enterobacteriaceae）の寄与については依然として不明な点が多い。本研究では、14室からなる集中治療室における5年間のサンプリング（2019-2024年）に加え、救急待合室および臨床微生物学検査室において、シンク表面、排水口、およびPトラップを対象に、フィトバクター（Phytobacter）の集団構造とプラスミドーム動態を調査した。2,586検体のうち184検体（7.1%）から687株のフィトバクター分離株が回収された。P. diazotrophicusとP. ursingiiの多様な集団が、病棟の占有状況や臨床利用の変化にかかわらず共存し、持続していた。P. diazotrophicusの3つのパルスタイプは、3〜7系統のシンクシステムにわたって3〜5年間持続した一方、P. ursingiiではより大きな時間的変動が認められた。代表的な66株の分離株（うち33株はハイブリッドアセンブリを有する）のゲノム特性解析により、系統内で対照的な多様性が明らかになり、古典的な不適合群、マルチレプリコン構成、および未分類エレメントを含む132個のプラスミドが同定された。両種ともに、保存された銅・銀遺伝子座や多様な水銀・ヒ素オペロンを含む広範な金属レジストームを保有していた。金属耐性モジュールは、抗生物質耐性遺伝子の有無にかかわらず、プラスミドに広く分布していた。P. diazotrophicusのプラスミド媒介性blaDHA-7およびP. ursingiiのblaVIMは、他の腸内細菌科で広く報告されているプラットフォームに認められた。縦断的解析の結果、補助領域の変動、系統間および種間で構造的に多様なrep_2283保有プラスミドの存在、および近縁分離株間における不均一なプラスミドレパートリーにもかかわらず、優占系統内で多剤・金属耐性プラスミドスキャフォールドが持続していることが明らかになった。細菌系統、プラスミドプラットフォーム、および補助耐性モジュールのこうした部分的に切り離された動態は、見落とされてきたフィトバクター集団が、病院の給水システムにおけるAMRの長期的な維持にどのように寄与し得るかを浮き彫りにしている。"
+  },
+  {
+    "id": "10.64898/2026.12.30.777508",
+    "title": "Large plasmids of haloarchaea are reservoirs for antiviral defense systems",
+    "abstract": "Cellular organisms are in a continuous arms race with their viruses. Both bacteria and archaea harbor diverse antiviral defense systems to counteract viral infection. However, investigations of defense systems have been primarily focused on bacteria, in part due to the scarcity of genetically tractable archaeal virus-host systems. Here, we established a platform for studying archaeal defense systems using two haloarchaeal species, Natrinema gari J7 and Haloarcula hispanica ATCC 33960, and their viruses. We find that the large plasmid pJ7-1 of N. gari J7-2 harbors six putative defense systems and demonstrate that the plasmid-borne type V BREX and Hachiman systems display antiviral activities. Phylogenetic, sequence and structural modeling analyses suggest that the type V BREX systems are predominantly present in archaea, whereas the Hachiman system displays distinct features compared to the bacterial counterparts. Analysis of the available archaeal genomes and mobilomes further revealed that many putative archaeal defense systems are enriched in large plasmids, especially in haloarchaea, suggesting that large plasmids are reservoirs of antiviral defense systems in archaea. Overall, our study paves the way for the identification and in-depth mechanistic investigation of archaeal defense systems in haloarchaea.",
+    "journal": "",
+    "doi": "10.64898/2026.12.30.777508",
+    "date": "2026-12-30",
+    "authors": "Wang, Y., Li, S., Wang, Q., Chen, J., Xiang, J., An, K., Lan, Z., Krupovic, M., Wu, F., Chen, X., Du, S.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777508v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "archaea",
+        "archaeal",
+        "bacteria",
+        "bacterial",
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 8032,
+    "collected_at": "2026-12-31T11:01:02.775473+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.64898/2026.12.30.777508"
+    ],
+    "translation": {
+      "title": {
+        "hash": "770076e94e5148dc6f68d441670fd3a6983a58114f152b951614bd2f59f762c6",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:44:41.322138+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1a7566b94625a5d49203e0edcbc488c5ebfbfea631d4967e4e8e1bc85149b2fd",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:44:41.322138+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ハロアーキアの大型プラスミドは抗ウイルス防御システムのリザーバーである",
+    "abstract_ja": "細胞生物は、自らのウイルスと絶え間ない軍拡競争を繰り広げている。細菌と古細菌はともに、ウイルス感染に対抗するための多様な抗ウイルス防御系を有している。しかし、防御系の研究は主に細菌を対象としてきた。これは、遺伝学的に解析可能な古細菌のウイルス-宿主系が乏しいことが一因である。本研究では、2種のハロアーキア（Haloarchaea）であるNatrinema gari J7およびHaloarcula hispanica ATCC 33960とそのウイルスを用いて、古細菌の防御系を研究するためのプラットフォームを構築した。その結果、N. gari J7-2の大型プラスミドpJ7-1が6つの推定防御系を保有していることを見出し、プラスミド担持型のタイプV BREX系およびHachiman系が抗ウイルス活性を示すことを実証した。系統解析、配列解析、および構造モデリング解析の結果、タイプV BREX系は主に古細菌に認められる一方、Hachiman系は細菌の対応系とは異なる特徴を示すことが示唆された。利用可能な古細菌のゲノムおよびモジュロームの解析により、多くの推定古細菌防御系が大型プラスミド、特にハロアーキアにおいて豊富に存在することが明らかになり、大型プラスミドが古細菌における抗ウイルス防御系のリザーバーであることが示唆された。総じて、本研究はハロアーキアにおける古細菌防御系の同定および詳細な機構的解析への道を開くものである。"
   }
 ]
