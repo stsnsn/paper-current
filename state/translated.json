@@ -455272,5 +455272,304 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "酵母レプリソームは、追加の岡崎フラグメント合成により、ラギングストランド鋳型上のG四重鎖を自律的に横断する。",
     "abstract_ja": "グアニンリッチDNAに形成される安定な二次構造であるG-四重鎖（G4）は、複製を妨げ、ゲノム安定性を脅かす。CMGヘリカーゼは、リーディング鎖テンプレート上のG4を解消するが、真核生物ではラギング鎖テンプレート上のG4を無視するため、その通過機構は不明なままである。本研究では、酵母（S. cerevisiae）におけるこのプロセスを解明するため、ラギング鎖テンプレート上のG4におけるDNAポリメラーゼδ（Pol δ）の分布と岡崎フラグメント（OKF）の動態をマッピングした。その結果、レプリソーム-G4の遭遇がPol δの進行とOKFの伸長を停滞させ、追加のRNAプライミングを誘導することで、G4通過に向けて複数のOKF合成をG4方向へ開始させることが分かった。G4を通過するOKFは追加プライミング領域に由来し、そこではG4によって捕捉されたOKFに続いてより長いOKFが形成され、追加プライミングとG4通過が因果的に結びついている。これらのシグネチャーはG-トラクト長とともに強まり、G4依存性が確認された。以上により、Pol δ-G4の遭遇、追加プライミング、および障壁方向へのOKFの反復合成という一連の事象を通じてG4を通過する、従来認識されていなかったラギング鎖複製のヘリカーゼ非依存的経路を明らかにした。この機構はヘリカーゼ非依存的であるため、ラギング鎖複製における他の二次構造による障害も広範に解消する可能性があり、ゲノム代謝や治療への示唆を与える。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/nar/gkag1360",
+    "title": "Convergent disruption in cellular homeostasis arising from different LIG3 mutations and consequent mitochondrial DNA damage profiles.",
+    "abstract": "While impaired mitochondrial DNA (mtDNA) maintenance and altered metabolism are known consequences of DNA ligase 3 (LIG3) defects, the broader cellular effects of LIG3 deficiency remain poorly defined. Using fibroblasts from a mitochondrial neurogastrointestinal encephalomyopathy patient with chronic intestinal pseudo-obstruction (CIPO) that possess pathogenic variants in LIG3 (CIPO-LIG3), we show that markedly reduced LIG3 levels lead to accompanying loss of its protein partner X-ray repair cross complementing 1, increased nuclear genomic stress, and elevated mtDNA damage. Consistent with increased poly(ADP-ribose) (PAR) staining, CIPO-LIG3 cells are hypersensitive to PAR polymerase (PARP) inhibitors. CIPO-LIG3 fibroblasts further exhibit pronounced mitochondrial dysfunction, altered network morphology, and disrupted dynamics. In addition, mutant cells display cytoskeletal and extracellular matrix defects and show signs of senescence under sparse culture conditions as indicated by p21 staining. To further dissect LIG3-related phenotypes, we analyzed a second fibroblast model (fs888-LIG3) derived from an unrelated cancer patient possessing a homozygous frameshift mutation that produces a truncated LIG3 lacking the C-terminal BRCT domain. Unlike CIPO-LIG3 fibroblasts, fs888-LIG3 cells do not exhibit increased mtDNA damage but still display nuclear genomic stress, alongside mitochondrial and cytoskeletal abnormalities. Together, the findings suggest that similar cellular dysfunction can arise from distinct genomic stress profiles and point to a central role for PARP hyperactivation in disease pathology.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1360",
+    "date": "2026-11-01",
+    "authors": "Mombeek LMM, Kural I, Cornelissen F, Bueno-Alves R, Diquigiovanni C, Rizzardi N, Duwé S, Ambrosini E, Uliana V, Barili V, Langie SAS, Bergamini C, Boesmans W, Bonora E, Wilson DM.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43256958",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43256958",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7837,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1093/nar/gkag1360"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5c8550b512351c41616e008601b44e7c55f8775d23783c44f29b2e49bbfd3e00",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:41:32.207206+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "16f833f91bdcd0411081dfb8f66faa2845feea16c3e6d920c51af70fcf915b09",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:41:32.207206+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "異なるLIG3変異とそれに伴うミトコンドリアDNA損傷プロファイルに起因する、細胞恒常性の収束的破綻。",
+    "abstract_ja": "DNAリガーゼ3（LIG3）欠損による影響として、ミトコンドリアDNA（mtDNA）の維持障害や代謝異常が知られているが、LIG3欠損が細胞に及ぼすより広範な影響については依然として十分に解明されていない。我々は、LIG3の病原性変異（CIPO-LIG3）を有する慢性腸管偽閉塞（CIPO）を伴うミトコンドリア性神経胃腸脳筋症患者由来の線維芽細胞を用い、LIG3レベルの著しい低下が、タンパク質パートナーであるX線修復クロス相補因子1の喪失、核ゲノムストレスの増大、およびmtDNA損傷の増加を伴うことを示した。ポリ(ADP-リボース)（PAR）染色の増強と一致して、CIPO-LIG3細胞はPARポリメラーゼ（PARP）阻害剤に対して過敏性を示す。さらに、CIPO-LIG3線維芽細胞では、顕著なミトコンドリア機能不全、ネットワーク形態の変化、およびダイナミクスの乱れが認められる。加えて、変異細胞は細胞骨格および細胞外マトリックスの異常を示し、p21染色で示される疎な培養条件下で老化の兆候を示す。LIG3関連表現型をさらに解析するため、C-末端BRCTドメインを欠く短縮型LIG3を産生するホモ接合型フレームシフト変異を有する、血縁関係のないがん患者由来の第2の線維芽細胞モデル（fs888-LIG3）を解析した。CIPO-LIG3線維芽細胞とは異なり、fs888-LIG3細胞ではmtDNA損傷の増加は認められないが、ミトコンドリアおよび細胞骨格の異常とともに、核ゲノムストレスが認められる。以上の知見は、同様の細胞機能不全が異なるゲノムストレスプロファイルから生じ得ることを示唆しており、疾患病態におけるPARPの過剰活性化が中心的な役割を果たしていることを指し示している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/nar/gkag1417",
+    "title": "Indirect-to-direct chromatin engagement licenses enhancers to ensure transcriptional precision and lineage continuity.",
+    "abstract": "Lineage progression requires precisely timed transcriptional programs while preserving continuity from progenitor commitment to terminal maturation. Although stage-specific factors provide discrete regulatory instructions, how these programs integrate into a coherent transcriptional trajectory remains unknown. Here, we uncover an enhancer-licensing switch that drives the differentiation-to-maturation transition by rewiring lineage regulatory logic during neurodevelopment. By profiling dynamic transcription factor binding and chromatin landscapes in the developing mouse cortex, we show that the broadly expressed bHLH transcription factor Tcf4 mediates this switch by shifting from indirect chromatin engagement with pioneer factor Lhx2 in progenitors to direct DNA binding with NFI factors in neurons, thereby activating stage-specific enhancers. Chromatin conformation and proteomic analysis further revealed that this switch is accompanied by enhancer rewiring and spatial co-occupancy of SWI/SNF and Mediator complexes. Perturbation of this cascade by cortex-specific Tcf4 knockout disrupts chromatin landscapes, impairs neuronal diversification, particularly in layer IV neurons, and compromises sensory circuit formation. Our findings establish enhancer licensing as a regulatory principle by which broadly expressed transcription factors achieve spatiotemporal precision, ensuring continuous lineage progression. Furthermore, as TCF4 mutations cause Pitt-Hopkins syndrome, our work also provides molecular insights into the basis of neurodevelopmental circuit dysfunction.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1417",
+    "date": "2026-11-01",
+    "authors": "Li D, Zhang Y, Wu F, Xie Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43256961",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43256961",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7838,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1093/nar/gkag1417"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8f492dc5a75e95b24aff8d294063b37e99803a3f27426fe9881462766cfd8f0f",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:41:32.207206+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d2e27f1d5c2fdb2407e3b58645b23c9930ccaccbcbf9d49a9f4c663663a8f424",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:41:32.207206+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "間接-直接クロマチン結合リガンドは、転写の精度と系統の連続性を確保するため、エンハンサーを活性化する。",
+    "abstract_ja": "系統進行には、祖先細胞のコミットメントから末端成熟までの連続性を維持しつつ、精密にタイミングを合わせた転写プログラムが必要である。ステージ特異的な因子が個別の調節指示を与えるものの、これらのプログラムがいかにして一貫した転写軌跡へと統合されるのかは未解明である。本研究では、神経発達期に系統調節ロジックをリワイヤリングすることで、分化から成熟への移行を駆動するエンハンサー・ライセンシング・スイッチを明らかにする。発達中のマウス皮質における動的な転写因子結合とクロマチンランドスケープをプロファイリングすることにより、広範に発現するbHLH転写因子Tcf4が、祖先細胞におけるパイオニア因子Lhx2との間接的なクロマチン結合から、ニューロンにおけるNFI因子との直接的なDNA結合へと移行することでこのスイッチを媒介し、それによってステージ特異的なエンハンサーを活性化することを示す。クロマチンコンフォメーションおよびプロテオーム解析により、このスイッチにはエンハンサーのリワイヤリングと、SWI/SNFおよびMediator複合体の空間的共占有が伴うことがさらに明らかになった。皮質特異的なTcf4ノックアウトによってこのカスケードを撹乱すると、クロマチンランドスケープが乱され、特に第IV層ニューロンにおける神経細胞の多様化が損なわれ、感覚回路形成が阻害される。本研究の知見は、広範に発現する転写因子が時空間的な精密性を実現し、連続的な系統進行を確保する調節原理として、エンハンサー・ライセンシングを確立するものである。さらに、TCF4変異がピット・ホプキンス症候群を引き起こすことから、本研究は神経発達回路機能不全の基盤に関する分子レベルの知見も提供する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/nar/gkag1352",
+    "title": "Emergent primordial heritability in short random RNA pools.",
+    "abstract": "The emergence of heritable molecular information is a fundamental step in the origins of life. Prior to the evolution of defined self-reproducing RNAs in the RNA world hypothesis, mixtures of primordial oligonucleotides may have supported more rudimentary forms of information propagation at the population level. To explore this possibility, we investigated the long-term dynamics of fully random short RNA pools under serial transfer conditions. Across multiple populations undergoing iterative nonenzymatic recombination and ligation, overall sequence compositions changed dynamically; however, sequence and structural traits emerged and exhibited modest yet detectable persistence, indicative of a primordial form of heritability. These traits were largely associated with terminal RNA regions, which tend to be unstructured and accessible for subsequent templating reactions, consistent with the enrichment of complementary sequences. The role of complementarity in shaping sequence composition was further confirmed using designed RNAs. Together, these results suggest that fully random RNA mixtures can exhibit a measurable, albeit weak, capacity to propagate newly generated information in the absence of enzymes, potentially representing an early step toward the emergence of genetic systems.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1352",
+    "date": "2026-11-01",
+    "authors": "Kakizaki J, Widada AA, Ichihashi N, Mizuuchi R.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43256960",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43256960",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 7840,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1093/nar/gkag1352"
+    ],
+    "translation": {
+      "title": {
+        "hash": "3096aea13863b42f63bee473148f26042ff314f39776b969f1e7bebf11250d70",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:41:32.207206+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4f75f45735a52587bdf2786ab58d7d706f29b017a828f1cb24486b59ccfe2646",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:41:32.207206+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "短鎖ランダムRNAプールにおける創発的な原始的遺伝率",
+    "abstract_ja": "遺伝可能な分子情報の出現は、生命の起源における根本的な段階である。RNAワールド仮説における明確な自己複製RNAの進化に先立ち、原始的なオリゴヌクレオチドの混合物が、集団レベルでより初歩的な形態の情報伝播を支えていた可能性がある。この可能性を探るため、我々は逐次転移条件下における完全にランダムな短鎖RNAプールの長期動態を調査した。反復的な非酵素的組換えおよびライゲーションを受ける複数の集団において、全体的な配列組成は動的に変化したが、配列および構造的特性が出現し、わずかながらも検出可能な持続性を示した。これは、原始的な形態の遺伝性を示唆するものである。これらの特性は主に末端RNA領域に関連しており、これらの領域は非構造的で後続の鋳型化反応に利用されやすい傾向があり、相補的配列の濃縮と一致していた。配列組成を形成する上での相補性の役割は、設計RNAを用いてさらに確認された。以上の結果を総合すると、完全にランダムなRNA混合物は、酵素が存在しない状況下で、新たに生成された情報を伝播させる測定可能な、とはいえ弱い能力を示し得ることが示唆され、これは遺伝システムの出現に向けた初期段階を表している可能性がある。"
+  },
+  {
+    "id": "10.64898/2026.12.30.777554",
+    "title": "Detection of influenza A virus subtype H3N2 in a swine herd in Great Britain for the first time in almost three decades",
+    "abstract": "Influenza A viruses circulating in pigs contribute to porcine respiratory disease and present opportunities for interspecies transmission at the human-swine interface. Swine-adapted H3N2 influenza A virus has not been detected in pigs in Great Britain (GB) since 1997, although human seasonal influenza viruses are periodically introduced into swine populations globally through reverse-zoonotic transmission. In 2026, influenza A virus was detected in a breeding-to-weaning pig herd in northern England following reports of respiratory disease. Samples were collected through the UK Government-funded passive surveillance programme for swine influenza. Molecular subtyping and whole-genome sequencing identified the co-circulation of H3N2 and enzootic H1N2 (1B.1.1.1) viruses. Phylogenetic analysis demonstrated that the H3 haemagglutinin and N2 neuraminidase were closely related to human seasonal viruses (HA clade 2b, subclade G.2; NA clade A.2.2.2), which had been reported in humans during 2022. All six internal gene segments were derived from the A(H1N1)pdm09 lineage and clustered with contemporary influenza A viruses circulating in GB pigs. This genomic constellation is consistent with human-to-swine transmission of a seasonal H3N2 virus, followed by reassortment with enzootic swine influenza viruses. The H3N2 virus was genetically distinct from the H3N2 component of the currently licensed UK swine influenza vaccine. The timing and location of the reassortment event, duration of circulation in pigs and extent of onward transmission remain unresolved. The implications of the detection of this H3N2 subtype in GB pigs for the first time in three decades, are discussed in the context of antigenicity, reverse-zoonotic transmission, diversification in swine and One Health.",
+    "journal": "",
+    "doi": "10.64898/2026.12.30.777554",
+    "date": "2026-12-31",
+    "authors": "Mollett, B., Moores, A., Scott, C., Burns, C., Ramsay, A. M., van Diemen, P. M., Neal, R., Byrne, A. M., Lofts, A., Harvey, R., Lewis, N. S., Lewis, T., Banyard, A. C., James, J. C., Everett, H. E.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777554v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 8029,
+    "collected_at": "2026-12-31T11:01:02.775473+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.64898/2026.12.30.777554"
+    ],
+    "translation": {
+      "title": {
+        "hash": "994b40444019fb5f446ce66f076c39386247aaec2b52b7876934011fcc8376d9",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:41:32.207206+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d83daee41e96d10efd554aa1319877a908098f2753ce6b9f722f242a28a523ef",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:41:32.207206+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "英国の豚群において約30年ぶりにA型インフルエンザウイルス亜型H3N2を検出",
+    "abstract_ja": "豚の間で流行しているA型インフルエンザウイルスは、豚呼吸器疾患の一因となっており、ヒト・豚間の接点における種間伝播の機会をもたらしている。英国（GB）では、ヒトの季節性インフルエンザウイルスが逆人獣共通感染を通じて世界的に豚集団に周期的に導入されているにもかかわらず、1997年以降、豚適応型H3N2型A型インフルエンザウイルスは検出されていない。2026年、呼吸器疾患の報告を受け、イングランド北部の繁殖期から離乳期の豚群においてA型インフルエンザウイルスが検出された。検体は、英国政府が資金提供する豚インフルエンザの受動的サーベイランスプログラムを通じて採取された。分子サブタイピングおよび全ゲノムシーケンシングにより、H3N2型とエンゾティックH1N2型（1B.1.1.1）ウイルスの共流行が同定された。系統解析の結果、H3ヘマグルチニンおよびN2ノイラミニダーゼは、2022年にヒトで報告されたヒト季節性ウイルス（HAクレード2b、サブクレードG.2；NAクレードA.2.2.2）と近縁であることが示された。6つの内部遺伝子セグメントはすべてA(H1N1)pdm09系統に由来し、GBの豚で流行している同時期のA型インフルエンザウイルスとクラスターを形成していた。このゲノム構成は、季節性H3N2型ウイルスのヒトから豚への伝播と、それに続くエンゾティック豚インフルエンザウイルスとの再組換えと整合している。H3N2型ウイルスは、現在認可されている英国の豚インフルエンザワクチンのH3N2成分とは遺伝的に異なっていた。再組換え事象の時期と場所、豚における流行期間、およびさらなる伝播の程度については、依然として解明されていない。30年ぶりにGBの豚でこのH3N2サブタイプが検出されたことの意義について、抗原性、逆人獣共通感染、豚における多様化、およびワンヘルスの観点から考察する。"
   }
 ]
