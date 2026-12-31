@@ -21885,54 +21885,6 @@
     "discovery": []
   },
   {
-    "id": "10.3389/fmicb.2026.1973011",
-    "title": "Whole-genome sequencing and biocontrol functional analysis of <i>Pseudomonas chlororaphis</i> XZL-8 for controlling poplar canker pathogen <i>Cytospora chrysosperma</i>.",
-    "abstract": "IntroductionPoplar canker triggered by Cytospora chrysosperma severely damages forest production, and screening efficient antagonistic bacteria is a sustainable strategy for eco-friendly disease management. This study aimed to characterize the taxonomic status, genomic features and biocontrol potential of strain XZL-8.MethodsPolyphasic identification and whole-genome sequencing were conducted to confirm the species of strain XZL-8. Functional annotation against NR, COG, GO and KEGG databases and antiSMASH secondary metabolite prediction were carried out to decode its functional genes. A series of in vitro antagonistic experiments, as well as detached branch inoculation assays, were implemented to verify its phenotypic traits.ResultsStrain XZL-8 was classified as Pseudomonas chlororaphis subsp. aureofaciens. A total of 22 secondary metabolite biosynthetic gene clusters were predicted in its genome; the gene clusters encoding hydrogen cyanide and pyrrolnitrin synthesis shared high homology with known reference clusters, with similarity coefficients reaching 0.85 and 0.99, respectively. Phenotypic assays showed that the strain inhibited the pathogen via direct antagonism, extracellular metabolites, and volatile substances. Genomic analysis further uncovered candidate genes linked to plant-beneficial properties such as hydrolytic enzyme production, HCN synthesis, and phosphate solubilization. Detached-branch assays confirmed its promising protective effect against woody stem canker.ConclusionStrain XZL-8 harbors abundant genetic determinants putatively linked to biocontrol and plant-beneficial traits. In vitro and detached-branch tests demonstrated its biocontrol potential against C. chrysosperma, and therefore it is a promising candidate for developing microbial agents for the management of woody stem canker.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1973011",
-    "date": "2026-10-02",
-    "authors": "Huang H, Zhao Y, Gao C, Hu L, Zhao D.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42903616",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "Pseudomonas",
-        "bacteria",
-        "microbial"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "annotation",
-          "genom",
-          "genome",
-          "genomic"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1973011"
-    ],
-    "collection_order": 504,
-    "discovery": []
-  },
-  {
     "id": "10.1128/mbio.01753-26",
     "title": "Seasonal and evolutionary patterns of planktonic Hikarchaeia reveal ecological niches of marine rare biosphere constituents.",
     "abstract": "Members of Marine Group IV, now termed Hikarchaeia, hold an important transitional evolutionary position among Archaea but remain uncultivated, and their ecology remains uncharacterized. Over a 5-year period, we performed monthly profile sampling in the North Atlantic Subtropical Gyre and sequenced V4 16S rRNA gene amplicons, while also collecting additional size-fractionated and metagenomic samples. Hikarchaeal relative abundance annually peaked at ~1% of prokaryotic amplicons. Their relative abundances were significantly higher after deep winter mixing when thermal stratification isolated exported dissolved organic matter in the twilight zone (TZ), the boundary region between the epipelagic and mesopelagic. A diminutive 1.17 Mbp complete hikarchaeal genome was recovered by sequencing and co-assembling diel TZ metagenomes from 200 m during summer, where their relative abundances were highest. Phylogenomic reconstruction incorporating our new metagenome-assembled genome (MAG) and public MAGs established five clades. Clades I and III were in subtropical and tropical environments, with vertical partitioning: Clade I dominated the TZ, and Clade III detection initiated in the lower mesopelagic and extended into the bathypelagic. Clade V is polar-associated. Data sparsity makes Clade II and IV distributions unclear. All Hikarchaeia recovered thus far appear to be free-living aerobes capable of heterotrophy. Unlike MGI, MGII, and MGIII Archaea, and most marine pelagic bacteria, the Hikarchaeia encode bacterioruberin biosynthesis, except deep Clade III. Hikarchaeia also have nitrile hydratases alongside enzymes for carbon monoxide oxidation and menaquinone biosynthesis, suggesting previously unrecognized roles in nitrogen and carbon cycling. Collectively, our studies reveal niche partitioning of evolutionarily distinct uncultivated Hikarchaeia clades and patterning within the rare biosphere.IMPORTANCEThe ocean and its vertical water-column structure are changing with planetary warming; yet, there are many enigmatic microbes, especially those that inhabit the deep ocean. Here, we illuminate a group of uncultivated Archaea that were discovered over two decades ago but still lack clear distributions and habitat preferences. With the first complete hikarchaeal genome now in hand, we identified distinct lineages within the Hikarchaeia that occupy different marine niches. Strong reoccurring seasonal patterns were observed that closely followed the annual cycle of temperature-driven ocean stratification. Given rapid natural and anthropogenic perturbations at hand, establishing baselines for these Archaea is critical for improving our understanding and modeling of marine microbiomes and their biogeochemical functions.",
@@ -23792,136 +23744,6 @@
     "discovery": []
   },
   {
-    "id": "10.3389/fmicb.2026.1906281",
-    "title": "Formulation, physicochemical characterization, and antimicrobial evaluation of drug-loaded essential oil microemulsions against Methicillin-resistant <i>Staphylococcus aureus</i> -associated diabetic foot ulcer infections.",
-    "abstract": "Diabetes Mellitus, a leading endocrine disorder characterized by persistent hyperglycemia, ischemia, and neuropathy, causes ulcerative wounds that are often colonized by multidrug-resistant pathogens, such as Methicillin-resistant Staphylococcus aureus (MRSA), which exacerbate wound infections and can lead to complications such as sepsis and necrosis in Diabetic Foot Ulcers (DFU). This study aims to formulate phytochemical-based nanovesicle carriers for potential wound-healing applications to retain the therapeutic effects of antimicrobial compounds with their localized delivery. This investigation develops microemulsions containing Eugenol, Clove, and Cinnamon oils to encapsulate Vancomycin and Methicillin, preserving their antibacterial activity while providing sustained delivery to the site of action. Microemulsions tested for thermodynamic stability, DLS, zeta potential, pH, FTIR, and TEM, showed optimal hydrodynamic size and PDI (within 30 nm and 0.5), a more negative zeta potential of around -19 mV, and an acidic pH. FTIR of blank emulsions against drug modifications confirmed successful drug incorporation, and TEM showed spherical-oval morphology. Antimicrobial testing using AST, MIC, Antibiofilm, Checkerboard, and Time-kill assays showed that drug-loaded emulsions provided measurable in vitro antibacterial activity against the tested clinical MRSA isolates, with activity varying by formulation and isolate (Eug-Van in MRSA-CI 1 and Clo-Van in MRSA-CI 2). Meanwhile, for Methicillin formulations, Clo-Met showed measurable inhibition against both tested isolates. Release kinetics revealed that drug-loaded emulsions showed sustained, diffusion-controlled release of the active therapeutics - Vancomycin and Methicillin over 24 h, with slowly increasing concentrations initially, followed by a plateau with maximum release in the case of Eug-Van microemulsion. These results demonstrate the considerable potential of these drug-loaded microemulsions as advanced nanocarrier systems for localized antimicrobial delivery in MRSA-colonized DFU infections.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1906281",
-    "date": "2026-10-02",
-    "authors": "Pramanick D, Chandrasekaran N.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42890262",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1906281"
-    ],
-    "collection_order": 565,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1854827",
-    "title": "Untargeted metabolomics reveals distinct metabolic profiles and putative bioactive metabolites in cell-free supernatants of food-grade microorganisms.",
-    "abstract": "Over the past decade, the understanding of the role of microorganisms in health and disease has expanded considerably, with many of the beneficial effects traditionally attributed to probiotics now also being associated with their metabolites, collectively referred to as postbiotics. In this context, postbiotics are increasingly being explored as complementary components of broader microbiome-centered strategies. Fermentation supernatants are commonly regarded as industrial by-products; however, they contain a diverse repertoire of microbially derived metabolites with potential biological relevance. The valorization of these fermentation streams therefore represents a promising strategy for identifying novel compounds capable of modulating host physiology. Five food-grade microorganisms-Lactobacillus amylovorus SGL 14, Bifidobacterium breve SGB 01, Lentilactobacillus kefiri SGL 13, Lactiplantibacillus plantarum SGL 07, and Ligilactobacillus salivarius SGL 03-were cultured under standardized conditions, and their cell-free supernatants were characterized using untargeted metabolomics to identify differential metabolic profiles. Each strain displayed a distinctive metabolomic signature enriched in metabolites previously associated in the literature with potential biological activities. Collectively, the identified compounds have been linked to antimicrobial, immunomodulatory, neuroactive, antioxidant, epithelial-supportive, and metabolic functions. However, the present study did not include direct functional validation of these activities, and the proposed biological relevance of the detected metabolites should therefore be considered putative and inferred from previous literature evidence. Overall, untargeted metabolomics/lipidomics revealed that fermentation media derived from food-grade microorganisms represent a valuable and underexplored source of multifunctional metabolites with potential postbiotic applications. These findings support the concept of valorizing microbial fermentation by-products as sustainable reservoirs of biologically relevant molecules within a circular bioeconomy framework. In industrial settings, fermentation broths traditionally considered waste streams may be recovered and repurposed, potentially reducing disposal costs and environmental impact. Furthermore, optimization of fermentation processes prior to large-scale metabolite production will be essential to maximize yield, improve process efficiency, and support their future development for nutraceutical and health-related applications.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1854827",
-    "date": "2026-10-02",
-    "authors": "Drago D, Marini L, Bafile E, Federici F, Pavlovic R, Ulaszewska M, Frigerio G, Manna L, Andolfo A.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42891173",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "microbial",
-        "microbiome",
-        "microorganism",
-        "microorganisms"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1854827"
-    ],
-    "collection_order": 566,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1947974",
-    "title": "Proteomic adaptation of the hypervirulent pandemic <i>Vibrio parahaemolyticus</i> ST36 lineage to salinity and temperature stress.",
-    "abstract": "Vibrio parahaemolyticus is a halophilic Gram-negative bacterium widely distributed in marine and estuarine ecosystems, and a leading cause of seafood-borne gastroenteritis worldwide. Among its genetic lineages, sequence type 36 (ST36) has emerged as a pandemic clone with remarkable environmental persistence and global dissemination. Its pathogenicity is closely associated with environmental conditions, particularly salinity and temperature, which modulate the expression of virulence factors, stress-response proteins, and metabolic pathways. In this study, we investigated the differential protein expression profiles of Vibrio parahaemolyticus under controlled salinity (1 and 3%) and temperature (20 °C, 31 °C, and 37 °C) using a label free-quantitative (LFQ) proteomic approach. Our results demonstrate that the Vibrio parahaemolyticus proteome is dynamically and non-linearly modulated by specific combinations of salt and heat rather than a simple additive effect of these factors. Temperature-salinity interactions drove most expression changes (2,144 proteins), with temperature acting as the primary driver (1,302 proteins). Proteome changes peaked mostly at 31 °C for salinity variations and at 3% salinity for temperature shifts, each affecting ~80% of proteins, though specific responses ultimately depended on the nature of individual proteins. Functionally, protein changes were representative of a shift from relatively balanced cellular metabolism at mild stress conditions toward respiratory remodeling, central-carbon reorganization, ATP production, and redox defense under elevated salinity and temperature. Additionally, virulence-, toxin-, motility-, chemotaxis-, and defense-associated proteins were distributed across several trend clusters. Overall, the proteomic patterns detected in Vibrio parahaemolyticus in response to temperature and salinity fluctuations reveal a coordinated regulation of virulence, stress-response, and metabolic proteins that underpins its ecological fitness. Beyond these biological insights, the proteomic workflow employed provides a robust methodological framework for studying bacterial stress adaptation. Ultimately, these findings deepen our understanding of the pathogen dynamics under climate change and for improving seafood safety and risk management. Future research is warranted to experimentally validate the molecular pathways identified and confirm their functional roles in adaptation.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1947974",
-    "date": "2026-10-02",
-    "authors": "González-Vidal E, Eslava-Alcón S, Jurado-Tarifa E, Guerrero-Lozano I, Durán-Ruiz M, Rodriguez-Iglesias MA.",
-    "tags": [
-      "海洋微生物"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42890794",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "Vibrio",
-        "bacteria",
-        "bacterial",
-        "bacterium"
-      ],
-      "context": {
-        "marine": [
-          "estuarine",
-          "marine"
-        ],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "海洋微生物"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1947974"
-    ],
-    "collection_order": 567,
-    "discovery": []
-  },
-  {
     "id": "10.1093/nar/gkag1051",
     "title": "OpenAntigens: a structure-aware database for antigen construct design across the human cell-surface and secreted proteome.",
     "abstract": "Choosing which region of a protein to express remains poorly standardized in antibody discovery, recombinant reagent generation, structural biology, and computational binder design. For human cell-surface and secreted proteins, this requires reconciling topology, processing, predicted, and experimental structure, modifications, interaction partners, orthologs, paralogs, and cross-reactivity risk before ordering DNA. OpenAntigens is a free, no-login database of construct-design reports for 5328 human secreted, GPI-anchored, single-pass, and multipass proteins. It integrates UniProt topology, AlphaFold pLDDT and PAE, PDB precedent, InterPro and Pfam domains, mouse and cynomolgus orthologs, paralog and family context, Open Targets disease associations, partner and assembly context, and BLAST searches. It provides 55 305 construct suggestions spanning full design regions, PDB-backed boundaries, annotated domains, pLDDT/PAE-derived regions, and membrane-expression options, plus 148 722 sequence-similarity hits to help choose constructs and assess cross-reactivity. For targets with compatible AlphaFold models, the interactive designer links sequence, structure, pLDDT, and PAE, allowing users to revise boundaries and export species-equivalent sequences with real-time cysteine and modification warnings. OpenAntigens places reproducible construct suggestions, comparative context, and browser editing in one workflow, reducing manual reconciliation across resources. OpenAntigens is available at openantigens.org.",
@@ -24057,196 +23879,6 @@
     "discovery": []
   },
   {
-    "id": "10.3389/fmicb.2026.1903212",
-    "title": "Long-term spatiotemporal dynamics of β-lactamase resistome in the Han River, South Korea.",
-    "abstract": "The global dissemination of antimicrobial resistance, particularly resistance to widely prescribed β-lactam antibiotics, is a critical public health threat worldwide. Aquatic ecosystems act as key reservoirs where antibiotic resistance genes accumulate and are transmitted between environmental bacteria and human pathogens within a One Health framework. To move beyond short-term observations and better understand these cross-sectoral dynamics, we conducted 5-year longitudinal surveillance using shotgun metagenomics across different seasons along the Han River, South Korea. Our analysis revealed a diverse repertoire of β-lactamases, predominantly belonging to Ambler classes A and D, which also accounted for most mobile β-lactamase genes and were enriched in densely populated downstream regions. Furthermore, β-lactamase genes exhibited clear seasonal fluctuations, with a pronounced winter surge in total and mobile β-lactamase gene abundances. We also identified a substantial fraction of novel variants, whose abundance and composition varied across spatial and seasonal gradients. Network analysis revealed that the genera Pseudomonas and Klebsiella acted as primary hosts, with their mobile β-lactamase genes highly connected to multiple taxa, suggesting important roles in β-lactamase gene transmission. These findings suggest that preemptive management of aquatic β-lactamase genes is a fundamental strategy for mitigating future resistance crises within a One Health framework and provide critical evidence for identifying transmission pathways and tracking resistance evolution between natural and clinical environments.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1903212",
-    "date": "2026-10-02",
-    "authors": "Lee DH, Kim YS, Kim DW, Kim DS, Cha CJ.",
-    "tags": [
-      "微生物ゲノミクス",
-      "微生物進化",
-      "海洋微生物"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42890922",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "Pseudomonas",
-        "bacteria",
-        "metagenom",
-        "metagenomics"
-      ],
-      "context": {
-        "marine": [
-          "aquatic",
-          "river"
-        ],
-        "genomics": [
-          "evolution",
-          "metagenom",
-          "metagenomic"
-        ],
-        "evolution": [
-          "evolution"
-        ]
-      },
-      "tags": [
-        "海洋微生物",
-        "微生物ゲノミクス",
-        "微生物進化"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1903212"
-    ],
-    "collection_order": 571,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1972983",
-    "title": "High-fiber diet altered gut microbiota, improved glycemic control, and reduced body weight in newly diagnosed type 2 diabetes and obesity.",
-    "abstract": "Type 2 diabetes and obesity commonly coexist, making glycemia and body weight both central treatment goals. Few trials have directly compared a high-fiber dietary intervention with metformin. The factors associated with individual responses to high-fiber diet also remain unclear. In this single-center, open-label, head-to-head clinical trial, 48 adults with newly diagnosed type 2 diabetes and overweight or obesity were randomized to a high-fiber dietary intervention without glucose-lowering medication (n = 36) or metformin (n = 12) monotherapy for 84 days; 46 completed the trial. Clinical outcomes and 184 fecal samples were assessed longitudinally using shotgun metagenomic and metabolite profiling. At Day 84, the high-fiber group had greater reductions in glycated hemoglobin and body mass index and lower glycemic variability than the metformin group. The diet altered gut microbiota by Day 28, enriching genomes from Bifidobacterium and Lactobacillus and depleting genomes from Bilophila wadsworthia, but metformin produced little detectable microbiota change. These changes included increased acetate-production functions and decreased hydrogen sulfide-production functions; fecal hydrogen sulfide was lower at Days 28 and 56, although short-chain fatty acid concentrations did not differ between groups at matched time points. Within the high-fiber group, participants with increased fecal acetate (25 of 34) had larger glycated hemoglobin reductions at Days 28 and 56, and baseline microbial features differed between acetate-response subgroups. These findings support high-fiber diet as a non-pharmacologic strategy for diabesity, with baseline microbial features as candidate markers of response. Clinical trial registration: ChiCTR-INR-17011752.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1972983",
-    "date": "2026-10-02",
-    "authors": "Li Y, Liu Y, Chen Y, Xiang B, Fu H, Pan H, Xu T, Li Z, Zhang Y, Yuan H, Zhang C.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42890753",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "metagenom",
-        "metagenomic",
-        "microbial",
-        "microbiota"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "genom",
-          "genome",
-          "metagenom",
-          "metagenomic"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1972983"
-    ],
-    "collection_order": 572,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1958461",
-    "title": "Alfalfa fields with different stand ages alters soil inorganic nitrogen dynamics through shifts in nitrogen-cycling functional genes across growth stages.",
-    "abstract": "IntroductionAlfalfa cultivation is associated with soil nitrogen availability and microbial nitrogen-cycling functional potential. However, how soil inorganic nitrogen and nitrogen-cycling functional genes vary with alfalfa stand age across growth stages remains unclear.MethodsUsing a chronosequence approach, we investigated soil inorganic nitrogen and nitrogen-cycling functional genes in a maize-field control (CK) and 2-, 3-, 4-, and 7-year-old alfalfa fields (T1-T4) during the regreening, flowering, and maturity-harvest stages. Soil NO3- -N and NH4+ -N concentrations and TPM-normalized abundances of nitrogen-cycling functional genes were determined. Correlation analysis, PERMANOVA, and structural equation modeling (SEM) were used to examine their relationships.ResultsSoil NO3- -N and NO4+ -N concentrations differed significantly among stand ages and generally exhibited unimodal patterns, with the highest observed values in the 4-year field (T3) and lower values in the 7-year field (T4). The abundances of genes involved in nitrification, denitrification, and nitrate reduction also varied with stand age and showed growth-stage-specific patterns. Growth stage explained a greater proportion of variation in nitrogen-cycling gene profiles than stand age, although stand age was also significantly associated with these profiles. The relationships between functional genes and soil inorganic nitrogen varied among growth stages. SEM analysis suggested that growth stage was the primary factor associated with variation in nitrogen-cycling gene groups. Nitrification-related genes were positively correlated with soil inorganic nitrogen, whereas nitrate reduction-related genes showed negative correlations.ConclusionOverall, the 4-year alfalfa field exhibited the highest observed soil inorganic nitrogen concentrations, while this pattern was less evident in the 7-year field. These findings indicate that soil nitrogen status and nitrogen-cycling functional genes vary jointly with alfalfa stand age and growth stage. Nitrogen-cycling functional genes may serve as potential indicators of soil nitrogen status, although further experimental studies are needed to verify these relationships.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1958461",
-    "date": "2026-10-02",
-    "authors": "Tian D, Lv M, Wang G, Fan T.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42890225",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "microbial"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1958461"
-    ],
-    "collection_order": 573,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1930478",
-    "title": "Plant compartment and understory habitat jointly shape endophytic bacterial communities in <i>Monochasma savatieri</i>.",
-    "abstract": "IntroductionMonochasma savatieri is a rare medicinal plant endemic to China that currently faces extinction, with wild-simulated understory cultivation representing a key conservation strategy. Endophytic bacteria play important roles in nutrient acquisition and environmental adaptation of hemiparasitic plants; however, how the understory environments influence above- and belowground endophytic bacterial communities remains poorly understood.MethodsWe collected soil and plant tissue samples from four contrasting understory habitats (Pinus massoniana, Camellia oleifera, Phyllostachys edulis, and Gardenia jasminoides). The endophytic bacterial communities were characterized by 16S rRNA gene sequencing. The soil physicochemical properties were measured to identify environmental drivers. Multivariate statistics, including permutational multivariate analysis of variance (PERMANOVA), redundancy analysis (RDA), and Mantel tests, were applied to link the community variation with environmental factors.ResultsPermutational multivariate analysis of variance revealed that the type of plant tissue, habitat, and their interaction (all p DiscussionThe findings of this study demonstrate that plant compartment and understory habitat jointly shape endophytic bacterial communities in M. savatieri, with potassium availability as a key correlate. However, because each habitat was represented by a single geographic site, the vegetation type is confounded with the location, climate, and soil properties; therefore, our inferences are correlative rather than causal. Within these constraints, the findings help identify candidate taxa and environmental associations that provide testable hypotheses for future cultivation and microecological research on this rare medicinal plant.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1930478",
-    "date": "2026-10-02",
-    "authors": "Zou Y, Li F, Liu S, Lan W, Zeng M, Luo G, Huang W, Shen L, Zhang B, Sang S.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42890738",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "16s rrna",
-        "bacteria",
-        "bacterial"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1930478"
-    ],
-    "collection_order": 576,
-    "discovery": []
-  },
-  {
     "id": "10.1093/nar/gkag1074",
     "title": "ENdb 2.0: an updated database of experimentally supported enhancers.",
     "abstract": "Enhancers are cis-regulatory elements that control gene expression during development, cell differentiation, and disease. Genome-wide studies have mapped large numbers of candidate regulatory elements, but experimentally supported enhancer information remains dispersed across primary studies and experimental systems. Here, we present ENdb 2.0 (http://www.licpathway.net/ENdb/index.php), an updated, manually curated database of experimentally supported enhancers. Compared with ENdb 1.0, the major updates are (i) literature coverage through 2026 and five species: Homo sapiens, Mus musculus, Drosophila melanogaster, Danio rerio, and Rattus norvegicus; (ii) 4831 enhancer evidence records, including 2793 enhancer-TF-target-gene records involving 496 TFs and 1070 target genes; (iii) expanded curation of genomic coordinates, experimental evidence, enhancer type, regulatory state, biological condition, tissues, cell sources, cell types, and diseases, covering 169 tissues, 1255 cell sources, 415 cell types, and 226 diseases; and (iv) biological search, genome browsing, pathway enrichment analysis, agent-assisted query, and structured data download. ENdb 2.0 links experimentally supported enhancer regions with regulatory factors, target genes, biological conditions, and supporting experiments across physiological and disease states.",
@@ -24287,185 +23919,6 @@
       "10.1093/nar/gkag1074"
     ],
     "collection_order": 577,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1914356",
-    "title": "Bacterial diversity in gut compartments of <i>Tomicus brevipilosus</i>: from shoot-boring preconditioning of <i>Pinus yunnanensis</i> to trunk-boring reproduction.",
-    "abstract": "BackgroundGut bacteria are critically important to bark beetles, especially under environmental fluctuations. Tomicus brevipilosus undergoes a niche shift from shoot-boring (which weakens Pinus yunnanensis) to trunk-boring for reproduction. The relationship between this transition and the gut microbiota remains to be elucidated.MethodsUsing 16S rRNA sequencing, we characterized gut bacterial communities across adult feeding phase, sexes, and intestinal compartments.ResultsThe alimentary canal was composed of six morphologically distinguishable regions, to which Malpighian tubules were affixed. At the shoot-boring stage, no clear compartmentalization was observed in either sex, and no particular genus emerged as prominently associated. In trunk-boring adults, females undertake oviposition, whereas males evacuate excreta and food residues from the burrow entrance using their abdominal apex and elytral declivity. During the trunk-boring phase, compartment-specific differentiation was evident: the male rectum exhibited the highest bacterial ASV richness and complexity, harboring the greatest number of unique bacterial taxa at all taxonomic levels (phylum to genus), with significant enrichment of two short-chain fatty acid (SCFA)-producing genera (Dietzia and Acinetobacter), suggesting a potential defensive role against gallery pathogens. In contrast, female trunk-boring adults showed no clear gut compartmentalization, although the genera Delftia and Halomonas may contribute to cellulose breakdown and thereby facilitate reproduction. These functional inferences, however, await direct experimental confirmation. Interaction analyses further revealed that gut bacterial communities across intestinal segments varied significantly with both stage and sex.ConclusionThese stage- and sex-specific patterns likely reflect differing physiological and behavioral demands during the niche shift. Our findings demonstrate that this transition drives structural alterations in gut bacterial communities across both compartments and sexes, and provide a basis for future exploration of symbiont-based management strategies for this destructive forest pest.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1914356",
-    "date": "2026-10-02",
-    "authors": "Yang MR, Xie H, Dong SY, Li ZB, Kang WN.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42890751",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "16S rRNA",
-        "16s rrna",
-        "bacteria",
-        "bacterial",
-        "microbiota"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "16S rRNA"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1914356"
-    ],
-    "collection_order": 582,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1951876",
-    "title": "Vaginal <i>Lactobacillus paragasseri</i> may attenuate fluconazole-resistant phenotypes in the subset of <i>Candida albicans</i> isolates and shows potential as a probiotic adjunct in antifungal therapy.",
-    "abstract": "IntroductionCandida albicans is the predominant etiological agent of vulvovaginal candidiasis (VVC). Fluconazole (FLU), a first-line azole antifungal agent, has encountered growing resistance among vaginal isolates of C. albicans due to prolonged, high-dose clinical administration. The development of such drug resistance arises from the synergistic interplay of multiple factors, with key mechanisms including enhanced biofilm formation, overexpression of drug efflux pump genes, and structural alterations in target enzymes driven by mutations in the ERG11 gene. Lactobacilli, the dominant commensal probiotics in the vaginal microbiota, are known to inhibit biofilm formation by C. albicans, a process closely linked to the development of antifungal resistance. Consequently, vaginal lactobacilli may serve as a pharmacological adjuvant to enhance the antifungal efficacy of fluconazole against C. albicans. While existing research has primarily focused on the inhibitory effects of Lactobacilli on C. albicans proliferation, investigations into their impact on antifungal resistance remain limited.MethodsWe investigate the impact of vaginal L. paragasseri on fluconazole-resistance phenotypes in a subset of clinical fluconazole-resistant C. albicans isolates. Guided by established fluconazole-resistance mechanisms, we first screened fluconazole resistant C. albicans isolates by assessing biofilm formation capacity, drug efflux pump gene expression, and ERG11 gene mutations and mRNA expression. Next, analysis of the vaginal Lactobacillus composition in VVC patients and healthy controls showed a nominal, non-significant trend toward lower L. paragasseri detection in VVC-affected women. Motivated by this trend and by prior evidence that Lactobacilli can modulate antifungal-resistance phenotypes, we examined whether L. paragasseri modulates fluconazole-resistance in clinically derived C. albicans isolates through functional assays. Subsequent functional assessments, including standard antifungal susceptibility testing, biofilm formation assays, and drug efflux pump gene expression analyses.ResultsVaginal L. paragasseri can attenuate fluconazole-resistant phenotypes in the tested subset of clinical fluconazole-resistant C. albicans isolates. In a murine vulvovaginal candidiasis model, adjunctive treatment with L. paragasseri provided adjuvant benefit when added to fluconazole therapy, reducing vaginal C. albicans colonization and alleviating infection-associated tissue damage. These in-vivo observations constitute preliminary pre-clinical evidence.DiscussionThese findings demonstrate that vaginal L. paragasseri holds promising potential as a probiotic adjunctive therapy for C. albicans-induced VVC, offering novel insights for the development of alternative antifungal therapeutic strategies.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1951876",
-    "date": "2026-10-02",
-    "authors": "Wang Q, Wang H, Pan H, Xu Z, Cui Q, Zhao H, Jia K, Wang F.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42890241",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "Candida",
-        "microbiota"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1951876"
-    ],
-    "collection_order": 583,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1931544",
-    "title": "7-O-sulfonation redirects luteolin's target preference from furin to NS2B/NS3 and enhances anti-dengue activity.",
-    "abstract": "BackgroundDengue virus (DENV) infection remains a global health threat with no approved small-molecule antiviral for clinical use. Luteolin, a natural flavonoid, exhibits anti-dengue activity but suffers from poor solubility and moderate potency. The 7-O position is the primary site of metabolic glucuronidation, whereas the 5-O position is sequestered by intramolecular hydrogen bonding, offering structurally distinct positions for derivatization.MethodsFive site-selective derivatives of luteolin (three 5-O- and two 7-O-substituted) were synthesized. Their anti-DENV activity was evaluated in Vero cells by qRT-PCR (measuring viral RNA abundance) and plaque assays, and cytotoxicity was determined using the CCK8 method. For mechanistic exploration, enzymatic inhibition kinetics against NS2B/NS3 and furin were measured, and target engagement was further assessed via molecular docking and cellular thermal shift assays (CETSA).ResultsAmong the derivatives, compound 5, bearing a 4-fluorobenzenesulfonyl group at the 7-O position, exhibited the most potent anti-DENV activity (EC50 = 0.46 μM) and the highest selectivity index (SI = 28.5), representing an 18-fold increase in antiviral potency over luteolin. In enzymatic assays, compound 5 showed preferential inhibition of the viral NS2B/NS3 protease (K i = 11.54 μM) over the host furin (K i = 93 μM). Molecular docking and thermal stabilization assays provided correlative evidence supporting target engagement with both proteases.ConclusionSite-selective 7-O-sulfonation of luteolin yields compound 5, a derivative with improved anti-DENV activity and selectivity that shows preferential NS2B/NS3 inhibition in enzymatic assays. This study provides a structural framework for the further optimization of flavonoid-based antiviral agents.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1931544",
-    "date": "2026-10-02",
-    "authors": "Chen H, Lao Z, Huo Y, Yu L, Zhou W, Li G.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42890127",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "viral",
-        "virus"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1931544"
-    ],
-    "collection_order": 584,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1922631",
-    "title": "Comparative analysis of microbial succession and biochemical changes in cigar tobacco filler and wrapper leaves during fermentation.",
-    "abstract": "Bulk fermentation of cigar tobacco leaves couples microbial succession and chemical transformations; however, it remains unclear whether commercially distinct filler and wrapper leaves follow different ecological and biochemical trajectories under identical industrial conditions. Using 16S rRNA and ITS amplicon sequencing, together with conventional chemical indices and volatile profiling, we tracked filler and wrapper leaves (two commercial cultivars, variety 204 and variety 108) through 0, 10, 18, 49, and 89 days of industrial bulk fermentation. The results revealed that reducing sugars declined by 63% in filler leaves (0.57 to 0.21%) and 66% in wrapper leaves (0.59 to 0.20%), whereas alkaloid dynamics differed between materials: filler leaves showed a transient mid-fermentation rise before decline, while wrapper leaves declined from the outset. Bacterial communities shifted from Proteobacteria-dominated early assemblages toward increased Firmicutes during later fermentation, with Acinetobacter, Staphylococcus and Pseudomonas as major genera. Fungal communities were dominated primarily by Ascomycota, with Aspergillus prevalent across fermentation and Papiliotrema becoming more prevalent at later stages. Bray-Curtis based ordination showed structured, directional succession in both bacterial and fungal communities, and fermentation time explained substantially more community variation than material type (bacteria: R2 = 0.57 vs. 0.04; fungi: R2 = 0.42 vs. 0.08). Correlation, redundancy and network analyses linked both bacterial and fungal community variation to sugars, nitrogenous compounds, alkaloids, and volatile classes, although these associations remain correlative rather than causal. By directly comparing filler and wrapper leaves under identical industrial fermentation environment, this study highlights that commercially distinct cigar materials follow divergent ecological and biochemical trajectories, providing a process-resolved basis for fermentation monitoring and material-specific quality management.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1922631",
-    "date": "2026-10-02",
-    "authors": "Geng Z, Cai B, Hu Y, Lin B, Yan T, Gao H, Khan A, Ma X.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42890007",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "16s rrna",
-        "Aspergillus",
-        "Pseudomonas",
-        "bacteria",
-        "bacterial",
-        "fungal",
-        "fungi",
-        "microbial"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1922631"
-    ],
-    "collection_order": 585,
     "discovery": []
   },
   {
@@ -24511,54 +23964,6 @@
       "10.1093/nar/gkag1066"
     ],
     "collection_order": 587,
-    "discovery": []
-  },
-  {
-    "id": "10.3389/fmicb.2026.1895733",
-    "title": "Structural and functional characterization of the gut microbiota in women with early pregnancy loss in Northwest China.",
-    "abstract": "BackgroundEarly pregnancy loss (EPL) is a common adverse pregnancy outcome with a complex and incompletely understood etiology. Moreover, metagenomic studies of the gut microbiota in women with EPL in Northwest China remain limited.ObjectiveThis study aimed to characterize differences in gut microbial composition and predicted functional potential between women with EPL (EPL group) and normal controls (NCs) using shotgun metagenomic sequencing.MethodsWe collected fecal samples from 216 women in Northwest China (EPL group, n = 72; NCs, n = 144). Shotgun metagenomic sequencing was performed to analyze gut microbiota composition and assess the functional potential of the microbiota.ResultsOur study revealed significant differences in the composition of the gut microbiota between the EPL group and NCs, as assessed by alpha and beta diversity analyses (p Bacteroides was significantly more abundant in the EPL group, whereas Coprococcus, Bifidobacterium, and Roseburia were significantly more abundant in NCs. Compared to NCs, the EPL group had higher relative abundances of species such as Bacteroides stercoris, Bacteroides plebeius, and Bacteroides uniformis, but lower relative abundances of Bifidobacterium adolescentis, Megamonas funiformis, and Fusicatenibacter saccharivorans. Partial correlation analysis showed that Bacteroidetes was positively correlated with EPL at the phylum level. At the genus level, Odoribacter, Parabacteroides, and Haemophilus were positively correlated with EPL, whereas Corynebacterium, Lactobacillus, and Roseburia were negatively correlated with EPL. Metabolic pathway analysis revealed that pathways such as L-rhamnose degradation I, L-arginine biosynthesis III and 2-oxobutanoate degradation I exhibited significant positive correlations with EPL. In contrast, pathways including purine nucleobases degradation I (anaerobic) and chitin derivatives degradation showed significant negative correlations with EPL.ConclusionThe results of our study revealed significant differences in gut microbiota composition and metabolic pathways between the EPL group and NCs, indicating that gut microbiome alterations are associated with EPL.",
-    "journal": "Frontiers in Microbiology",
-    "doi": "10.3389/fmicb.2026.1895733",
-    "date": "2026-10-02",
-    "authors": "Yao H, Chen J, Liu C, Huang J, Liu L, Wang Q, Wang F.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42890539",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "unfiltered_journal",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "metagenom",
-        "metagenomic",
-        "microbial",
-        "microbiome",
-        "microbiota"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "metagenom",
-          "metagenomic"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 2"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.3389/fmicb.2026.1895733"
-    ],
-    "collection_order": 593,
     "discovery": []
   },
   {
@@ -46694,51 +46099,6 @@
       "10.7717/peerj.21717"
     ],
     "collection_order": 1389,
-    "discovery": []
-  },
-  {
-    "id": "10.7717/peerj.21604",
-    "title": "Differential effects of yeast derivatives on pepper productivity, stress resilience, and soil microbial communities.",
-    "abstract": "The excessive application of chemical fertilizers is a prevalent issue in modern agriculture, as it increases production costs, undermines economic returns, and degrades soil health. In this study, the effects of two compositionally distinct yeast derivatives, namely Yeast Glycoside Type I (YD1) and Water-Soluble Yeast Glycoside (YD2), on the growth, nutrient use efficiency, low-temperature (LT) stress tolerance, and rhizosphere microbial communities of pepper (Capsicum annuum L.) were investigated. The yeast derivatives (YD) were characterized using scanning electron microscopy (SEM) and biochemical analysis, which revealed distinct profiles: YD2 contained higher nitrogen (11.89%), isindole-3-acetic acid (IAA), and 1-Aminocyclopropane-1-carboxylic acid (ACC), whereas YD1 was enriched in cytokinins (isopentenyl adenine, iP; trans-zeatin, tZ). Under normal temperature (NT) conditions, application of YD2 at concentrations of 1% significantly enhanced pepper yield, shoot biomass, and nitrogen/potassium use efficiency, whereas YD1 exerted minimal effects. However, under low-temperature (LT) stress, applications of YD1 and YD2 did not significantly increase yield. Despite this, YD2 maintained root activity, mitigated chlorophyll degradation, and increased the activities of antioxidant enzymes under LT stress. Both YD altered rhizosphere bacterial community structure under NT conditions (PC1: 42.09%, p = 0.007); however, this effect was attenuated under LT stress (PC1: 24.85%, p = 0.003). Specifically, YD1 was associated with an increased relative abundance of Microscillaceae (NT) and Thiobacillus (LT), while YD2 was linked to an increase in Kaiserbacteria (NT) and Armatimonadales (LT). These findings suggest that the two YDs, particularly YD2, can influence pepper productivity and stress resilience through associations with improved nutrient uptake, physiological adjustments, and shifts in the rhizosphere microbiome. This pot-based study provides insights into the potential of tailored yeast derivatives as biostimulants, offering a basis for developing more sustainable agricultural practices.",
-    "journal": "PeerJ",
-    "doi": "10.7717/peerj.21604",
-    "date": "2026-10-02",
-    "authors": "Liang S, Jia G, Chen H, Zhou C, Peng W, Liu S, Ai C, Zhang Y, Ding G.",
-    "tags": [
-      "微生物学"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42835739",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": false,
-      "reason": "no_microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "bacteria",
-        "bacterial",
-        "microbial",
-        "microbiome",
-        "yeast"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [],
-        "evolution": []
-      },
-      "tags": [
-        "微生物学"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 6"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.7717/peerj.21604"
-    ],
-    "collection_order": 1390,
     "discovery": []
   },
   {
@@ -689008,6 +688368,166 @@
     "first_seen": "2026-12-31",
     "related_dois": [
       "10.64898/2026.12.30.777508"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "letter"
+    ],
+    "id": "10.1038/s41467-026-78539-0",
+    "title": "Evidence of widespread sequencing errors in global avian influenza study.",
+    "abstract": "",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-78539-0",
+    "date": "2026-11-02",
+    "authors": "Wille M, Banyard AC, Bonfante F, Breed AC, Brown IH, Fusaro A, Karlsson EA, Lewis NS, Nelson MI, Sims LD, Swayne DE, Uhart MM, Wong FYK.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42971992",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13728212",
+    "pmid": "42971992",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13728212/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8026,
+    "collected_at": "2026-12-31T18:43:17.787567+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1038/s41467-026-78539-0"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "brief-report",
+      "journal article"
+    ],
+    "id": "10.1038/s41467-026-79150-z",
+    "title": "Updated global estimates of carbon burial in seagrass sediments.",
+    "abstract": "",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79150-z",
+    "date": "2026-10-28",
+    "authors": "Liu S, Luo H, Gao S.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42977735",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13731653",
+    "pmid": "42977735",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13731653/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8027,
+    "collected_at": "2026-12-31T18:43:17.787567+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1038/s41467-026-79150-z"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "editorial"
+    ],
+    "id": "10.1128/jcm.01200-26",
+    "title": "Photo Quiz: A 77-year-old Japanese woman with rheumatoid arthritis presenting with cough and back pain.",
+    "abstract": "",
+    "journal": "Journal of Clinical Microbiology",
+    "doi": "10.1128/jcm.01200-26",
+    "date": "2026-10-29",
+    "authors": "Yamamoto H, Sada RM, Yamamoto G, Ebihara T, Kutsuna S.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42954462",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42954462",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8028,
+    "collected_at": "2026-12-31T18:43:17.787567+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1128/jcm.01200-26"
     ]
   }
 ]
