@@ -261,43 +261,71 @@
             "preprint": false
           }
         ]
+      },
+      {
+        "at": "2027-01-01T04:24:58.491326+09:00",
+        "papers": [
+          {
+            "id": "10.64898/2026.12.29.777320",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.12.29.777437",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.12.30.777664",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.12.30.777298",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.12.19.774085",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.12.30.776175",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.12.28.777121",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.12.30.777468",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.12.30.777533",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.12.23.776366",
+            "preprint": true
+          }
+        ]
       }
     ],
     "date": "2026-12-28",
     "publication_mode": "daily",
-    "updated_at": "2026-12-31T20:47:35.205399+09:00",
-    "daily_updated_at": "2026-12-31T20:47:35.205399+09:00",
+    "updated_at": "2027-01-01T04:24:58.491326+09:00",
+    "daily_updated_at": "2027-01-01T04:24:58.491326+09:00",
     "week_ends_at": "2027-01-04T00:00:00+09:00",
     "added_ids": [
-      "10.64898/2026.12.30.776127",
-      "10.1128/jcm.01053-26",
-      "10.3389/fmicb.2026.2002505",
-      "10.1128/aac.01121-26",
-      "10.1128/iai.00553-26",
-      "10.3389/fmicb.2026.2003428",
-      "10.1128/jcm.00254-26",
-      "10.1128/iai.00239-26",
-      "10.64898/2026.12.30.777508",
-      "10.1093/nar/gkag1417",
-      "10.3389/fmicb.2026.1953119",
-      "10.64898/2026.12.30.777554",
-      "10.3389/fmicb.2026.2022248",
-      "10.1128/aac.00905-26",
-      "10.1093/nar/gkag1398",
-      "10.1111/1462-2920.70534",
-      "10.1093/nar/gkag1352",
-      "10.1128/iai.00364-26",
-      "10.1093/nar/gkag1360",
-      "10.1128/aac.00160-26",
-      "10.1128/aac.00685-26",
-      "10.1038/s41467-026-79213-1",
-      "10.1093/nar/gkag1413",
-      "10.1093/nar/gkag1412",
-      "10.1128/iai.00462-26",
-      "10.64898/2026.12.29.777136",
-      "10.3389/fmicb.2026.1946332"
+      "10.64898/2026.12.29.777320",
+      "10.64898/2026.12.29.777437",
+      "10.64898/2026.12.30.777664",
+      "10.64898/2026.12.30.777298",
+      "10.64898/2026.12.19.774085",
+      "10.64898/2026.12.30.776175",
+      "10.64898/2026.12.28.777121",
+      "10.64898/2026.12.30.777468",
+      "10.64898/2026.12.30.777533",
+      "10.64898/2026.12.23.776366"
     ],
-    "added_date": "2026-12-31"
+    "added_date": "2027-01-01"
   },
   "papers": [
     {
@@ -11580,6 +11608,853 @@
         "PNAS Nexus",
         "Frontiers in Microbiology",
         "Oncology research"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.29.777320",
+      "title": "Bidirectional shifts in prokaryotic genome composition are associated with mutation bias and MutY-mediated DNA repair",
+      "abstract": "The capacity of prokaryotic genomes to undergo rapid shifts in nucleotide composition reflects their evolutionary plasticity, yet the genetic determinants of these transitions remain poorly understood. Here, we survey 901,341 bacterial and archaeal genome assemblies representing 199,923 species clusters and identify 1,587 candidate evolutionary shifts, including 694 associated with changes of at least 10 percentage points and concordant changes across conserved genes. Across 79 shifts with sufficient population-level data, changes in rare-variantinferred mutational equilibrium correspond to 51% of the magnitude of GC losses and 59% of that of GC gains on a logit scale. Among 2,800 gene families, the oxidative DNA damage repair gene mutY shows the strongest bidirectional association with compositional shifts. This association recurs in a held-out set and alternative annotation datasets, and outgroup comparisons localize the predominant GC change to lineages with inferred mutY gain or loss. Conserved protein composition changes approximately threefold more than in divergencematched comparisons, and GC loss accompanies elevated protein divergence. These findings link the evolution of DNA maintenance machinery to recurrent, bidirectional reorganization of prokaryotic genome composition.",
+      "journal": "",
+      "doi": "10.64898/2026.12.29.777320",
+      "date": "2026-12-31",
+      "authors": "Georgakopoulos-Soares, I.",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777320v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "archaea",
+          "archaeal",
+          "bacteria",
+          "bacterial",
+          "prokaryotic"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "DNA",
+            "annotation",
+            "assemblies",
+            "evolution",
+            "genom",
+            "genome"
+          ],
+          "evolution": [
+            "evolution",
+            "evolutionary"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 8038,
+      "collected_at": "2026-12-31T18:54:03.077512+00:00",
+      "collected_date": "2027-01-01",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+      ],
+      "first_seen": "2026-12-31",
+      "related_dois": [
+        "10.64898/2026.12.29.777320"
+      ],
+      "translation": {
+        "title": {
+          "hash": "fb21ec7e1ed81e18e3c847e361bb55c88d21ef91345045983f9cded1939fa30e",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-31T19:19:13.433859+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "f1ba14454727d6f47f31cf93b0055df994699f1a9053ecbcbbbfcd6bf545cda8",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-31T19:19:13.433859+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "原核生物のゲノム組成における双方向的なシフトは、変異バイアスおよびMutY介在性DNA修復に関連している。",
+      "abstract_ja": "原核生物ゲノムがヌクレオチド組成の急速な変化を起こし得ることは、その進化的可塑性を反映しているが、こうした遷移の遺伝的決定要因については依然として十分に解明されていない。本研究では、199,923種のクラスターを代表する901,341個の細菌および古細菌ゲノムアセンブリを調査し、1,587件の進化的遷移候補を同定した。このうち694件は、少なくとも10パーセントポイントの変化、および保存遺伝子にわたる一致した変化に関連していた。集団レベルのデータが十分に得られた79件の遷移において、希少バリアントから推定された変異平衡の変化は、ロジット尺度でGC喪失量の51％、GC獲得量の59％に相当した。2,800個の遺伝子ファミリーのうち、酸化的DNA損傷修復遺伝子mutYは、組成変化と最も強い双方向的な関連を示した。この関連は、ホールドアウトセットおよび代替アノテーションデータセットにおいても認められ、外群比較により、主要なGC変化はmutYの獲得または喪失が推定される系統に局在することが明らかになった。保存タンパク質の組成は、分岐一致比較において約3倍多く変化しており、GC喪失はタンパク質の分岐の増大を伴う。これらの知見は、DNA維持機構の進化を、原核生物ゲノム組成の反復的な双方向的再編成に結びつけるものである。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "PLOS Computational Biology",
+        "European journal of haematology",
+        "Microbiology Resource Announcements",
+        "Journal of dental research"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.29.777437",
+      "title": "Draft genome assembly of Rhinosporidium seeberi provides insights into its genomic landscape and phylogenomic placement",
+      "abstract": "Rhinosporidium seeberi causes rhinosporidiosis, a chronic mucosal infection in humans. But its life cycle and pathobiology remain poorly understood, owing to the lack of an in vitro culture system, an animal infection model, and a reference genome. Here, we report the first draft genome assembly of R. seeberi and characterise its genomic architecture, functional repertoire and evolutionary relationships. We generated a hybrid assembly from short- and long-read sequencing data using DNA isolated from sporangia of a histopathologically confirmed rhinosporidiosis case. The 20.4 Mb assembly comprises 45 contigs, with an N50 of 933.2 kb and 95.3% complete Benchmarking Universal Single-Copy Orthologs (BUSCOs). R. seeberi had the smallest genome among the nine ichthyosporean genomes examined. Annotation identified 7,737 protein-coding genes and revealed a compact, intron-poor genome architecture. Interspersed repeats accounted for only 1% of the genome, with predominantly LTR/Gypsy elements, whereas tandem-repeat regions covered 27.18%. The predicted proteins were enriched for regulation of macromolecule metabolic processes and organelle organisation. Metabolic reconstruction showed complete central carbon, nucleotide and lipid metabolism, alongside incomplete amino acid, cofactor, and glycan biosynthetic pathways. The assembly also showed conserved non-coding RNAs associated with translation, RNA processing and ribonucleoprotein function and components associated with selenocysteine incorporation. Phylogenomic analysis of 17 opisthokont taxa using 118 single-copy orthologues placed R. seeberi within Ichthyosporea as the sister lineage to the free-living Chromosphaera perkinsii, with 100% ultrafast bootstrap support. These findings establish the first genome-scale resource for R. seeberi, providing a framework for future investigations into its genomic organisation, metabolic potential, evolutionary history and pathobiology.",
+      "journal": "",
+      "doi": "10.64898/2026.12.29.777437",
+      "date": "2026-12-30",
+      "authors": "James, S., Balan, S., Vasanthakumari, S. C., Manakkadan, A., Chandran, R. S., Hariharan, S. V., Somaraj, S., Sasidharan, S. P.",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.29.777437v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "assembly",
+          "genome",
+          "genomic"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "DNA",
+            "annotation",
+            "assembly",
+            "evolution",
+            "genom",
+            "genome",
+            "genomic",
+            "phylogen",
+            "phylogenomic"
+          ],
+          "evolution": [
+            "evolution",
+            "evolutionary"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 8039,
+      "collected_at": "2026-12-31T18:54:03.077512+00:00",
+      "collected_date": "2027-01-01",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+      ],
+      "first_seen": "2026-12-31",
+      "related_dois": [
+        "10.64898/2026.12.29.777437"
+      ],
+      "translation": {
+        "title": {
+          "hash": "bd5885c26b84cd9e5a5583801f3fad0a29e2191f5698a0f14c7d2205af6e3ac2",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-31T19:19:13.433859+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "8b76756d214ce487bb9c984e34a7471618af0cc9940eef5905eb8f487e6ece5a",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-31T19:19:13.433859+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "Rhinosporidium seeberiのドラフトゲノムアセンブリにより、そのゲノムランドスケープと系統ゲノム上の位置付けに関する知見が得られた。",
+      "abstract_ja": "Rhinosporidium seeberiは、ヒトにおける慢性粘膜感染症であるライノスポルディオーシスを引き起こす。しかし、in vitro培養系、動物感染モデル、およびリファレンスゲノムが欠如しているため、その生活環と病態生物学は依然として十分に解明されていない。本報では、R. seeberiの初のドラフトゲノムアセンブリを報告し、そのゲノム構造、機能レパートリー、および進化的関係を明らかにする。我々は、組織病理学的に確定したライノスポルディオーシス症例の胞子嚢から単離したDNAを用い、ショートリードおよびロングリードシーケンシングデータからハイブリッドアセンブリを構築した。20.4 Mbのアセンブリは45個のコンティグからなり、N50は933.2 kb、Benchmarking Universal Single-Copy Orthologs (BUSCOs) の網羅率は95.3%であった。R. seeberiは、解析した9つのイクチオスポア属ゲノムの中で最小のゲノムを有していた。アノテーションにより7,737個のタンパク質符号化遺伝子が同定され、イントロンの少ないコンパクトなゲノム構造が明らかになった。散在反復配列はゲノムのわずか1%を占め、主にLTR/Gypsy要素であった一方、タンデム反復領域は27.18%を占めていた。予測されたタンパク質は、高分子代謝プロセスの調節およびオルガネラ構成に富んでいた。代謝再構築の結果、中心的な炭素、ヌクレオチド、および脂質代謝は完全であった一方、アミノ酸、補因子、および糖鎖の生合成経路は不完全であった。また、本アセンブリでは、翻訳、RNAプロセシング、およびリボ核タンパク質機能に関連する保存された非コードRNAや、セレノシステイン取り込みに関連する構成要素が認められた。118個のシングルコピーオーソログを用いた17の後生動物分類群の系統ゲノム解析により、R. seeberiはイクチオスポア属において、自由生活性のChromosphaera perkinsiiの姉妹系統として位置付けられ、100%の超高速ブートストラップ支持が得られた。これらの知見は、R. seeberiに関する初のゲノムスケールのリソースを確立するものであり、そのゲノム構成、代謝能、進化史、および病態生物学に関する今後の研究のための枠組みを提供するものである。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Journal of environmental sciences (China)",
+        "The journal of venomous animals and toxins including tropical diseases",
+        "Genetics and molecular biology",
+        "Transplantation"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.30.777664",
+      "title": "Large serine recombinase-associated integrative elements shape genomes of episymbiotic bacteria",
+      "abstract": "Integrative elements shape microbial genome structure and drive adaptation and evolution. We developed Finddel to reconstruct large insertions and deletions (indels) from long-read metagenomes, identifying 17,556 indels across 1,926 genomes. Episymbiont genomes feature more indels than other prokaryotic genomes. Large serine recombinase (LSR)-bearing indels are most frequent in Candidate Phyla Radiation (CPR) genomes, where insertions typically occur within tRNA genes. CPR genomes contain novel tandemly arranged LSR-bearing indels that can be bounded by inverted repeats and can encode a CPR-specific noncoding RNA or type IV secretion system components. Indels shared by CPR and non-CPR taxa imply episymbiont-host associations, and indels within Omnitrophota genes suggest a mechanism for giant gene evolution. Finddel thus reveals the sequences, insertion sites and prevalence of integrative elements in uncultivated microbes.",
+      "journal": "",
+      "doi": "10.64898/2026.12.30.777664",
+      "date": "2026-12-31",
+      "authors": "Wang, S., Kim, J., Repizo, G., West-Roberts, J. A., Yan, M., Mullen, S., Valentin Alvarado, L. E., Diamond, S., Guitor, A. K., Miloslavich, L., Sachdeva, R., Banfield, J.",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777664v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "metagenom",
+          "metagenomes",
+          "microbe",
+          "microbes",
+          "microbial",
+          "prokaryotic"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "evolution",
+            "genom",
+            "genome",
+            "metagenom",
+            "metagenome"
+          ],
+          "evolution": [
+            "evolution"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 8036,
+      "collected_at": "2026-12-31T18:54:03.077512+00:00",
+      "collected_date": "2027-01-01",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-31",
+      "related_dois": [
+        "10.64898/2026.12.30.777664"
+      ],
+      "translation": {
+        "title": {
+          "hash": "7c2eb1f5aaca140aa2eedae84e689cd390a7e22356db63cfa6069ab2a08e4e58",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-31T19:19:13.433859+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "d607667fdb2c9844dd7c557366c17876987154594812d4259c42eab302c256d2",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-31T19:19:13.433859+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "大型セリンリコンビナーゼ関連統合エレメントがエピ共生細菌のゲノムを形作る",
+      "abstract_ja": "統合要素は微生物ゲノム構造を形成し、適応と進化を駆動する。我々は、ロングリードメタゲノムから大規模な挿入および欠失（インデル）を再構築するためにFinddelを開発し、1,926個のゲノムにわたって17,556個のインデルを同定した。エピシンビオンゲノムは、他の原核生物ゲノムよりも多くのインデルを有している。大型セリンリコンビナーゼ（LSR）含有インデルは、候補放散系統群（CPR）ゲノムにおいて最も頻繁に認められ、そこでは通常、tRNA遺伝子内に挿入が生じる。CPRゲノムには、逆反復配列によって境界付けられ、CPR特異的な非コードRNAやタイプIV分泌系の構成要素をコードし得る、新規のタンデム配置LSR含有インデルが存在する。CPRと非CPR分類群に共通するインデルはエピシンビオンと宿主の共生関係を示唆し、Omnitrophota遺伝子内のインデルは巨大遺伝子進化のメカニズムを示唆している。したがって、Finddelは未培養微生物における統合要素の配列、挿入部位、および存在頻度を明らかにする。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Systematic biology",
+        "Molecular neurobiology",
+        "Neurology international",
+        "The journal of physical chemistry letters"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.30.777298",
+      "title": "GeneLACE predicts inter-individual expression variation at held-out genes by modeling local linkage disequilibrium",
+      "abstract": "Predicting inter-individual variation in gene expression remains challenging for genes not seen during training. We introduce GeneLACE, which combines personal sequence embeddings, local linkage disequilibrium (LD) and regulatory annotations to learn a shared rule for weighting cis variants across genes. On genes selected for genetic predictability, GeneLACE outperformed six sequence-based models in GEUVADIS and retained this advantage in an independent cohort, MAGE. Our results suggest that accounting for local LD can improve the ability of sequence-based models to predict expression variation at previously unseen genes.",
+      "journal": "",
+      "doi": "10.64898/2026.12.30.777298",
+      "date": "2026-12-31",
+      "authors": "Hu, Z., Hong, J., Dai, L., Wang, S., Zhou, D., Cao, C.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777298v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "annotation",
+          "gene",
+          "sequence"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "annotation"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 8037,
+      "collected_at": "2026-12-31T18:54:03.077512+00:00",
+      "collected_date": "2027-01-01",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+      ],
+      "first_seen": "2026-12-31",
+      "related_dois": [
+        "10.64898/2026.12.30.777298"
+      ],
+      "translation": {
+        "title": {
+          "hash": "6dce69fa1471411f997c12d202bc4029d899962702350861338b4751f2413be2",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-31T19:19:13.433859+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "385292639571e3fa0b4e33e75a901018a5a5d99c2d7643f501ba8200f62a54ab",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-31T19:19:13.433859+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "GeneLACEは、局所的な連鎖不平衡をモデル化することで、ホールドアウト遺伝子における個体間の発現変動を予測する。",
+      "abstract_ja": "学習時に観測されていない遺伝子における遺伝子発現の個体間変動を予測することは、依然として困難な課題である。本研究では、パーソナルシーケンス埋め込み、局所連鎖不平衡（LD）、および調節アノテーションを組み合わせ、遺伝子間のシスバリアントに重み付けを行う共通ルールを学習するGeneLACEを提案する。遺伝的予測可能性に基づいて選定した遺伝子において、GeneLACEはGEUVADISで6つの配列ベースモデルを上回る性能を示し、独立したコホートであるMAGEにおいてもこの優位性を維持した。本結果は、局所LDを考慮することで、配列ベースモデルによる未観測遺伝子における発現変動の予測能力を向上させられることを示唆している。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Brain : a journal of neurology",
+        "Die Pharmazie",
+        "Journal of controlled release : official journal of the Controlled Release Society",
+        "Biotechnology progress"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.19.774085",
+      "title": "Revisiting cancer genomes with T2T-aware somatic variant calling",
+      "abstract": "A more complete human reference genome could reveal somatic mutations missed in existing cancer sequencing data, but established callers and filters require validation and recalibration for this reference. We adapted standard single-nucleotide variant (SNV), indel and structural variant (SV) somatic callers to the telomere-to-telomere (T2T) CHM13 assembly, benchmarking calls in cancer cell lines against long-read supported variants. A Random Forest refinement of T2T somatic SNVs and indels, and decision tree refinement for T2T SVs greatly improved discrimination of benchmark-supported calls. Compared with GRCh38 workflows, the T2T-adapted pipelines recovered additional well-supported variants, both in sequence unique to T2T and in sequence shared between assemblies. Applied to >100 lung, ovarian and uterine cancer WGS, the T2T-private somatic mutation calls commonly comprised approximately 2-10% of additional coding SNVs and indels. Reference-specific calls included small variants and structural alterations affecting cancer driver genes. We provide T2T-adapted Strelka and Manta workflows for SNV, indel and structural variant calling, enabling reanalysis of archived short-read cancer genomes without additional sequencing. These results establish the value of combining a more complete reference with tailored machine learning refinement for somatic variant discovery.",
+      "journal": "",
+      "doi": "10.64898/2026.12.19.774085",
+      "date": "2026-12-30",
+      "authors": "Modrego-Bravo, A., Munteanu, M., Naro, D., Supek, F.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.19.774085v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "genome",
+          "sequencing",
+          "workflow"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "assemblies",
+            "assembly",
+            "genom",
+            "genome"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 8042,
+      "collected_at": "2026-12-31T18:54:03.077512+00:00",
+      "collected_date": "2027-01-01",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+      ],
+      "first_seen": "2026-12-31",
+      "related_dois": [
+        "10.64898/2026.12.19.774085"
+      ],
+      "translation": {
+        "title": {
+          "hash": "dc1c92517c0584075aedd4527fb9c749efef1266c9ef217abbf88c147d17a9fa",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-31T19:22:16.026329+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "0be45ed0550838a7310e3990cb194d2520edc11d42a89de564bfb98cb026c501",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-31T19:22:16.026329+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "T2Tを考慮した体細胞変異コールによるがんゲノムの再検討",
+      "abstract_ja": "より完全なヒトリファレンスゲノムが得られれば、既存のがんシーケンシングデータで見逃された体細胞変異を明らかにできる可能性があるが、確立されたコールおよびフィルターをこのリファレンスに適用するには、検証と再較正が必要となる。我々は、標準的な一塩基変異（SNV）、インデル、および構造変異（SV）の体細胞コールをテロメア間（T2T）CHM13アセンブリに適応させ、がん細胞株におけるコールをロングリードで支持された変異とベンチマークした。T2T体細胞SNVおよびインデルに対するランダムフォレストによる精緻化と、T2T SVに対する決定木による精緻化により、ベンチマークで支持されたコールの識別精度が大幅に向上した。GRCh38のワークフローと比較して、T2T適応パイプラインは、T2T固有の配列およびアセンブリ間で共有される配列の両方において、十分に支持された追加の変異を検出した。100例以上の肺がん、卵巣がん、および子宮がんのWGSに適用したところ、T2Tプライベートの体細胞変異コールは、追加のコーディングSNVおよびインデルの約2～10%を占めることが一般的であった。リファレンス固有のコールには、がんドライバー遺伝子に影響を与える小さな変異や構造変化が含まれていた。我々は、SNV、インデル、および構造変異のコールのためのT2T適応版StrelkaおよびMantaワークフローを提供し、追加のシーケンシングを行うことなく、アーカイブされたショートリードがんゲノムの再解析を可能にする。これらの結果は、体細胞変異の発見において、より完全なリファレンスと個別の機械学習による精緻化を組み合わせることの有用性を実証するものである。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Journal of environmental science and health. Part. B, Pesticides, food contaminants, and agricultural wastes",
+        "Journal of AOAC International",
+        "The Journal of heredity",
+        "Imaging neuroscience (Cambridge, Mass.)"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.30.776175",
+      "title": "Geology-driven regionalization of the deep virosphere across the Andean Southern Volcanic Zone",
+      "abstract": "Viruses in deeply-sourced hydrothermal systems shape microbial population dynamics and biogeochemical cycling through host lysis and auxiliary metabolic genes (AMGs). However, whether large-scale subduction-zone tectonics govern the spatial organization and metabolic potential of the deep virosphere, most of this information still remains largely unexplored. Here, we report data from 18 unamplified metagenomes from 12 deeply-sourced hydrothermal manifestations across the Andean Southern Volcanic Zone (ASVZ). These Volcanic Arc data are compared to the geochemically distinct Forearc, which has been the focus of previous studies. We recovered 302 high-confidence viral operational taxonomic units (vOTUs, [≥]5 kb), the vast majority representing unclassified \"viral dark matter\" and characterized viral community composition, genomic architectures, metabolic potential, and virus-host interaction networks. Viral community structure partitioned between the Volcanic Arc and Forearc (PERMANOVA R2 = 0.172, p = 0.001), mirroring the geology-driven regionalization of their microbial hosts. This geology-driven regionalization extended to viral genomic architecture with significantly higher GC content in the volcanic Arc (median = 52.46%) and larger genome sizes in the Forearc (median = 48.95 kb and 25.46 kb in the Arc). In contrast, community-level AMG functional profiles remained conserved across tectonic domains, anchored by a shared core of nucleotide biosynthesis (nrdA/nrdB) and phosphate acquisition (phoH) genes carried by distinct, domain-specific viral lineages. Consensus network analyses linked ASVZ viruses to 25 high-quality host metagenome-assembled genomes (MAGs), identifying key chemolithoautotrophic primary producers. Most notably the thermoacidophilic archaeal order Sulfolobales (genus Stygiolobus) and bacterial Thiomicrospirales appeared as major targets of viral infection, with metagenome-derived virus-to-host ratios generally below 1.0 across both regions, though significantly higher in the Volcanic Arc than in the Forearc.. Together, these findings demonstrate that regional and geochemical gradients structure the ecology, genomic traits, and host interactions of the deep virosphere while preserving a core auxiliary metabolic repertoire across convergent-margin hydrothermal systems.",
+      "journal": "",
+      "doi": "10.64898/2026.12.30.776175",
+      "date": "2026-12-31",
+      "authors": "Tapia Zuniga, J. N., Giovannelli, D. N., H. Barry, P., J de Moor, M., Blamey, J., Lloyd, K. G., Jessen, G. L.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.776175v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "archaea",
+          "archaeal",
+          "bacteria",
+          "bacterial",
+          "metagenom",
+          "metagenome",
+          "metagenomes",
+          "microbial",
+          "viral",
+          "virus",
+          "viruses"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome",
+            "genomic",
+            "metagenom",
+            "metagenome"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 8035,
+      "collected_at": "2026-12-31T18:54:03.077512+00:00",
+      "collected_date": "2027-01-01",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-31",
+      "related_dois": [
+        "10.64898/2026.12.30.776175"
+      ],
+      "translation": {
+        "title": {
+          "hash": "4583ac5d3d6eddea30a68040235a44c59e6c07d13a0be26c7fc03ba6a0955e34",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-31T19:15:52.595216+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "c111a2a6b3516a36a21f9377e2e99e13bae06ea617b145f31b014bb3519f2e5a",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-31T19:15:52.595216+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "アンデス南部火山帯における地質学的要因による深部ウイルス圏の地域区分",
+      "abstract_ja": "深部起源の熱水系におけるウイルスは、宿主の溶解および補助代謝遺伝子（AMGs）を介して、微生物集団の動態と生物地球化学的循環を形作っている。しかし、大規模な沈み込み帯テクトニクスが深部ウイルス圏の空間的組織化や代謝ポテンシャルを支配しているか否かについては、その情報の大部分が依然としてほとんど解明されていない。本研究では、アンデス南部火山帯（ASVZ）全域の12箇所の深部起源熱水地形から得られた、増幅処理を施していない18個のメタゲノムのデータを報告する。これらの火山弧のデータは、先行研究の焦点となってきた、地球化学的に異なる前弧（Forearc）と比較された。我々は、302個の高信頼度ウイルス運用分類単位（vOTUs, [≥]5 kb）を回収し、その大部分は未分類の「ウイルス暗黒物質」であり、ウイルス群集の組成、ゲノム構造、代謝ポテンシャル、およびウイルス・宿主相互作用ネットワークを特性評価した。ウイルス群集構造は火山弧と前弧の間で分かれており（PERMANOVA R2 = 0.172, p = 0.001）、これは微生物宿主の地質学的要因による地域化を反映している。この地質学的要因による地域化はウイルスのゲノム構造にも及び、火山弧ではGC含有量が有意に高く（中央値 = 52.46%）、前弧ではゲノムサイズがより大きかった（中央値 = 火山弧で48.95 kb、前弧で25.46 kb）。対照的に、群集レベルのAMG機能プロファイルはテクトニクス領域間で保存されており、これは異なる領域特異的なウイルス系統が保持する、ヌクレオチド生合成（nrdA/nrdB）およびリン酸獲得（phoH）遺伝子の共通コアに支えられていた。コンセンサスネットワーク解析により、ASVZのウイルスはメタゲノムから構築された25個の高品質な宿主メタゲノムアセンブリゲノム（MAGs）に関連付けられ、主要な化学合成独立栄養一次生産者が同定された。特に、好熱好酸性古細菌目のSulfolobales（Stygiolobus属）および細菌のThiomicrospiralesがウイルス感染の主要な標的であると考えられ、メタゲノム由来のウイルス・宿主比は両領域で概ね1.0未満であったが、火山弧では前弧よりも有意に高かった。以上の知見を総合すると、地域的および地球化学的な勾配が深部ウイルス圏の生態、ゲノム特性、および宿主相互作用を構造化する一方で、収束縁熱水系全体にわたって中核となる補助代謝レパートリーが維持されていることが示される。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Journal of Virology",
+        "microPublication biology",
+        "NeuroImmune pharmacology and therapeutics",
+        "Neuroscience"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.28.777121",
+      "title": "How Do Language Models Generalize from Raw DNA?",
+      "abstract": "General-purpose language models are beginning to exhibit the ability to interpret biological information directly from raw DNA. How far does this ability generalize across genes and evolutionary lineages? Evolution leaves characteristic patterns and information in DNA sequences. We introduce DNA-1000, a benchmark designed to investigate whether language models can extract evolutionary information from raw DNA. DNA-1000 comprises 1,000 complete coding sequences from 20 housekeeping gene families shared by 50 species spanning all three domains of life. Given a single DNA sequence and a list of candidate species, Astra 6.3 and Opus 5.6 achieve species identification accuracies of 46.7% and 84.1%, respectively. Both models consistently recognize broad evolutionary lineages across genes and preferentially select close relatives when they misidentify a species. Codon usage bias alone cannot fully explain this ability. Our findings suggest that general-purpose language models can extract evolutionary information directly from raw DNA, revealing an emerging capacity to understand DNA.",
+      "journal": "",
+      "doi": "10.64898/2026.12.28.777121",
+      "date": "2026-12-30",
+      "authors": "Zhang, J., Jin, Y.",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.28.777121v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "DNA",
+          "benchmark"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "DNA",
+            "evolution"
+          ],
+          "evolution": [
+            "evolution",
+            "evolutionary"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 8041,
+      "collected_at": "2026-12-31T18:54:03.077512+00:00",
+      "collected_date": "2027-01-01",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+      ],
+      "first_seen": "2026-12-31",
+      "related_dois": [
+        "10.64898/2026.12.28.777121"
+      ],
+      "translation": {
+        "title": {
+          "hash": "b298caff85d3aa19366a7416b4a0781207396ff1f1fe75a2a2615e16289ff043",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-31T19:22:16.026329+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "bd605f9bf012bac8a690e041d67931e9e9f7824b54757b8dea5b1de449221cc4",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-31T19:22:16.026329+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "言語モデルは生のDNAからどのように汎化するのか？",
+      "abstract_ja": "汎用言語モデルは、生のDNAから直接生物学的情報を解釈する能力を示し始めている。この能力は、遺伝子や進化系統にわたってどの程度一般化できるのだろうか。進化はDNA配列に特徴的なパターンや情報を残す。我々は、言語モデルが生のDNAから進化情報を抽出できるかを調べるために設計されたベンチマークであるDNA-1000を提案する。DNA-1000は、生命の3つのドメインすべてにわたる50種に共通する20のハウスキーピング遺伝子ファミリーの1,000の完全なコーディング配列で構成されている。単一のDNA配列と候補種のリストが与えられた場合、Astra 6.3とOpus 5.6はそれぞれ46.7%と84.1%の種同定精度を達成した。両モデルは一貫して遺伝子を横断して広範な進化系統を認識し、種を誤同定した場合には近縁種を優先的に選択する。コドン使用バイアスだけでは、この能力を完全に説明することはできない。我々の知見は、汎用言語モデルが生のDNAから直接進化情報を抽出できることを示唆しており、DNAを理解する新たな能力が芽生えつつあることを明らかにしている。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Optics express",
+        "The British journal of dermatology",
+        "Kidney international",
+        "Behavioural brain research"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.30.777468",
+      "title": "Gene-family variation at a predicted integron in Stutzerimonas balearica recovered from a mangrove-derived microalgal culture",
+      "abstract": "Aims. To determine how the choice of comparator regions affects estimates of gene-family variation at a predicted integron in Stutzerimonas balearica. Methods and Results. We recovered a 4.18-Mb metagenome-assembled genome from the non-axenic microalgal culture CCAH0201 from the Can Gio Mangrove Forest. A screen for rare protein families identified H001, a region containing a predicted integron. Within genome pairs, we matched accessory regions for length and coding-sequence count. Relative to 13 highly variable regions, the mean difference in Jaccard residual was +0.094 across 121 pairs drawn from 17 genomes and 13 BioProjects (genome-level 95% bootstrap interval -0.028 to 0.210). H001 exceeded the most dissimilar comparator in 9 of 153 pairs (5.9%). In the same 61 matched pairs, the difference was +0.213 against the 13 variable regions and +0.477 against 44 broadly selected regions. Across all 64 pairs matched to the broader set, it was +0.480. Two eligible reselections based on protein-family rarity yielded positive contrasts. Exploratory external comparisons differed in sign. None of 79 public assemblies yielded an independent panel meeting the prespecified criteria. Conclusions. In the same genome pairs, the estimated contrast was smaller against highly variable regions. Too few candidate cassette families were shared to assess cassette order.",
+      "journal": "",
+      "doi": "10.64898/2026.12.30.777468",
+      "date": "2026-12-31",
+      "authors": "Nguyen, T.-L., Nguyen-Ho, T.-T., Nguyen, T.-N., Tran, H.-D.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777468v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "metagenom",
+          "metagenome",
+          "microalgal"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "assemblies",
+            "genom",
+            "genome",
+            "metagenom",
+            "metagenome"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 8034,
+      "collected_at": "2026-12-31T18:54:03.077512+00:00",
+      "collected_date": "2027-01-01",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-31",
+      "related_dois": [
+        "10.64898/2026.12.30.777468"
+      ],
+      "translation": {
+        "title": {
+          "hash": "7e93b2512e51476be4f5238b9e5b59504f4f6a528894174b555148ff95fb9b5f",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-31T19:15:52.595216+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "17a3a1f230f3941754c2761223b3b9593459ff0595d4280d7eeb1b77a353b9b4",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-31T19:15:52.595216+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "マングローブ由来の微細藻類培養物から回収されたStutzerimonas balearicaの予測インテグロンにおける遺伝子ファミリー変異",
+      "abstract_ja": "目的。Stutzerimonas balearicaにおける予測インテグロンでの遺伝子ファミリー変異の推定値に、比較領域の選択がどのように影響するかを明らかにすること。方法および結果。Can Gioマングローブ林の非軸性微細藻類培養物CCAH0201から、4.18 Mbのメタゲノムアセンブルゲノムを回収した。希少タンパク質ファミリーのスクリーニングにより、予測インテグロンを含む領域H001を同定した。ゲノムペア内において、補助領域の長さおよびコーディング配列数を照合した。変動性の高い13領域と比較して、17のゲノムおよび13のBioProjectから抽出した121ペアにおけるJaccard残差の平均差は+0.094であった（ゲノムレベルの95%ブートストラップ区間：-0.028～0.210）。H001は、153ペア中9ペア（5.9%）において、最も非類似な比較領域を上回った。同一の61ペアの照合において、変動性の高い13領域に対する差は+0.213、広範に選択された44領域に対する差は+0.477であった。より広範なセットに照合した全64ペアでは、+0.480であった。タンパク質ファミリーの希少性に基づく2回の適格な再選択により、正のコントラストが得られた。探索的な外部比較では、符号が異なっていた。79の公開アセンブリのいずれにおいても、事前に規定した基準を満たす独立したパネルは得られなかった。結論。同一のゲノムペアにおいて、推定コントラストは変動性の高い領域に対してより小さかった。カセット順序を評価するための共通候補カセットファミリーが少なすぎた。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Briefings in Functional Genomics",
+        "Biomacromolecules",
+        "Biochimica et biophysica acta. Gene regulatory mechanisms",
+        "Journal of dairy science"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.30.777533",
+      "title": "Seed mycobiota assembly in common bean is shaped by generation-specific environmental context rather than host genotype or drought",
+      "abstract": "Seeds serve as both the endpoint of parental microbiota assembly and as a primary inoculum of the progeny. However, the processes driving the seed mycobiota assembly and its transgenerational stability as a whole remain poorly known. We explored this in Phaseolus vulgaris using a full factorial experimental design including two watering treatments and two genotypes and over two generations. We tested whether, H1) seed fungal communities were influenced by genotypes and environmental conditions, H2) a core fraction was stable across generations and, H3) the seed mycobiota primarily originate from the phyllosphere (leaves/stems) due to physical tissue connectivity and proximity rather than root/rhizosphere pools. We found that the bean seed mycobiota was marginally affected by genotype and drought while they were strongly modified between generations. Although displaying clear generation signatures, it was dominated by 4 ASVs accounting on average for 44% of the reads. Abundant seed ASVs were detected across all plant compartments (rhizosphere, roots, stems and leaves) and could not be formally sourced but stems harbored the most seed-similar mycobiota. The generation-specific sensitivity of seed mycobiota assembly to environmental context, rather than host genotype or drought, adds critical nuance to our understanding of microbial inheritance and its ecological role.",
+      "journal": "",
+      "doi": "10.64898/2026.12.30.777533",
+      "date": "2026-12-31",
+      "authors": "Lafont Rapnouil, T., Shade, A., Marolleau, B., Fouille, A., Boureau, T., BARRET, M., Simonin, M.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.30.777533v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "assembly",
+          "fungal",
+          "gene",
+          "microbial",
+          "microbiota"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "assembly"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 8033,
+      "collected_at": "2026-12-31T18:54:03.077512+00:00",
+      "collected_date": "2027-01-01",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2026-12-31",
+      "related_dois": [
+        "10.64898/2026.12.30.777533"
+      ],
+      "translation": {
+        "title": {
+          "hash": "3695576e09d9b3cbc5fc0dcb2796235a5f9870ab617ba74c685f09b158b2e0c5",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-31T19:15:52.595216+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "75f9e61d8967c883511da39c7898d450fad74900d8570140cff762f67d56818f",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-31T19:15:52.595216+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "インゲンマメにおける種子菌叢の形成は、宿主の遺伝子型や干ばつではなく、世代固有の環境条件によって規定される。",
+      "abstract_ja": "種子は、親微生物叢の構築における終着点であると同時に、後代の主要な接種源としても機能する。しかし、種子菌叢の構築およびそれ全体の世代間安定性を駆動するプロセスについては、依然として十分に解明されていない。我々は、2種類の灌水処理と2つの遺伝子型を用い、2世代にわたる全要因実験デザインにより、Phaseolus vulgarisにおいてこの点を検討した。具体的には、H1) 種子の真菌群集が遺伝子型や環境条件の影響を受けるか、H2) コア分画が世代間で安定しているか、および H3) 種子菌叢が根や根圏プールではなく、物理的な組織連通性と近接性により、主に葉圏（葉／茎）に由来するかを検証した。その結果、マメ科種子の菌叢は遺伝子型や干ばつによる影響をわずかに受ける一方、世代間では強く変化することが明らかになった。明確な世代特性を示したものの、リードの平均44%を占める4つのASVが支配的であった。豊富な種子ASVはすべての植物構成要素（根圏、根、茎、葉）で検出され、正式な由来の特定はできなかったが、茎において種子に類似した菌叢が最も多く認められた。宿主の遺伝子型や干ばつではなく、環境コンテキストに対する種子菌叢構築の世代特異的な感受性は、微生物の遺伝とその生態学的役割に関する我々の理解に、極めて重要なニュアンスを加えるものである。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Current microbiology",
+        "Pediatric research",
+        "Journal of invertebrate pathology",
+        "Animal bioscience"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.23.776366",
+      "title": "How phylogeny shapes what a DNA language model learns about coding sequence syntax in fungi",
+      "abstract": "DNA language models learn to predict nucleotides from surrounding context and can capture complex genomic features without prior annotation. However, it remains unclear how the evolutionary composition of training data shapes what these models learn and how well they generalize, especially to understudied lineages. Using fungi as a test case, we fine-tuned a compact DNA language model (GPN) on four datasets spanning phylogenetic scopes from a single class to the entire kingdom, and compared prediction confidence and embedding spaces across functional genomic regions in seen and unseen species. Phylogenetic scope had little effect on prediction confidence in most regions, but a pronounced effect at start codons and splice sites, where generalization depended critically on having closely related species in the training data. Notably, start codons of Saccharomyces cerevisiae were confidently predicted only by models trained with other Saccharomycotina genomes. In contrast, embedding spaces were similarly organized across models, suggesting that scope influences which lineage-specific features are captured rather than the nature of learned features. Generalization patterns thus provide insight into the conservation and divergence of syntactic features across fungi. Training data lacking a target lineage may bias variant effect predictions at functionally critical loci in non-model organisms.",
+      "journal": "",
+      "doi": "10.64898/2026.12.23.776366",
+      "date": "2026-12-30",
+      "authors": "Glad, H., Feurtey, A., Baril, T., Croll, D.",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776366v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "Saccharomyces",
+          "fungi"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "DNA",
+            "annotation",
+            "evolution",
+            "genom",
+            "genome",
+            "genomic",
+            "phylogen",
+            "phylogenetic",
+            "phylogeny"
+          ],
+          "evolution": [
+            "evolution",
+            "evolutionary",
+            "phylogeny",
+            "phylogenetic"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 8040,
+      "collected_at": "2026-12-31T18:54:03.077512+00:00",
+      "collected_date": "2027-01-01",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=genomics"
+      ],
+      "first_seen": "2026-12-31",
+      "related_dois": [
+        "10.64898/2026.12.23.776366"
+      ],
+      "translation": {
+        "title": {
+          "hash": "919f8805917446c592d220808d8a164ab864eae01ffc872652ec54028a3921bd",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-31T19:22:16.026329+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "a15f303b02ca687c3af047282da01bbfd55ba6726d0574a4fe09639ceec0fb92",
+          "model": "plamo-3-translate-2b",
+          "date": "2026-12-31T19:22:16.026329+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "系統発生が、真菌におけるコーディング配列の構文についてDNA言語モデルが学習する内容をどのように形作るか",
+      "abstract_ja": "DNA言語モデルは、周囲の文脈からヌクレオチドを予測することを学習し、事前のアノテーションなしに複雑なゲノム特徴を捉えることができる。しかし、学習データの進化的構成が、これらのモデルの学習内容や汎化性能（特に研究が進んでいない系統群に対する汎化性能）にどのように影響するのかは依然として不明である。本研究では、真菌をテストケースとして、単一の綱から界全体にわたる系統学的範囲をカバーする4つのデータセットを用いてコンパクトなDNA言語モデル（GPN）をファインチューニングし、既知種および未知種における機能的ゲノム領域間の予測信頼度と埋め込み空間を比較した。ほとんどの領域において、系統学的範囲が予測信頼度に与える影響は軽微であったが、開始コドンやスプライス部位では顕著な影響が見られ、汎化性能は学習データに近縁種が含まれているかどうかに決定的に依存していた。特筆すべきは、Saccharomyces cerevisiaeの開始コドンは、他のSaccharomycotina属のゲノムで学習させたモデルによってのみ確実に予測されたことである。対照的に、埋め込み空間はモデル間で同様に構成されており、これは範囲が学習される特徴の性質ではなく、どの系統特異的な特徴が捉えられるかに影響を与えることを示唆している。したがって、汎化パターンは、真菌における統語的特徴の保存と分岐に関する知見を与える。標的系統を欠く学習データは、モデル外の生物における機能的に重要な遺伝子座での変異効果の予測にバイアスをもたらす可能性がある。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Journal of thermal biology",
+        "Virchows Archiv : an international journal of pathology",
+        "Obesity research & clinical practice",
+        "Lung"
       ]
     }
   ],

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T11:48:57.881539+00:00",
-  "count": 6655,
+  "generated_at": "2026-12-31T19:26:18.861249+00:00",
+  "count": 6665,
   "years": [
     {
       "year": "unknown",
@@ -11,9 +11,9 @@
     },
     {
       "year": "2026",
-      "count": 6654,
-      "path": "data/explorer/2026-a96ce9ad4901.json",
-      "bytes": 33623880
+      "count": 6664,
+      "path": "data/explorer/2026-5781dac75b5a.json",
+      "bytes": 33667702
     }
   ],
   "journals": [
@@ -355,6 +355,7 @@
     "npj Biofilms and Microbiomes"
   ],
   "filter_years": [
+    "2027",
     "2026"
   ],
   "method": "English title + abstract; phrase/word extraction; binary document occurrence. No model inference."
