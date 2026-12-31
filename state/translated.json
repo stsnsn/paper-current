@@ -454383,5 +454383,296 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "多様な臨床コホートにおける強線虫症診断のための<i>Strongyloides stercoralis</i> VirClia IgGモノテストの評価",
     "abstract_ja": "Strongyloides stercoralisは、生涯にわたる自己感染能と、免疫不全患者における致死的な可能性のある過剰感染を引き起こす腸管線虫である。非流行地域または低流行地域においては、血清学的検査が診断の中核となるが、現行の検査法の多くはロット依存的で手間がかかり、紹介センターに限定されている。迅速かつ堅牢で、ランダムアクセス可能なスクリーニング検査への未充足のニーズが存在する。非流行地域において、Strongyloides VirClia IgGモノテスト（CE-IVD化学発光免疫測定法：Vircell）の臨床的および診断的性能を評価するため、微生物学的に確定診断された強線虫症症例の保存血清、外部品質評価サンプル、健常対照群、およびウイルス、細菌、原虫、その他の蠕虫感染症を網羅する広範な疾患対照パネルを用いて試験を行った。すべてのサンプルをVirClia Lotus分析装置で検査し、既報の院内酵素結合免疫吸着法と比較した。計69例の確定症例と210例の対照群（疾患対照群171例、健常対照群39例）を解析した。感度は98.6%（68/69；95%信頼区間［CI］92.2%-99.7%）、特異度は98.1%（206/210；95% CI 95.2%-99.3%）であった。受信者動作特性曲線下面積は0.985（95% CI 0.961-1.000）であり、陽性尤度比は高く（LR+ = 52）、陰性尤度比はほぼ完璧であった（LR- = 0.015）。4例の偽陽性はすべて寄生虫感染症を併発していた患者で認められ、それ以外の交差反応は散発的であった。施設間比較においても同等の結果が得られた。Strongyloides VirClia IgGモノテストは、多様で臨床的に意義のあるコホートにおいて優れた診断精度を示した。ランダムアクセス形式と短い処理時間を兼ね備えた本アッセイは、非流行地域における強線虫症の一次スクリーニングツールとして適している。重要性Strongyloides stercoralisは、世界的に相当な疾患負荷をもたらす腸管回虫である。感染は通常慢性的で大部分は無症状であるが、免疫抑制療法を受けている患者や血液悪性腫瘍患者などの重度の免疫不全患者では、過剰感染症候群へと進行し、合併症や死亡の高いリスクを伴う。免疫抑制剤の使用が増加し、血液悪性腫瘍の治療選択肢が拡大するにつれ、Strongyloides過剰感染症候群のリスク集団は拡大し続けている。したがって、臨床微生物検査室には、短い処理時間で信頼性と感度の高い強線虫症スクリーニングアッセイが必要である。本研究では、S. stercoralis VirClia IgGモノテストが、適切かつ多様な臨床コホートにおいて高い診断精度をもってこのニーズを満たし得ることを示す。これらの知見は、本研究で提示したような広範な院内バリデーションを必要とせず、現地での検証を経て他の検査室でも導入されることを支持するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/aac.00685-26",
+    "title": "A multivalent CPS-CRM197 conjugate vaccine protects against severe/fatal <i>Klebsiella pneumoniae</i> disease in a mouse infection model.",
+    "abstract": "Klebsiella pneumoniae is an important cause of human infections and is often resistant to multiple antibiotics. Most infections occur in individuals with co-morbidities and/or those who have risk factors for infection. Although progress has been made, new therapeutics and preventive measures are needed. To that end, we developed a mouse model of severe/fatal K. pneumoniae infection (intraperitoneal inoculation that leads to bacteremia) to evaluate strain virulence and test protection conferred by a multivalent CPS-conjugate vaccine. We first compared the virulence of four clinical isolates representative of important K. pneumoniae clones globally (ST23/KL1, ST86/KL2, ST11/KL64, and ST147/KL64), each of which harbors a virulence plasmid. The ST11 and ST147 isolates are additionally multidrug resistant, including resistance to carbapenem antibiotics. Compared with ST23 and ST86 isolates, the ST11 and ST147 isolates were less virulent in the mouse infection model. Moreover, numbers of viable ST11 and ST147 organisms recovered from blood decreased over time, whereas those of ST23 and ST86 increased. As a step toward evaluating the ability of a CPS-CRM197 conjugate vaccine to protect against lethal infection, we immunized CD-1 outbred mice with a cocktail of eight selected CPS conjugates, boosted them twice, and then challenged those mice with one of the two most virulent isolates (ST23/KL1 or ST86/KL2) by intraperitoneal inoculation. Mice receiving the CPS-CRM197 conjugate vaccine were protected against lethal infection caused by KL1 and KL2 isolates, whereas all sham-immunized mice developed fatal disease within 96 h. These results underscore the potential of a standard CPS-conjugate approach for development of a multivalent K. pneumoniae vaccine.",
+    "journal": "Antimicrobial Agents and Chemotherapy",
+    "doi": "10.1128/aac.00685-26",
+    "date": "2026-10-21",
+    "authors": "Malachowa N, Kobayashi SD, Porter AR, Freedman B, Smith BJ, Shaia CI, Chen L, Kreiswirth BN, DeLeo FR.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42905260",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13825971",
+    "pmid": "42905260",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8017,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1128/aac.00685-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "5e12cdd1113d7b66d503a57c413a6aed95671cf7c4b1716737261b9c4e8b756a",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:31:25.547251+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f52854548d2286b095e92b62a4e21156877f0329f895842a067f18bc85b169b1",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:31:25.547251+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "多価CPS-CRM197結合型ワクチンは、マウス感染モデルにおいて重症・致死性の<i>Klebsiella pneumoniae</i>感染症を予防する。",
+    "abstract_ja": "Klebsiella pneumoniaeはヒト感染症の重要な原因であり、多くの場合、複数の抗菌薬に対して耐性を示す。感染の多くは、併存疾患を有する患者や、感染リスク因子を持つ患者において発生する。一定の進展は見られるものの、新たな治療法および予防策が求められている。そこで我々は、菌株の病原性を評価し、多価CPS共役ワクチンによる保護効果を検証するため、重症・致死性のK. pneumoniae感染（菌血症に至る腹腔内接種）マウスモデルを開発した。まず、世界的に主要なK. pneumoniaeクローンを代表する4つの臨床分離株（ST23/KL1、ST86/KL2、ST11/KL64、およびST147/KL64）の病原性を比較した。これらの分離株はいずれも病原性プラスミドを保有している。ST11およびST147分離株は、さらにカルバペネム系抗菌薬への耐性を含む多剤耐性を有していた。ST23およびST86分離株と比較して、ST11およびST147分離株はマウス感染モデルにおいて病原性が低かった。さらに、血液から回収された生存可能なST11およびST147菌数は経時的に減少したのに対し、ST23およびST86の菌数は増加した。CPS-CRM197共役ワクチンの致死性感染に対する保護能を評価する段階として、CD-1アウトブリードマウスに選定した8種類のCPS共役体のカクテルを接種し、2回のブースト接種を行った後、これらマウスに最も病原性の高い2つの分離株（ST23/KL1またはST86/KL2）のいずれかを腹腔内接種により負荷した。CPS-CRM197共役ワクチンを接種したマウスは、KL1およびKL2分離株による致死性感染に対して保護されたが、偽免疫処置を施したすべてのマウスは96時間以内に致死的な疾患を発症した。これらの結果は、多価K. pneumoniaeワクチンの開発における標準的なCPS共役アプローチの可能性を強調するものである。"
+  },
+  {
+    "id": "10.3389/fmicb.2026.2002505",
+    "title": "Rapid detection of influenza A (H1N1) via an improved one-pot RT-RPA-Cas13a assay",
+    "abstract": "IntroductionInfluenza A (H1N1) remains a persistent public health threat, highlighting the need for rapid, sensitive and user-friendly diagnostic tools suitable for resource-limited settings.MethodsHere, we developed an improved one-pot reverse transcription recombinase polymerase amplification (RT-RPA)-CRISPR-associated protein 13a (Cas13a) assay for H1N1 detection. The assay uses an antisense-targeting CRISPR RNA (crRNA) that recognizes the T7-transcribed antisense RNA rather than the input viral RNA, thereby preventing Cas13a-mediated cleavage of the input template before reverse transcription. An AGAAG sequence inserted downstream of the T7 promoter enhances T7 transcription and accelerates reaction kinetics. The original assay, the improved assay and real-time quantitative polymerase chain reaction (RT-qPCR) were evaluated for analytical sensitivity at 1–1000 copies/reaction, and the improved assay was further tested in 92 clinical samples (34 RT-qPCR-confirmed H1N1-positive and 58 negative).ResultsThe improved assay reached the threshold 2.2–3.7 min earlier than the original assay at 25–100 copies/reaction and lowered the 95% limit of detection (LoD95) from 30.9 to 17.8 copies/reaction within a 30-min incubation, with concordant results between real-time fluorescence and visual readouts. It showed no cross-reactivity with other influenza A subtypes (H3N2, H5N1, H7N9), influenza B virus, or common human respiratory viruses (human adenovirus, respiratory syncytial virus, human parainfluenza virus and human rhinovirus). In 92 clinical samples, visual readout showed 100% sensitivity and 100% specificity relative to RT-qPCR.DiscussionRequiring only a metal heater and a blue-light source, the improved assay is well suited to point-of-care H1N1 testing in resource-limited settings.",
+    "journal": "Frontiers in Microbiology",
+    "doi": "10.3389/fmicb.2026.2002505",
+    "date": "2026-12-31",
+    "authors": "Zhaohui Sun",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.frontiersin.org/articles/10.3389/fmicb.2026.2002505",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "method",
+        "protein",
+        "resource",
+        "tool",
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.frontiersin.org/journals/microbiology/rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 8025,
+    "collected_at": "2026-12-31T11:01:02.775473+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "https://www.frontiersin.org/journals/microbiology/rss"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.3389/fmicb.2026.2002505"
+    ],
+    "translation": {
+      "title": {
+        "hash": "04aaf09eeb3012f3d7797f718239ec684cf47c251ee76c3442054cbfca4f28cf",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:31:25.547251+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a847ad970c78df7821b9979cc5432e00e146ce22b80d1459c93193546d171ff5",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:31:25.547251+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "改良型ワンポットRT-RPA-Cas13aアッセイによるA型インフルエンザ（H1N1）の迅速検出",
+    "abstract_ja": "はじめにA型インフルエンザ（H1N1）は依然として根強い公衆衛生上の脅威となっており、資源の限られた環境に適した、迅速かつ高感度で簡便な診断ツールの必要性が浮き彫りとなっている。方法本研究では、H1N1検出のための改良型ワンポット逆転写組換え酵素ポリメラーゼ増幅（RT-RPA）-CRISPR関連タンパク質13a（Cas13a）アッセイを開発した。本アッセイでは、入力ウイルスRNAではなくT7転写されたアンチセンスRNAを認識するアンチセンス標的型CRISPR RNA（crRNA）を用いることで、逆転写前にCas13aによる入力テンプレートの切断が起こらないようにしている。T7プロモーターの下流に挿入されたAGAAG配列は、T7転写を増強し、反応速度を向上させる。オリジナルアッセイ、改良型アッセイ、およびリアルタイム定量ポリメラーゼ連鎖反応（RT-qPCR）について、1～1000コピー/反応における分析感度を評価し、さらに改良型アッセイを92検体の臨床検体（RT-qPCRで陽性と判定されたH1N1陽性検体34検体、陰性検体58検体）で検証した。結果改良型アッセイは、25～100コピー/反応において、オリジナルアッセイよりも2.2～3.7分早く閾値に達し、30分間のインキュベーション内で95%検出限界（LoD95）を30.9から17.8コピー/反応へと低下させた。また、リアルタイム蛍光測定と目視判定の結果に一致が見られた。他のA型インフルエンザ亜型（H3N2、H5N1、H7N9）、B型インフルエンザウイルス、または一般的なヒト呼吸器ウイルス（ヒトアデノウイルス、呼吸器合胞体ウイルス、ヒトパラインフルエンザウイルス、ヒトライノウイルス）との交差反応は認められなかった。92検体の臨床検体において、目視判定の結果、RT-qPCRに対して感度100%、特異度100%が示された。考察金属ヒーターと青色光源のみを必要とする改良型アッセイは、資源の限られた環境におけるポイントオブケアでのH1N1検査に適している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/iai.00462-26",
+    "title": "Deficiency in vitamin B<sub>12</sub> biosynthesis and propionate catabolism impairs anaerobic growth of <i>Salmonella</i> Dublin on ethanolamine and 1,2-propanediol.",
+    "abstract": "Salmonella enterica serovar Dublin is primarily adapted to cattle, and although rarely isolated from humans, infections are often associated with systemically invasive disease. In contrast, the closely related serovar Enteritidis exhibits a broad host range, is highly prevalent in humans, and typically causes self-limiting gastroenteritis. Serovar Typhimurium, which also usually causes localized gastroenteritis, can exploit intestinal compounds such as ethanolamine and 1,2-propanediol to support anaerobic respiration in the inflamed gut, using tetrathionate as an electron acceptor. Genes involved in anaerobic metabolism are frequently degraded in serovars associated with systemic infection. Interestingly, despite its high systemic invasiveness, S. Dublin retains most of these genes, including those required for ethanolamine and 1,2-propanediol utilization. In this study, we compared the growth of S. Dublin and S. Enteritidis clinical isolates under anaerobic conditions with ethanolamine or 1,2-propanediol as sole carbon sources, and their ability to colonize the intestine and trigger inflammation in mice. S. Dublin failed to utilize either compound in minimal medium supplemented with tetrathionate. The defect in ethanolamine catabolism was linked to a deficiency in the cobalamin biosynthesis pathway, as supplementation restored function. In contrast, impairment of 1,2-propanediol metabolism involved not only cobalamin deficiency but also mutations in the propionate degradation pathway. In mice, S. Dublin elicited weaker inflammatory responses and lower intestinal colonization compared to S. Enteritidis. These findings reveal metabolic deficiencies in S. Dublin not predicted by genomic analyses and suggest gene silencing of functions relevant for intestinal colonization but dispensable for systemic growth, representing a possible intermediate stage toward an extraintestinal lifestyle.",
+    "journal": "Infection and Immunity",
+    "doi": "10.1128/iai.00462-26",
+    "date": "2026-11-09",
+    "authors": "Martínez-Sanguiné AY, Alejandro J, D'Alessandro B, Olivero M, Chabalgoity JA, Betancor L, Yim L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43002101",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13846601",
+    "pmid": "43002101",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7978,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1128/iai.00462-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "af495f6006f0c46a0a50a543e778d64ee0df343f751fee90a17f8c855fcdb0d4",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:31:25.547251+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "62c976d07c4df8dc2c950b6784e7c2b4239ffbfb86fd9d649dd07da59013e73b",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:31:25.547251+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ビタミンB<sub>12</sub>生合成およびプロピオン酸異化の欠損は、エタノールアミンおよび1,2-プロパンジオール培地における<i>Salmonella</i> Dublinの嫌気的増殖を阻害する。",
+    "abstract_ja": "Salmonella enterica serovar Dublinは主にウシに適応しており、ヒトから分離されることは稀であるが、感染はしばしば全身性侵襲性疾患を伴う。対照的に、近縁の血清型Enteritidisは宿主範囲が広く、ヒトにおいて非常に高頻度に認められ、通常は自然治癒性の胃腸炎を引き起こす。通常、局所性胃腸炎を引き起こす血清型Typhimuriumは、テトラチオネートを電子受容体として利用し、炎症を起こした腸管内でエタノールアミンや1,2-プロパンジオールなどの腸管化合物を利用して嫌気性呼吸を維持することができる。嫌気性代謝に関与する遺伝子は、全身性感染に関連する血清型では頻繁に分解される。興味深いことに、S. Dublinは高い全身性侵襲性を有するにもかかわらず、エタノールアミンおよび1,2-プロパンジオールの利用に必要な遺伝子を含む、これらの遺伝子の大部分を保持している。本研究では、エタノールアミンまたは1,2-プロパンジオールを唯一の炭素源とした嫌気条件下におけるS. DublinおよびS. Enteritidisの臨床分離株の増殖と、マウスにおける腸管定着能および炎症誘発能を比較した。S. Dublinは、テトラチオネートを添加した最小培地において、いずれの化合物も利用できなかった。エタノールアミン異化の欠損は、コバラミン生合成経路の欠損に関連しており、補充により機能が回復した。対照的に、1,2-プロパンジオール代謝の障害には、コバラミン欠損だけでなく、プロピオン酸分解経路の変異も関与していた。マウスにおいて、S. DublinはS. Enteritidisと比較して、炎症反応が弱く、腸管定着能も低かった。これらの知見は、ゲノム解析では予測されなかったS. Dublinの代謝欠損を明らかにするとともに、腸管定着に関連しながらも全身性増殖には不要な機能の遺伝子サイレンシングを示唆しており、これは腸管外生活様式への中間段階である可能性を示している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "comparative study",
+      "research-article",
+      "evaluation study",
+      "journal article"
+    ],
+    "id": "10.1128/jcm.00254-26",
+    "title": "Diagnostic performance of the miLab MAL AI-driven automated digital microscopy system versus standard microscopy for <i>Plasmodium</i> spp. detection.",
+    "abstract": "Microscopic detection of Plasmodium spp. using thin and thick blood smears remains the gold standard for diagnosing malaria, but its performance is highly dependent on stain quality and microscopist expertise. Recently, artificial intelligence (AI)-based technologies have enhanced laboratory performance in malaria diagnosis. This study aimed to evaluate the performance of miLab MAL (Noul, Inc., Republic of Korea), an AI-assisted microscopy system designed to detect Plasmodium species using thin blood smears. Over a 6-month period, 162 blood samples from patients with suspected malaria or undergoing post-treatment follow-up were prospectively analyzed using conventional diagnostic methods and compared with miLab MAL results. Conventional methods identified 83 positive and 79 negative samples, whereas miLab MAL identified 76 positive and 86 negative samples. Compared with loop-mediated isothermal amplification (LAMP) and/or thick blood smear, miLab MAL showed a sensitivity of 90.4%, a specificity of 98.7%, and a Cohen's kappa of 0.89. When compared with thin smear microscopy alone, sensitivity increased to 97.4%, with a specificity of 97.7% and a kappa value of 0.95. Regarding species identification, 11 P. falciparum were not correctly identified at the species level, while two P. ovale and one P. malariae were misidentified as P. vivax by the miLab MAL. Overall, the miLab MAL tended to underestimate parasitemia. This first evaluation of miLab MAL in France shows a promising performance for Plasmodium detection, although improvements are needed for species differentiation and parasitemia quantification. With further optimization, this approach may become a valuable tool for malaria diagnosis in resource-limited or high-burden settings.IMPORTANCEArtificial intelligence (AI)-assisted microscopy is a promising approach to improving the consistency and accuracy of malaria diagnosis, particularly in laboratories with limited microscopy expertise. In this study, we evaluated the performance of the miLab MAL, an AI-assisted digital microscopy system developed for the rapid detection and identification of Plasmodium species in clinical samples. The system demonstrated high sensitivity and specificity for Plasmodium detection, suggesting its potential value as a diagnostic support tool in routine laboratory settings. However, limitations were identified in species-level identification and parasite quantification.",
+    "journal": "Journal of Clinical Microbiology",
+    "doi": "10.1128/jcm.00254-26",
+    "date": "2026-10-30",
+    "authors": "Monpierre L, Elaiba Y, Louboutin N, Ruiz P, Foulet F, Houzé S, Durand R, Botterel F.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42961036",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13850143",
+    "pmid": "42961036",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 7996,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1128/jcm.00254-26"
+    ],
+    "translation": {
+      "title": {
+        "hash": "8d615462c480b0ffb60ce53efe2f748dd29e40859f25f6a87d094a5690cbe990",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:31:25.547251+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "eadf69424484b3969a4c9352bd91fce8fc9044e583f0360619fcd1c1562b8dc2",
+        "model": "plamo-3-translate-2b",
+        "date": "2026-12-31T11:31:25.547251+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "<i>Plasmodium</i>属の検出におけるmiLab MAL AI駆動型自動デジタル顕微鏡システムと標準顕微鏡の診断性能の比較",
+    "abstract_ja": "薄塗片および厚塗片を用いたマラリア原虫（Plasmodium spp.）の顕微鏡的検出は、依然としてマラリア診断のゴールドスタンダードであるが、その性能は染色品質と顕微鏡医の熟練度に大きく依存する。近年、人工知能（AI）ベースの技術により、マラリア診断における検査室の性能が向上している。本研究では、薄塗片を用いてマラリア原虫を検出するために設計されたAI支援顕微鏡システムであるmiLab MAL（Noul, Inc.、大韓民国）の性能を評価することを目的とした。6か月間にわたり、マラリアが疑われる患者または治療後のフォローアップを受けている患者から採取した162検体の血液サンプルを、従来の診断法を用いて前向きに解析し、miLab MALの結果と比較した。従来の手法では陽性検体が83検体、陰性検体が79検体と同定されたのに対し、miLab MALでは陽性検体が76検体、陰性検体が86検体と同定された。ループ媒介等温増幅法（LAMP）および／または厚塗片と比較して、miLab MALは感度90.4%、特異度98.7%、コーエンのカッパ値0.89を示した。薄塗片顕微鏡法単独と比較した場合、感度は97.4%に上昇し、特異度は97.7%、カッパ値は0.95であった。種同定に関しては、11例のP. falciparumが種レベルで正しく同定されず、2例のP. ovaleと1例のP. malariaeがmiLab MALによってP. vivaxと誤同定された。全体として、miLab MALは寄生虫血症を過小評価する傾向があった。フランスにおけるmiLab MALのこの初の評価は、マラリア原虫検出において有望な性能を示しているが、種の判別および寄生虫血症の定量化には改善が必要である。さらなる最適化により、この手法は資源が限られた環境や高負荷環境におけるマラリア診断の有用なツールとなる可能性がある。重要性人工知能（AI）支援顕微鏡法は、特に顕微鏡技術の専門知識が限られている検査室において、マラリア診断の一貫性と精度を向上させる有望なアプローチである。本研究では、臨床検体におけるマラリア原虫の迅速検出および同定のために開発されたAI支援デジタル顕微鏡システムであるmiLab MALの性能を評価した。本システムはマラリア原虫検出において高い感度と特異度を示し、日常的な検査室環境における診断支援ツールとしての潜在的な有用性が示唆された。しかし、種レベルの同定および寄生虫の定量化において限界が認められた。"
   }
 ]
