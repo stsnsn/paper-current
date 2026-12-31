@@ -687255,5 +687255,1149 @@
     "related_dois": [
       "10.1016/j.cmi.2026.10.014"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/nar/gkag1398",
+    "title": "eTRex reveals oncogenic transcriptional regulatory programs across human cancers.",
+    "abstract": "Transcriptional regulators (TRs) are essential proteins that regulate gene transcription, and their dysregulation defines the oncogenic transcriptional regulatory programs that drive tumor-specific gene expression. Existing pan-cancer resources summarize these programs by aggregating signals across individual datasets, potentially obscuring context-specific regulatory features underlying cancer heterogeneity. By developing a variational Bayesian hierarchical model named eTRex (epigenomics-based Transcriptional Regulator explorer) and applying it to 4819 cancer-related ATAC-seq datasets derived from cell-line models across 19 cancer types, we constructed a pan-cancer atlas of functional TR profiles that preserve the context-specific features of each dataset and support the prioritization of candidate TR-cancer associations. Across cancers, eTRex identified broadly shared regulatory systems involving AP-1 factors, SWI/SNF chromatin remodelers, and CTCF/cohesin-associated chromatin architecture, while also recovering context-specific programs that distinguish cancer types, cell lineages, and molecular subtypes. These included established cancer-associated and pioneer regulators, as well as understudied TRs representing candidates for further investigation. We further evaluated the biological relevance of eTRex-identified TRs using independent CRISPR/Cas9 screening, somatic mutation, and transcriptomic datasets. Collectively, eTRex and the pan-cancer atlas provide a scalable, biologically interpretable framework and resource for investigating shared and context-specific transcriptional regulatory programs across human cancers, freely accessible through an interactive web portal.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1398",
+    "date": "2026-11-01",
+    "authors": "Lu Z, Yang Y, Gao F, Lal JC, Castoe TA, Lal D, Xu L, Wang X.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43256956",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43256956",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7830,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1093/nar/gkag1398"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/nar/gkag1412",
+    "title": "A novel sRNA MarS promotes meropenem adaptive resistance and virulence in Acinetobacter baumannii.",
+    "abstract": "Carbapenem-resistant Acinetobacter baumannii is a critical-priority pathogen owing to its extensive drug resistance and limited therapeutic options. However, the molecular mechanisms governing the transition from carbapenem susceptibility to resistance remain poorly understood. Small RNAs (sRNAs) enable rapid bacterial adaptation to environmental stresses by modulating gene expression. Here, we annotated 145 sRNAs in A. baumannii AB5116 through computational prediction and integration of previously reported sRNAs from strains ATCC 17978 and AB5075. Among these, we identified MarS as an Hfq-dependent sRNA downregulated by subinhibitory concentrations of meropenem (MEM), thereby contributing to MEM adaptive resistance. RNA antisense purification (RAP) mapped the MarS interactome, identifying Ata as a target. MarS represses Ata expression post-transcriptionally by recognizing a specific motif within its 5'-untranslated region (5'-UTR). Consequently, MEM-induced downregulation of MarS alleviates this inhibition, resulting in increased Ata expression and enhanced MEM adaptation and virulence in A. baumannii. Mechanistically, MEM exposure suppresses the EnvZ/OmpR two-component system, thereby attenuating its transactivation of the MarS promoter, suggesting that EnvZ/OmpR may sense membrane-associated MEM stress and transduce the signal intracellularly. This work elucidates a novel EnvZ/OmpR-MarS-Ata regulatory circuit governing MEM adaptation and virulence in A. baumannii and provides mechanistic insight into the post-transcriptional regulation underlying evolutionary resistance.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1412",
+    "date": "2026-11-01",
+    "authors": "Zhang S, Yu R, Zhang J, Xue Y, Song B, Liu X, Liu S, Yao H, Chen X, Cheng S, Xue L, Han B, Wen Y, Chen Y, Yang E, Xun M, Chao Y, Han L.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43256957",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43256957",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 7832,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1093/nar/gkag1412"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/nar/gkag1413",
+    "title": "Yeast replisome autonomously traverses G-quadruplexes on lagging-strand template by extra Okazaki fragment synthesis.",
+    "abstract": "G-quadruplexes (G4s), stable secondary structures formed in guanine-rich DNA, impede replication and threaten genomic stability. While the CMG helicase resolves G4s on leading-strand template, it ignores those on lagging-strand template in eukaryotes, leaving their traversal mechanism unknown. Here, we map DNA polymerase δ (Pol δ) distribution and Okazaki fragment (OKF) dynamics across G4s on lagging-strand template to elucidate this process in yeast (S. cerevisiae). We found that replisome-G4 encounters stall Pol δ progression and OKF extension, inducing extra RNA priming to fire multiple OKF syntheses toward the G4 for G4 traversal. OKFs that traverse G4s originate from the extra priming region, where G4-intercepted OKFs are followed by longer OKFs, causally linking extra priming to G4 traversal. These signatures strengthen with G-tract length, confirming their G4 dependence. Together, we uncover a previously unrecognized helicase-independent pathway for lagging-strand replication to traverse G4s through sequential events of Pol δ-G4 confrontation, extra priming, and iterative synthesis of OKFs toward the barriers. Due to its helicase-independence, this mechanism may broadly resolve other secondary-structure impediments during lagging-strand replication, with implications for genome metabolism and therapeutics.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1413",
+    "date": "2026-11-01",
+    "authors": "Tan Z.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43256959",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43256959",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7834,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1093/nar/gkag1413"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/nar/gkag1360",
+    "title": "Convergent disruption in cellular homeostasis arising from different LIG3 mutations and consequent mitochondrial DNA damage profiles.",
+    "abstract": "While impaired mitochondrial DNA (mtDNA) maintenance and altered metabolism are known consequences of DNA ligase 3 (LIG3) defects, the broader cellular effects of LIG3 deficiency remain poorly defined. Using fibroblasts from a mitochondrial neurogastrointestinal encephalomyopathy patient with chronic intestinal pseudo-obstruction (CIPO) that possess pathogenic variants in LIG3 (CIPO-LIG3), we show that markedly reduced LIG3 levels lead to accompanying loss of its protein partner X-ray repair cross complementing 1, increased nuclear genomic stress, and elevated mtDNA damage. Consistent with increased poly(ADP-ribose) (PAR) staining, CIPO-LIG3 cells are hypersensitive to PAR polymerase (PARP) inhibitors. CIPO-LIG3 fibroblasts further exhibit pronounced mitochondrial dysfunction, altered network morphology, and disrupted dynamics. In addition, mutant cells display cytoskeletal and extracellular matrix defects and show signs of senescence under sparse culture conditions as indicated by p21 staining. To further dissect LIG3-related phenotypes, we analyzed a second fibroblast model (fs888-LIG3) derived from an unrelated cancer patient possessing a homozygous frameshift mutation that produces a truncated LIG3 lacking the C-terminal BRCT domain. Unlike CIPO-LIG3 fibroblasts, fs888-LIG3 cells do not exhibit increased mtDNA damage but still display nuclear genomic stress, alongside mitochondrial and cytoskeletal abnormalities. Together, the findings suggest that similar cellular dysfunction can arise from distinct genomic stress profiles and point to a central role for PARP hyperactivation in disease pathology.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1360",
+    "date": "2026-11-01",
+    "authors": "Mombeek LMM, Kural I, Cornelissen F, Bueno-Alves R, Diquigiovanni C, Rizzardi N, Duwé S, Ambrosini E, Uliana V, Barili V, Langie SAS, Bergamini C, Boesmans W, Bonora E, Wilson DM.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43256958",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43256958",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7837,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1093/nar/gkag1360"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/nar/gkag1417",
+    "title": "Indirect-to-direct chromatin engagement licenses enhancers to ensure transcriptional precision and lineage continuity.",
+    "abstract": "Lineage progression requires precisely timed transcriptional programs while preserving continuity from progenitor commitment to terminal maturation. Although stage-specific factors provide discrete regulatory instructions, how these programs integrate into a coherent transcriptional trajectory remains unknown. Here, we uncover an enhancer-licensing switch that drives the differentiation-to-maturation transition by rewiring lineage regulatory logic during neurodevelopment. By profiling dynamic transcription factor binding and chromatin landscapes in the developing mouse cortex, we show that the broadly expressed bHLH transcription factor Tcf4 mediates this switch by shifting from indirect chromatin engagement with pioneer factor Lhx2 in progenitors to direct DNA binding with NFI factors in neurons, thereby activating stage-specific enhancers. Chromatin conformation and proteomic analysis further revealed that this switch is accompanied by enhancer rewiring and spatial co-occupancy of SWI/SNF and Mediator complexes. Perturbation of this cascade by cortex-specific Tcf4 knockout disrupts chromatin landscapes, impairs neuronal diversification, particularly in layer IV neurons, and compromises sensory circuit formation. Our findings establish enhancer licensing as a regulatory principle by which broadly expressed transcription factors achieve spatiotemporal precision, ensuring continuous lineage progression. Furthermore, as TCF4 mutations cause Pitt-Hopkins syndrome, our work also provides molecular insights into the basis of neurodevelopmental circuit dysfunction.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1417",
+    "date": "2026-11-01",
+    "authors": "Li D, Zhang Y, Wu F, Xie Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43256961",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43256961",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7838,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1093/nar/gkag1417"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 2",
+        "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1093/nar/gkag1352",
+    "title": "Emergent primordial heritability in short random RNA pools.",
+    "abstract": "The emergence of heritable molecular information is a fundamental step in the origins of life. Prior to the evolution of defined self-reproducing RNAs in the RNA world hypothesis, mixtures of primordial oligonucleotides may have supported more rudimentary forms of information propagation at the population level. To explore this possibility, we investigated the long-term dynamics of fully random short RNA pools under serial transfer conditions. Across multiple populations undergoing iterative nonenzymatic recombination and ligation, overall sequence compositions changed dynamically; however, sequence and structural traits emerged and exhibited modest yet detectable persistence, indicative of a primordial form of heritability. These traits were largely associated with terminal RNA regions, which tend to be unstructured and accessible for subsequent templating reactions, consistent with the enrichment of complementary sequences. The role of complementarity in shaping sequence composition was further confirmed using designed RNAs. Together, these results suggest that fully random RNA mixtures can exhibit a measurable, albeit weak, capacity to propagate newly generated information in the absence of enzymes, potentially representing an early step toward the emergence of genetic systems.",
+    "journal": "Nucleic Acids Research",
+    "doi": "10.1093/nar/gkag1352",
+    "date": "2026-11-01",
+    "authors": "Kakizaki J, Widada AA, Ichihashi N, Mizuuchi R.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43256960",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43256960",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 7840,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 2"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1093/nar/gkag1352"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/iai.00364-26",
+    "title": "TREM2 drives monocyte-derived macrophage responses to <i>Cryptococcus neoformans</i>.",
+    "abstract": "Cryptococcus neoformans is an opportunistic fungus that can cause pulmonary and central nervous system infections after entry into the lungs. We previously established that signaling through the adapter protein DAP12 inhibits the antifungal response of monocyte-derived macrophages and worsens the survival of mice after C. neoformans infection. However, the molecular mechanisms by which DAP12 signaling is initiated during cryptococcosis remain inadequately characterized. In this study, we identify triggering receptor expressed on myeloid cells 2 (TREM2) as a DAP12-associated receptor that is induced on murine monocytes and interstitial macrophages in the lungs in response to C. neoformans infection. TREM2 subsequently represses fungal uptake and M1 polarization by monocyte-derived macrophages. Using an in vitro binding assay, we find that both murine and human TREM2 can directly bind to C. neoformans and that the absence of the cryptococcal cell wall antigen β-1,6-glucan disrupts these interactions. Overall, our findings suggest that the TREM2-DAP12 pathway plays an important inhibitory role in the host immune response to cryptococcal infection by impeding macrophage activation and phagocytosis of fungal cells. We also establish TREM2 as a receptor involved in direct fungal sensing of C. neoformans.",
+    "journal": "Infection and Immunity",
+    "doi": "10.1128/iai.00364-26",
+    "date": "2026-11-10",
+    "authors": "Abass A, Ricafrente A, Trivedi A, Vichaidit A, Arshakyan A, Acharya S, Heung LJ.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43006986",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13846596",
+    "pmid": "43006986",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 7974,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1128/iai.00364-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/iai.00553-26",
+    "title": "<i>Mycoplasma pneumoniae</i> CARDS toxin hijacks annexin A2 to enhance clathrin-mediated endocytosis and induce a cytopathic effect.",
+    "abstract": "Mycoplasma pneumoniae is a primary cause of bacterial community-acquired pneumonia. One of its key virulence factors, the community-acquired respiratory distress syndrome (CARDS) toxin, replicates most clinical symptoms of the infection. Although CARDS toxin exhibits multi-receptor binding affinity, the mechanisms governing its cellular entry remain poorly understood. In this study, we characterized the toxin entry pathway mediated by the host protein annexin A2 (AnxA2). Using flow cytometry and biotinylated membrane protein analysis, we demonstrate that CARDS toxin induces a rapid, transient translocation of AnxA2 to the plasma membrane, peaking at 15 min post-exposure. This recruitment occurs via a phosphorylation-independent mechanism, distinguishing it from the Src-dependent recruitment typically observed in other physiological contexts. Co-immunoprecipitation (co-IP) of the clathrin heavy chain revealed an enhanced AnxA2-clathrin association that accelerates clathrin-mediated endocytosis of toxin. Endosomal fractionation, immunofluorescence, and co-IP studies confirmed the time-dependent co-localization and physical interaction of CARDS toxin with AnxA2 within early endosomes. Furthermore, CRISPR/Cas9-mediated knockout of AnxA2 in A549 cells demonstrated that this protein is essential for the internalization of CARDS toxin; its absence not only reduces the toxin binding but also effectively impairs the rapid cellular uptake required to trigger the downstream cytopathic effects and vacuolation. These results establish that CARDS toxin modulates host surface remodeling through AnxA2 cell surface translocation to facilitate efficient cellular entry, identifying a rate-limiting step in M. pneumoniae pathogenesis.",
+    "journal": "Infection and Immunity",
+    "doi": "10.1128/iai.00553-26",
+    "date": "2026-11-09",
+    "authors": "Lin Y-D, Adel F, Kirkpatrick A, Molotsky D, Thorndyke H, Pandranki L, Kannan TR.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43002103",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13846602",
+    "pmid": "43002103",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 7975,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1128/iai.00553-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/iai.00462-26",
+    "title": "Deficiency in vitamin B<sub>12</sub> biosynthesis and propionate catabolism impairs anaerobic growth of <i>Salmonella</i> Dublin on ethanolamine and 1,2-propanediol.",
+    "abstract": "Salmonella enterica serovar Dublin is primarily adapted to cattle, and although rarely isolated from humans, infections are often associated with systemically invasive disease. In contrast, the closely related serovar Enteritidis exhibits a broad host range, is highly prevalent in humans, and typically causes self-limiting gastroenteritis. Serovar Typhimurium, which also usually causes localized gastroenteritis, can exploit intestinal compounds such as ethanolamine and 1,2-propanediol to support anaerobic respiration in the inflamed gut, using tetrathionate as an electron acceptor. Genes involved in anaerobic metabolism are frequently degraded in serovars associated with systemic infection. Interestingly, despite its high systemic invasiveness, S. Dublin retains most of these genes, including those required for ethanolamine and 1,2-propanediol utilization. In this study, we compared the growth of S. Dublin and S. Enteritidis clinical isolates under anaerobic conditions with ethanolamine or 1,2-propanediol as sole carbon sources, and their ability to colonize the intestine and trigger inflammation in mice. S. Dublin failed to utilize either compound in minimal medium supplemented with tetrathionate. The defect in ethanolamine catabolism was linked to a deficiency in the cobalamin biosynthesis pathway, as supplementation restored function. In contrast, impairment of 1,2-propanediol metabolism involved not only cobalamin deficiency but also mutations in the propionate degradation pathway. In mice, S. Dublin elicited weaker inflammatory responses and lower intestinal colonization compared to S. Enteritidis. These findings reveal metabolic deficiencies in S. Dublin not predicted by genomic analyses and suggest gene silencing of functions relevant for intestinal colonization but dispensable for systemic growth, representing a possible intermediate stage toward an extraintestinal lifestyle.",
+    "journal": "Infection and Immunity",
+    "doi": "10.1128/iai.00462-26",
+    "date": "2026-11-09",
+    "authors": "Martínez-Sanguiné AY, Alejandro J, D'Alessandro B, Olivero M, Chabalgoity JA, Betancor L, Yim L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43002101",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13846601",
+    "pmid": "43002101",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 7978,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1128/iai.00462-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "letter"
+    ],
+    "id": "10.1128/jcm.01049-26",
+    "title": "Isoniazid-resistant tuberculosis: a forgotten diagnostic and treatment need.",
+    "abstract": "",
+    "journal": "Journal of Clinical Microbiology",
+    "doi": "10.1128/jcm.01049-26",
+    "date": "2026-11-04",
+    "authors": "Tunesi S, Saluzzo F, Sepulcri S, Guglielmetti L.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42980341",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13850162",
+    "pmid": "42980341",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13850162/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 7988,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1128/jcm.01049-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/iai.00239-26",
+    "title": "The role of integrins in T cell-mediated resistance to <i>Cryptosporidium parvum</i>.",
+    "abstract": "Cryptosporidium is a protozoan that infects epithelial cells of the small intestine and is a cause of diarrhea and death in immunocompromised individuals and malnourished children. Immunity to this parasite is mediated by an intestinal T cell response, which is generated in gut-associated lymphoid tissues and dependent on type 1 conventional dendritic cells (cDC1s). The initial priming of T cells is accompanied by changes in integrin expression and subsequent trafficking to the site of infection. The role of specific integrins in trafficking to the ileum during cryptosporidiosis is largely unknown. The development of a transgenic Cryptosporidium strain that expresses Major Histocompatibility Complex (MHC) Class I- and II-restricted model antigens provides the ability to track T cell responses to this parasite. Our studies in this system revealed marked changes in the integrin profile of parasite-specific T cells as they are activated and traffic to the gut, and demonstrate that cDC1s contribute to the expression of the integrins ⍺4, β7, β1, and ⍺L. Surprisingly, blockade of the canonical gut-homing integrin ⍺4β7 does not impact the ability of parasite-specific T cells to access the gut. However, blockade of integrin ⍺L decreases the parasite-specific T cell frequency at the site of infection and delays parasite control. These datasets highlight an ⍺4β7-independent mechanism of T cell trafficking to the small intestine and indicate that ⍺L is an integrin required for T cell-mediated resistance to Cryptosporidium.",
+    "journal": "Infection and Immunity",
+    "doi": "10.1128/iai.00239-26",
+    "date": "2026-11-04",
+    "authors": "Merolle M, Haskins BE, Engiles J, Hart A, Cohn IS, Howard C, O'Dea K, Banerjee E, Assenmacher C-A, Obot TI, Byerly J, Sheridan BS, Christian D, Striepen B, Hunter CA.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42980613",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13846604",
+    "pmid": "42980613",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 7989,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1128/iai.00239-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "evaluation study",
+      "journal article"
+    ],
+    "id": "10.1128/jcm.01053-26",
+    "title": "Evaluation of the <i>Strongyloides stercoralis</i> VirClia IgG monotest for the diagnosis of strongyloidiasis in a diverse clinical cohort.",
+    "abstract": "Strongyloides stercoralis is an intestinal nematode with the capacity for lifelong autoinfection and potentially fatal hyperinfection in immunocompromised patients. In non-or-low-endemic settings, serology is central to diagnosis, but most current assays are batch-dependent, labor-intensive, and restricted to referral centers. There is an unmet need for a rapid, robust, random-access screening test. To evaluate the clinical and diagnostic performance of the Strongyloides VirClia IgG monotest, a CE-IVD chemiluminescent immunoassay (Vircell), in a non-endemic setting, we tested stored sera from microbiologically confirmed strongyloidiasis cases, external quality assessment samples, healthy controls, and a broad disease-control panel covering viral, bacterial, protozoal, and other helminth infections. All samples were tested on the VirClia Lotus analyzer and compared with a previously published in-house enzyme-linked immunosorbent assay. A total of 69 confirmed cases and 210 controls (171 disease controls, 39 healthy controls) were analyzed. Sensitivity was 98.6% (68/69; 95% confidence interval [CI] 92.2%-99.7%), and specificity was 98.1% (206/210; 95% CI 95.2%-99.3%). The area under the receiver operating characteristic curve was 0.985 (95% CI 0.961-1.000), with a high positive (LR+ = 52) and near-perfect negative (LR- = 0.015) likelihood ratio. All four false positives occurred in patients with concurrent parasitic infections; cross-reactivity was otherwise only sporadic. Inter-laboratory comparison showed comparable results. The Strongyloides VirClia IgG monotest showed excellent diagnostic accuracy in a diverse, clinically relevant cohort. Combined with its random-access format and short turnaround time, the assay is well suited as a first-line screening tool for strongyloidiasis in non-endemic settings.IMPORTANCEStrongyloides stercoralis is an intestinal roundworm with a substantial global disease burden. Infection is typically chronic and largely asymptomatic, but in severely immunocompromised patients-such as those on immunosuppressive therapy or with hematological malignancies-it can progress to a hyperinfection syndrome, carrying a high risk of complications and mortality. As immunosuppressant use rises and treatment options for hematological malignancies expand, the at-risk population for Strongyloides hyperinfection syndrome continues to grow. Medical microbiological laboratories therefore need a reliable and sensitive strongyloidiasis screening assay with a short turnaround time. In this study, we show that the S. stercoralis VirClia IgG monotest can meet this need, with high diagnostic accuracy in a relevant and diverse clinical cohort. These findings support adoption by other laboratories after local verification, without the need for an extensive in-house validation as presented here.",
+    "journal": "Journal of Clinical Microbiology",
+    "doi": "10.1128/jcm.01053-26",
+    "date": "2026-11-02",
+    "authors": "Schuurman AR, Slavenburg S, Hodiamont C, Bastiaens GJH, Moesker FM, Zonneveld R.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42969358",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13850126",
+    "pmid": "42969358",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbiological",
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 7991,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1128/jcm.01053-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "comparative study",
+      "research-article",
+      "evaluation study",
+      "journal article"
+    ],
+    "id": "10.1128/jcm.00254-26",
+    "title": "Diagnostic performance of the miLab MAL AI-driven automated digital microscopy system versus standard microscopy for <i>Plasmodium</i> spp. detection.",
+    "abstract": "Microscopic detection of Plasmodium spp. using thin and thick blood smears remains the gold standard for diagnosing malaria, but its performance is highly dependent on stain quality and microscopist expertise. Recently, artificial intelligence (AI)-based technologies have enhanced laboratory performance in malaria diagnosis. This study aimed to evaluate the performance of miLab MAL (Noul, Inc., Republic of Korea), an AI-assisted microscopy system designed to detect Plasmodium species using thin blood smears. Over a 6-month period, 162 blood samples from patients with suspected malaria or undergoing post-treatment follow-up were prospectively analyzed using conventional diagnostic methods and compared with miLab MAL results. Conventional methods identified 83 positive and 79 negative samples, whereas miLab MAL identified 76 positive and 86 negative samples. Compared with loop-mediated isothermal amplification (LAMP) and/or thick blood smear, miLab MAL showed a sensitivity of 90.4%, a specificity of 98.7%, and a Cohen's kappa of 0.89. When compared with thin smear microscopy alone, sensitivity increased to 97.4%, with a specificity of 97.7% and a kappa value of 0.95. Regarding species identification, 11 P. falciparum were not correctly identified at the species level, while two P. ovale and one P. malariae were misidentified as P. vivax by the miLab MAL. Overall, the miLab MAL tended to underestimate parasitemia. This first evaluation of miLab MAL in France shows a promising performance for Plasmodium detection, although improvements are needed for species differentiation and parasitemia quantification. With further optimization, this approach may become a valuable tool for malaria diagnosis in resource-limited or high-burden settings.IMPORTANCEArtificial intelligence (AI)-assisted microscopy is a promising approach to improving the consistency and accuracy of malaria diagnosis, particularly in laboratories with limited microscopy expertise. In this study, we evaluated the performance of the miLab MAL, an AI-assisted digital microscopy system developed for the rapid detection and identification of Plasmodium species in clinical samples. The system demonstrated high sensitivity and specificity for Plasmodium detection, suggesting its potential value as a diagnostic support tool in routine laboratory settings. However, limitations were identified in species-level identification and parasite quantification.",
+    "journal": "Journal of Clinical Microbiology",
+    "doi": "10.1128/jcm.00254-26",
+    "date": "2026-10-30",
+    "authors": "Monpierre L, Elaiba Y, Louboutin N, Ruiz P, Foulet F, Houzé S, Durand R, Botterel F.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42961036",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13850143",
+    "pmid": "42961036",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 7996,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1128/jcm.00254-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "controlled clinical trial",
+      "research-article",
+      "clinical trial, phase i",
+      "journal article"
+    ],
+    "id": "10.1128/aac.01121-26",
+    "title": "Pharmacokinetic interactions of azithromycin and ethambutol with or without SPR720 in healthy participants.",
+    "abstract": "SPR720 is an aminobenzimidazole prodrug that is rapidly converted in vivo to SPR719, an inhibitor of the DNA gyrase B ATPase subunit in mycobacteria. SPR719 demonstrates potent in vitro activity against clinically relevant Mycobacterium avium complex (MAC) species. This study evaluated the pharmacokinetics (PK), safety, and tolerability of SPR720, azithromycin, and ethambutol administered alone and in combination in healthy adults. Participants were assigned to one of five groups and received the following oral regimens daily for 7 days: (1) SPR720 1,000 mg, (2) azithromycin 500 mg, (3) ethambutol 800 mg, (4) SPR720 plus azithromycin and ethambutol, or (5) azithromycin plus ethambutol. PK and safety analyses included 39 participants. Between-group PK comparisons were descriptive, and no formal statistical hypothesis testing was performed. On Day 7, mean SPR719 AUC0-τ was 15% higher with SPR720 plus azithromycin and ethambutol than with SPR720 alone, indicating a modest difference in SPR719 exposure. Azithromycin exposure increased from Day 1 to Day 7, consistent with its long half-life. On Day 7, mean azithromycin AUC0-τ was 56% higher with azithromycin plus ethambutol than with azithromycin alone but was 47% lower with the three-drug regimen than with azithromycin plus ethambutol. Mean ethambutol AUC0-τ was 19% lower with azithromycin plus ethambutol and 48% lower with the three-drug regimen than with ethambutol alone. Macrolides remain the cornerstone of MAC pulmonary disease (MAC-PD) therapy. These descriptive findings highlight the importance of evaluating PK within multidrug regimens for MAC-PD rather than extrapolating from single- or dual-agent studies.CLINICAL TRIALSThis study is registered with ClinicalTrials.gov as NCT05966688.",
+    "journal": "Antimicrobial Agents and Chemotherapy",
+    "doi": "10.1128/aac.01121-26",
+    "date": "2026-10-29",
+    "authors": "Wong SL, Ussery XT, Bhatt N, Hamed KA.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42954804",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13825966",
+    "pmid": "42954804",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8007,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1128/aac.01121-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "brief-report",
+      "journal article"
+    ],
+    "id": "10.1128/aac.00905-26",
+    "title": "Activity of oral β-lactams, tebipenem and ceftibuten, combined with novel oral β-lactamase inhibitors against broad-spectrum β-lactamase-producing <i>Escherichia coli</i>.",
+    "abstract": "Oral ceftibuten and tebipenem, alone or combined with avibactam, ledaborbactam, or xeruborbactam, were evaluated against recombinant Escherichia coli producing 57 acquired β-lactamases. Tebipenem showed greater intrinsic activity than ceftibuten against extended-spectrum β-lactamase (ESBL) and AmpC producers. Whereas avibactam and ledaborbactam remained inactive against metallo-β-lactamases, xeruborbactam restored activity against most class B producers. Tebipenem-xeruborbactam demonstrated the broadest inhibitory spectrum and the lowest MIC values overall. This combination may represent a promising oral option for complicated urinary tract infections.",
+    "journal": "Antimicrobial Agents and Chemotherapy",
+    "doi": "10.1128/aac.00905-26",
+    "date": "2026-10-21",
+    "authors": "Le Terrier C, Aubonney E, Nordmann P, Poirel L.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42905399",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13826006",
+    "pmid": "42905399",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8016,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1128/aac.00905-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/aac.00685-26",
+    "title": "A multivalent CPS-CRM197 conjugate vaccine protects against severe/fatal <i>Klebsiella pneumoniae</i> disease in a mouse infection model.",
+    "abstract": "Klebsiella pneumoniae is an important cause of human infections and is often resistant to multiple antibiotics. Most infections occur in individuals with co-morbidities and/or those who have risk factors for infection. Although progress has been made, new therapeutics and preventive measures are needed. To that end, we developed a mouse model of severe/fatal K. pneumoniae infection (intraperitoneal inoculation that leads to bacteremia) to evaluate strain virulence and test protection conferred by a multivalent CPS-conjugate vaccine. We first compared the virulence of four clinical isolates representative of important K. pneumoniae clones globally (ST23/KL1, ST86/KL2, ST11/KL64, and ST147/KL64), each of which harbors a virulence plasmid. The ST11 and ST147 isolates are additionally multidrug resistant, including resistance to carbapenem antibiotics. Compared with ST23 and ST86 isolates, the ST11 and ST147 isolates were less virulent in the mouse infection model. Moreover, numbers of viable ST11 and ST147 organisms recovered from blood decreased over time, whereas those of ST23 and ST86 increased. As a step toward evaluating the ability of a CPS-CRM197 conjugate vaccine to protect against lethal infection, we immunized CD-1 outbred mice with a cocktail of eight selected CPS conjugates, boosted them twice, and then challenged those mice with one of the two most virulent isolates (ST23/KL1 or ST86/KL2) by intraperitoneal inoculation. Mice receiving the CPS-CRM197 conjugate vaccine were protected against lethal infection caused by KL1 and KL2 isolates, whereas all sham-immunized mice developed fatal disease within 96 h. These results underscore the potential of a standard CPS-conjugate approach for development of a multivalent K. pneumoniae vaccine.",
+    "journal": "Antimicrobial Agents and Chemotherapy",
+    "doi": "10.1128/aac.00685-26",
+    "date": "2026-10-21",
+    "authors": "Malachowa N, Kobayashi SD, Porter AR, Freedman B, Smith BJ, Shaia CI, Chen L, Kreiswirth BN, DeLeo FR.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42905260",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13825971",
+    "pmid": "42905260",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8017,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1128/aac.00685-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "reply",
+      "journal article"
+    ],
+    "id": "10.1128/aac.00838-26",
+    "title": "Reply to García-Effron, \"Foundational evidence of <i>CYP51</i> isozyme selectivity and azole synergy in <i>Aspergillus fumigatus</i>\".",
+    "abstract": "",
+    "journal": "Antimicrobial Agents and Chemotherapy",
+    "doi": "10.1128/aac.00838-26",
+    "date": "2026-10-20",
+    "authors": "Ishii M, Ohata S.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42900019",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13826010",
+    "pmid": "42900019",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13826010/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Aspergillus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8018,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1128/aac.00838-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1128/aac.00160-26",
+    "title": "Dual-stage inhibition of <i>Plasmodium falciparum</i> by a <i>Skeletocutis</i>-derived fungal metabolite targeting pyruvate kinase II.",
+    "abstract": "Plasmodium falciparum resistance to current first-line treatments is threatening at-risk populations and underscores the urgent need for novel therapeutic targets and drugs. P. falciparum pyruvate kinases I and II are two essential enzymes with distinct roles and subcellular localizations within the parasite. PfPyrKI is cytosolic, while PfPyrKII is found in the apicoplast, a specific organelle of Apicomplexa, where it is required for the production of (d)NTPs essential for apicoplast maintenance. We identify skeletocutin E, a basidiomycete-derived metabolite, as a specific inhibitor of PfPyrKII. Skeletocutin E inhibits in vitro the activity of PfPyrKII with an IC50 of 0.52 ± 0.08 µM through a mixed inhibition mechanism and does not affect the activities of three human pyruvate kinases. Structure-activity relationship analyses using synthetic skeletocutin E analogs allowed us to identify the molecular determinants of this inhibition. Furthermore, determination of the quaternary structure of PfPyrKII by mass photometry showed that skeletocutin E does not alter the distribution of the complexes, indicating that it does not interact at the subunit interfaces. We addressed the expression of PfPyrKII in liver stages and confirmed its apicoplast localization. Importantly, skeletocutin E inhibits P. falciparum growth in both blood and liver stages, with IC₅₀ values of 3.56 ± 0.50 µM in red blood cells and 3.70 ± 0.74 µM in primary human hepatocytes. Together, these findings establish PfPyrKII as a druggable antimalarial target and identify skeletocutin E as a promising lead compound for the rational development of dual-stage antimalarial therapies.",
+    "journal": "Antimicrobial Agents and Chemotherapy",
+    "doi": "10.1128/aac.00160-26",
+    "date": "2026-10-20",
+    "authors": "Hervé L, Amanzougaghene N, Amand S, Achache S, Blaud M, Coppée R, Fourati Z, Franetich J-F, Goor Q, Houzé S, Lohezic M, Patat M, Sarrasin V, Toure S, Zelie E, Soulard V, Mann S, Merckx A.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42900023",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13825999",
+    "pmid": "42900023",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8019,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1128/aac.00160-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "letter"
+    ],
+    "id": "10.1128/aac.00804-26",
+    "title": "Foundational evidence of <i>CYP51</i> isozyme selectivity and azole synergy in <i>Aspergillus fumigatus</i>.",
+    "abstract": "",
+    "journal": "Antimicrobial Agents and Chemotherapy",
+    "doi": "10.1128/aac.00804-26",
+    "date": "2026-10-20",
+    "authors": "Garcia-Effron G.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42900020",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13825961",
+    "pmid": "42900020",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13825961/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Aspergillus"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8020,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1128/aac.00804-26"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 4",
+        "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research support, non-u.s. gov't",
+      "research-article",
+      "journal article",
+      "research support, n.i.h., extramural"
+    ],
+    "id": "10.1038/s41467-026-79213-1",
+    "title": "Cryo-EM reveals conserved baseplate-architecture and distinct accessory-protein assemblies in mycobacteriophages Claus, Corndog and Mysterious.",
+    "abstract": "Mycobacteriophages, viruses infecting mycobacteria, hold therapeutic promise against antibiotic-resistant mycobacterial infections. Although thousands of mycobacteriophages have been isolated, high-resolution baseplate structures have been reported for only two, highlighting a gap in understanding phage-host interactions. Most mycobacteriophages are siphophages with four structural components: capsid, connector, non-contractile tail, and baseplate. The baseplate plays a critical role in host recognition, adsorption, and genome delivery. Here, we present atomic-resolution cryo-EM baseplate structures of three mycobacteriophages, Claus, Corndog, and Mysterious. These exhibit distinct inverted crown-, barrel-, and cage-like architectures, respectively, yet share a conserved architecture with a 6:6:3 stoichiometry of homohexameric tail tube proteins (TTPs), distal tail proteins (DTPs), and homotrimeric baseplate hub proteins (BHPs). The baseplate core is formed by DTPs and BHPs, with terminal TTPs making direct proximal contacts with DTPs and contributing to overall structure. While the central core is conserved, the exterior domains diverge across the phages. Surrounding the conserved cores are diverse baseplate accessory proteins (BAPs), including upper baseplate proteins (BppUs), central fiber proteins (CFPs), and others, which assemble into distinct peripheral architectures and give rise to two baseplate-opening mechanisms. These structures reveal a conserved baseplate core complex diversified by BAPs, a feature potentially shared across mycobacteriophage siphophage families.",
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-79213-1",
+    "date": "2026-11-10",
+    "authors": "Tewary SK, Wang CH, Lin MC, Shen MC, Tsai LA, Maharana J, Perez RJ, Mou CE, Hatfull GF, Lowary TL, Ho MC.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43223918",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13893754",
+    "pmid": "43223918",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "phage",
+        "phages",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "assemblies",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8021,
+    "collected_at": "2026-12-31T10:50:19.785014+00:00",
+    "collected_date": "2026-12-31",
+    "sources": [
+      "Europe PMC journals 4"
+    ],
+    "first_seen": "2026-12-31",
+    "related_dois": [
+      "10.1038/s41467-026-79213-1"
+    ]
   }
 ]

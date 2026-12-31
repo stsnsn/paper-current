@@ -174,7 +174,7 @@
   "backfill_request_status": {
     "id": "collection-recovery-2026-11-10",
     "phase": "in_progress",
-    "additional": 2,
+    "additional": 20,
     "coverage": {
       "Europe PMC watchlist": {
         "ok": true,
@@ -212,21 +212,23 @@
         "publication_start": "2026-10-20"
       },
       "Europe PMC journals 2": {
-        "ok": false,
-        "retrieved": 395,
-        "accepted": 367,
+        "ok": true,
+        "retrieved": 715,
+        "accepted": 671,
         "query": "(JOURNAL:\"microLife\" OR JOURNAL:\"Nucleic Acids Research\" OR JOURNAL:\"NAR Genomics and Bioinformatics\" OR JOURNAL:\"Bioinformatics\" OR JOURNAL:\"Microbes and Environments\" OR JOURNAL:\"Frontiers in Microbiology\" OR JOURNAL:\"Frontiers in Marine Science\" OR JOURNAL:\"mBio\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
         "publication_start": "2026-10-20"
       },
       "Europe PMC journals 3": {
-        "ok": false,
-        "retrieved": 0,
+        "ok": true,
+        "retrieved": 270,
+        "accepted": 268,
         "query": "(JOURNAL:\"mSystems\" OR JOURNAL:\"Applied and Environmental Microbiology\" OR JOURNAL:\"Microbiology Spectrum\" OR JOURNAL:\"mSphere\" OR JOURNAL:\"Journal of Bacteriology\" OR JOURNAL:\"Journal of Virology\" OR JOURNAL:\"Microbiology and Molecular Biology Reviews\" OR JOURNAL:\"Clinical Microbiology Reviews\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
         "publication_start": "2026-10-20"
       },
       "Europe PMC journals 4": {
         "ok": false,
-        "retrieved": 5,
+        "retrieved": 190,
+        "accepted": 166,
         "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
         "publication_start": "2026-10-20"
       },
@@ -286,7 +288,7 @@
     },
     "collection_exit_code": -9,
     "budget_exhausted": true,
-    "updated_at": "2026-12-31T02:50:47.858423+00:00"
+    "updated_at": "2026-12-31T11:00:50.028635+00:00"
   },
   "last_publication_slot": "2026-12-31T09:12:00+09:00"
 }
