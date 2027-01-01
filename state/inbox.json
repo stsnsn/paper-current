@@ -689126,5 +689126,961 @@
     "related_dois": [
       "10.64898/2026.12.19.774085"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 5",
+        "query": "(JOURNAL:\"Science\" OR JOURNAL:\"Science Advances\" OR JOURNAL:\"Cell\" OR JOURNAL:\"Cell Host & Microbe\" OR JOURNAL:\"Microbiome\" OR JOURNAL:\"Environmental Microbiome\" OR JOURNAL:\"Animal Microbiome\" OR JOURNAL:\"Environmental Microbiology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "expression-of-concern",
+      "journal article",
+      "expression of concern"
+    ],
+    "id": "10.1126/sciadv.aen4294",
+    "title": "Editorial expression of concern for the Research Article \"Inhibition of Chk2 promotes neuroprotection, axon regeneration, and functional recovery after CNS injury\".",
+    "abstract": "",
+    "journal": "Science Advances",
+    "doi": "10.1126/sciadv.aen4294",
+    "date": "2026-10-28",
+    "authors": "Thorp HH.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42950060",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13715720",
+    "pmid": "42950060",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13715720/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8038,
+    "collected_at": "2027-01-01T00:31:50.389041+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 5"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1126/sciadv.aen4294"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 5",
+        "query": "(JOURNAL:\"Science\" OR JOURNAL:\"Science Advances\" OR JOURNAL:\"Cell\" OR JOURNAL:\"Cell Host & Microbe\" OR JOURNAL:\"Microbiome\" OR JOURNAL:\"Environmental Microbiome\" OR JOURNAL:\"Animal Microbiome\" OR JOURNAL:\"Environmental Microbiology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "letter"
+    ],
+    "id": "10.1126/science.ael8929",
+    "title": "Start cryosphere flood warnings at the source.",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.ael8929",
+    "date": "2026-11-05",
+    "authors": "Song C.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42986966",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42986966",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8050,
+    "collected_at": "2027-01-01T00:31:50.389041+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 5"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1126/science.ael8929"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 5",
+        "query": "(JOURNAL:\"Science\" OR JOURNAL:\"Science Advances\" OR JOURNAL:\"Cell\" OR JOURNAL:\"Cell Host & Microbe\" OR JOURNAL:\"Microbiome\" OR JOURNAL:\"Environmental Microbiome\" OR JOURNAL:\"Animal Microbiome\" OR JOURNAL:\"Environmental Microbiology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "letter"
+    ],
+    "id": "10.1126/science.aem0567",
+    "title": "Biodiversity-inclusive urban planning in China.",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aem0567",
+    "date": "2026-11-05",
+    "authors": "Wang N, Li HD, Shi H, Zhang XM, Liu L.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42986977",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42986977",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8051,
+    "collected_at": "2027-01-01T00:31:50.389041+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 5"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1126/science.aem0567"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 5",
+        "query": "(JOURNAL:\"Science\" OR JOURNAL:\"Science Advances\" OR JOURNAL:\"Cell\" OR JOURNAL:\"Cell Host & Microbe\" OR JOURNAL:\"Microbiome\" OR JOURNAL:\"Environmental Microbiome\" OR JOURNAL:\"Animal Microbiome\" OR JOURNAL:\"Environmental Microbiology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "letter"
+    ],
+    "id": "10.1126/science.aem2340",
+    "title": "China's farmland needs clean water drainage.",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aem2340",
+    "date": "2026-11-05",
+    "authors": "Wang Z.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42986971",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42986971",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8052,
+    "collected_at": "2027-01-01T00:31:50.389041+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 5"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1126/science.aem2340"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 5",
+        "query": "(JOURNAL:\"Science\" OR JOURNAL:\"Science Advances\" OR JOURNAL:\"Cell\" OR JOURNAL:\"Cell Host & Microbe\" OR JOURNAL:\"Microbiome\" OR JOURNAL:\"Environmental Microbiome\" OR JOURNAL:\"Animal Microbiome\" OR JOURNAL:\"Environmental Microbiology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "editorial"
+    ],
+    "id": "10.1126/science.aem6470",
+    "title": "In the image of their tools.",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aem6470",
+    "date": "2026-11-05",
+    "authors": "Evans JA, Weyl EG.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42986963",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42986963",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8053,
+    "collected_at": "2027-01-01T00:31:50.389041+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 5"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1126/science.aem6470"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 5",
+        "query": "(JOURNAL:\"Science\" OR JOURNAL:\"Science Advances\" OR JOURNAL:\"Cell\" OR JOURNAL:\"Cell Host & Microbe\" OR JOURNAL:\"Microbiome\" OR JOURNAL:\"Environmental Microbiome\" OR JOURNAL:\"Animal Microbiome\" OR JOURNAL:\"Environmental Microbiology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1126/science.aen8054",
+    "title": "Breaks in the clouds.",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aen8054",
+    "date": "2026-11-05",
+    "authors": "Masoudi B.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42986957",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42986957",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8054,
+    "collected_at": "2027-01-01T00:31:50.389041+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 5"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1126/science.aen8054"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 5",
+        "query": "(JOURNAL:\"Science\" OR JOURNAL:\"Science Advances\" OR JOURNAL:\"Cell\" OR JOURNAL:\"Cell Host & Microbe\" OR JOURNAL:\"Microbiome\" OR JOURNAL:\"Environmental Microbiome\" OR JOURNAL:\"Animal Microbiome\" OR JOURNAL:\"Environmental Microbiology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "editorial"
+    ],
+    "id": "10.1126/science.aem2407",
+    "title": "Zero-sum mindsets and economic policy preferences.",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aem2407",
+    "date": "2026-11-05",
+    "authors": "Rasul I.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42986973",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42986973",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8055,
+    "collected_at": "2027-01-01T00:31:50.389041+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 5"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1126/science.aem2407"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 5",
+        "query": "(JOURNAL:\"Science\" OR JOURNAL:\"Science Advances\" OR JOURNAL:\"Cell\" OR JOURNAL:\"Cell Host & Microbe\" OR JOURNAL:\"Microbiome\" OR JOURNAL:\"Environmental Microbiome\" OR JOURNAL:\"Animal Microbiome\" OR JOURNAL:\"Environmental Microbiology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1126/science.aek2174",
+    "title": "Expanding global access to GLP-1s: Challenges and opportunities.",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aek2174",
+    "date": "2026-11-05",
+    "authors": "Shadlen KC, Wouters OJ.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42986940",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42986940",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8056,
+    "collected_at": "2027-01-01T00:31:50.389041+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 5"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1126/science.aek2174"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 5",
+        "query": "(JOURNAL:\"Science\" OR JOURNAL:\"Science Advances\" OR JOURNAL:\"Cell\" OR JOURNAL:\"Cell Host & Microbe\" OR JOURNAL:\"Microbiome\" OR JOURNAL:\"Environmental Microbiome\" OR JOURNAL:\"Animal Microbiome\" OR JOURNAL:\"Environmental Microbiology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "letter"
+    ],
+    "id": "10.1126/science.ael6976",
+    "title": "Use common standards to stop risky research.",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.ael6976",
+    "date": "2026-10-29",
+    "authors": "James W, Ewbank J, Casey PG.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42956131",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42956131",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8057,
+    "collected_at": "2027-01-01T00:31:50.389041+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 5"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1126/science.ael6976"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 5",
+        "query": "(JOURNAL:\"Science\" OR JOURNAL:\"Science Advances\" OR JOURNAL:\"Cell\" OR JOURNAL:\"Cell Host & Microbe\" OR JOURNAL:\"Microbiome\" OR JOURNAL:\"Environmental Microbiome\" OR JOURNAL:\"Animal Microbiome\" OR JOURNAL:\"Environmental Microbiology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "letter"
+    ],
+    "id": "10.1126/science.aej2391",
+    "title": "Rallying hedgehog poo enthusiasts.",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aej2391",
+    "date": "2026-10-29",
+    "authors": "Rasmussen SL.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42956133",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42956133",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8058,
+    "collected_at": "2027-01-01T00:31:50.389041+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 5"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1126/science.aej2391"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 5",
+        "query": "(JOURNAL:\"Science\" OR JOURNAL:\"Science Advances\" OR JOURNAL:\"Cell\" OR JOURNAL:\"Cell Host & Microbe\" OR JOURNAL:\"Microbiome\" OR JOURNAL:\"Environmental Microbiome\" OR JOURNAL:\"Animal Microbiome\" OR JOURNAL:\"Environmental Microbiology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1126/science.aen5957",
+    "title": "It's not perfect-but it's me.",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aen5957",
+    "date": "2026-10-29",
+    "authors": "Trattner C.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42956127",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42956127",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8059,
+    "collected_at": "2027-01-01T00:31:50.389041+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 5"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1126/science.aen5957"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 5",
+        "query": "(JOURNAL:\"Science\" OR JOURNAL:\"Science Advances\" OR JOURNAL:\"Cell\" OR JOURNAL:\"Cell Host & Microbe\" OR JOURNAL:\"Microbiome\" OR JOURNAL:\"Environmental Microbiome\" OR JOURNAL:\"Animal Microbiome\" OR JOURNAL:\"Environmental Microbiology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "editorial"
+    ],
+    "id": "10.1126/science.aem6465",
+    "title": "A case study in conflicts of interest.",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aem6465",
+    "date": "2026-10-29",
+    "authors": "Oreskes N.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42956154",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42956154",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8060,
+    "collected_at": "2027-01-01T00:31:50.389041+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 5"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1126/science.aem6465"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 5",
+        "query": "(JOURNAL:\"Science\" OR JOURNAL:\"Science Advances\" OR JOURNAL:\"Cell\" OR JOURNAL:\"Cell Host & Microbe\" OR JOURNAL:\"Microbiome\" OR JOURNAL:\"Environmental Microbiome\" OR JOURNAL:\"Animal Microbiome\" OR JOURNAL:\"Environmental Microbiology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "letter"
+    ],
+    "id": "10.1126/science.ael5303",
+    "title": "Advance more drugs for China's aquaculture.",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.ael5303",
+    "date": "2026-10-29",
+    "authors": "Pan H, Wang Q.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42956124",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42956124",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8061,
+    "collected_at": "2027-01-01T00:31:50.389041+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 5"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1126/science.ael5303"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 5",
+        "query": "(JOURNAL:\"Science\" OR JOURNAL:\"Science Advances\" OR JOURNAL:\"Cell\" OR JOURNAL:\"Cell Host & Microbe\" OR JOURNAL:\"Microbiome\" OR JOURNAL:\"Environmental Microbiome\" OR JOURNAL:\"Animal Microbiome\" OR JOURNAL:\"Environmental Microbiology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "letter"
+    ],
+    "id": "10.1126/science.ael9835",
+    "title": "India needs a tree conservation plan.",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.ael9835",
+    "date": "2026-10-22",
+    "authors": "Dhyani A.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42912156",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42912156",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8062,
+    "collected_at": "2027-01-01T00:31:50.389041+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 5"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1126/science.ael9835"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 5",
+        "query": "(JOURNAL:\"Science\" OR JOURNAL:\"Science Advances\" OR JOURNAL:\"Cell\" OR JOURNAL:\"Cell Host & Microbe\" OR JOURNAL:\"Microbiome\" OR JOURNAL:\"Environmental Microbiome\" OR JOURNAL:\"Animal Microbiome\" OR JOURNAL:\"Environmental Microbiology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "letter"
+    ],
+    "id": "10.1126/science.ael7324",
+    "title": "AI biosecurity must include agriculture.",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.ael7324",
+    "date": "2026-10-22",
+    "authors": "Feldman J, Feldman T, Sabeti PC.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42912138",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42912138",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8063,
+    "collected_at": "2027-01-01T00:31:50.389041+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 5"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1126/science.ael7324"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 5",
+        "query": "(JOURNAL:\"Science\" OR JOURNAL:\"Science Advances\" OR JOURNAL:\"Cell\" OR JOURNAL:\"Cell Host & Microbe\" OR JOURNAL:\"Microbiome\" OR JOURNAL:\"Environmental Microbiome\" OR JOURNAL:\"Animal Microbiome\" OR JOURNAL:\"Environmental Microbiology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1126/science.aen3877",
+    "title": "My hidden homeless past.",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aen3877",
+    "date": "2026-10-22",
+    "authors": "Raymond S.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42912140",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42912140",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8064,
+    "collected_at": "2027-01-01T00:31:50.389041+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 5"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1126/science.aen3877"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 5",
+        "query": "(JOURNAL:\"Science\" OR JOURNAL:\"Science Advances\" OR JOURNAL:\"Cell\" OR JOURNAL:\"Cell Host & Microbe\" OR JOURNAL:\"Microbiome\" OR JOURNAL:\"Environmental Microbiome\" OR JOURNAL:\"Animal Microbiome\" OR JOURNAL:\"Environmental Microbiology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "letter"
+    ],
+    "id": "10.1126/science.aek9085",
+    "title": "Indigenous higher education needs support.",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aek9085",
+    "date": "2026-10-22",
+    "authors": "Soares BE, Bernos T, Carmo RFR, Colares L, Grimm J, Higa A, King AL, Miller AM, Newman R, Ortiz AMD, Sterzuk A, Ziffle V.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42912139",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42912139",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8065,
+    "collected_at": "2027-01-01T00:31:50.389041+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 5"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1126/science.aek9085"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 5",
+        "query": "(JOURNAL:\"Science\" OR JOURNAL:\"Science Advances\" OR JOURNAL:\"Cell\" OR JOURNAL:\"Cell Host & Microbe\" OR JOURNAL:\"Microbiome\" OR JOURNAL:\"Environmental Microbiome\" OR JOURNAL:\"Animal Microbiome\" OR JOURNAL:\"Environmental Microbiology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1126/science.aem5501",
+    "title": "The Monarch Bear.",
+    "abstract": "",
+    "journal": "Science",
+    "doi": "10.1126/science.aem5501",
+    "date": "2026-10-22",
+    "authors": "Volski L.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42912148",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42912148",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8066,
+    "collected_at": "2027-01-01T00:31:50.389041+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 5"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1126/science.aem5501"
+    ]
   }
 ]

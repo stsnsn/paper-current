@@ -174,7 +174,7 @@
   "backfill_request_status": {
     "id": "collection-recovery-2026-11-10",
     "phase": "in_progress",
-    "additional": 3,
+    "additional": 18,
     "coverage": {
       "Europe PMC watchlist": {
         "ok": true,
@@ -226,21 +226,23 @@
         "publication_start": "2026-10-20"
       },
       "Europe PMC journals 4": {
-        "ok": false,
-        "retrieved": 825,
-        "accepted": 249,
+        "ok": true,
+        "retrieved": 1070,
+        "accepted": 255,
         "query": "(JOURNAL:\"Infection and Immunity\" OR JOURNAL:\"Antimicrobial Agents and Chemotherapy\" OR JOURNAL:\"Journal of Clinical Microbiology\" OR JOURNAL:\"Microbiology Resource Announcements\" OR JOURNAL:\"Nature\" OR JOURNAL:\"Nature Microbiology\" OR JOURNAL:\"Nature Ecology & Evolution\" OR JOURNAL:\"Nature Communications\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
         "publication_start": "2026-10-20"
       },
       "Europe PMC journals 5": {
-        "ok": false,
-        "retrieved": 0,
+        "ok": true,
+        "retrieved": 474,
+        "accepted": 100,
         "query": "(JOURNAL:\"Science\" OR JOURNAL:\"Science Advances\" OR JOURNAL:\"Cell\" OR JOURNAL:\"Cell Host & Microbe\" OR JOURNAL:\"Microbiome\" OR JOURNAL:\"Environmental Microbiome\" OR JOURNAL:\"Animal Microbiome\" OR JOURNAL:\"Environmental Microbiology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
         "publication_start": "2026-10-20"
       },
       "Europe PMC journals 6": {
         "ok": false,
-        "retrieved": 0,
+        "retrieved": 170,
+        "accepted": 77,
         "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
         "publication_start": "2026-10-20"
       },
@@ -288,7 +290,7 @@
     },
     "collection_exit_code": -9,
     "budget_exhausted": true,
-    "updated_at": "2026-12-31T18:53:46.509486+00:00"
+    "updated_at": "2027-01-01T00:42:23.454752+00:00"
   },
   "last_publication_slot": "2027-01-01T03:12:00+09:00"
 }
