@@ -690136,5 +690136,1373 @@
     "related_dois": [
       "10.1093/ismehm/aazag036"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1073/pnas.2636177123",
+    "title": "QnAs with Alison Gopnik.",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2636177123",
+    "date": "2026-11-04",
+    "authors": "Ravindran S.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42981045",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42981045",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8083,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/pnas.2636177123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1073/iti4426123",
+    "title": "In This Issue.",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/iti4426123",
+    "date": "2026-11-03",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42975638",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42975638",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8084,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/iti4426123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "article-commentary",
+      "comment",
+      "journal article"
+    ],
+    "id": "10.1073/pnas.2630940123",
+    "title": "At long last, BchE gets its day in the sun.",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2630940123",
+    "date": "2026-11-02",
+    "authors": "Acevedo Magee R, Bridwell-Rabb J.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42970698",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13751650",
+    "pmid": "42970698",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13751650/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8085,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/pnas.2630940123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "letter"
+    ],
+    "id": "10.1073/pnas.2628058123",
+    "title": "D-termining factors influencing phenotypic evolution in prehistoric Europe.",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2628058123",
+    "date": "2026-10-30",
+    "authors": "Uzoigwe CE.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42961961",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13778545",
+    "pmid": "42961961",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13778545/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 8086,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/pnas.2628058123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "letter"
+    ],
+    "id": "10.1073/pnas.2630921123",
+    "title": "Reassessing the causal interpretation of the UK sugar-rationing natural experiment.",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2630921123",
+    "date": "2026-10-30",
+    "authors": "Cirillo N.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42961907",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13751645",
+    "pmid": "42961907",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13751645/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8087,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/pnas.2630921123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "reply",
+      "journal article"
+    ],
+    "id": "10.1073/pnas.2632549123",
+    "title": "Reply to Yu and Yu: Clarifying the role of carnitine metabolism in the ALDH9A1-associated immunotherapy resistance program.",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2632549123",
+    "date": "2026-10-30",
+    "authors": "Du H, Lang T, Zha X, Qu C, Chen L, Yao S, Feng X, Jin Z.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42961963",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13778520",
+    "pmid": "42961963",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13778520/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8088,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/pnas.2632549123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "letter"
+    ],
+    "id": "10.1073/pnas.2611970123",
+    "title": "AR signaling context and the apparent lack of synergy between AR-targeted therapy and PARP inhibition.",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2611970123",
+    "date": "2026-10-30",
+    "authors": "Zhou S, Tsao CK.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42961909",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13752358",
+    "pmid": "42961909",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13752358/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8089,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/pnas.2611970123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "reply",
+      "journal article"
+    ],
+    "id": "10.1073/pnas.2632695123",
+    "title": "Reply to Cirillo: Early-life exposure to the sugar-rationing regime, not a measured sugar dose, drives the cancer gradient.",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2632695123",
+    "date": "2026-10-30",
+    "authors": "Zhu C, Zhang W.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42961912",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13751655",
+    "pmid": "42961912",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13751655/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8090,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/pnas.2632695123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "letter"
+    ],
+    "id": "10.1073/pnas.2630263123",
+    "title": "Evidence and gaps in the proposed ALDH9A1-carnitine-acetyl-CoA-IL-1β axis.",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2630263123",
+    "date": "2026-10-30",
+    "authors": "Yu T, Yu W.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42961962",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13778521",
+    "pmid": "42961962",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13778521/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8091,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/pnas.2630263123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "reply",
+      "journal article"
+    ],
+    "id": "10.1073/pnas.2618841123",
+    "title": "Reply to Zhou and Tsao: Synergy rarely underlies the benefits of combination cancer therapy.",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2618841123",
+    "date": "2026-10-30",
+    "authors": "Traphagen Ho NA, Brown M.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42961908",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13751654",
+    "pmid": "42961908",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13751654/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8092,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/pnas.2618841123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1073/pnas.2616439123",
+    "title": "Prioritize validation over discovery of novel antibiotics.",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2616439123",
+    "date": "2026-10-28",
+    "authors": "Hanson MA, Bosch TCG, Chen IA, Zasloff M.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42949960",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13732030",
+    "pmid": "42949960",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13732030/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8093,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/pnas.2616439123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "editorial"
+    ],
+    "id": "10.1073/pnas.2634876123",
+    "title": "Toward holistic reform of researcher assessment and incentives at US academic institutions.",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2634876123",
+    "date": "2026-10-28",
+    "authors": "Luhar M, Saikawa E, Risien J, Campbell AL, Folks L, Khargonekar PP, Kiermer V, Pentzer E, Boland-Reeves A, Rovito SM.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42949971",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13732065",
+    "pmid": "42949971",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13732065/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8094,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/pnas.2634876123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1073/iti4326123",
+    "title": "In This Issue.",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/iti4326123",
+    "date": "2026-10-27",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42944587",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42944587",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8095,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/iti4326123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article",
+      "introduction"
+    ],
+    "id": "10.1073/pnas.2321149123",
+    "title": "Exploring data science as a tool to advance linked socioecological systems in the context of climate change.",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2321149123",
+    "date": "2026-10-26",
+    "authors": "Grace K, Reich PB, Agrawal A, Brown ME.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42932660",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13732250",
+    "pmid": "42932660",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13732250/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8096,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/pnas.2321149123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "comment",
+      "journal article"
+    ],
+    "id": "10.1073/pnas.2630942123",
+    "title": "Making unpaid breastfeeding count.",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2630942123",
+    "date": "2026-10-26",
+    "authors": "Freschi G.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42932668",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42932668",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8097,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/pnas.2630942123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "comment",
+      "journal article"
+    ],
+    "id": "10.1073/pnas.2630036123",
+    "title": "Reading strong selection from modest GWAS hits.",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2630036123",
+    "date": "2026-10-26",
+    "authors": "Koch EM.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42932669",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42932669",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8098,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/pnas.2630036123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "comment",
+      "journal article"
+    ],
+    "id": "10.1073/pnas.2630038123",
+    "title": "Restructuring the nitrogen cycle and sparing cropland by feeding insect-derived protein to global livestock.",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2630038123",
+    "date": "2026-10-26",
+    "authors": "Dumortier J.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42932667",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42932667",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8099,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/pnas.2630038123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "reply",
+      "journal article"
+    ],
+    "id": "10.1073/pnas.2623657123",
+    "title": "Reply to Soley: Testing haplodiploidy, not relatedness in general.",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2623657123",
+    "date": "2026-10-23",
+    "authors": "Bonifacii R, Bell-Roberts L, Grafen A, West S.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42912767",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13732069",
+    "pmid": "42912767",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13732069/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8100,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/pnas.2623657123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "letter"
+    ],
+    "id": "10.1073/pnas.2623224123",
+    "title": "A comment on phylogenetic tests of the haplodiploidy hypothesis for eusociality.",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2623224123",
+    "date": "2026-10-23",
+    "authors": "Soley FG.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42912769",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13732042",
+    "pmid": "42912769",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13732042/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 8101,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/pnas.2623224123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1073/pnas.2614959123",
+    "title": "Contactless continuous guidance of matter in its main states using curved elongated Bessel-like acoustic fields.",
+    "abstract": "Acoustic manipulation uses sound waves to exert force on matter, enabling contactless movement, trapping, and the structuring of particles in bulk media. It offers a contamination-free approach for handling matter in applications spanning across chemistry, biology, and advanced manufacturing. However, state-of-the-art techniques, including acoustic holograms or phased arrays of transducers (PATs) are limited to transporting individual particles or small clusters one by one, and are not suitable for dispersed matter such as gases or aerosols. Here, we introduce a method for guiding a continuous flow of matter along reconfigurable three-dimensional trajectories using elongated Bessel-like acoustic fields (EBAFs). These fields generate converging radial acoustic forces along a programmable path, forming stable mid-air conduits that continuously transport matter. Compared to existing methods such as near-field acoustic levitation, acoustofluidic separation, particle manipulation with vortex and Airy beams, the proposed method offers enhanced versatility, scalability, and real-time control of transport trajectories in mid-air without requiring physical guiding structures. We developed methods to generate EBAFs with PATs tailored to different particle sizes and material properties, and experimentally demonstrated guidance of solids, liquids, aerosols, and gases along programmable trajectories. This technique enables containerless laboratory operations, precise and contamination-free reagent or energy delivery, and integration into advanced additive manufacturing processes that require controlled distribution of matter in different states to target zones.",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2614959123",
+    "date": "2026-10-23",
+    "authors": "Nikolaev D, Iablonskyi D, Martinez-Marchese A, Sirkka M, Aldea M, Okwudire C, Hæggström E, Marzo A, Salmi A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42912764",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13732203",
+    "pmid": "42912764",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "method"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8102,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/pnas.2614959123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "letter"
+    ],
+    "id": "10.1073/pnas.2630924123",
+    "title": "Energy and fitness: Power is not all-powerful in evolution.",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2630924123",
+    "date": "2026-10-23",
+    "authors": "Burger JR, Okie JG, Zuo W, Žliobaitė I, Brown JH.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42912765",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13732040",
+    "pmid": "42912765",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13732040/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 8103,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/pnas.2630924123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "reply",
+      "journal article"
+    ],
+    "id": "10.1073/pnas.2631788123",
+    "title": "Reply to Burger et al.: Powerless paradigms and the myth of equal fitness.",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2631788123",
+    "date": "2026-10-23",
+    "authors": "Vermeij GJ, Grosberg RK, Roopnarine PD.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42912766",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13732059",
+    "pmid": "42912766",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13732059/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8104,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/pnas.2631788123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "article-commentary",
+      "comment",
+      "journal article"
+    ],
+    "id": "10.1073/pnas.2631482123",
+    "title": "From authenticity ecosystems to human-AI hybrid societies.",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2631482123",
+    "date": "2026-10-22",
+    "authors": "Tchernichovski O, Jacoby N.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42911869",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13715783",
+    "pmid": "42911869",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13715783/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8105,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/pnas.2631482123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1073/pnas.2606174123",
+    "title": "Microplastic size matters-Report every particle.",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2606174123",
+    "date": "2026-10-21",
+    "authors": "Zhao S, Galgani L, Kvale K, Suaria G, Nakajima R, Manno C, Löder MGJ, Kim SK, Wu N, Purca S, Romera-Castillo C, Choy CA, Zhu L.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42905545",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13715739",
+    "pmid": "42905545",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13715739/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8106,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/pnas.2606174123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "article-commentary",
+      "comment",
+      "journal article"
+    ],
+    "id": "10.1073/pnas.2631232123",
+    "title": "Harnessing autoantibodies to target pathogenic plasma cells.",
+    "abstract": "",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2631232123",
+    "date": "2026-10-20",
+    "authors": "Ellyard JI, Enders A.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42900738",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13715734",
+    "pmid": "42900738",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13715734/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8107,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/pnas.2631232123"
+    ]
   }
 ]
