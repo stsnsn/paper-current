@@ -6,43 +6,6 @@ window.PAPER_DATA = {
     "addition_tracking_since": "2026-11-08T16:41:37.586944+09:00",
     "addition_history": [
       {
-        "at": "2026-12-30T04:29:53.250923+09:00",
-        "papers": [
-          {
-            "id": "10.1038/s41564-026-02578-y",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bioinformatics/btag965",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bioinformatics/btag975",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bioinformatics/btag982",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bioinformatics/btag977",
-            "preprint": false
-          },
-          {
-            "id": "10.1038/s41564-026-02550-w",
-            "preprint": false
-          },
-          {
-            "id": "10.1038/s41564-026-02555-5",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/bioinformatics/btag981",
-            "preprint": false
-          }
-        ]
-      },
-      {
         "at": "2026-12-30T17:29:45.031972+09:00",
         "papers": [
           {
@@ -306,24 +269,24 @@ window.PAPER_DATA = {
             "preprint": true
           }
         ]
+      },
+      {
+        "at": "2027-01-01T10:06:42.325235+09:00",
+        "papers": [
+          {
+            "id": "10.1093/ismehm/aazag036",
+            "preprint": false
+          }
+        ]
       }
     ],
     "date": "2026-12-28",
     "publication_mode": "daily",
-    "updated_at": "2027-01-01T04:24:58.491326+09:00",
-    "daily_updated_at": "2027-01-01T04:24:58.491326+09:00",
+    "updated_at": "2027-01-01T10:06:42.325235+09:00",
+    "daily_updated_at": "2027-01-01T10:06:42.325235+09:00",
     "week_ends_at": "2027-01-04T00:00:00+09:00",
     "added_ids": [
-      "10.64898/2026.12.29.777320",
-      "10.64898/2026.12.29.777437",
-      "10.64898/2026.12.30.777664",
-      "10.64898/2026.12.30.777298",
-      "10.64898/2026.12.19.774085",
-      "10.64898/2026.12.30.776175",
-      "10.64898/2026.12.28.777121",
-      "10.64898/2026.12.30.777468",
-      "10.64898/2026.12.30.777533",
-      "10.64898/2026.12.23.776366"
+      "10.1093/ismehm/aazag036"
     ],
     "added_date": "2027-01-01"
   },
@@ -12455,6 +12418,85 @@ window.PAPER_DATA = {
         "Virchows Archiv : an international journal of pathology",
         "Obesity research & clinical practice",
         "Lung"
+      ]
+    },
+    {
+      "id": "10.1093/ismehm/aazag036",
+      "title": "Shared physiological and transcriptomic responses to light stress in oligohymenophorean ciliates bearing green algal symbionts",
+      "abstract": "AbstractPhotosymbiosis has evolved multiple times independently in ciliates. However, these associations can be antagonized by shifts in environmental parameters, necessitating the evolution of mechanisms to contend with the resulting stress and to control the symbiont population. To investigate which strategies have evolved among algae-bearing ciliates in the class Oligohymenophorea, we imposed light stress on three host species that represent at least two independent evolutionary origins of photosymbiosis and measured their cellular responses. Under high light, all three species experienced an initial drop in host cell density which recovered to levels commensurate with those under low-light conditions as they decreased their symbiont loads. We then performed a comparative transcriptomic study to investigate whether a core set of genes exists that is involved in this response. Thirty-one gene families possess differentially expressed transcripts across all three species that included the upregulation C1 and S28 class peptidases, genes involved in reactive oxygen species (ROS) mitigation, and a gene with potential involvement in mitochondrial remodeling associated with changes in algal symbiont load. We additionally found downregulation in Dicer, which could mitigate the processing of algal transcripts by the hosts’ RNAi machinery that are freed upon algal digestion, and downregulation of motor proteins that may reflect changes in the host’s swimming behaviors and transport of intracellular vesicles in response to light. The 31 gene families are present and widespread in non-symbiotic oligohymenophoreans, illustrating that a pre-existing genetic toolkit exists in this clade that may help photosymbiotic members cope with light stress.",
+      "journal": "ISME Host Microbe",
+      "doi": "10.1093/ismehm/aazag036",
+      "date": "2026-12-31",
+      "authors": "",
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ],
+      "source_url": "https://academic.oup.com/ismehm/advance-article/doi/10.1093/ismehm/aazag036/9321471?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "evolution",
+            "transcript"
+          ],
+          "evolution": [
+            "evolution",
+            "evolutionary"
+          ]
+        },
+        "tags": [
+          "微生物ゲノミクス",
+          "微生物進化"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 8067,
+      "collected_at": "2027-01-01T00:42:38.300069+00:00",
+      "collected_date": "2027-01-01",
+      "sources": [
+        "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml"
+      ],
+      "first_seen": "2027-01-01",
+      "related_dois": [
+        "10.1093/ismehm/aazag036"
+      ],
+      "translation": {
+        "title": {
+          "hash": "77dd3cf97fe07c844cc8e046f47d01afeea5b30117071d2bfb07291ba7a7ac56",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-01T01:04:41.989626+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "369dde41902160491d565b4a05f37f1e63a3fceca50e0dfa4361cd8776f7ea1f",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-01T01:04:41.989626+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "緑藻共生体を有するオリゴハイメノフォア繊毛虫における光ストレスに対する共通の生理的・トランスクリプトーム的応答",
+      "abstract_ja": "要旨 光共生は、繊毛虫類において独立して複数回進化してきた。しかし、こうした共生関係は環境パラメータの変化によって拮抗し得るため、結果として生じるストレスに対処し、共生生物集団を制御するための機構の進化が必要となる。オリゴヒメノフォラ綱の藻類共生繊毛虫類においてどのような戦略が進化してきたかを調査するため、光共生の少なくとも2つの独立した進化的起源を代表する3種の宿主に光ストレスを負荷し、その細胞応答を測定した。高光条件下では、3種すべてにおいて宿主細胞密度の初期的な低下が認められたが、共生生物負荷の減少に伴い、低光条件下と同等のレベルまで回復した。次いで、この応答に関与する中核的な遺伝子セットが存在するかどうかを検証するため、比較トランスクリプトーム解析を行った。31の遺伝子ファミリーにおいて、3種すべてで発現変動を示す転写産物が認められ、その中にはC1およびS28クラスペプチダーゼの発現上昇、活性酸素種（ROS）の緩和に関与する遺伝子、および藻類共生生物負荷の変化に伴うミトコンドリアリモデリングに関与する可能性のある遺伝子が含まれていた。さらに、藻類の消化によって遊離した宿主のRNAi機構による藻類転写産物のプロセシングを緩和し得るDicerの発現低下や、光に応答した宿主の遊泳行動および細胞内小胞輸送の変化を反映している可能性のあるモータータンパク質の発現低下も認められた。これら31の遺伝子ファミリーは、非共生性のオリゴヒメノフォラ類においても存在し、広く分布しており、この系統群に光共生生物が光ストレスに対処するのに役立つ既存の遺伝的ツールキットが存在することを示唆している。",
+      "answer_journal": "ISME Host Microbe",
+      "question_type": "published",
+      "options": [
+        "Infection and drug resistance",
+        "Advanced biomedical research",
+        "Clinical pharmacokinetics",
+        "ISME Host Microbe"
       ]
     }
   ],

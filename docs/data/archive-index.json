@@ -9083,9 +9083,9 @@
       "year": 2026,
       "month": 12,
       "path": "data/issues/2026-W53.json",
-      "count": 149,
+      "count": 150,
       "week_ends_at": "2027-01-04T00:00:00+09:00",
-      "updated_at": "2027-01-01T04:24:58.491326+09:00",
+      "updated_at": "2027-01-01T10:06:42.325235+09:00",
       "archive_available_at": "2027-01-08T00:00:00+09:00",
       "doi_keys": [
         "10.1038/s41467-026-78492-y",
@@ -9111,6 +9111,7 @@
         "10.1093/femsec/fiag145",
         "10.1093/femsyr/foag072",
         "10.1093/femsyr/foag074",
+        "10.1093/ismehm/aazag036",
         "10.1093/ismejo/wrag325",
         "10.1093/ismejo/wrag328",
         "10.1093/nar/gkag1352",
@@ -9278,7 +9279,7 @@
         "pmid:43256960",
         "pmid:43256961"
       ],
-      "sha256": "9e420de8cd8372b3fbe2cf24c673fa2899d604ac709c76f2aba2d8d547237cff"
+      "sha256": "e816c1ddc63c56591a0fc9ca31fe45390aba382d15d98cfa72945500c84fe518"
     }
   ]
 }
