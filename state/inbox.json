@@ -38847,52 +38847,6 @@
     "discovery": []
   },
   {
-    "id": "10.1186/s12864-026-13405-3",
-    "title": "On the hunt for candidate genes involved in host-adaptation in Pseudomonas aeruginosa using comparative genomics.",
-    "abstract": "BackgroundPseudomonas aeruginosa is an opportunistic pathogen responsible for causing severe hospital-acquired infections, largely due to its adaptability, diverse range of virulence factors and drug resistance mechanisms. Despite extensive research, a substantial portion of the genome of P. aeruginosa remains functionally uncharacterized. The aim of this study was to identify candidate host-adaptation genes, including potential virulence factors, among these numerous uncharacterized genes.ResultsWe performed a comparative genomic analysis of P. aeruginosa strains isolated from human clinical sources versus those from natural environments to identify clusters of homologous proteins significantly enriched with sequences from bacteria isolated from humans. Our analysis revealed that approximately 3% of all protein clusters showed significant enrichment in sequences from human isolates. Functional characterization of 45 selected clusters with particularly large enrichment of human isolates showed that these clusters contained genes with roles primarily related to host interaction and horizontal gene transfer. Notably, twelve of the 45 selected clusters consisted of genes with unknown function, suggesting the existence of potentially novel virulence factors or genes involved in the infection process within human-derived isolates.ConclusionsOur findings highlight specific uncharacterized protein clusters as promising targets for future investigation. The identification of both known virulence-associated functions and uncharacterized proteins among human-enriched clusters demonstrates the ability of our comparative genomics approach to detect established as well as potentially novel candidate host-adaptation genes. These findings further suggest that this strategy may be broadly applicable to the study of other opportunistic pathogens.",
-    "journal": "BMC Genomics",
-    "doi": "10.1186/s12864-026-13405-3",
-    "date": "2026-10-03",
-    "authors": "Marchi A, Wenne M, Varga V, Bengtsson-Palme J.",
-    "tags": [
-      "微生物ゲノミクス"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42834358",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "Pseudomonas",
-        "bacteria"
-      ],
-      "context": {
-        "marine": [],
-        "genomics": [
-          "genom",
-          "genome",
-          "genomic"
-        ],
-        "evolution": []
-      },
-      "tags": [
-        "微生物ゲノミクス"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 3"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1186/s12864-026-13405-3"
-    ],
-    "collection_order": 1199,
-    "discovery": []
-  },
-  {
     "id": "10.1371/journal.pcbi.1014865",
     "title": "From prompts to genomes: A constraint-first framework for AI-driven sequence design across life and viruses.",
     "abstract": "A constraint-first framework for future 'prompt-to-genome' AI across Bacteria, Archaea, Eukaryota, and viruses is proposed. Genome-scale models can now generate long DNA sequences, and experimentally viable genome-scale designs have begun to appear, but sequence generation alone does not establish biological feasibility. Constraints should not require designs to remain within natural sequence space; rather, they should define testable boundaries for function, inheritance, lifecycle coherence and safe use, including new-to-nature designs. We propose a two-part system. First, a Constraint Compiler translates natural-language prompts into machine-checkable specifications defining scope, context, objectives, assumptions and governance requirements. Second, a modular Validator Stack (C1-C6) evaluates candidate designs for sequence integrity, gene and regulatory plausibility, genome completeness, comparative coherence, systems-level feasibility, and safety and governance. Extreme prompts serve as stress tests to expose hidden assumptions, conflicting objectives, and refusal points, complemented by adversarial testing and risk assessment. A phased roadmap and community benchmarks are proposed to measure specification accuracy, biological feasibility, robustness, and governance performance. The goal is to move prompt-to-genome systems from impressive generation toward reliable, auditable, and accountable biological design.",
@@ -40081,118 +40035,6 @@
       "10.1016/j.isci.2026.117433"
     ],
     "collection_order": 1231,
-    "discovery": []
-  },
-  {
-    "id": "epmc:PMC:PMC13661221",
-    "title": "Evolution of lake microbial structure and function under climatic and anthropogenic forcings: Insights from sedimentary ancient DNA",
-    "abstract": "",
-    "journal": "iScience",
-    "doi": "",
-    "date": "2026-10-03",
-    "authors": "Shi X, Xu H, Li W, Wang J, Song Y, Yang M, Wang B, Liu C.",
-    "tags": [
-      "微生物ゲノミクス",
-      "微生物進化",
-      "海洋微生物"
-    ],
-    "source_url": "https://europepmc.org/article/PMC/PMC13661221",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "microbial"
-      ],
-      "context": {
-        "marine": [
-          "lake"
-        ],
-        "genomics": [
-          "DNA",
-          "evolution"
-        ],
-        "evolution": [
-          "evolution"
-        ]
-      },
-      "tags": [
-        "海洋微生物",
-        "微生物ゲノミクス",
-        "微生物進化"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 4"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [],
-    "pmcid": "PMC13661221",
-    "collection_order": 1232,
-    "discovery": []
-  },
-  {
-    "id": "10.1016/j.isci.2026.117760",
-    "title": "Evolution of lake microbial structure and function under climatic and anthropogenic forcings: Insights from sedimentary ancient DNA.",
-    "abstract": "Structure and function of lake microorganisms are sensitive to environmental disturbances; yet their differential responses to climatic and anthropogenic forcings over centennial scales remain poorly understood. Here, we analyzed a sediment core from Lake Daihai in northern China, combining metagenomics and stable isotope analyses. Our results revealed that microbial community assembly was dominated by deterministic processes, whereas stochasticity increased notably after 1850, coinciding with the termination of the Little Ice Age and intensified human impacts. Notably, microbial community structure evolved at a rate approximately one order of magnitude faster than community function. This decoupling was mediated by functional redundancy associated with bacterial keystone taxa, ultimately resulting in more negative sedimentary carbon and nitrogen isotopic compositions nearly a century later. Gene-level functional redundancy further buffered ecosystem function variability across biological scales. Collectively, our findings integrate omics and geochemical approaches to advance the understanding of lake ecological evolution under complex multi-forcing regimes.",
-    "journal": "iScience",
-    "doi": "10.1016/j.isci.2026.117760",
-    "date": "2026-10-03",
-    "authors": "Shi X, Xu H, Li W, Wang J, Song Y, Yang M, Wang B, Liu CQ.",
-    "tags": [
-      "微生物ゲノミクス",
-      "微生物進化",
-      "海洋微生物"
-    ],
-    "source_url": "https://europepmc.org/article/MED/42876655",
-    "preprint": false,
-    "review": false,
-    "abstract_source": "Europe PMC",
-    "topic_filter": {
-      "accepted": true,
-      "reason": "microbial_evidence",
-      "version": "microbial-rules-v3",
-      "matched": [
-        "bacteria",
-        "bacterial",
-        "metagenom",
-        "metagenomics",
-        "microbial",
-        "microorganism",
-        "microorganisms"
-      ],
-      "context": {
-        "marine": [
-          "lake"
-        ],
-        "genomics": [
-          "DNA",
-          "assembly",
-          "evolution",
-          "metagenom",
-          "metagenomic"
-        ],
-        "evolution": [
-          "evolution"
-        ]
-      },
-      "tags": [
-        "海洋微生物",
-        "微生物ゲノミクス",
-        "微生物進化"
-      ]
-    },
-    "sources": [
-      "Europe PMC journals 4"
-    ],
-    "first_seen": "2026-11-06",
-    "related_dois": [
-      "10.1016/j.isci.2026.117760"
-    ],
-    "collection_order": 1233,
     "discovery": []
   },
   {
@@ -691503,6 +691345,335 @@
     "first_seen": "2027-01-01",
     "related_dois": [
       "10.1073/pnas.2631232123"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 8",
+        "query": "(JOURNAL:\"Microbial Cell\" OR JOURNAL:\"Microbial Biotechnology\" OR JOURNAL:\"Extremophiles\" OR JOURNAL:\"Genome Biology and Evolution\" OR JOURNAL:\"Molecular Biology and Evolution\" OR JOURNAL:\"Molecular Ecology\" OR JOURNAL:\"Molecular Ecology Resources\" OR JOURNAL:\"Molecular Phylogenetics and Evolution\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "in brief",
+      "in-brief"
+    ],
+    "id": "10.1093/molbev/msag276",
+    "title": "Highlight: Uncertainty during major transitions in jawed vertebrate evolution",
+    "abstract": "",
+    "journal": "Molecular Biology and Evolution",
+    "doi": "10.1093/molbev/msag276",
+    "date": "2026-12-08",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://europepmc.org/article/PMC/PMC13845233",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13845233",
+    "pmid": "",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13845233/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 8123,
+    "collected_at": "2027-01-01T17:22:37.162265+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 8"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1093/molbev/msag276"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 10",
+        "query": "(JOURNAL:\"PLOS Computational Biology\" OR JOURNAL:\"Scientific Data\" OR JOURNAL:\"Limnology and Oceanography\" OR JOURNAL:\"Limnology and Oceanography Letters\" OR JOURNAL:\"Annual Review of Marine Science\" OR JOURNAL:\"Trends in Ecology & Evolution\" OR JOURNAL:\"iScience\" OR JOURNAL:\"Current Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1371/journal.pcbi.1014889",
+    "title": "Ten simple rules for preparing a job application for an academic position.",
+    "abstract": "",
+    "journal": "PLOS Computational Biology",
+    "doi": "10.1371/journal.pcbi.1014889",
+    "date": "2026-10-27",
+    "authors": "Peña-Castillo L, Meruvia-Pastor O.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42945231",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13712604",
+    "pmid": "42945231",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13712604/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8125,
+    "collected_at": "2027-01-01T17:22:37.162265+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 10"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1371/journal.pcbi.1014889"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 10",
+        "query": "(JOURNAL:\"PLOS Computational Biology\" OR JOURNAL:\"Scientific Data\" OR JOURNAL:\"Limnology and Oceanography\" OR JOURNAL:\"Limnology and Oceanography Letters\" OR JOURNAL:\"Annual Review of Marine Science\" OR JOURNAL:\"Trends in Ecology & Evolution\" OR JOURNAL:\"iScience\" OR JOURNAL:\"Current Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1371/journal.pcbi.1014890",
+    "title": "Ten simple rules for designing your career pivot.",
+    "abstract": "",
+    "journal": "PLOS Computational Biology",
+    "doi": "10.1371/journal.pcbi.1014890",
+    "date": "2026-10-27",
+    "authors": "Moore AR, Bharat V.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42945198",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13712587",
+    "pmid": "42945198",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13712587/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8126,
+    "collected_at": "2027-01-01T17:22:37.162265+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 10"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1371/journal.pcbi.1014890"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 10",
+        "query": "(JOURNAL:\"PLOS Computational Biology\" OR JOURNAL:\"Scientific Data\" OR JOURNAL:\"Limnology and Oceanography\" OR JOURNAL:\"Limnology and Oceanography Letters\" OR JOURNAL:\"Annual Review of Marine Science\" OR JOURNAL:\"Trends in Ecology & Evolution\" OR JOURNAL:\"iScience\" OR JOURNAL:\"Current Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1371/journal.pcbi.1014891",
+    "title": "Eight quick tips for using the reactome knowledgebase.",
+    "abstract": "",
+    "journal": "PLOS Computational Biology",
+    "doi": "10.1371/journal.pcbi.1014891",
+    "date": "2026-10-27",
+    "authors": "Li NT, Milacic M, Rothfels K, D'Eustachio P.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42945314",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13712684",
+    "pmid": "42945314",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13712684/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8127,
+    "collected_at": "2027-01-01T17:22:37.162265+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 10"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1371/journal.pcbi.1014891"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 10",
+        "query": "(JOURNAL:\"PLOS Computational Biology\" OR JOURNAL:\"Scientific Data\" OR JOURNAL:\"Limnology and Oceanography\" OR JOURNAL:\"Limnology and Oceanography Letters\" OR JOURNAL:\"Annual Review of Marine Science\" OR JOURNAL:\"Trends in Ecology & Evolution\" OR JOURNAL:\"iScience\" OR JOURNAL:\"Current Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "discussion",
+      "journal article"
+    ],
+    "id": "10.1371/journal.pcbi.1014882",
+    "title": "Ten simple rules for responsible use of AI and LLMs in computational biology.",
+    "abstract": "",
+    "journal": "PLOS Computational Biology",
+    "doi": "10.1371/journal.pcbi.1014882",
+    "date": "2026-10-22",
+    "authors": "Auslander N.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42911925",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13690212",
+    "pmid": "42911925",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13690212/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8128,
+    "collected_at": "2027-01-01T17:22:37.162265+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 10"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1371/journal.pcbi.1014882"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 10",
+        "query": "(JOURNAL:\"PLOS Computational Biology\" OR JOURNAL:\"Scientific Data\" OR JOURNAL:\"Limnology and Oceanography\" OR JOURNAL:\"Limnology and Oceanography Letters\" OR JOURNAL:\"Annual Review of Marine Science\" OR JOURNAL:\"Trends in Ecology & Evolution\" OR JOURNAL:\"iScience\" OR JOURNAL:\"Current Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "letter"
+    ],
+    "id": "10.1016/j.isci.2026.117944",
+    "title": "Comments on \"surface-based brain age index reflects hematological impacts on cognitive development in children with beta-thalassemia major\".",
+    "abstract": "",
+    "journal": "iScience",
+    "doi": "10.1016/j.isci.2026.117944",
+    "date": "2026-10-26",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42990958",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13734939",
+    "pmid": "42990958",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13734939/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8130,
+    "collected_at": "2027-01-01T17:22:37.162265+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 10"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1016/j.isci.2026.117944"
     ]
   }
 ]
