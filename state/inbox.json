@@ -690082,5 +690082,59 @@
     "related_dois": [
       "10.1126/science.aem5501"
     ]
+  },
+  {
+    "id": "10.1093/ismehm/aazag036",
+    "title": "Shared physiological and transcriptomic responses to light stress in oligohymenophorean ciliates bearing green algal symbionts",
+    "abstract": "AbstractPhotosymbiosis has evolved multiple times independently in ciliates. However, these associations can be antagonized by shifts in environmental parameters, necessitating the evolution of mechanisms to contend with the resulting stress and to control the symbiont population. To investigate which strategies have evolved among algae-bearing ciliates in the class Oligohymenophorea, we imposed light stress on three host species that represent at least two independent evolutionary origins of photosymbiosis and measured their cellular responses. Under high light, all three species experienced an initial drop in host cell density which recovered to levels commensurate with those under low-light conditions as they decreased their symbiont loads. We then performed a comparative transcriptomic study to investigate whether a core set of genes exists that is involved in this response. Thirty-one gene families possess differentially expressed transcripts across all three species that included the upregulation C1 and S28 class peptidases, genes involved in reactive oxygen species (ROS) mitigation, and a gene with potential involvement in mitochondrial remodeling associated with changes in algal symbiont load. We additionally found downregulation in Dicer, which could mitigate the processing of algal transcripts by the hosts’ RNAi machinery that are freed upon algal digestion, and downregulation of motor proteins that may reflect changes in the host’s swimming behaviors and transport of intracellular vesicles in response to light. The 31 gene families are present and widespread in non-symbiotic oligohymenophoreans, illustrating that a pre-existing genetic toolkit exists in this clade that may help photosymbiotic members cope with light stress.",
+    "journal": "ISME Host Microbe",
+    "doi": "10.1093/ismehm/aazag036",
+    "date": "2026-12-31",
+    "authors": "",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://academic.oup.com/ismehm/advance-article/doi/10.1093/ismehm/aazag036/9321471?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 8067,
+    "collected_at": "2027-01-01T00:42:38.300069+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "https://academic.oup.com/rss/site_6795/advanceAccess_4237.xml"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1093/ismehm/aazag036"
+    ]
   }
 ]
