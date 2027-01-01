@@ -691726,5 +691726,2102 @@
     "related_dois": [
       "10.1038/s41564-026-02552-8"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 11",
+        "query": "(JOURNAL:\"Cell Reports\" OR JOURNAL:\"Cell Reports Methods\" OR JOURNAL:\"Communications Biology\" OR JOURNAL:\"Communications Earth & Environment\" OR JOURNAL:\"Scientific Reports\" OR JOURNAL:\"eLife\" OR JOURNAL:\"PNAS Nexus\" OR JOURNAL:\"BMC Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "comment",
+      "expression-of-concern"
+    ],
+    "id": "10.7554/elife.113553",
+    "title": "Expression of concern: Insect metamorphosis is regulated differently between sexes by members of a microRNA cluster",
+    "abstract": "",
+    "journal": "eLife",
+    "doi": "10.7554/elife.113553",
+    "date": "2026-11-04",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/PMC/PMC13734676",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13734676",
+    "pmid": "",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13734676/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8132,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 11"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.7554/elife.113553"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 11",
+        "query": "(JOURNAL:\"Cell Reports\" OR JOURNAL:\"Cell Reports Methods\" OR JOURNAL:\"Communications Biology\" OR JOURNAL:\"Communications Earth & Environment\" OR JOURNAL:\"Scientific Reports\" OR JOURNAL:\"eLife\" OR JOURNAL:\"PNAS Nexus\" OR JOURNAL:\"BMC Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article",
+      "research support, n.i.h., extramural"
+    ],
+    "id": "10.1038/s41598-026-76314-1",
+    "title": "The yeast checkpoint kinase Mec1p promotes Nrd1p-Nab3p-Sen1p-mediated transcription termination and attenuation.",
+    "abstract": "Transcription cycle of RNA polymerase II (RNAPII) features three stages: initiation, elongation, and termination. Termination, closely linked with RNA 3' end processing, dissociates RNAPII from DNA and releases the nascent RNA transcript. Efficient termination is required for maintaining a pool of RNAPII that is available for re-entry into new transcription cycle. RNAPII transcription termination of most mRNAs and non-coding RNAs in S. cerevisiae occurs via polyadenylation-dependent and Nrd1p-Nab3p-Sen1p (NNS)-dependent pathways, respectively. Previous results showed that checkpoint kinase Mec1p in the absence of exogenous genotoxic stress promotes transcription termination by the polyadenylation-dependent pathway by facilitating recruitment of termination factor Pcf11p and torpedo exonuclease Rat1p to 3' ends of genes. We report here that Mec1p is required also for efficient NNS-mediated termination. Mec1p inactivation causes transcription read-through of snoRNAs, downregulates the efficiency of NNS-mediated transcription termination, and enhances growth defect in cells with compromised NNS complex. Mec1p also promotes the NNS-mediated transcription attenuation. However, Mec1p is not required for phosphorylation of the carboxy-terminal domain of the largest RNAPII subunit Rpb1p at Ser5 and for recruitment of Nrd1p to 5' ends of genes. Together, our data reveal a new role for checkpoint kinase Mec1p in NNS-mediated transcription termination and suggest that during S phase, Mec1p enforces efficient transcription termination of both mRNAs and non-coding RNAs, perhaps to limit transcription-replication conflicts.",
+    "journal": "Scientific Reports",
+    "doi": "10.1038/s41598-026-76314-1",
+    "date": "2026-10-23",
+    "authors": "Mehta R, Sadia FZ, Reddy SU, Vancurova I, Vancura A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43252725",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13893597",
+    "pmid": "43252725",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8133,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 11"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s41598-026-76314-1"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s43588-026-01103-9",
+    "title": "Formal proof search enables reliable AI-driven mathematical discovery.",
+    "abstract": "",
+    "journal": "Nature Computational Science",
+    "doi": "10.1038/s43588-026-01103-9",
+    "date": "2026-11-01",
+    "authors": "Rogers J.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43058236",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43058236",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8134,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s43588-026-01103-9"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s43588-026-01084-9",
+    "title": "An alternative path for artificial intelligence in Africa.",
+    "abstract": "",
+    "journal": "Nature Computational Science",
+    "doi": "10.1038/s43588-026-01084-9",
+    "date": "2026-11-01",
+    "authors": "Smith ML, Adams G, Adams R, Andargie FA, Bissyandé TF, Chaudhuri A, Faith B, Fosu DM, Glover B, Hübschle A, Kponyo JJ, Lakougna H, Modupe A, Nakatumba Nabende J, Ndiaye SM, Odumuyiwa V, Sarr I, Seibold B, Shock J, Traore VG, Yeboah K.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43058237",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43058237",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8135,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s43588-026-01084-9"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s43588-026-01079-6",
+    "title": "Training reservoirs without looking back.",
+    "abstract": "",
+    "journal": "Nature Computational Science",
+    "doi": "10.1038/s43588-026-01079-6",
+    "date": "2026-11-01",
+    "authors": "He H, Emboras A.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43026308",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43026308",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8136,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s43588-026-01079-6"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s43588-026-01094-7",
+    "title": "Open foundation models for clinical AI.",
+    "abstract": "",
+    "journal": "Nature Computational Science",
+    "doi": "10.1038/s43588-026-01094-7",
+    "date": "2026-11-01",
+    "authors": "Bansal V.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43020868",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43020868",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8137,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s43588-026-01094-7"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "editorial"
+    ],
+    "id": "10.1038/s43588-026-01112-8",
+    "title": "The rise of AI in mathematics - and science.",
+    "abstract": "",
+    "journal": "Nature Computational Science",
+    "doi": "10.1038/s43588-026-01112-8",
+    "date": "2026-11-01",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43045876",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43045876",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8138,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s43588-026-01112-8"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s43588-026-01099-2",
+    "title": "Designing functional proteins from natural language.",
+    "abstract": "",
+    "journal": "Nature Computational Science",
+    "doi": "10.1038/s43588-026-01099-2",
+    "date": "2026-11-01",
+    "authors": "Rastogi A.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43058238",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43058238",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8139,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s43588-026-01099-2"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s43588-026-01071-0",
+    "title": "Photonic circuits become trainable AI hardware.",
+    "abstract": "",
+    "journal": "Nature Computational Science",
+    "doi": "10.1038/s43588-026-01071-0",
+    "date": "2026-11-01",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42855546",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42855546",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8140,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s43588-026-01071-0"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s43588-026-01082-x",
+    "title": "Generative molecular design needs oracle grounding.",
+    "abstract": "",
+    "journal": "Nature Computational Science",
+    "doi": "10.1038/s43588-026-01082-x",
+    "date": "2026-11-01",
+    "authors": "Kopf S, Schwaller P.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43058235",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43058235",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8141,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s43588-026-01082-x"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s43588-026-01069-8",
+    "title": "Dynamic networks can promote pro-sociality.",
+    "abstract": "",
+    "journal": "Nature Computational Science",
+    "doi": "10.1038/s43588-026-01069-8",
+    "date": "2026-11-01",
+    "authors": "Fernández Domingos E.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42918876",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42918876",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8142,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s43588-026-01069-8"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "letter"
+    ],
+    "id": "10.1038/s41592-026-03265-w",
+    "title": "An integrated open-source acquisition and analysis ecosystem for high-throughput single-molecule imaging.",
+    "abstract": "",
+    "journal": "Nature Methods",
+    "doi": "10.1038/s41592-026-03265-w",
+    "date": "2026-11-01",
+    "authors": "Terry DS, Kiselev R, Juette MF, Kilic Z, Brady RA, Sun Y, Blanchard SC.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42855515",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42855515",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8151,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s41592-026-03265-w"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41592-026-03285-6",
+    "title": "Multivalent ADAR1 recruitment for precise RNA editing.",
+    "abstract": "",
+    "journal": "Nature Methods",
+    "doi": "10.1038/s41592-026-03285-6",
+    "date": "2026-10-30",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42963411",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42963411",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8153,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s41592-026-03285-6"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "letter"
+    ],
+    "id": "10.1038/s41592-026-03305-5",
+    "title": "Thyra: bridging mass spectrometry imaging and SpatialData for unified multimodal analysis.",
+    "abstract": "",
+    "journal": "Nature Methods",
+    "doi": "10.1038/s41592-026-03305-5",
+    "date": "2026-10-28",
+    "authors": "Visvikis T, Hendriks TFE, Vierdag WM, Marconato L, Heeren RMA, Cuypers E.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42951941",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42951941",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8154,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s41592-026-03305-5"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "letter",
+      "research-article"
+    ],
+    "id": "10.1038/s41592-026-03325-1",
+    "title": "Population-scale ancestral recombination graphs with tskit 1.0.",
+    "abstract": "",
+    "journal": "Nature Methods",
+    "doi": "10.1038/s41592-026-03325-1",
+    "date": "2026-10-29",
+    "authors": "Jeffery B, Wong Y, Thornton K, Tsambos G, Bisschop G, Deng Y, Ellerman EC, Forest TB, Fritze H, Goldstein D, Gorjanc G, Gower G, Gravel S, Guez J, Haller BC, Kern AD, Kirk L, Krukov I, Lee H, Lehmann B, Loay H, Osmond MM, Palmer DS, Pope NS, Ragsdale AP, Robertson D, Rodrigues MF, van Kemenade H, Weiß CL, Wohns AW, Zhan SH, Zhang BC, Aspbury M, Baya NA, Belsare S, Biddanda A, Campuzano Jiménez F, Gladstein A, Guo B, Karthikeyan S, Kretzschmar WW, Rebollo I, Saunack K, Shemirani R, Simon A, Smith C, Sukumaran J, Terhorst J, Unneberg P, Zhang A, Ralph P, Kelleher J.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42957790",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13750113",
+    "pmid": "42957790",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8155,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s41592-026-03325-1"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "letter"
+    ],
+    "id": "10.1038/s41592-026-03290-9",
+    "title": "CopilotJ: a conversational multi-agent system for intelligent and efficient bioimage analysis.",
+    "abstract": "",
+    "journal": "Nature Methods",
+    "doi": "10.1038/s41592-026-03290-9",
+    "date": "2026-10-28",
+    "authors": "Lu Z, Yuan Z, Chen Y, Chen Z, Qiu Z, Ren H, Sun L, Wang Y.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42951944",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42951944",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8156,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s41592-026-03290-9"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41587-026-03326-7",
+    "title": "Lasting genetic control of mosquito-borne diseases is within reach.",
+    "abstract": "",
+    "journal": "Nature Biotechnology",
+    "doi": "10.1038/s41587-026-03326-7",
+    "date": "2026-11-01",
+    "authors": "Christophides GK, Alphey L.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43009581",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43009581",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8157,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s41587-026-03326-7"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41587-026-03366-z",
+    "title": "Scientific team structures behind FDA-approved drugs.",
+    "abstract": "",
+    "journal": "Nature Biotechnology",
+    "doi": "10.1038/s41587-026-03366-z",
+    "date": "2026-11-01",
+    "authors": "Yang AJ, Freeman RB, Deng S.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43009574",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43009574",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8158,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s41587-026-03366-z"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41587-025-02927-y",
+    "title": "High-speed isotropic light-sheet microscopy.",
+    "abstract": "",
+    "journal": "Nature Biotechnology",
+    "doi": "10.1038/s41587-025-02927-y",
+    "date": "2026-11-01",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/41233586",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "41233586",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8159,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s41587-025-02927-y"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41587-026-03371-2",
+    "title": "How biotechnology can mitigate climate change by curbing the global land squeeze.",
+    "abstract": "",
+    "journal": "Nature Biotechnology",
+    "doi": "10.1038/s41587-026-03371-2",
+    "date": "2026-11-01",
+    "authors": "Searchinger TD.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43009586",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43009586",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8160,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s41587-026-03371-2"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41587-026-03370-3",
+    "title": "Climate biotechnology.",
+    "abstract": "",
+    "journal": "Nature Biotechnology",
+    "doi": "10.1038/s41587-026-03370-3",
+    "date": "2026-11-01",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43009573",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43009573",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8161,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s41587-026-03370-3"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41587-026-03391-y",
+    "title": "Dual-layer engineering of herbicide resistance in crops.",
+    "abstract": "",
+    "journal": "Nature Biotechnology",
+    "doi": "10.1038/s41587-026-03391-y",
+    "date": "2026-11-01",
+    "authors": "Ummarino D.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43009584",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43009584",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8162,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s41587-026-03391-y"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41587-026-03336-5",
+    "title": "The next frontier in nitrogen fixation.",
+    "abstract": "",
+    "journal": "Nature Biotechnology",
+    "doi": "10.1038/s41587-026-03336-5",
+    "date": "2026-11-01",
+    "authors": "Haskett T, Bueno Batista M, Samaddar S, Knights H, Infante V, Ané JM, Maltempi de Souza E, Dixon R, Poole P, Schnabel T.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43009578",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43009578",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8163,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s41587-026-03336-5"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41587-026-03390-z",
+    "title": "Searching perturbation dictionaries with RNA fingerprints.",
+    "abstract": "",
+    "journal": "Nature Biotechnology",
+    "doi": "10.1038/s41587-026-03390-z",
+    "date": "2026-11-01",
+    "authors": "Ummarino D.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43009585",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43009585",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8164,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s41587-026-03390-z"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41587-026-03325-8",
+    "title": "Microbes should make what petroleum can't.",
+    "abstract": "",
+    "journal": "Nature Biotechnology",
+    "doi": "10.1038/s41587-026-03325-8",
+    "date": "2026-11-01",
+    "authors": "Nielsen J, Keasling J, Petranovic D.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43009579",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43009579",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbe",
+        "microbes"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8165,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s41587-026-03325-8"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "editorial"
+    ],
+    "id": "10.1038/s41587-026-03394-9",
+    "title": "Biotechnologies for climate resilience.",
+    "abstract": "",
+    "journal": "Nature Biotechnology",
+    "doi": "10.1038/s41587-026-03394-9",
+    "date": "2026-11-01",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43009595",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43009595",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8166,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s41587-026-03394-9"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41587-026-03389-6",
+    "title": "De novo design of proteases.",
+    "abstract": "",
+    "journal": "Nature Biotechnology",
+    "doi": "10.1038/s41587-026-03389-6",
+    "date": "2026-11-01",
+    "authors": "Ummarino D.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43009583",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43009583",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8167,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s41587-026-03389-6"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41587-026-03357-0",
+    "title": "Three questions with climate biotech startup founders.",
+    "abstract": "",
+    "journal": "Nature Biotechnology",
+    "doi": "10.1038/s41587-026-03357-0",
+    "date": "2026-11-01",
+    "authors": "Francisco M.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43009577",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43009577",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8168,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s41587-026-03357-0"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41587-026-03277-z",
+    "title": "Low-methane rice is near - the world should deploy it.",
+    "abstract": "",
+    "journal": "Nature Biotechnology",
+    "doi": "10.1038/s41587-026-03277-z",
+    "date": "2026-11-01",
+    "authors": "Jin Y, Hong Y, Liu P, Lang Z, Zhu JK.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43009594",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "43009594",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8169,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s41587-026-03277-z"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "journal article"
+    ],
+    "id": "10.1038/s41587-026-03350-7",
+    "title": "Recordanelles capture transient gene expression in single human cells.",
+    "abstract": "",
+    "journal": "Nature Biotechnology",
+    "doi": "10.1038/s41587-026-03350-7",
+    "date": "2026-10-22",
+    "authors": "",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42918887",
+    "preprint": false,
+    "review": false,
+    "pmcid": "",
+    "pmid": "42918887",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8171,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s41587-026-03350-7"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "editorial",
+      "comment",
+      "journal article"
+    ],
+    "id": "10.1371/journal.pone.0362246",
+    "title": "Editorial Note: Early Growth Response Gene-2 (Egr-2) Regulates the Development of B and T Cells.",
+    "abstract": "",
+    "journal": "PLOS ONE",
+    "doi": "10.1371/journal.pone.0362246",
+    "date": "2026-11-06",
+    "authors": "PLOS One Editors.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42993690",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13742868",
+    "pmid": "42993690",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13742868/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8172,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1371/journal.pone.0362246"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "expression-of-concern",
+      "journal article",
+      "expression of concern"
+    ],
+    "id": "10.1371/journal.pone.0362152",
+    "title": "Expression of Concern: Discovery of ROCK2 inhibitors through computational screening of ZINC database: Integrating pharmacophore modeling, molecular docking, and MD simulations.",
+    "abstract": "",
+    "journal": "PLOS ONE",
+    "doi": "10.1371/journal.pone.0362152",
+    "date": "2026-11-05",
+    "authors": "PLOS One Editors.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42986852",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13739123",
+    "pmid": "42986852",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13739123/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8173,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1371/journal.pone.0362152"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "expression-of-concern",
+      "journal article",
+      "expression of concern"
+    ],
+    "id": "10.1371/journal.pone.0362034",
+    "title": "Expression of Concern: Epidemiological studies of sleep disorder in educational community of Pakistani population, its major risk factors and associated diseases.",
+    "abstract": "",
+    "journal": "PLOS ONE",
+    "doi": "10.1371/journal.pone.0362034",
+    "date": "2026-11-04",
+    "authors": "PLOS One Editors.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42981273",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13734492",
+    "pmid": "42981273",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13734492/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8174,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1371/journal.pone.0362034"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "expression-of-concern",
+      "journal article",
+      "expression of concern"
+    ],
+    "id": "10.1371/journal.pone.0361847",
+    "title": "Expression of Concern: Modeling the impacts of natural and human factors on the hatching success of the loggerhead sea turtle Caretta caretta along the coasts of Italy.",
+    "abstract": "",
+    "journal": "PLOS ONE",
+    "doi": "10.1371/journal.pone.0361847",
+    "date": "2026-11-03",
+    "authors": "PLOS One Editors.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42976115",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13730360",
+    "pmid": "42976115",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13730360/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8175,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1371/journal.pone.0361847"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "editorial",
+      "comment",
+      "journal article"
+    ],
+    "id": "10.1371/journal.pone.0361832",
+    "title": "Editorial Note: Comparing public willingness-to-pay for different low-carbon measures: A case study of Shenzhen, China.",
+    "abstract": "",
+    "journal": "PLOS ONE",
+    "doi": "10.1371/journal.pone.0361832",
+    "date": "2026-11-02",
+    "authors": "PLOS One Editors.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42970485",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13726954",
+    "pmid": "42970485",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13726954/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8176,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1371/journal.pone.0361832"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "editorial",
+      "comment",
+      "journal article"
+    ],
+    "id": "10.1371/journal.pone.0361930",
+    "title": "Editorial Note: Sclerotium rolfsii Lectin Induces Stronger Inhibition of Proliferation in Human Breast Cancer Cells than Normal Human Mammary Epithelial Cells by Induction of Cell Apoptosis.",
+    "abstract": "",
+    "journal": "PLOS ONE",
+    "doi": "10.1371/journal.pone.0361930",
+    "date": "2026-11-03",
+    "authors": "PLOS One Editors.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42976108",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13730319",
+    "pmid": "42976108",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13730319/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8177,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1371/journal.pone.0361930"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "editorial",
+      "comment",
+      "journal article"
+    ],
+    "id": "10.1371/journal.pone.0361744",
+    "title": "Editorial Note: Fuzzy ensemble of fined tuned BERT models for domain-specific sentiment analysis of software engineering dataset.",
+    "abstract": "",
+    "journal": "PLOS ONE",
+    "doi": "10.1371/journal.pone.0361744",
+    "date": "2026-11-02",
+    "authors": "PLOS One Editors.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42970494",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13726972",
+    "pmid": "42970494",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13726972/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8178,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1371/journal.pone.0361744"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "expression-of-concern",
+      "journal article",
+      "expression of concern"
+    ],
+    "id": "10.1371/journal.pone.0361682",
+    "title": "Expression of Concern: Nuclei segmentation and classification from histopathology images using federated learning for end-edge platform.",
+    "abstract": "",
+    "journal": "PLOS ONE",
+    "doi": "10.1371/journal.pone.0361682",
+    "date": "2026-10-30",
+    "authors": "PLOS One Editors.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42961850",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13722167",
+    "pmid": "42961850",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13722167/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8179,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1371/journal.pone.0361682"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "expression-of-concern",
+      "journal article",
+      "expression of concern"
+    ],
+    "id": "10.1371/journal.pone.0361677",
+    "title": "Expression of Concern: Pedestrian POSE estimation using multi-branched deep learning pose net.",
+    "abstract": "",
+    "journal": "PLOS ONE",
+    "doi": "10.1371/journal.pone.0361677",
+    "date": "2026-10-29",
+    "authors": "PLOS One Editors.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42955903",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13718961",
+    "pmid": "42955903",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13718961/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8180,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1371/journal.pone.0361677"
+    ]
   }
 ]
