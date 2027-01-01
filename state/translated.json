@@ -455685,5 +455685,73 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "湾曲した細長いベッセル型音響場を用いた、主要状態にある物質の非接触連続誘導。",
     "abstract_ja": "音響操作は、音波を用いて物質に力を及ぼすことで、非接触での移動、捕捉、およびバルク媒質中における粒子の構造化を可能にする。本手法は、化学、生物学、および先端製造にわたる応用分野において、物質を扱うための汚染のないアプローチを提供する。しかし、音響ホログラムやトランスデューサの位相配列（PAT）を含む最先端の技術は、個々の粒子や小規模なクラスターを一つずつ輸送することに限定されており、気体やエアロゾルのような分散物質には適していない。本報では、細長いベッセル型音響場（EBAF）を用いて、再構成可能な三次元軌道に沿って物質の連続的な流れを誘導する手法を提案する。これらの音響場は、プログラム可能な経路に沿って収束する放射状の音響力を発生させ、物質を連続的に輸送する安定した空気中導管を形成する。近接場音響浮遊、音響流体分離、渦ビームおよびエアリービームを用いた粒子操作といった既存の手法と比較して、提案手法は、物理的な誘導構造を必要とせずに、空気中における輸送軌道の汎用性、拡張性、およびリアルタイム制御を向上させる。我々は、異なる粒子サイズや材料特性に合わせたPATを用いてEBAFを生成する手法を開発し、固体、液体、エアロゾル、および気体をプログラム可能な軌道に沿って誘導することを実験的に実証した。この技術により、容器不要の実験室操作、精密かつ汚染のない試薬やエネルギーの供給、および、標的領域へ異なる状態の物質を制御して分配することが求められる先進的な積層造形プロセスへの統合が可能となる。"
+  },
+  {
+    "id": "10.1038/s41564-026-02552-8",
+    "title": "Microbial exoenzymes promoted the transition to an oxygenated Earth",
+    "abstract": "Genomic and modelling analyses suggest that rising oxygen levels led to the expansion of microbial exoenzymes which helped to regenerate nutrients and fuel primary productivity, thereby promoting planetary oxygenation.",
+    "journal": "Nature Microbiology",
+    "doi": "10.1038/s41564-026-02552-8",
+    "date": "2026-12-29",
+    "authors": "Nagissa Mahmoudi",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.nature.com/articles/s41564-026-02552-8",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nmicrobiol.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 8131,
+    "collected_at": "2027-01-01T17:33:29.398077+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "https://www.nature.com/nmicrobiol.rss"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s41564-026-02552-8"
+    ],
+    "translation": {
+      "title": {
+        "hash": "9fe9fd764500209194ead43c6f8997ace90cb94e24086faa34c51db47d0c4ea2",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-01T17:55:23.811972+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a5afd01743ac1d19c2ba693bab8bc29dfc3638a108c87ad0d9339467430eada0",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-01T17:55:23.811972+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "微生物のエキソ酵素が酸素化地球への移行を促進した",
+    "abstract_ja": "ゲノム解析およびモデリング解析により、酸素濃度の上昇が微生物のエキソ酵素の増殖を促し、それが栄養素の再生と一次生産性の向上に寄与することで、惑星の酸素化を促進したことが示唆されている。"
   }
 ]
