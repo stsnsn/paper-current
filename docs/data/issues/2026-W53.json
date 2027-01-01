@@ -6,27 +6,6 @@
     "addition_tracking_since": "2026-11-08T16:41:37.586944+09:00",
     "addition_history": [
       {
-        "at": "2026-12-31T01:40:47.380329+09:00",
-        "papers": [
-          {
-            "id": "10.1093/femsec/fiag145",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/nargab/lqag156",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/nargab/lqag154",
-            "preprint": false
-          },
-          {
-            "id": "10.1093/ismejo/wrag328",
-            "preprint": false
-          }
-        ]
-      },
-      {
         "at": "2026-12-31T07:49:27.723618+09:00",
         "papers": [
           {
@@ -278,17 +257,26 @@
             "preprint": false
           }
         ]
+      },
+      {
+        "at": "2027-01-02T02:57:00.550420+09:00",
+        "papers": [
+          {
+            "id": "10.1038/s41564-026-02552-8",
+            "preprint": false
+          }
+        ]
       }
     ],
     "date": "2026-12-28",
     "publication_mode": "daily",
-    "updated_at": "2027-01-01T17:50:23.706920+09:00",
-    "daily_updated_at": "2027-01-01T17:50:23.706920+09:00",
+    "updated_at": "2027-01-02T02:57:00.550420+09:00",
+    "daily_updated_at": "2027-01-02T02:57:00.550420+09:00",
     "week_ends_at": "2027-01-04T00:00:00+09:00",
     "added_ids": [
-      "10.1073/pnas.2614959123"
+      "10.1038/s41564-026-02552-8"
     ],
-    "added_date": "2027-01-01"
+    "added_date": "2027-01-02"
   },
   "papers": [
     {
@@ -12582,6 +12570,82 @@
         "Journal of pathology and translational medicine",
         "PNAS",
         "Nanomedicine (London, England)"
+      ]
+    },
+    {
+      "id": "10.1038/s41564-026-02552-8",
+      "title": "Microbial exoenzymes promoted the transition to an oxygenated Earth",
+      "abstract": "Genomic and modelling analyses suggest that rising oxygen levels led to the expansion of microbial exoenzymes which helped to regenerate nutrients and fuel primary productivity, thereby promoting planetary oxygenation.",
+      "journal": "Nature Microbiology",
+      "doi": "10.1038/s41564-026-02552-8",
+      "date": "2026-12-29",
+      "authors": "Nagissa Mahmoudi",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.nature.com/articles/s41564-026-02552-8",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "microbial"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://www.nature.com/nmicrobiol.rss",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 8131,
+      "collected_at": "2027-01-01T17:33:29.398077+00:00",
+      "collected_date": "2027-01-02",
+      "sources": [
+        "https://www.nature.com/nmicrobiol.rss"
+      ],
+      "first_seen": "2027-01-01",
+      "related_dois": [
+        "10.1038/s41564-026-02552-8"
+      ],
+      "translation": {
+        "title": {
+          "hash": "9fe9fd764500209194ead43c6f8997ace90cb94e24086faa34c51db47d0c4ea2",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-01T17:55:23.811972+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "a5afd01743ac1d19c2ba693bab8bc29dfc3638a108c87ad0d9339467430eada0",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-01T17:55:23.811972+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "微生物のエキソ酵素が酸素化地球への移行を促進した",
+      "abstract_ja": "ゲノム解析およびモデリング解析により、酸素濃度の上昇が微生物のエキソ酵素の増殖を促し、それが栄養素の再生と一次生産性の向上に寄与することで、惑星の酸素化を促進したことが示唆されている。",
+      "answer_journal": "Nature Microbiology",
+      "question_type": "published",
+      "options": [
+        "Memorias do Instituto Oswaldo Cruz",
+        "Bioelectrochemistry (Amsterdam, Netherlands)",
+        "Gastroenterology research and practice",
+        "Nature Microbiology"
       ]
     }
   ],
