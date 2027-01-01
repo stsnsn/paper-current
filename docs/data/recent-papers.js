@@ -18772,5 +18772,82 @@ window.PAPER_RECENT_DATA = [
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "緑藻共生体を有するオリゴハイメノフォア繊毛虫における光ストレスに対する共通の生理的・トランスクリプトーム的応答",
     "abstract_ja": "要旨 光共生は、繊毛虫類において独立して複数回進化してきた。しかし、こうした共生関係は環境パラメータの変化によって拮抗し得るため、結果として生じるストレスに対処し、共生生物集団を制御するための機構の進化が必要となる。オリゴヒメノフォラ綱の藻類共生繊毛虫類においてどのような戦略が進化してきたかを調査するため、光共生の少なくとも2つの独立した進化的起源を代表する3種の宿主に光ストレスを負荷し、その細胞応答を測定した。高光条件下では、3種すべてにおいて宿主細胞密度の初期的な低下が認められたが、共生生物負荷の減少に伴い、低光条件下と同等のレベルまで回復した。次いで、この応答に関与する中核的な遺伝子セットが存在するかどうかを検証するため、比較トランスクリプトーム解析を行った。31の遺伝子ファミリーにおいて、3種すべてで発現変動を示す転写産物が認められ、その中にはC1およびS28クラスペプチダーゼの発現上昇、活性酸素種（ROS）の緩和に関与する遺伝子、および藻類共生生物負荷の変化に伴うミトコンドリアリモデリングに関与する可能性のある遺伝子が含まれていた。さらに、藻類の消化によって遊離した宿主のRNAi機構による藻類転写産物のプロセシングを緩和し得るDicerの発現低下や、光に応答した宿主の遊泳行動および細胞内小胞輸送の変化を反映している可能性のあるモータータンパク質の発現低下も認められた。これら31の遺伝子ファミリーは、非共生性のオリゴヒメノフォラ類においても存在し、広く分布しており、この系統群に光共生生物が光ストレスに対処するのに役立つ既存の遺伝的ツールキットが存在することを示唆している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 6",
+        "query": "(JOURNAL:\"Microbial Genomics\" OR JOURNAL:\"Microbiology\" OR JOURNAL:\"Aquatic Microbial Ecology\" OR JOURNAL:\"PNAS\" OR JOURNAL:\"PLOS Biology\" OR JOURNAL:\"PLOS Genetics\" OR JOURNAL:\"Genome Research\" OR JOURNAL:\"Genome Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1073/pnas.2614959123",
+    "title": "Contactless continuous guidance of matter in its main states using curved elongated Bessel-like acoustic fields.",
+    "abstract": "Acoustic manipulation uses sound waves to exert force on matter, enabling contactless movement, trapping, and the structuring of particles in bulk media. It offers a contamination-free approach for handling matter in applications spanning across chemistry, biology, and advanced manufacturing. However, state-of-the-art techniques, including acoustic holograms or phased arrays of transducers (PATs) are limited to transporting individual particles or small clusters one by one, and are not suitable for dispersed matter such as gases or aerosols. Here, we introduce a method for guiding a continuous flow of matter along reconfigurable three-dimensional trajectories using elongated Bessel-like acoustic fields (EBAFs). These fields generate converging radial acoustic forces along a programmable path, forming stable mid-air conduits that continuously transport matter. Compared to existing methods such as near-field acoustic levitation, acoustofluidic separation, particle manipulation with vortex and Airy beams, the proposed method offers enhanced versatility, scalability, and real-time control of transport trajectories in mid-air without requiring physical guiding structures. We developed methods to generate EBAFs with PATs tailored to different particle sizes and material properties, and experimentally demonstrated guidance of solids, liquids, aerosols, and gases along programmable trajectories. This technique enables containerless laboratory operations, precise and contamination-free reagent or energy delivery, and integration into advanced additive manufacturing processes that require controlled distribution of matter in different states to target zones.",
+    "journal": "PNAS",
+    "doi": "10.1073/pnas.2614959123",
+    "date": "2026-10-23",
+    "authors": "Nikolaev D, Iablonskyi D, Martinez-Marchese A, Sirkka M, Aldea M, Okwudire C, Hæggström E, Marzo A, Salmi A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42912764",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13732203",
+    "pmid": "42912764",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "method"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8102,
+    "collected_at": "2027-01-01T08:15:31.530141+00:00",
+    "collected_date": "2027-01-01",
+    "sources": [
+      "Europe PMC journals 6"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1073/pnas.2614959123"
+    ],
+    "translation": {
+      "title": {
+        "hash": "00df25bd89e718533685a3119d751469bd43a60290d54efc89a99b302571bb12",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-01T08:47:55.583662+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "26c600e5a6be334c8a372c5f77818c8c689c7d3404bcfb631f6054784a02f317",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-01T08:47:55.583662+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "湾曲した細長いベッセル型音響場を用いた、主要状態にある物質の非接触連続誘導。",
+    "abstract_ja": "音響操作は、音波を用いて物質に力を及ぼすことで、非接触での移動、捕捉、およびバルク媒質中における粒子の構造化を可能にする。本手法は、化学、生物学、および先端製造にわたる応用分野において、物質を扱うための汚染のないアプローチを提供する。しかし、音響ホログラムやトランスデューサの位相配列（PAT）を含む最先端の技術は、個々の粒子や小規模なクラスターを一つずつ輸送することに限定されており、気体やエアロゾルのような分散物質には適していない。本報では、細長いベッセル型音響場（EBAF）を用いて、再構成可能な三次元軌道に沿って物質の連続的な流れを誘導する手法を提案する。これらの音響場は、プログラム可能な経路に沿って収束する放射状の音響力を発生させ、物質を連続的に輸送する安定した空気中導管を形成する。近接場音響浮遊、音響流体分離、渦ビームおよびエアリービームを用いた粒子操作といった既存の手法と比較して、提案手法は、物理的な誘導構造を必要とせずに、空気中における輸送軌道の汎用性、拡張性、およびリアルタイム制御を向上させる。我々は、異なる粒子サイズや材料特性に合わせたPATを用いてEBAFを生成する手法を開発し、固体、液体、エアロゾル、および気体をプログラム可能な軌道に沿って誘導することを実験的に実証した。この技術により、容器不要の実験室操作、精密かつ汚染のない試薬やエネルギーの供給、および、標的領域へ異なる状態の物質を制御して分配することが求められる先進的な積層造形プロセスへの統合が可能となる。"
   }
 ];
