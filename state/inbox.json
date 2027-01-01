@@ -691675,5 +691675,56 @@
     "related_dois": [
       "10.1016/j.isci.2026.117944"
     ]
+  },
+  {
+    "id": "10.1038/s41564-026-02552-8",
+    "title": "Microbial exoenzymes promoted the transition to an oxygenated Earth",
+    "abstract": "Genomic and modelling analyses suggest that rising oxygen levels led to the expansion of microbial exoenzymes which helped to regenerate nutrients and fuel primary productivity, thereby promoting planetary oxygenation.",
+    "journal": "Nature Microbiology",
+    "doi": "10.1038/s41564-026-02552-8",
+    "date": "2026-12-29",
+    "authors": "Nagissa Mahmoudi",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.nature.com/articles/s41564-026-02552-8",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "microbial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://www.nature.com/nmicrobiol.rss",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 8131,
+    "collected_at": "2027-01-01T17:33:29.398077+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "https://www.nature.com/nmicrobiol.rss"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s41564-026-02552-8"
+    ]
   }
 ]
