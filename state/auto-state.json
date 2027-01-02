@@ -173,8 +173,8 @@
   },
   "backfill_request_status": {
     "id": "collection-recovery-2026-11-10",
-    "phase": "in_progress",
-    "additional": 14,
+    "phase": "complete",
+    "additional": 22,
     "coverage": {
       "Europe PMC watchlist": {
         "ok": true,
@@ -289,14 +289,17 @@
         "publication_start": "2026-10-20"
       },
       "bioRxiv": {
-        "ok": false,
-        "retrieved": 4650,
+        "ok": true,
+        "retrieved": 5139,
         "query": "details/biorxiv/2026-10-20/2026-11-10"
       }
     },
-    "collection_exit_code": -9,
-    "budget_exhausted": true,
-    "updated_at": "2027-01-02T06:17:09.921924+00:00"
+    "collection_exit_code": 0,
+    "budget_exhausted": false,
+    "updated_at": "2027-01-02T13:42:07.874642+00:00"
   },
-  "last_publication_slot": "2027-01-02T15:12:00+09:00"
+  "last_publication_slot": "2027-01-02T15:12:00+09:00",
+  "completed_backfill_requests": [
+    "collection-recovery-2026-11-10"
+  ]
 }

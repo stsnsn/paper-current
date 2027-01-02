@@ -697533,5 +697533,1241 @@
     "related_dois": [
       "10.64898/2026.12.22.776029"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2025.04.16.649072",
+    "doi": "10.1101/2025.04.16.649072",
+    "title": "Precon_all: A species-agnostic automated pipeline for non-human cortical surface reconstruction",
+    "abstract": "Cortical surface reconstruction has transformed the study of brain morphology and cortical geometry in human neuroimaging. Here we present precon_all, an open-source structural imaging pipeline that generalizes reconstruction of the neocortical surface to multiple species. Adopting a modular framework that mirrors FreeSurfer's recon-all in humans, precon_all produces surfaces for non-human species compatible with FreeSurfer and Connectome Workbench. Precon_all reduces the dependencies of surface reconstruction to an image with T1-like contrast and five user-defined masks. This removes the dependence on species-specific atlases and tissue priors, and in turn extends surface reconstruction to species where these resources do not yet exist. The pipeline supports a wide range of imaging conditions, including in-vivo and post-mortem data, and has thus far been used to reconstruct the cortical geometry of primates, carnivores, and ungulates across multiple sites, spanning both highly gyrified and lissencephalic brains. Precon_all can be automated for high-throughput processing, and its template construction module can build surface-based common spaces to enable group-level analysis of cortical morphometry in new species. In short, precon_all is a flexible, modular pipeline that enables the comparative neuroimaging community to study brain evolution through cortical geometry in an ever-growing number of species.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2025.04.16.649072"
+    ],
+    "date": "2026-11-09",
+    "authors": "Benn, R. A.; Xu, T.; Mars, R. B.; Boch, M.; Roumazeilles, L.; Heuer, K.; Toro, R.; Margulies, D. S.; Manzano-Patron, J. P.; Montesinos, P.; Galan-Arriola, C.; Lopez-Martin, G.; Sanchez-Gonzalez, J.; Duff, E. P.; Ibanez, B.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2025.04.16.649072v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "pipeline"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 8263,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.09.26.754611",
+    "doi": "10.64898/2026.09.26.754611",
+    "title": "Freshwater Microbiomes Shape Viral Inactivation in Continuous Cultures",
+    "abstract": "In freshwater environments, bacteria are known to enhance the removal and inactivation of human viruses. Rates of inactivation differ across freshwater ecosystems, though the influence of community diversity and composition on this process remain poorly understood. Here, we used dilution-to-extinction to generate 64 distinct freshwater communities from three lakes and three aquifers. After establishing freshwater communities in chemostat cultures, each community was challenged with two viruses, coxsackievirus B5 and human adenovirus 2. Both viruses were inactivated more rapidly in lake-derived than in groundwater-derived communities, and adenovirus was inactivated faster than coxsackievirus in both freshwater types. Community-level parameters (e.g., cell numbers, richness) were not significant predictors of viral inactivation. Instead, differential abundance analyses identified bacterial OTUs associated with inactivation: Acidovorax sp. were associated across sources and Brevundimonas sp., Sphingopyxis sp., and Hydrogenophaga sp. showed source-specific associations. Together, these findings provide new insights into the ecological drivers of viral stability and suggest that viral inactivation may depend more strongly on specific microbial taxa and their environmental context than on overall community diversity. Identifying these associations improves our understanding of the factors governing viral stability in freshwater environments.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "4",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.09.26.754611"
+    ],
+    "date": "2026-11-09",
+    "authors": "Morales, L. D.; Heffron, J.; Cook, R. M.; Wynn, H. K.; Borchardt, M. A.; Peter, H.; Kohn, T.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.26.754611v4",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [
+          "freshwater",
+          "lake"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "collection_order": 8264,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2025.05.06.652435",
+    "doi": "10.1101/2025.05.06.652435",
+    "title": "Flagellotropic bacteriophage selects for evolutionary remodeling of cell motility and chemotaxis in Escherichia coli",
+    "abstract": "Bacteria can evolve resistance to bacteriophage attack via mutations that alter phage receptors on the cell surface. Flagellotropic phages bind to motility-enabling flagella, creating a potential evolutionary trade-off, since losing flagellar function can reduce fitness in many environments. Phage-resistance studies typically characterize this trade-off using population-mean phenotypes, but selection can act on, and reshape, the underlying single-cell distribution of a trait in ways that mean values alone do not capture. Here, we exploit the well-developed and experimentally tractable model system of Escherichia coli-phage {chi} (chi) to ask how evolved resistance to a flagellotropic phage reshapes single-cell motility phenotypes, not just their population averages. We experimentally evolved E. coli populations under selection by {chi}, on soft-agar swim plates which favor motility. Whole genome sequencing revealed early emergence of non-motile mutants with disrupted motility genes, followed by motile, {chi}-resistant mutants carrying flagellin mutations. Swim-plate assays and single-cell tracking revealed heterogeneous motility outcomes among resistant lineages: some recovered or exceeded ancestor-level motility while others swam slower than ancestors, demonstrating that trade-offs and trade-ups can both arise from selection by the same phage- an outcome rarely captured in a single phage-resistance study. Single-cell tracking further showed that resistant lineages evolved increased tumble bias and altered swimming speed distributions, revealing shifts in trait heterogeneity invisible to mean-based measures. At the ensemble level, resistant mutants also showed remodeled kinase-response output in the upstream chemotaxis signaling pathway, indicating that resistance reshapes motility behavior both through receptor-level and signaling-level adaptation. Together, these findings demonstrate that evolved phage-resistance reshapes the receptor-linked (motility) phenotype across multiple phenotypic scales: from single-cell behavioral distributions to signaling network output, producing diverse and previously undocumented evolutionary outcomes under combined selection pressures.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "4",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2025.05.06.652435"
+    ],
+    "date": "2026-11-09",
+    "authors": "Antani, J. D.; Theroux, A.; Avgidis, F.; Wood, J. A.; Scharf, B.; Emonet, T.; Turner, P. E.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2025.05.06.652435v4",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacteriophage",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 8265,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.02.23.707394",
+    "doi": "10.64898/2026.02.23.707394",
+    "title": "Natural selection on synonymous genetic variation in the major histocompatibility complex",
+    "abstract": "Protein coding DNA sequences harbor synonymous nucleotide variation that does not change amino acid sequences but influences phenotypes via multiple effects on the pathway from gene to protein. Synonymous variation has recently been shown to coevolve between viruses and their natural hosts, but its potential role in host immune defenses has not been explored. Here, I present evidence of natural selection on synonymous variation in the major histocompatibility complex (MHC), a highly polymorphic multigene locus that plays a crucial role in pathogen recognition by the adaptive immune system of vertebrate species. Using data from a wild population of Great Reed Warblers, I show that codon usage in exon 3 of MHC class I (MHC-I) genes is under strong purifying selection in 57 out of 87 codon sites. Scanning the Great Reed Warbler genome for tRNA genes revealed that, for most amino acids, bias towards preferred codons was associated with abundances of tRNA isotypes, indicating that the purifying selection is likely driven by selection for increased translational efficiency. However, spikes of synonymous variation appeared in 30 of the 87 sites in the MHC-I exon 3, and in those sites, codon usage bias and correlations with tRNA abundances were reduced. About half of these sites fall in CpG contexts, where cytosine deamination elevates the mutation rate; the other half do not, leaving the driver of much of the variation unexplained. The distribution of the spikes of synonymous variation showed no consistent association with structural domains of the MHC-I protein, nor with sites under positive selection for amino acid change, which are considered important for antigen binding properties. Intriguingly, the amount of synonymous variation in genotypes showed a positive correlation with Darwinian fitness, indicating that important evolutionary forces are at play that neutralize purifying selection in the 30 sites. From an ultimate perspective, the release of purifying selection among certain sites in MHC genes may indicate an arms race with pathogens, and I propose that the spikes of synonymous variation reveal a footprint of natural selection to escape inhibitory molecular interactions targeting MHC mRNA. I advance this RNA-level arms race as a novel axis of host-pathogen coevolution and a hypothesis to be tested directly. The fitness association is specific to synonymous variation, independent of amino-acid differences and the number of MHC alleles in genotypes, implicating selection on the synonymous variation itself rather than linked protein-level diversity. These results expose a previously unrecognized layer of selection in a key immune gene family and highlight the potential functional importance of synonymous variation in host-pathogen coevolution with direct implications for understanding susceptibility to infectious diseases.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "4",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.02.23.707394"
+    ],
+    "date": "2026-11-09",
+    "authors": "Roved, J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.02.23.707394v4",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 8266,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.06.29.735415",
+    "doi": "10.64898/2026.06.29.735415",
+    "title": "From junk to deleterious: Natural subtelomeric repeat amplifications impact fitness and cellular phenotypes in yeast",
+    "abstract": "Eukaryotic genomes exhibit astounding levels of complexity. Much of this complexity resides in repetitive DNA thought to evolve neutrally, meaning that its impact on fitness is so small that natural selection cannot act efficiently to favor or purge it. Yet, repetitive DNA greatly facilitates the generation of structural variants (SVs), which fuel evolution with both adaptive and deleterious variation. How SVs involving initially neutral repetitive DNA can bring new evolutionarily meaningful impacts is not well understood. This is in part because finding and interpreting molecular signatures of these transitions using comparative genomics over long evolutionary timescales is challenging. Here, we document one such transition over a microevolutionary timescale using budding yeast population genomics. We characterize multiple massive amplifications of the Y' element, a highly polymorphic and dispensable subtelomeric tandem repeat. We uncover extreme structural diversity in Y' tandem amplifications among near-isogenic strains, and show that these amplifications bring a significant fitness cost. We further link Y' amplifications with transcriptome rewiring, heightened DNA replication stress sensitivity and DNA damage response activation. Together, our results support a model by which massive subtelomeric tandem amplification pushed a repetitive DNA family outside of effective neutrality to become deleterious.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.06.29.735415"
+    ],
+    "date": "2026-11-09",
+    "authors": "Henault, M.; Fogg, V.; Heasley, L. R.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.06.29.735415v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 8267,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.07.20.739580",
+    "doi": "10.64898/2026.07.20.739580",
+    "title": "Interconnected reservoirs of multidrug-resistant bacteria and plasmids within hospital plumbing infrastructure",
+    "abstract": "Hospital sinks and wastewater streams are hotspots for contamination and colonization with multidrug-resistant Gram-negative bacteria (MDR-GNB). While hospital water systems may facilitate MDR-GNB transmission during outbreaks, longitudinal population dynamics of environmental MDR-GNB and their long-term relationship with patient isolates remain unclear. Here we aimed to characterize the diversity and abundance of MDR-GNB within the hospital built environment and evaluate their relationship with clinical isolates. We performed nanopore sequencing on MDR-GNB cultured from sink drains (n=523) and wastewater (n=146) at a New York City hospital between March-August 2023. We assessed spatial and longitudinal genomic strain and plasmid dynamics and quantified relatedness to historical clinical isolates from the same hospital (n=602). Sink drains (54-73%) and wastewater (100%) demonstrated widespread, longitudinal colonization with MDR-GNB, driven primarily by carbapenem-resistant GNB including opportunistic organisms and Enterobacterales encoding blaKPC. While bacterial colonization differed across environmental niches, we identified both MDR-GNB strains and resistance plasmids that were shared between clinical and environmental sources, as well a distinct interplay between clinical and wastewater versus sink drain samples. This study supports the role of hospital plumbing as an important reservoir for clinically relevant MDR-GNB, but highlights differences across environmental sources, which may impact surveillance approaches.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.07.20.739580"
+    ],
+    "date": "2026-11-10",
+    "authors": "Annavajhala, M. K.; Hokunson, T. W.; Terzoglou, K.; Uhlemann, A.-C.; Gomez-Simmonds, A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.07.20.739580v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8268,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.03.23.713157",
+    "doi": "10.64898/2026.03.23.713157",
+    "title": "Molecular Modulation of the SAM-I Riboswitch Drives Global Dynamical Shifts",
+    "abstract": "A surge in antimicrobial resistance in recent years has made protein-targeting antibiotics less effective against key pathogens. It is possible to expand the range of therapeutic targets by using RNA-based therapies, but it remains necessary to improve the molecular-level understanding of interactions between RNA and known and potential binders. The SAM-I riboswitch, which controls the transcriptional termination of gene expression involved in sulfur metabolism in most bacteria, is an excellent ligand target. Thus, understanding its behavior with and without ligand complexes would be helpful for drug design. Here, we studied the interactions between the SAM-I riboswitch and its natural ligand, SAM, which controls riboswitch function, and compared those to its interactions with the similar small molecule SAH, which does not control riboswitch function, and to its interactions with a potential binder JS4, identified via virtual screening. From our simulations, we deepen understanding of small molecule interactions with the SAM-I riboswitch on both a local and a distal level. The results reveal how differently ligands (SAM, SAH and JS4) can bind to and potentially induce conformational changes in the riboswitch. Our findings offer valuable insight into the molecular mechanisms underlying riboswitch RNA-ligand interactions for the design of more effective RNA-targeting therapeutics.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.03.23.713157"
+    ],
+    "date": "2026-11-10",
+    "authors": "Nair, V.; Niknam Hamidabad, M.; Erol, D.; Mansbach, R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.03.23.713157v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8269,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.01.30.702249",
+    "doi": "10.64898/2026.01.30.702249",
+    "title": "An atlas of human histological diversity",
+    "abstract": "Descriptions of tissues by histopathologists rest on verbal statements limited by quantitative inaccuracies and personal cognitive biases. Here we propose an unsupervised computational framework that transposes to histology the concepts and methods of RNA-seq gene expression analysis, setting histology on an unbiased quantitative ground. Leveraging this framework and the GTEx dataset, we built an atlas surveying the histological diversity of 40 organs from 946 non-diseased individuals and documenting 11,125,747 associations between 2,560 morphemes - the histological analogs of genes in our framework - and 9 layers of patho-clinical and multi-omic molecular data, providing a rich context to interpret histology. In contrast with the ideally healthy normal specimens depicted in histology textbooks, the atlas reveals the influence of age, sex, genetics and sub-clinical pathologies on tissue structures. For example, we report that female eccrine sweat glands are surrounded by more adipocytes than their male counterparts, and that distinct calcification-associated aorta morphemes are driven by either smoking or genetic polymorphisms. Cross-organ analyses also delineate the systemic histological impact of diabetes and other conditions and establish the power of blood gene expression to predict disease-related morphemes. The atlas is released as an interactive web resource aimed at researchers.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.01.30.702249"
+    ],
+    "date": "2026-11-09",
+    "authors": "Mantion, H.; Zhang, Z.; Serra, D.; Lebrun, L.; Tarabichi, M.; Detours, V.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.01.30.702249v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "framework",
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "RNA",
+          "framework",
+          "gene",
+          "method"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8270,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.06.09.727013",
+    "doi": "10.64898/2026.06.09.727013",
+    "title": "BenchRep-T: A Systematic Evaluation of T-Cell Repertoire-Based Disease Diagnostics",
+    "abstract": "Adaptive immune receptor repertoire sequencing data has emerged as a promising potential modality for disease diagnosis, relying on computational methods to analyze T-cell receptor (TCR) sequences from an individual's blood sample. Published methods rely on different cohorts, data preprocessing pipelines, and evaluation metrics, making direct comparison across methods challenging. We present BenchRep-T, a unified benchmark that standardizes multiple publicly available TCR repertoire datasets and evaluates nine computational approaches, spanning statistical enrichment of shared sequences, feature-engineered ensembles, deep learning, and sequence clustering. BenchRep-T evaluates methods on four tasks: disease classification across conditions, performance scaling under restricted sequence-sampling depth, recovery of known antigen-specific driver sequences, and evaluation of sensitivity to demographic confounding. Under controlled evaluation, simple baselines prove competitive, with tree-based models trained on V- and J-gene usage and short sequence motifs approaching the classification performance of more complex methods. Our findings underscore the complexity of modeling TCR repertoire data, and show that no single method dominates across all tasks. BenchRep-T provides a framework for rigorous and reproducible evaluation of TCR repertoire classification methods to accelerate the development of immune repertoire-based diagnostics.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.06.09.727013"
+    ],
+    "date": "2026-11-10",
+    "authors": "Buendia, A.; Im, C.; Kundaje, A.; Boyd, S. D.; Cohen-Lavi, L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.06.09.727013v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "clustering",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "benchmark",
+          "clustering",
+          "sequence"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8271,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.06.10.731317",
+    "doi": "10.64898/2026.06.10.731317",
+    "title": "Metabolism of bilirubin to urobilinogen by human gut bacteria occurs by a branched, multi-enzyme pathway",
+    "abstract": "Bilirubin, the predominant product of heme catabolism in mammals, enters the intestine via the hepatobiliary system and subsequently is metabolized by the gut microbiome into multiple downstream derivatives, such as urobilinogen and stercobilinogen. Variation in levels of bilirubin and its derivatives are associated with inflammatory and metabolic disorders, but the microbial species and enzymes that metabolize bilirubin have remained largely unknown, which has precluded causal and mechanistic studies. Here, we demonstrate that metabolism of bilirubin to urobilinogen requires multiple distinct reactions carried out by separate enzymes. We find that bilirubin reductase (BilR), an enzyme that was recently discovered and proposed to convert bilirubin to urobilinogen, is specific for reducing the methine bridges of bilinoids, converting bilirubin to the previously uncharacterized intermediate divinylurobilinogen and mesobilirubin to urobilinogen. We identify bilinoid vinyl reductase (BilV), a flavin-dependent oxidoreductase of the Old Yellow Enzyme (OYE) superfamily, as the enzyme responsible for reducing the vinyl groups of bilirubin and divinylurobilinogen. Both BilR and BilV are capable of acting on multiple bilinoids, such that the reductions required to convert bilirubin to urobilinogen can proceed in multiple orders through a branched network of intermediates. BilV is widespread in human gut metagenomes and is broadly distributed across gut bacteria in a manner that overlaps with but does not mirror the distribution of BilR. These findings establish the identities of novel factors in bacterial bilirubin metabolism, delineate the branched architecture of the pathway, and enable defined studies to interrogate how such branched metabolism contributes to human health and disease.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.06.10.731317"
+    ],
+    "date": "2026-11-10",
+    "authors": "Russell, B. J.; Hasenoehrl, E.; Marando, V. M.; Lu, J.; Dang, N. H.; Smith, D. H.; Thompson, K. N.; Chen, J. M.; James, M. J.; Goyal, M.; Walker, S.; Huttenhower, C.; Rakoff-Nahoum, S.; Jost, M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.06.10.731317v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomes",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8272,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.05.22.727327",
+    "doi": "10.64898/2026.05.22.727327",
+    "title": "Diploidy alters the path of fluconazole adaptation in Candida glabrata",
+    "abstract": "Candida glabrata (syn. Nakaseomyces glabratus) is a major fungal pathogen, typically isolated as a haploid. We isolated a spontaneous diploid variant of the type strain CBS138 and performed experimental evolution under fluconazole. At physiologically relevant concentrations of fluconazole, we found that haploids and diploids both acquired PDR1 mutations, as is commonly observed in C. glabrata; diploids additionally acquired heterozygous ERG11 and ERG25 mutations and were more likely to acquire aneuploidies. Despite an ancestral fitness advantage for haploids, after ~200 generations the highest-fitness clones, as measured in competitive assays with and without fluconazole, were diploid double heterozygotes having nonsynonymous mutations to PDR1 and ERG11 or PDR1 and ERG25. Diploid clones also had higher minimum inhibitory concentrations (MICs) to fluconazole. These results suggest, in this particular context, an evolvability advantage for diploids. In a follow-up experiment in which we rapidly increased the fluconazole concentration to a very high concentration, haploids and diploids adapted via entirely distinct routes: haploids via co-mutation in ERG3 and CgOSH3, a previously unreported path to fluconazole resistance, and diploids via heterozygous mutation in ERG25 coupled with trisomies of chrF, chrG, and chrI in all sampled clones, and chrC in most sampled clones.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "5",
+    "published_doi": "10.1128/msphere.00535-26",
+    "related_dois": [
+      "10.1128/msphere.00535-26",
+      "10.64898/2026.05.22.727327"
+    ],
+    "date": "2026-11-10",
+    "authors": "Galeota-Sprung, B.; Fernandez, A.; Wright, C.; Soto Tejada, R.; Sniegowski, P.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.05.22.727327v5",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Candida",
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 8273,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2025.07.05.662870",
+    "doi": "10.1101/2025.07.05.662870",
+    "title": "mRNABench: A curated benchmark for mature mRNA property and function prediction",
+    "abstract": "Messenger RNA (mRNA) is central to gene expression, and its half-life, localization, and translation efficiency drive phenotypic diversity in eukaryotic cells. While supervised learning has been used to study the mRNA regulatory code, self-supervised foundation models support a wider range of transfer learning tasks. However, the dearth of standardized benchmarks limits efforts to pinpoint the strengths of various models. Here, we present mRNABench, a benchmarking suite for mature mRNA biology, focused on human transcripts, that evaluates the representational quality of mature mRNA embeddings from self-supervised nucleotide foundation models. We curate 13 datasets and 81 prediction tasks that broadly capture salient properties of mature mRNA, and assess the performance of 29 families of nucleotide foundation models for a total of 750k experiments. Using these experiments, we study parameter scaling, correlations between sequence compressibility and performance, data-splitting strategies, and the effects of self-supervised training objective on mRNA property prediction. mRNABench can be found at: https://github.com/morrislab/mRNABench.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2025.07.05.662870"
+    ],
+    "date": "2026-11-10",
+    "authors": "Shi, R.; Dalal, T.; Fradkin, P.; Koyyalagunta, D.; Chhabria, S.; Jung, A.; Tam, C. L.; Ceyhan, D.; Lin, J.; Laverty, K. U.; Baali, I.; Wang, B.; Morris, Q.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2025.07.05.662870v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "nucleotide"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8275,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.09.14.751465",
+    "doi": "10.64898/2026.09.14.751465",
+    "title": "Red-light-catalyzed photolipid switching enables leaflet-selective control of membrane mechanics",
+    "abstract": "Azobenzene photolipids are versatile actuators of membrane mechanics and protein function, yet long-wavelength control and leaflet-selective perturbations remain difficult to impose. Here, we address both limitations. First, we confirm that red-light excitation of a lipidated Nile Blue derivative (NB-lipid) catalyzes rapid cis[->]trans photoisomerization of co-localized azobenzene photolipids in planar bilayers without requiring covalent conjugation. Second, we demonstrate that photocatalysis is predominantly intraleaflet, enabling leaflet-selective actuation by incorporating the membrane-targeted chromophore into only one bilayer leaflet. This enables on-demand and rapid writing of transbilayer mechanical asymmetry, which we infer from via lock-in capacitance signatures. Critically, symmetric and asymmetric leaflet mechanical perturbations can be evoked within the same membrane by illuminating with blue or red light, respectively. For electron-rich azobenzenes, the anticipated singlet-state photoredox pathway is expected to limit triplet-associated photodamage. Repeated, reversible modulation of gramicidin A, a mechanosensitive peptide ion channel susceptible to reactive oxygen species, supports the compatibility of photocatalysis with membrane protein function. Our results establish a novel tool for dissecting the role of dynamic leaflet-specific mechanical changes in membrane remodeling and protein function.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.09.14.751465"
+    ],
+    "date": "2026-11-10",
+    "authors": "Yadav, R.; Pfeffermann, J.; Pohl, P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.14.751465v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "protein",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "protein",
+          "tool"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8276,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.05.22.727198",
+    "doi": "10.64898/2026.05.22.727198",
+    "title": "Strand inequality in terms of expression-dependent synonymous single-nucleotide polymorphism in the Escherichia coli chromosome",
+    "abstract": "Mutations in genomes are mainly attributed to replication, though transcription, which is a more frequent event than replication, is also known to be mutagenic in an organism. However, a distinct demonstration of specific mutations being replication-dependent and/or expression-dependent in genomes is yet to be established. Here, we studied synonymous single-nucleotide polymorphisms (SNPs) in 2091 individual coding sequences (CDS) in the leading strand (LeS) and the lagging strand (LaS) of the Escherichia coli chromosome by comparing across 157 strains. The frequencies of complementary transitions (ti) and complementary transversions (tv) were compared in each CDS to assess parity violation in the context of strand location and gene expression using codon adaptation index (CAI) as a proxy. The C[->]T and G[->]A tiexhibited the maximum frequency as well as the most prominent strand inequality, as these ti were influenced both by the strand asymmetry and gene expression, especially in the LeS. Surprisingly, the inequality between T[->]C and A[->]G was found to be gene expression dependent. In addition to CAI-based analysis, we performed the above analysis in CDS based on protein expression data and obtained similar results. A[->]T and G[->]Ttv were more frequent than their complementary T[->]A and C[->]A, respectively, in a strand-independent manner. The strand-independent but expression-dependent synonymous SNP inequality in CDS supports the role of transcription-induced mutagenesis contributing to strand inequality in the E. coli chromosome.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.05.22.727198"
+    ],
+    "date": "2026-11-10",
+    "authors": "Deka, N.; Beura, P. K.; Sen, P.; Aziz, R.; Kashyap, A.; Keot, D.; Saikia, P.; Jain, M.; Namsa, N. D.; Deka, R. C.; Feil, E.; Satapathy, S. S.; Ray, S. K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.05.22.727198v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8277,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2025.03.10.642296",
+    "doi": "10.1101/2025.03.10.642296",
+    "title": "A chromosome-level, haplotype-resolved genome assembly of the impressed tortoise, Manouria impressa",
+    "abstract": "Background. The impressed tortoise, Manouria impressa (Gunther, 1882), is an Endangered, largely fungivorous tortoise of the montane forests of Southeast Asia and one of the two living species of the basal testudinid genus Manouria. It is one of the least-studied tortoises, and no chromosome-level genome was available for the genus. Findings. From 68.5 Gb of PacBio HiFi reads (28x), 9.8 Gb of Hi-C read pairs and RNA-seq of heart and lung from a single female, we assembled a 2.42 Gb primary assembly with a contig N50 of 86.9 Mb and a scaffold N50 of 138.6 Mb. Hi-C scaffolding followed by quantitative curation -- every scaffold join scored against the within-contig contact-decay expectation -- placed 94.5 % of the sequence in 26 chromosomes, matching the testudinid karyotype (2n = 52); the remaining 335 scaffolds are unplaced. Consensus accuracy is QV 67.9 (Merqury), k-mer completeness 95.1 %, and 99.3 % of vertebrate BUSCO genes are complete. Two phased haplotype assemblies (scaffold N50 87.8 and 91.6 Mb; QV 69.1 and 68.5; 99.2 % combined k-mer completeness) and the 18.1-kb mitochondrial genome were assembled from the same data. Repeats mask 48.6 % of the genome (LINEs 11.5 %, LTR retrotransposons 10.0 %, DNA transposons 7.6 %, SINEs 2.6 %, unclassified families 15.4 %); 24,875 protein-coding genes were predicted from RNA-seq and OrthoDB protein evidence (97.6 % complete vertebrate BUSCOs), 89.0 % of them functionally annotated. Conclusions. This haplotype-resolved reference, with its curation evidence and scripts, provides the first chromosome-level genomic resource for Manouria and a foundation for conservation genomics and for studies of the dietary specialisation of this fungivorous tortoise.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2025.03.10.642296"
+    ],
+    "date": "2026-11-10",
+    "authors": "Wang, J.; Li, Q.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2025.03.10.642296v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "fungi",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "assemblies",
+          "assembly",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8278,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.03.11.711016",
+    "doi": "10.64898/2026.03.11.711016",
+    "title": "DNA-MGC+: A versatile codec for reliable and resource-efficient data storage on synthetic DNA",
+    "abstract": "The biochemical processes underlying DNA data storage, including synthesis, amplification, and sequencing, are inherently noisy, leading to insertion, deletion, and substitution errors as well as sequence dropouts that challenge reliable data retrieval. Here we introduce DNA-MGC+, a DNA storage codec designed for reliable and resource-efficient retrieval under diverse operating conditions. We evaluate DNA-MGC+ across various in silico and in vitro settings. In comparison with selected representative codecs, the results show that DNA-MGC+ consistently improves key performance metrics under explicit reliability constraints, including required sequencing depth, read cost, decoding time, storage density, and error-correction capability. In silico experiments show that DNA-MGC+ supports reliable decoding at error rates up to 24% for a 15-KB file, while separate scalability experiments demonstrate reliable decoding of files up to 200 MB at a 5% error rate. In vitro experiments involving a 24-KB file and electrochemical synthesis show that different DNA-MGC+ configurations achieve minimum sequencing depths below 3x and read costs below 3.5 nts/bit under both Illumina and Nanopore sequencing.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.03.11.711016"
+    ],
+    "date": "2026-11-10",
+    "authors": "Khabbaz, R.; Mateos, J.; Antonini, M.; Kas Hanna, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.03.11.711016v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "resource"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8279,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.02.12.705514",
+    "doi": "10.64898/2026.02.12.705514",
+    "title": "Skiver: Reference-free quality control of metagenomic sequencing datasets using (k,v)-mer sketches",
+    "abstract": "Quality control is essential in numerous Bioinformatics pipelines, yet existing approaches often depend on inefficient mapping to reference genomes or potentially uncalibrated quality scores. We present skiver, a reference-free, alignment-free quality control tool that uses (k, v)-mer sketches. By deriving consensus from sketched (k, v)-mers, skiver estimates survival and hazard rates that capture the positional distribution of errors. Across simulated and real datasets from multiple sequencing platforms, skiver accurately estimates overall error rates, error-type proportions, and quality-score calibration. An iterative outlier-filtering strategy enables robust performance on complex datasets with multiple strains, alleles, and repetitive regions.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.02.12.705514"
+    ],
+    "date": "2026-11-10",
+    "authors": "Gu, Z.; Sharma, P.; Wong, L.; Nagarajan, N.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.02.12.705514v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "quality control",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8280,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.07.05.736662",
+    "doi": "10.64898/2026.07.05.736662",
+    "title": "RICO enables integrated analysis of ribosomal DNA copy number and methylation from nanopore long-read sequencing",
+    "abstract": "Ribosomal RNA (rRNA) provides the structural and catalytic core of ribosomes and is encoded by ribosomal RNA genes (rDNA) arranged in tandem repeat arrays. rDNA copy number (CN) is highly dynamic, representing a clinically relevant form of structural variation, but its accurate quantification has been challenging due to its highly repetitive and GC-rich nature. Here, we present RICO (RIbosomal dna Integrated COpy number and methylation analysis), a novel computational pipeline for integrated estimation of rDNA CN and methylation using Oxford Nanopore long-read sequencing. RICO leverages long sequencing reads that span entire rDNA repeats, mapped to an rDNA-augmented reference genome, and normalizes coverage using a single-copy gene panel. We demonstrate that RICO provides accurate rDNA CN estimates in simulated datasets and reproducible measurements across human samples, with strong agreement to short-read sequencing and PCR-based methods. Furthermore, RICO reproduces a ~40% reduction in rDNA CN in Atrx-knockout mouse embryonic stem cells, consistent with established effects of ATRX loss on rDNA CN. RICO also captures an increased total and active rDNA CN in malignant cells from a MYC-driven B-cell lymphoma mouse model, in agreement with prior studies. Applying RICO to independent human cohorts, we uncover that individuals with higher total rDNA CN consistently exhibit higher fractions of highly methylated rDNA copies, suggesting a dosage compensation mechanism that potentially maintains a similar number of active rDNA copies across individuals. Together, RICO enables integrated analysis of rDNA CN and methylation state, providing a scalable framework for investigating rDNA regulation across population and disease studies. RICO is available at https://github.com/comprna/RICO.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.07.05.736662"
+    ],
+    "date": "2026-11-10",
+    "authors": "Yuen, Z. W. S.; Leeder, N.; Udumanne, T.; Garvie, A.; Wong, L.; Weiss, E.; van Loon, L.; Ganley, A.; Hannan, R.; Eyras, E.; Hein, N.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.07.05.736662v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "pipeline",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8281,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2025.12.01.691641",
+    "doi": "10.64898/2025.12.01.691641",
+    "title": "Sequestration-based Protein Neural Networks Tolerate the Effects of Shared Translational Resources",
+    "abstract": "Biochemical neural networks offer a promising framework for implementing advanced computation in living cells, yet how competition for shared cellular resources shapes their behavior remains poorly characterized. In this work, we develop a resource-aware mathematical framework to analyze how competition for ribosomes affects protein neural networks implemented via molecular sequestration in bacterial systems. Focusing on classification tasks, we show that when all mRNA species share identical ribosome-binding affinities, competition induces a uniform rescaling of the network's effective weights, reducing the output magnitude while preserving the geometry of the decision boundary. When these affinities differ, competition introduces curvature in the decision boundary, transforming a linear classifier into a nonlinear one through resource coupling. This curvature is constrained to a well-defined region of the input space whose extent is determined by the degree of variability in the binding affinities, making the effect both predictable and, potentially, exploitable for design. Next, we numerically extend our analysis from a single perceptron to multi-layer architectures with two hidden-layer nodes and show that, for both closed and non-convex decision boundaries, resource competition preserves the boundary geometry in the homogeneous-affinity case, while in the heterogeneous case, curvature distortions from hidden-layer nodes propagate and compose at the output within a bounded uncertainty region. Finally, we incorporate growth-mediated feedback into the framework and show that the structural form of the activation function and decision boundary is preserved. Overall, our results provide a quantitative basis for understanding how translational resource competition shapes the behavior of protein-level molecular classifiers.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2025.12.01.691641"
+    ],
+    "date": "2026-11-10",
+    "authors": "He, E.; Britto Bisso, F.; Cuba Samaniego, C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2025.12.01.691641v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "framework",
+        "protein",
+        "resource"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "protein",
+          "resource"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8282,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2024.12.10.627792",
+    "doi": "10.1101/2024.12.10.627792",
+    "title": "Use of Antibody Structural Information in Disease Prediction Models Reveals Antigen Specific B Cell Receptor Sequences in Bulk Repertoire Data",
+    "abstract": "Convergent antibodies are highly similar antibodies elicited in multiple individuals in response to the same antigen. Convergent antibodies provide insight into shared immunological responses and show great promise as diagnostic biomarkers. They have typically been identified using methods that consider the amino acid sequence of the third complementarity-determining region (CDR3) of immunoglobulin heavy chain (IgH). In this study, we extend this definition of convergent antibodies to use structural information about the three IgH CDR regions (CDR1-3) and antibody isotype. We measure the performance of both definitions of convergence by their ability to predict disease status from bulk IgH sequencing data for two different disease cohorts: HIV infection and food allergen sensitization. We show that using predicted structural information outperforms prior approaches for the prediction of food sensitization status and performs on par for HIV infection status. Additionally, the use of structural information and antibody isotype enables better model interpretation and more immunological insights. The structurally convergent antibody groups driving HIV prediction accuracy are from known HIV-binding antibodies expressing the appropriate isotype. Thus, the incorporation of structural information can enable the identification of antigen specific antibody groups from bulk IgH sequencing data.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2024.12.10.627792"
+    ],
+    "date": "2026-11-10",
+    "authors": "Nwogu, O.; Gill, K. K.; Moore, C.; Kroner, J. W.; Chang, W.-C.; Burkle, J.; Stevens, M. L.; Baatyrbek kyzy, A.; Miraldi, E. R.; Biagini, J. M.; Devonshire, A. L.; Kottyan, L.; Schwartz, J. T.; Assa'ad, A. H.; Martin, L. J.; Andorf, S.; Hershey, G. K. K.; Roskin, K. M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2024.12.10.627792v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "prediction",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "prediction",
+          "sequence"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8283,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.09.10.750580",
+    "doi": "10.64898/2026.09.10.750580",
+    "title": "Genome-wide interrogation of genetic requirements for root colonization by CRISPRi-seq in Bacillus subtilis",
+    "abstract": "Bacillus subtilis is a known plant growth promoting rhizobacterium. Yet, the genetic basis for effective B. subtilis root colonization remains unclear. Here, we applied genome-wide CRISPR interference sequencing (CRISPRi-seq) to systematically identify bacterial genes required for early Arabidopsis thaliana root colonization by the undomesticated B. subtilis strain NCIB3610. Complementary bacterial RNA-seq experiments in the same conditions further revealed a distinct transcriptional state of root-associated cells. Together, we identified 249 B. subtilis genes impacting root colonization. We reveal a critical, biofilm-independent, role of cell envelope remodeling during early root association, specifically wall teichoic acid synthesis and D-alanylation. Moreover, we observed a metabolic shift toward TCA-cycle-driven aerobic growth and utilization of fructose, induction of secondary metabolite biosynthesis, as well as active repression of sporulation, competence and prophage programs. Our work establishes CRISPRi-seq as a powerful tool for dissecting bacterial-plant interactions relevant to sustainable agriculture.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.09.10.750580"
+    ],
+    "date": "2026-11-10",
+    "authors": "Minhas, V.; Abidi, W.; Camara-Almiron, J.; Tsai, H.-H. M.; Tendon, V. D.; Synefiaridou, D.; Veening, J.-W.; Geldner, N.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.10.750580v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Bacillus",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8284,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.07.07.736726",
+    "doi": "10.64898/2026.07.07.736726",
+    "title": "One Health genomic epidemiology reveals cryptic transmission and surveillance gaps in a decade-long urban rabies epidemic in Arequipa, Peru",
+    "abstract": "Persistent local foci remain a major barrier to eliminating dog-mediated rabies, yet the processes sustaining transmission at micro-scales, particularly within complex urban systems, remain poorly understood. We apply an integrated One Health genomic epidemiology framework to reconstruct a decade-long rabies virus (RABV) epidemic in Arequipa, Peru. Combining 133 newly generated whole genomes with existing data, we assembled the most comprehensive canine RABV dataset in Latin America and used whole-genome-informed phylogenetic, phylodynamic and landscape analyses to trace the epidemic from its first detection in 2015. Transmission was dominated by a single lineage, estimated to have been introduced around 2012, which circulated for approximately three years before detection. We estimate that only 1-2% of infections are routinely detected, revealing extensive cryptic transmission and highlighting the limitations of case-based metrics for verifying disease freedom. Although additional regional and transboundary introductions were identified, only one resulted in sustained transmission. Within Arequipa city, transmission was highly structured, concentrated in densely populated and socioeconomically deprived areas, and shaped by urban connectivity. Roads and dry water channels facilitated spread, while rivers acted as partial barriers. Our findings demonstrate that rabies persistence reflects interacting processes across spatial scales, from regional introductions to highly structured urban transmission. They highlight the importance of genomic-informed, spatially targeted surveillance and control strategies to identify and address persistent transmission foci and accelerate progress towards elimination.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.07.07.736726"
+    ],
+    "date": "2026-11-10",
+    "authors": "Brunker, K.; Davila-Barclay, A.; Diaz, E. W.; Kasaragod, S.; Durrant, R.; Hampson, K.; Zegarra, E.; Monroy, Y.; Castillo-Neyra, R. C.-N.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.07.07.736726v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus"
+      ],
+      "context": {
+        "marine": [
+          "river"
+        ],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 8285,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
   }
 ]
