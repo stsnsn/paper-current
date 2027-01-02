@@ -457476,5 +457476,295 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "DNA-MGC+: 合成DNAにおける信頼性が高くリソース効率に優れたデータ保存を実現する汎用コーデック",
     "abstract_ja": "合成、増幅、シーケンシングを含むDNAデータ保存の基盤となる生化学的プロセスには本質的にノイズが伴い、挿入、欠失、置換エラーや配列の脱落が生じるため、信頼性の高いデータ検索が困難となる。本研究では、多様な動作条件下で信頼性が高くリソース効率に優れた検索を実現するために設計されたDNAストレージコーデック「DNA-MGC+」を提案する。我々は、さまざまなin silicoおよびin vitroの設定においてDNA-MGC+を評価した。選定した代表的なコーデックとの比較の結果、DNA-MGC+は、要求されるシーケンシング深度、リードコスト、デコーディング時間、保存密度、および誤り訂正能力といった明示的な信頼性制約の下で、主要な性能指標を一貫して向上させることが示された。in silico実験では、DNA-MGC+が15 KBのファイルに対して最大24%のエラー率で信頼性の高いデコーディングをサポートすることが示され、別途実施したスケーラビリティ実験では、最大200 MBのファイルに対して5%のエラー率で信頼性の高いデコーディングが可能であることが実証された。24 KBのファイルと電気化学的合成を用いたin vitro実験では、IlluminaおよびNanoporeシーケンシングの双方において、異なるDNA-MGC+構成により最小シーケンシング深度が3倍未満、リードコストが3.5 nts/bit未満を達成することが示された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.02.12.705514",
+    "doi": "10.64898/2026.02.12.705514",
+    "title": "Skiver: Reference-free quality control of metagenomic sequencing datasets using (k,v)-mer sketches",
+    "abstract": "Quality control is essential in numerous Bioinformatics pipelines, yet existing approaches often depend on inefficient mapping to reference genomes or potentially uncalibrated quality scores. We present skiver, a reference-free, alignment-free quality control tool that uses (k, v)-mer sketches. By deriving consensus from sketched (k, v)-mers, skiver estimates survival and hazard rates that capture the positional distribution of errors. Across simulated and real datasets from multiple sequencing platforms, skiver accurately estimates overall error rates, error-type proportions, and quality-score calibration. An iterative outlier-filtering strategy enables robust performance on complex datasets with multiple strains, alleles, and repetitive regions.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.02.12.705514"
+    ],
+    "date": "2026-11-10",
+    "authors": "Gu, Z.; Sharma, P.; Wong, L.; Nagarajan, N.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.02.12.705514v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "metagenom",
+        "metagenomic",
+        "quality control",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "metagenom",
+          "metagenomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8280,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "604a5587b9be885ffaf8504cf18bec4193430d377f99ee04fdfa0de231fe8934",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:15:00.192256+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c330b44c0167515bd9b358605ed7dfeb256df651282b2db15ac7bc56308001af",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:15:00.192256+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Skiver: (k,v)-merスケッチを用いたメタゲノムシーケンシングデータセットのリファレンスフリー品質管理",
+    "abstract_ja": "多くのバイオインフォマティクス・パイプラインにおいて品質管理は不可欠であるが、既存の手法は、リファレンスゲノムへの非効率なマッピングや、較正されていない可能性のある品質スコアに依存することが多い。本研究では、(k, v)-merスケッチを用いる、リファレンスフリーかつアライメントフリーの品質管理ツール「skiver」を提案する。スケッチされた(k, v)-merからコンセンサスを導出することで、skiverはエラーの位置分布を捉えた生存率およびハザード率を推定する。複数のシーケンシングプラットフォームのシミュレーションデータおよび実データセットにおいて、skiverは全体的なエラー率、エラータイプの割合、および品質スコアの較正を正確に推定する。反復的な外れ値フィルタリング戦略により、複数の株、アレル、および反復領域を含む複雑なデータセットにおいても堅牢な性能を実現する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.07.05.736662",
+    "doi": "10.64898/2026.07.05.736662",
+    "title": "RICO enables integrated analysis of ribosomal DNA copy number and methylation from nanopore long-read sequencing",
+    "abstract": "Ribosomal RNA (rRNA) provides the structural and catalytic core of ribosomes and is encoded by ribosomal RNA genes (rDNA) arranged in tandem repeat arrays. rDNA copy number (CN) is highly dynamic, representing a clinically relevant form of structural variation, but its accurate quantification has been challenging due to its highly repetitive and GC-rich nature. Here, we present RICO (RIbosomal dna Integrated COpy number and methylation analysis), a novel computational pipeline for integrated estimation of rDNA CN and methylation using Oxford Nanopore long-read sequencing. RICO leverages long sequencing reads that span entire rDNA repeats, mapped to an rDNA-augmented reference genome, and normalizes coverage using a single-copy gene panel. We demonstrate that RICO provides accurate rDNA CN estimates in simulated datasets and reproducible measurements across human samples, with strong agreement to short-read sequencing and PCR-based methods. Furthermore, RICO reproduces a ~40% reduction in rDNA CN in Atrx-knockout mouse embryonic stem cells, consistent with established effects of ATRX loss on rDNA CN. RICO also captures an increased total and active rDNA CN in malignant cells from a MYC-driven B-cell lymphoma mouse model, in agreement with prior studies. Applying RICO to independent human cohorts, we uncover that individuals with higher total rDNA CN consistently exhibit higher fractions of highly methylated rDNA copies, suggesting a dosage compensation mechanism that potentially maintains a similar number of active rDNA copies across individuals. Together, RICO enables integrated analysis of rDNA CN and methylation state, providing a scalable framework for investigating rDNA regulation across population and disease studies. RICO is available at https://github.com/comprna/RICO.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.07.05.736662"
+    ],
+    "date": "2026-11-10",
+    "authors": "Yuen, Z. W. S.; Leeder, N.; Udumanne, T.; Garvie, A.; Wong, L.; Weiss, E.; van Loon, L.; Ganley, A.; Hannan, R.; Eyras, E.; Hein, N.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.07.05.736662v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "pipeline",
+        "sequencing"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8281,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "dfdef36a0040c9d1054181c8e643fa45b6441bbd344e65fbefab4d30ff3ec1c4",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:15:00.192256+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9c695fadf2caecba4dfd11803650264622f216c2b36841f315b5a96dc24cb7df",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:15:00.192256+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "RICOは、ナノポア長鎖シーケンシングによるリボソームDNAコピー数とメチル化の統合解析を可能にする。",
+    "abstract_ja": "リボソームRNA（rRNA）は、リボソームの構造的・触媒的コアを構成しており、タンデムリピート配列に配置されたリボソームRNA遺伝子（rDNA）によってコードされている。rDNAコピー数（CN）は極めて動的であり、臨床的に意義のある構造変異の一形態であるが、その高度に反復的かつGCリッチな性質ゆえに、正確な定量化は困難であった。本研究では、Oxford Nanoporeロングリードシーケンシングを用いてrDNA CNおよびメチル化を統合的に推定する新規計算パイプライン、RICO（RIbosomal dna Integrated COpy number and methylation analysis）を提案する。RICOは、rDNA拡張リファレンスゲノムにマッピングされたrDNAリピート全体にわたるロングシーケンシングリードを活用し、シングルコピー遺伝子パネルを用いてカバレッジを正規化する。我々は、シミュレーションデータセットにおいてRICOが正確なrDNA CN推定値を提供し、ヒトサンプル間で再現性のある測定が可能であること、ならびにショートリードシーケンシングやPCRベースの手法と強い一致を示すことを実証した。さらに、RICOはAtrxノックアウトマウス胚性幹細胞においてrDNA CNの約40%の減少を再現し、これはATRXの喪失がrDNA CNに及ぼす既知の影響と一致している。また、RICOはMYC駆動性B細胞リンパ腫マウスモデルの悪性細胞において、総rDNA CNおよび活性rDNA CNの増加を捉えており、これは先行研究と一致している。独立したヒトコホートにRICOを適用した結果、総rDNA CNが高い個体では、高度にメチル化されたrDNAコピーの割合が一貫して高いことが明らかになり、個体間で活性rDNAコピー数を同程度に維持する可能性のある用量補償機構が示唆された。総じて、RICOはrDNA CNとメチル化状態の統合解析を可能にし、集団研究および疾患研究におけるrDNA調節を調査するためのスケーラブルなフレームワークを提供する。RICOは https://github.com/comprna/RICO で利用可能である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2025.12.01.691641",
+    "doi": "10.64898/2025.12.01.691641",
+    "title": "Sequestration-based Protein Neural Networks Tolerate the Effects of Shared Translational Resources",
+    "abstract": "Biochemical neural networks offer a promising framework for implementing advanced computation in living cells, yet how competition for shared cellular resources shapes their behavior remains poorly characterized. In this work, we develop a resource-aware mathematical framework to analyze how competition for ribosomes affects protein neural networks implemented via molecular sequestration in bacterial systems. Focusing on classification tasks, we show that when all mRNA species share identical ribosome-binding affinities, competition induces a uniform rescaling of the network's effective weights, reducing the output magnitude while preserving the geometry of the decision boundary. When these affinities differ, competition introduces curvature in the decision boundary, transforming a linear classifier into a nonlinear one through resource coupling. This curvature is constrained to a well-defined region of the input space whose extent is determined by the degree of variability in the binding affinities, making the effect both predictable and, potentially, exploitable for design. Next, we numerically extend our analysis from a single perceptron to multi-layer architectures with two hidden-layer nodes and show that, for both closed and non-convex decision boundaries, resource competition preserves the boundary geometry in the homogeneous-affinity case, while in the heterogeneous case, curvature distortions from hidden-layer nodes propagate and compose at the output within a bounded uncertainty region. Finally, we incorporate growth-mediated feedback into the framework and show that the structural form of the activation function and decision boundary is preserved. Overall, our results provide a quantitative basis for understanding how translational resource competition shapes the behavior of protein-level molecular classifiers.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2025.12.01.691641"
+    ],
+    "date": "2026-11-10",
+    "authors": "He, E.; Britto Bisso, F.; Cuba Samaniego, C.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2025.12.01.691641v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "framework",
+        "protein",
+        "resource"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "protein",
+          "resource"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8282,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "b9e0af7e81ba72dd3b38d3383a513d3ca60cc219cecc735f35e21f76b54c0fc4",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:15:00.192256+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d0decaeb0781a0a57e63b07e789b18ced2336df7f0390b0ebb2a5f1bf12210f3",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:15:00.192256+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "隔離型タンパク質ニューラルネットワークは共有翻訳リソースの影響を許容する",
+    "abstract_ja": "生化学的ニューラルネットワークは、生細胞内で高度な計算を実現するための有望な枠組みを提供するが、共有細胞資源をめぐる競合がその挙動をどのように形作るかについては、依然として十分に解明されていない。本研究では、細菌系において分子隔離を介して実装されたタンパク質ニューラルネットワークに対し、リボソームをめぐる競合がどのような影響を及ぼすかを解析するための、資源認識型の数学的枠組みを構築する。分類タスクに焦点を当て、すべてのmRNA種が同一のリボソーム結合親和性を共有する場合、競合によってネットワークの実効重みが一様に再スケーリングされ、決定境界の幾何学的形状を維持したまま出力の大きさが減少することを示す。これらの親和性が異なる場合、競合は決定境界に曲率を導入し、資源結合を通じて線形分類器を非線形分類器へと変容させる。この曲率は、結合親和性の変動度合いによって決定される入力空間の明確に定義された領域に限定されており、その影響は予測可能であるとともに、設計上の活用が可能である可能性がある。次に、本解析を単一パーセプトロンから、2つの隠れ層ノードを持つ多層アーキテクチャへと数値的に拡張し、閉形式および非凸型の決定境界の双方において、資源競合が均一な親和性の場合には境界幾何学を維持する一方、不均一な場合には隠れ層ノードによる曲率の歪みが有界な不確実性領域内で出力において伝播・合成されることを示す。最後に、成長媒介フィードバックを本枠組みに組み込み、活性化関数および決定境界の構造的形態が維持されることを示す。総じて、本研究の結果は、翻訳的な資源競合がタンパク質レベルの分子分類器の挙動をどのように形作るかを理解するための定量的な根拠を提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2024.12.10.627792",
+    "doi": "10.1101/2024.12.10.627792",
+    "title": "Use of Antibody Structural Information in Disease Prediction Models Reveals Antigen Specific B Cell Receptor Sequences in Bulk Repertoire Data",
+    "abstract": "Convergent antibodies are highly similar antibodies elicited in multiple individuals in response to the same antigen. Convergent antibodies provide insight into shared immunological responses and show great promise as diagnostic biomarkers. They have typically been identified using methods that consider the amino acid sequence of the third complementarity-determining region (CDR3) of immunoglobulin heavy chain (IgH). In this study, we extend this definition of convergent antibodies to use structural information about the three IgH CDR regions (CDR1-3) and antibody isotype. We measure the performance of both definitions of convergence by their ability to predict disease status from bulk IgH sequencing data for two different disease cohorts: HIV infection and food allergen sensitization. We show that using predicted structural information outperforms prior approaches for the prediction of food sensitization status and performs on par for HIV infection status. Additionally, the use of structural information and antibody isotype enables better model interpretation and more immunological insights. The structurally convergent antibody groups driving HIV prediction accuracy are from known HIV-binding antibodies expressing the appropriate isotype. Thus, the incorporation of structural information can enable the identification of antigen specific antibody groups from bulk IgH sequencing data.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2024.12.10.627792"
+    ],
+    "date": "2026-11-10",
+    "authors": "Nwogu, O.; Gill, K. K.; Moore, C.; Kroner, J. W.; Chang, W.-C.; Burkle, J.; Stevens, M. L.; Baatyrbek kyzy, A.; Miraldi, E. R.; Biagini, J. M.; Devonshire, A. L.; Kottyan, L.; Schwartz, J. T.; Assa'ad, A. H.; Martin, L. J.; Andorf, S.; Hershey, G. K. K.; Roskin, K. M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2024.12.10.627792v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "prediction",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "prediction",
+          "sequence"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8283,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "0db4776e0778bdaf288d159cea5b778c262030d74c9cfcecb4557a111ff4cd39",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:15:00.192256+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0eb1c418c988a4cae9320c02053b76897779455c936a8de48bc31d4c58b37b1a",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:15:00.192256+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "疾患予測モデルにおける抗体構造情報の活用により、バルクレパトアデータ中の抗原特異的B細胞受容体配列が明らかになる",
+    "abstract_ja": "収束抗体とは、同一の抗原に応答して複数の個体で誘導された、極めて類似した抗体のことである。収束抗体は、共通の免疫学的応答に関する知見を提供し、診断バイオマーカーとして大きな可能性を秘めている。通常、これらは免疫グロブリン重鎖（IgH）の第3相補性決定領域（CDR3）のアミノ酸配列を考慮した手法を用いて同定されてきた。本研究では、この収束抗体の定義を拡張し、3つのIgH CDR領域（CDR1-3）の構造情報および抗体アイソタイプを用いる。我々は、HIV感染と食物アレルゲン感作という2つの異なる疾患コホートのバルクIgHシーケンシングデータから、疾患状態を予測する能力を用いて、これら両方の収束の定義の性能を測定した。その結果、予測された構造情報を用いることで、食物感作状態の予測において従来の手法を上回る性能を示し、HIV感染状態の予測においても同等の性能を示すことが明らかになった。さらに、構造情報と抗体アイソタイプを用いることで、モデルの解釈がより容易になり、より深い免疫学的知見が得られる。HIV予測精度を向上させる構造的に収束した抗体群は、適切なアイソタイプを発現する既知のHIV結合抗体に由来する。したがって、構造情報を組み込むことで、バルクIgHシーケンシングデータから抗原特異的な抗体群を同定することが可能となる。"
   }
 ]
