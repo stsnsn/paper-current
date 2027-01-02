@@ -456407,5 +456407,215 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "分子拡散と結合速度論は、凝縮体様の核クラスター形成を説明するのに十分である。",
     "abstract_ja": "多くの主要な転写調節因子は、反応物を集積させることで転写を促進すると考えられている細胞核内のクラスターを形成する。これらのクラスターは、高い局所密度、球状形態、融合、および迅速な分子交換速度論といった、生体分子凝縮体に合致する創発的な生物物理学的特性を示す。これらの特性が凝縮特有の特徴であるのか、あるいはより単純な機構から生じ得るのかは明らかではない。本研究では、ゲノム、分子拡散、および結合速度論のデータによってパラメータ化された計算フレームワークであるSPARK（Simulation of Protein Accumulation from Reaction Kinetics）を開発し、光学顕微鏡下で観察されるクロマチン結合タンパク質の空間分布をシミュレートした。これらのシミュレーションは、高次タンパク質間相互作用や相分離を考慮することなく、Brd4、Nanog、Sox2、およびBicoidクラスターについて報告されている主要な特徴を再現した。我々は、凝縮体の一般的に用いられるシグネチャーが、むしろ分子スケールの結合および拡散速度論から直接的に生じることを示す。核内濃度およびエンハンサー結合部位の組成を系統的に変化させることで、分子速度論の異なる組み合わせが、転写因子の類似した空間分布をもたらし得ることを示した。これらの解析により、イメージングに基づくタンパク質クラスターの特徴では、その形成の根底にある物理的機構を一意に定義できないことが明らかになった。したがって、転写因子の占有を駆動するのに凝縮は不要であり、クラスター形成を説明するのにクロマチン外でのタンパク質間相互作用も不要であると結論付ける。我々の結果は、むしろクラスター形成以外の機構が、標的探索の加速と頑健な占有にとって十分であることを示唆している。したがって、SPARKは、核内タンパク質クラスター形成の実験的観察結果を説明するためにどのような分子機構が必要かを特定するための定量的なヌルモデルを提供する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.08.757494",
+    "doi": "10.64898/2026.10.08.757494",
+    "title": "Scalable methylome-transcriptome profiling resolves clonal organization in human hematopoiesis",
+    "abstract": "Understanding human tissue maintenance and remodeling requires linking clonal ancestry to molecular state, yet scalable joint measurement remains challenging. Here, we introduce Droplet-MT and an integrated computational workflow for joint transcriptome and methylome profiling at ~10,000 cells per library. Methylation epimutations enable mutation-independent clonal reconstruction from high-coverage methylomes, while reference-based label transfer assigns cells to established clones at ~0.2% CpG coverage, reducing sequencing cost. Clone-aggregated somatic variants provide genetic annotation without additional single-cell genotyping. Across ~21,000 paired profiles from healthy blood and longitudinal acute myeloid leukemia, we resolved small and expanded clones with heterogeneous lineage output. In leukemia, the framework distinguished changes in malignant clonal abundance, state remodeling within persistent clones, and recovery of healthy polyclonal hematopoiesis. Malignant monocytes remained transcriptionally and epigenetically distinct from healthy and recovery-associated cells despite treatment-associated remodeling. Droplet-MT enables scalable analysis of human tissues by linking clonal organization with molecular state and retrospective genetic annotation.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.08.757494"
+    ],
+    "date": "2026-11-05",
+    "authors": "Shao, J.; Chen, M.; Liu, Y.; Sun, J.; Zhang, G.; Yan, Z.-Y.; Lin, H.; Ren, M.; Pei, S.; Peng, J.; Gong, Y.; Wang, S.-W.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.08.757494v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "transcriptome",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8240,
+    "collected_at": "2027-01-02T06:06:38.993727+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "a09ac789d44b503f10f695762be2da27ace31e6b436e32ae12399895812c533c",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T06:45:06.056144+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6029108e34454b84b7fe7d81d87478515070cccf08841070e722a2e477fd7959",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T06:45:06.056144+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "スケーラブルなメチローム・トランスクリプトームプロファイリングにより、ヒト造血におけるクローン性の組織化が解明される",
+    "abstract_ja": "ヒト組織の維持およびリモデリングを理解するには、クローン系統を分子状態に関連付ける必要があるが、スケーラブルな統合測定は依然として困難な課題である。本研究では、1ライブラリあたり約10,000細胞を対象とした、トランスクリプトームおよびメチロームの統合プロファイリングのためのDroplet-MTおよび統合計算ワークフローを提案する。メチル化エピミューテーションにより、高カバレッジのメチロームから変異に依存しないクローン再構築が可能となり、参照ベースのラベル転送により、約0.2%のCpGカバレッジで細胞を確立されたクローンに割り当てることができ、シーケンシングコストを削減できる。クローン集約された体細胞変異は、追加のシングルセルジェノタイピングを必要とせずに遺伝的アノテーションを提供する。健常血液および縦断的急性骨髄性白血病から得られた約21,000組のペアプロファイルにおいて、不均一な系統出力を伴う小型および拡張クローンを同定した。白血病においては、本フレームワークにより、悪性クローンの存在量の変化、持続性クローン内での状態リモデリング、および健常な多クローン性造血の回復を区別することができた。悪性単球は、治療に伴うリモデリングにもかかわらず、健常細胞および回復関連細胞とは転写的およびエピジェネティックに区別されたままであった。Droplet-MTは、クローン組織化を分子状態および遡及的な遺伝的アノテーションに関連付けることで、ヒト組織のスケーラブルな解析を可能にする。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2024.12.03.626696",
+    "doi": "10.1101/2024.12.03.626696",
+    "title": "mRNArchitect: sequence design of mRNA medicines",
+    "abstract": "Sequence design is a critical first step in the development of mRNA medicines. The primary sequence can be optimised to improve translation, stability and immunogenicity. Here, we present mRNArchitect, a software toolkit for the design and optimisation of primary mRNA sequences according to codon usage, secondary structure and manufacturability. mRNArchitect supports multiple optimisation strategies tailored for short or long expression profiles, and different clinical applications, including vaccines, cell and gene therapies. mRNArchitect is complemented by a catalogue of validated RNA elements, including UTRs, microRNA binding sites, and regulatory elements, that provide programmable, cell-type-specific control of mRNA expression. We experimentally validate mRNArchitect designs, demonstrating improvements in expression, stability, and immunogenicity, across multiple cell types and tissues compared to current design methods. mRNArchitect is provided as an experimentally validated, software package for the design and optimisation of mRNA medicines, available at: https://basefacility.org.au/software/.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "5",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2024.12.03.626696"
+    ],
+    "date": "2026-11-05",
+    "authors": "Gunter, H. M.; Balicki, A.; Budzinska, M. A.; Waterhouse, J.; Leonard, T. E.; Peng, Y.; Kulkarni, A.; Zardbani, M.; Sidharta, M. P.; Morrison, J.; Dietmair, B.; Ghodasara, A.; Lakshman Das, S.; Cheetham, S. W.; Chaudhary, N.; Mercer, T. R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2024.12.03.626696v5",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "sequence",
+        "software",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "sequence",
+          "software",
+          "tool"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8241,
+    "collected_at": "2027-01-02T06:06:38.993727+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "20a86ef34c42e4a80b2dcfff1882a5dc12f145a814577cd552190a607874da72",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T06:45:06.056144+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "482e4e78640f70fbf32d7d769f9c684496245b65c5a12d9cbea07b950bfd59ea",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T06:45:06.056144+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "mRNArchitect: mRNA医薬品の配列設計",
+    "abstract_ja": "配列設計は、mRNA医薬品開発における極めて重要な第一歩である。一次配列を最適化することで、翻訳効率、安定性、および免疫原性を向上させることができる。本稿では、コドン利用、二次構造、および製造効率に基づいて一次mRNA配列を設計・最適化するためのソフトウェアツールキット「mRNArchitect」を提案する。mRNArchitectは、短鎖または長鎖の発現プロファイル、およびワクチン、細胞・遺伝子治療を含むさまざまな臨床応用に対応した複数の最適化戦略をサポートしている。mRNArchitectは、UTR、microRNA結合部位、調節エレメントなど、mRNA発現をプログラム可能かつ細胞種特異的に制御できる検証済みRNAエレメントのカタログによって補完されている。我々はmRNArchitectによる設計を実験的に検証し、現行の設計手法と比較して、複数の細胞種および組織において発現効率、安定性、および免疫原性の向上を実証した。mRNArchitectは、mRNA医薬品の設計・最適化のための実験的に検証されたソフトウェアパッケージとして提供されており、https://basefacility.org.au/software/ から入手可能である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.04.30.721698",
+    "doi": "10.64898/2026.04.30.721698",
+    "title": "A unified photosensitizer platform for in situ DNA, RNA, and protein directed proximity labeling",
+    "abstract": "The spatial organization of proteins, RNA, and DNA is essential for cellular function, and disruption of this organization is common in human disease. Here, we describe a unified photocatalytic proximity labeling platform that captures the local neighborhoods of cellular components in fixed samples with high spatiotemporal resolution without genetic engineering. Coupled with standard immunofluorescence and in situ hybridization, our platform faithfully captures the proximal composition of subnuclear compartments, telomeres, and pericentromeres and resolves the functional localization of E3 ligases RNF20/40 at nuclear speckles. Extension to alphavirus-infected cells identifies viral replication and host antiviral response factors, redistribution of RNF20, and near complete loss of NPM1-defined nucleoli. Our platform enables the comprehensive mapping of the DNA-, RNA-, and protein-defined subcellular neighborhood composition in health and disease.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.04.30.721698"
+    ],
+    "date": "2026-11-02",
+    "authors": "Biletch, E. B.; Herlihy, C. P.; Li, L.; Kim, E.; Krebs, M.; Kelly, C. J.; Longhi, N. J.; Weissenfels, O.; Goldberg, H.; Brandt, K.; Grimm, J. B.; Lavis, L. D.; Huttlin, E. L.; Li, M. M. H.; Schweppe, D. K.; Backus, K. M.; Beliveau, B. J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.04.30.721698v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8212,
+    "collected_at": "2027-01-02T06:06:38.993727+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "07ac87c6755f7c19efa1cca6eacae2d157830591c231ef304f41a0eea9c74d45",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T06:45:06.056144+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "b594768f4f79575088456ba9d0e72bfa18c821d6c0bd8f08f9dcfe3fe320b901",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T06:45:06.056144+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "in situ DNA、RNA、およびタンパク質の指向性近接標識のための統合型光感受性標識プラットフォーム",
+    "abstract_ja": "タンパク質、RNA、およびDNAの空間的構成は細胞機能に不可欠であり、この構成の乱れはヒトの疾患において一般的である。本報では、遺伝子工学を用いることなく、固定試料中の細胞構成要素の局所的な近傍領域を高い時空間分解能で捕捉する、統一的な光触媒近接標識プラットフォームについて述べる。標準的な免疫蛍光法およびin situハイブリダイゼーション法と組み合わせることで、本プラットフォームは亜核区画、テロメア、および近中心体の近接組成を忠実に捕捉し、核斑におけるE3リガーゼRNF20/40の機能的局在を明らかにする。アルファウイルス感染細胞への拡張により、ウイルス複製と宿主の抗ウイルス応答因子、RNF20の再分布、およびNPM1によって定義される核小体のほぼ完全な消失が同定される。本プラットフォームにより、健常状態および疾患状態における、DNA、RNA、およびタンパク質によって定義される細胞内近傍領域の組成の包括的なマッピングが可能となる。"
   }
 ]
