@@ -198,15 +198,74 @@ window.PAPER_DATA = {
             "preprint": false
           }
         ]
+      },
+      {
+        "at": "2027-01-02T15:47:28.473245+09:00",
+        "papers": [
+          {
+            "id": "10.64898/2026.05.06.723362",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.05.22.727257",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.07.29.741631",
+            "preprint": true
+          },
+          {
+            "id": "10.1101/2024.12.03.626696",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.09.21.753234",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.12.22.776029",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.10.08.757494",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.02.04.703680",
+            "preprint": true
+          },
+          {
+            "id": "10.64898/2026.04.30.721698",
+            "preprint": true
+          },
+          {
+            "id": "10.1371/journal.pone.0358957",
+            "preprint": false
+          },
+          {
+            "id": "10.64898/2026.06.04.730171",
+            "preprint": true
+          }
+        ]
       }
     ],
     "date": "2026-12-28",
     "publication_mode": "daily",
-    "updated_at": "2027-01-02T09:09:48.269696+09:00",
-    "daily_updated_at": "2027-01-02T09:09:48.269696+09:00",
+    "updated_at": "2027-01-02T15:47:28.473245+09:00",
+    "daily_updated_at": "2027-01-02T15:47:28.473245+09:00",
     "week_ends_at": "2027-01-04T00:00:00+09:00",
     "added_ids": [
-      "10.1038/s41598-026-76314-1"
+      "10.64898/2026.05.06.723362",
+      "10.64898/2026.05.22.727257",
+      "10.64898/2026.07.29.741631",
+      "10.1101/2024.12.03.626696",
+      "10.64898/2026.09.21.753234",
+      "10.64898/2026.12.22.776029",
+      "10.64898/2026.10.08.757494",
+      "10.64898/2026.02.04.703680",
+      "10.64898/2026.04.30.721698",
+      "10.1371/journal.pone.0358957",
+      "10.64898/2026.06.04.730171"
     ],
     "added_date": "2027-01-02"
   },
@@ -12663,6 +12722,881 @@ window.PAPER_DATA = {
         "Physiology and molecular biology of plants : an international journal of functional plant biology",
         "Limnology and Oceanography",
         "Immunological reviews"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "bioRxiv",
+          "query": "details/biorxiv/2026-10-20/2026-11-10",
+          "scope": "candidate"
+        }
+      ],
+      "id": "10.64898/2026.05.06.723362",
+      "doi": "10.64898/2026.05.06.723362",
+      "title": "A fine-tuned genomic language model captures nucleotide-level information overlooked by missense variant impact predictors",
+      "abstract": "Established missense variant impact predictors primarily capture protein-level consequences, yet missense-annotated variants can also act through nucleotide sequence context. We developed GLM-Missense by systematically optimizing the fine-tuning of a genomic language model for missense variant impact prediction. GLM-Missense contributed the most complementary information to seven established predictors on held-out ClinVar variants and independent RAD51D saturation genome editing data. The complementary signal partly reflects splicing disruption, including disrupted exonic splicing regulatory elements largely missed by SpliceAI, and possibly codon-level effects on mRNA stability. These findings suggest fine-tuned genomic language models capture nucleotide-level information overlooked by current missense variant impact predictors.",
+      "journal": "bioRxiv",
+      "preprint": true,
+      "version": "3",
+      "published_doi": "",
+      "related_dois": [
+        "10.64898/2026.05.06.723362"
+      ],
+      "date": "2026-11-06",
+      "authors": "Su, Y.; Lin, Y.-J.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.05.06.723362v3",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "genomic",
+          "nucleotide",
+          "prediction",
+          "predictor"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genome",
+            "genomic"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 8250,
+      "collected_at": "2027-01-02T06:06:38.993727+00:00",
+      "collected_date": "2027-01-02",
+      "sources": [
+        "bioRxiv"
+      ],
+      "first_seen": "2027-01-02",
+      "translation": {
+        "title": {
+          "hash": "d7bad126544989fa32d7f01372bf43a115bdc463ea6c82652bc3dda8e46a89de",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-02T06:42:17.036883+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "e8ffe26b2f994542e9a9e0f38e06891675daee8ccbae4e392dd8b383c01fae4e",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-02T06:42:17.036883+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "ファインチューニングを施したゲノム言語モデルは、ミスセンス変異影響予測器で見落とされていたヌクレオチドレベルの情報を捉える。",
+      "abstract_ja": "既存のミスセンス変異影響予測モデルは主にタンパク質レベルの影響を捉えているが、ミスセンスアノテーション済み変異はヌクレオチド配列のコンテキストを介しても作用し得る。我々は、ミスセンス変異影響予測のためのゲノム言語モデルのファインチューニングを系統的に最適化することで、GLM-Missenseを開発した。GLM-Missenseは、ホールドアウトされたClinVar変異および独立したRAD51D飽和ゲノム編集データにおいて、既存の7つの予測モデルに対して最も補完的な情報を提供した。この補完的なシグナルは、SpliceAIが概ね見落としているエクソンスプライシング調節エレメントの破綻を含むスプライシングの破綻や、おそらくはmRNA安定性に対するコドンレベルの影響を部分的に反映している。これらの知見は、ファインチューニングされたゲノム言語モデルが、現行のミスセンス変異影響予測モデルで見落とされているヌクレオチドレベルの情報を捉えていることを示唆している。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Journal of labelled compounds & radiopharmaceuticals",
+        "Plant science : an international journal of experimental plant biology",
+        "Journal of the American Veterinary Medical Association",
+        "International journal of pediatric otorhinolaryngology"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "bioRxiv",
+          "query": "details/biorxiv/2026-10-20/2026-11-10",
+          "scope": "candidate"
+        }
+      ],
+      "id": "10.64898/2026.05.22.727257",
+      "doi": "10.64898/2026.05.22.727257",
+      "title": "Molecular Characterization of T-Lineage Acute Lymphoblastic Leukemia by an Optimal-Transport Based Multi-Omics Integration Framework",
+      "abstract": "T-lineage acute lymphoblastic leukemia (T-ALL) is an aggressive pediatric malignancy characterized by complex heterogeneity across multiple molecular layers. Accurate subtyping is essential for understanding disease mechanisms, risk stratification, and guiding targeted therapeutic strategies. However, current diagnostic approaches are labor-intensive and time-consuming, and existing computational methods are limited by reliance on single-modality data or simple integration strategies. Effective integration of heterogeneous multi-omics data remains a major computational challenge. We present OTTER (Optimal Transport-based Transcriptomics and gEnomics Representation), a novel multi-modal deep learning framework that jointly models transcriptomic and genomic data for T-ALL molecular characterization. OTTER encodes each omics modality through a modality-specific encoder and aligns the resulting latent representations using Gromov-Wasserstein optimal transport (GW-OT), which preserves the internal geometric structure of each modality without requiring a shared feature space. Benchmarking tests on the Children's Oncology Group (COG) AALL0434 cohort with >1,300 patients across 17 T-ALL subtypes suggested that OTTER significantly outperformed state-of-the-art approaches for T-ALL molecular characterization. In addition, OTTER could identify interpretable subtype-defining and omics-specific features for T-ALL. Furthermore, we have demonstrated the generalizability of OTTER by evaluating on multiple external independent clinical cohorts. In summary, OTTER provides a principled, biologically interpretable, and computationally effective framework for multi-omics driven T-ALL molecular characterization and broader cancer applications.",
+      "journal": "bioRxiv",
+      "preprint": true,
+      "version": "2",
+      "published_doi": "",
+      "related_dois": [
+        "10.64898/2026.05.22.727257"
+      ],
+      "date": "2026-11-07",
+      "authors": "Li, L.; Wang, J.; Wan, S.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.05.22.727257v2",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "framework",
+          "genomic",
+          "transcriptomic"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genomic",
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 8262,
+      "collected_at": "2027-01-02T06:06:38.993727+00:00",
+      "collected_date": "2027-01-02",
+      "sources": [
+        "bioRxiv"
+      ],
+      "first_seen": "2027-01-02",
+      "translation": {
+        "title": {
+          "hash": "73e9b1386aeba545039eee5c5be41f7ebad31db8007bf889e9ac4970bb7ec266",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-02T06:39:08.802861+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "c43ce1244e7b90d4aaf75ecacc76d809ea765780fd7132b3240be399c5103382",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-02T06:39:08.802861+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "最適輸送に基づくマルチオミクス統合フレームワークによるT細胞系急性リンパ性白血病の分子特性解析",
+      "abstract_ja": "T細胞系急性リンパ性白血病（T-ALL）は、複数の分子層にわたる複雑な不均一性を特徴とする悪性度の高い小児がんである。疾患メカニズムの解明、リスク層別化、および標的治療戦略の策定には、正確なサブタイピングが不可欠である。しかし、現在の診断手法は多大な労力と時間を要する上、既存の計算手法は単一モダリティデータや単純な統合戦略に依存しているという制約がある。不均一なマルチオミクスデータの効果的な統合は、依然として計算上の大きな課題である。本研究では、T-ALLの分子特性解析に向けてトランスクリプトームデータとゲノムデータを共同でモデル化する、新規のマルチモーダル深層学習フレームワーク「OTTER（Optimal Transport-based Transcriptomics and gEnomics Representation）」を提案する。OTTERは、各オミクスモダリティをモダリティ固有のエンコーダで符号化し、得られた潜在表現をGromov-Wasserstein最適輸送（GW-OT）を用いてアライメントする。この手法は、共通の特徴空間を必要とせず、各モダリティの内部的な幾何学的構造を保持する。17種類のT-ALLサブタイプにわたる1,300例以上の患者を含むChildren's Oncology Group（COG）のAALL0434コホートを用いたベンチマークテストの結果、OTTERはT-ALLの分子特性解析において最先端の手法を有意に上回る性能を示した。さらに、OTTERはT-ALLにおいて、解釈可能でサブタイプを定義するオミクス固有の特徴を同定することができた。加えて、複数の外部独立臨床コホートで評価を行うことで、OTTERの汎化性能を実証した。要約すると、OTTERは、マルチオミクス駆動型のT-ALL分子特性解析およびより広範ながんへの応用に向けた、原理に基づいた生物学的に解釈可能かつ計算効率の高いフレームワークを提供するものである。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Brain : a journal of neurology",
+        "JMIR serious games",
+        "British journal of pharmacology",
+        "The plant pathology journal"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "bioRxiv",
+          "query": "details/biorxiv/2026-10-20/2026-11-10",
+          "scope": "candidate"
+        }
+      ],
+      "id": "10.64898/2026.07.29.741631",
+      "doi": "10.64898/2026.07.29.741631",
+      "title": "MAXWELL: Calibrating the probabilistic outputs of protein language models to the mutation-induced stability change landscape",
+      "abstract": "Designing mutations that enhance protein stability is a central goal in protein engineering. However, experimentally screening large numbers of candidate mutations is costly and time-consuming, creating a strong need for computational methods that can identify potentially stabilizing mutations. Among these approaches, protein language models are particularly promising because they learn context-dependent amino acid preferences from large-scale sequence and structure datasets. Nevertheless, most existing stability prediction methods use these models primarily as feature extractors and do not fully exploit the amino acid probability distributions they encode. Here, we introduce MAXWELL (Matrix-wise Landscape Learning), a novel post-training method that calibrates the probabilistic outputs learned by protein language models during pretraining to generate mutational landscapes that quantify the effects of individual amino acid substitutions on protein stability. When applied to ProteinMPNN, MAXWELL yields a state-of-the-art predictor of the effects of protein mutations on stability, outperforming ThermoMPNN and other representative methods on a curated benchmark of experimentally measured stability changes. We next applied MAXWELL to the design of ten single-point mutations in the DhaA dehalogenase, seven of which (70%) increased thermal stability. Among them, G171W showed the largest improvement, with a measured {Delta}T of 4.91 . These experimental results establish MAXWELL as a novel post-training strategy for protein language models and a practical framework for designing stabilizing mutations.",
+      "journal": "bioRxiv",
+      "preprint": true,
+      "version": "2",
+      "published_doi": "",
+      "related_dois": [
+        "10.64898/2026.07.29.741631"
+      ],
+      "date": "2026-11-06",
+      "authors": "Li, M.; Cheng, X.; Hong, M.; Jiang, F.; Hong, L.; Yu, Y.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.07.29.741631v2",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "amino acid",
+          "gene",
+          "method",
+          "protein"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "amino acid",
+            "gene",
+            "method",
+            "protein"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 8253,
+      "collected_at": "2027-01-02T06:06:38.993727+00:00",
+      "collected_date": "2027-01-02",
+      "sources": [
+        "bioRxiv"
+      ],
+      "first_seen": "2027-01-02",
+      "translation": {
+        "title": {
+          "hash": "689205f6e1c11c5bc46c2b98eeb13d7abcb509496400711ea345c0603fddbb7c",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-02T06:42:17.036883+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "f8de6ba25775fc7c63401a809de06f19a8395cfdaa4fc666a05672083751d2c3",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-02T06:42:17.036883+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "MAXWELL: タンパク質言語モデルの確率的出力を変異誘発性の安定性変化ランドスケープに較正する",
+      "abstract_ja": "タンパク質の安定性を高める変異の設計は、タンパク質工学における中心的な目標である。しかし、多数の候補変異を実験的にスクリーニングすることはコストと時間を要するため、安定化をもたらす可能性のある変異を同定できる計算手法が強く求められている。こうした手法の中でも、タンパク質言語モデルは、大規模な配列・構造データセットから文脈依存的なアミノ酸選好性を学習するため、特に有望である。それにもかかわらず、既存の安定性予測手法の多くは、これらのモデルを主に特徴量抽出器として利用しており、モデルが符号化するアミノ酸の確率分布を十分に活用できていない。本研究では、タンパク質言語モデルが事前学習中に学習した確率的出力を較正し、個々のアミノ酸置換がタンパク質安定性に及ぼす影響を定量化する変異ランドスケープを生成する、新規の事後学習手法MAXWELL（Matrix-wise Landscape Learning）を提案する。ProteinMPNNに適用したところ、MAXWELLはタンパク質変異が安定性に及ぼす影響の最先端の予測器となり、実験的に測定された安定性変化のキュレート済みベンチマークにおいて、ThermoMPNNやその他の代表的な手法を上回る性能を示した。次に、DhaA脱ハロゲン化酵素における10箇所の単一点変異の設計にMAXWELLを適用したところ、そのうち7箇所（70%）で熱安定性が向上した。中でもG171Wが最大の改善を示し、測定された{Delta}Tは4.91であった。これらの実験結果は、MAXWELLがタンパク質言語モデルのための新たな事後学習戦略であり、安定化変異を設計するための実用的なフレームワークであることを実証するものである。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Environmental research",
+        "Cell genomics",
+        "Japanese journal of infectious diseases",
+        "Journal of molecular neuroscience : MN"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "bioRxiv",
+          "query": "details/biorxiv/2026-10-20/2026-11-10",
+          "scope": "candidate"
+        }
+      ],
+      "id": "10.1101/2024.12.03.626696",
+      "doi": "10.1101/2024.12.03.626696",
+      "title": "mRNArchitect: sequence design of mRNA medicines",
+      "abstract": "Sequence design is a critical first step in the development of mRNA medicines. The primary sequence can be optimised to improve translation, stability and immunogenicity. Here, we present mRNArchitect, a software toolkit for the design and optimisation of primary mRNA sequences according to codon usage, secondary structure and manufacturability. mRNArchitect supports multiple optimisation strategies tailored for short or long expression profiles, and different clinical applications, including vaccines, cell and gene therapies. mRNArchitect is complemented by a catalogue of validated RNA elements, including UTRs, microRNA binding sites, and regulatory elements, that provide programmable, cell-type-specific control of mRNA expression. We experimentally validate mRNArchitect designs, demonstrating improvements in expression, stability, and immunogenicity, across multiple cell types and tissues compared to current design methods. mRNArchitect is provided as an experimentally validated, software package for the design and optimisation of mRNA medicines, available at: https://basefacility.org.au/software/.",
+      "journal": "bioRxiv",
+      "preprint": true,
+      "version": "5",
+      "published_doi": "",
+      "related_dois": [
+        "10.1101/2024.12.03.626696"
+      ],
+      "date": "2026-11-05",
+      "authors": "Gunter, H. M.; Balicki, A.; Budzinska, M. A.; Waterhouse, J.; Leonard, T. E.; Peng, Y.; Kulkarni, A.; Zardbani, M.; Sidharta, M. P.; Morrison, J.; Dietmair, B.; Ghodasara, A.; Lakshman Das, S.; Cheetham, S. W.; Chaudhary, N.; Mercer, T. R.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.1101/2024.12.03.626696v5",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "sequence",
+          "software",
+          "tool"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "sequence",
+            "software",
+            "tool"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 8241,
+      "collected_at": "2027-01-02T06:06:38.993727+00:00",
+      "collected_date": "2027-01-02",
+      "sources": [
+        "bioRxiv"
+      ],
+      "first_seen": "2027-01-02",
+      "translation": {
+        "title": {
+          "hash": "20a86ef34c42e4a80b2dcfff1882a5dc12f145a814577cd552190a607874da72",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-02T06:45:06.056144+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "482e4e78640f70fbf32d7d769f9c684496245b65c5a12d9cbea07b950bfd59ea",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-02T06:45:06.056144+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "mRNArchitect: mRNA医薬品の配列設計",
+      "abstract_ja": "配列設計は、mRNA医薬品開発における極めて重要な第一歩である。一次配列を最適化することで、翻訳効率、安定性、および免疫原性を向上させることができる。本稿では、コドン利用、二次構造、および製造効率に基づいて一次mRNA配列を設計・最適化するためのソフトウェアツールキット「mRNArchitect」を提案する。mRNArchitectは、短鎖または長鎖の発現プロファイル、およびワクチン、細胞・遺伝子治療を含むさまざまな臨床応用に対応した複数の最適化戦略をサポートしている。mRNArchitectは、UTR、microRNA結合部位、調節エレメントなど、mRNA発現をプログラム可能かつ細胞種特異的に制御できる検証済みRNAエレメントのカタログによって補完されている。我々はmRNArchitectによる設計を実験的に検証し、現行の設計手法と比較して、複数の細胞種および組織において発現効率、安定性、および免疫原性の向上を実証した。mRNArchitectは、mRNA医薬品の設計・最適化のための実験的に検証されたソフトウェアパッケージとして提供されており、https://basefacility.org.au/software/ から入手可能である。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Plant cell reports",
+        "Bioprocess and biosystems engineering",
+        "IEEE transactions on medical imaging",
+        "Phytotherapy research : PTR"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "bioRxiv",
+          "query": "details/biorxiv/2026-10-20/2026-11-10",
+          "scope": "candidate"
+        }
+      ],
+      "id": "10.64898/2026.09.21.753234",
+      "doi": "10.64898/2026.09.21.753234",
+      "title": "Recording proteome dynamics in the late-stage embryo at hour-timescale, spatial, and single-cell resolution with MEMBRYO",
+      "abstract": "Cell fate during development is directed by new gene expression states that replace prior ones. When and where a protein is first translated, and how long it will remain in the cell, dictate the timing and extent of a gene's phenotypic effect. Accessing protein synthesis and turnover information in the rapidly developing embryo remains a major challenge. Here we present MEMBRYO: a method for continuous stable isotope labeling (SILAC) of newly synthesized proteins throughout the live embryo at the hour-timescales of developmental phenotypes. We extend embryo culture into the late stages of organogenesis, thereby accessing the proteome of neurogenesis in the forebrain ex utero. Variations in protein synthesis and turnover activity lead to expression patterns that diverge from the corresponding transcripts, impacting molecular pathways and key milestones of cortical neuron differentiation. The high labeling depth enabled both spatial and single-cell SILAC proteomics analysis of cortical cells, revealing distinct layers of post-transcriptional gene expression regulation in progenitors and neurons. By continuous metabolic labeling in the live embryo, MEMBRYO tracks the past, present, and future of the developmental proteome.",
+      "journal": "bioRxiv",
+      "preprint": true,
+      "version": "3",
+      "published_doi": "",
+      "related_dois": [
+        "10.64898/2026.09.21.753234"
+      ],
+      "date": "2026-11-06",
+      "authors": "Couce-Iglesias, M.; Oliani, E.; Kerridge, R.; Mutschler, F.; Valdes, D. S.; Welter, A. S.; Lukaszewska-McGreal, B.; Meierhofer, D.; Imami, K.; Fornasiero, E. F.; Coscia, F.; Selbach, M.; Kraushar, M. L.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.21.753234v3",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "method",
+          "protein"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 8249,
+      "collected_at": "2027-01-02T06:06:38.993727+00:00",
+      "collected_date": "2027-01-02",
+      "sources": [
+        "bioRxiv"
+      ],
+      "first_seen": "2027-01-02",
+      "translation": {
+        "title": {
+          "hash": "7d55317414fea76888645c94e69ea1725d95f482385e740dfa464aaabcdbc761",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-02T06:42:17.036883+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "9d8f1ba01d21df2af172d9f558365d6cd2eb03decc6f73c3db8f5bba42b9dd0a",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-02T06:42:17.036883+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "MEMBRYOを用いた後期胚におけるプロテオーム動態の時間スケール、空間スケール、および単一細胞解像度での記録",
+      "abstract_ja": "発生過程における細胞運命は、先行する状態に取って代わる新たな遺伝子発現状態によって決定される。タンパク質がいつどこで最初に翻訳され、どの程度の期間細胞内に留まるかが、遺伝子の表現型への影響のタイミングと程度を左右する。急速に発達する胚においてタンパク質の合成およびターンオーバー情報にアクセスすることは、依然として大きな課題である。本研究では、発生表現型の時間スケールに沿って、生きた胚全体で新たに合成されたタンパク質を連続的かつ安定的に同位体標識（SILAC）する手法「MEMBRYO」を提案する。我々は胚培養を器官形成の後期段階まで拡張し、これにより前脳における神経発生のプロテオームにin vitroでアクセスした。タンパク質の合成およびターンオーバー活性の変動は、対応する転写産物とは異なる発現パターンをもたらし、分子経路や皮質ニューロン分化の重要な節目に影響を及ぼす。高い標識深度により、皮質細胞の空間的および単一細胞レベルのSILACプロテオミクス解析が可能となり、前駆細胞およびニューロンにおける転写後遺伝子発現調節の明確な階層構造が明らかになった。生きた胚における連続的な代謝標識により、MEMBRYOは発生プロテオームの過去、現在、そして未来を追跡する。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Molecular plant-microbe interactions : MPMI",
+        "Pharmaceutics",
+        "Ocular immunology and inflammation",
+        "Journal of global health"
+      ]
+    },
+    {
+      "id": "10.64898/2026.12.22.776029",
+      "title": "Brucella Nyx effectors target PML nuclear bodies, compromising host transcription during infection",
+      "abstract": "Brucella spp. are highly pathogenic bacteria that cause one of the most predominant zoonoses worldwide. We previously identified two effectors, NyxA and NyxB, that can target the host nucleus during infection. However, the mechanisms involved in nuclear targeting, their subnuclear location, and impact on nuclear functions remain unknown. Here we show that the Nyx effectors are actively imported into the nucleus via importins KPNA3 and KPNB1. When ectopically expressed, a significant proportion of nuclear Nyx puncta were found associated with PML nuclear bodies. Structured illumination microscopy revealed the presence of NyxB in the shell and core of PML nuclear bodies. Nyx association with PML nuclear bodies did not impact cell survival, a process tightly regulated by these subnuclear compartments. Instead, it resulted in a reduction of host transcription in a manner independent of the Sentrin-specific protease 3 (SENP3), a deSUMOylase previously identified as the Nyx cellular target. Furthermore, the absence of PML resulted in reduced intracellular multiplication of B. abortus. In summary, in this study we defined the nuclear targeting of the Brucella Nyx effectors, identified a role of these effectors in silencing host cells during infection and implicated for the first time PML nuclear bodies in Brucella pathogenesis.",
+      "journal": "",
+      "doi": "10.64898/2026.12.22.776029",
+      "date": "2027-01-01",
+      "authors": "Cancade-Veyre, L., Blanco, A., Hargadon, A. C., Salcedo, S. P.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776029v1?rss=1",
+      "abstract_source": "rss",
+      "preprint": true,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+          "query": "RSS feed",
+          "scope": "candidate"
+        }
+      ],
+      "collection_order": 8263,
+      "collected_at": "2027-01-02T06:17:22.481180+00:00",
+      "collected_date": "2027-01-02",
+      "sources": [
+        "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+      ],
+      "first_seen": "2027-01-02",
+      "related_dois": [
+        "10.64898/2026.12.22.776029"
+      ],
+      "translation": {
+        "title": {
+          "hash": "d95ec018d66f1e07718a50cd3834a3b5cf146a961019ddf3c074b8c10e855d8b",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-02T06:39:08.802861+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "2bc932c6bf8633baf66b021df928994d82152b6c09e175e6dee2f91f146b72bf",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-02T06:39:08.802861+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "ブルセラ・ニックスエフェクターはPML核体を標的とし、感染時に宿主の転写を阻害する。",
+      "abstract_ja": "Brucella属菌は、世界的に最も主要な人獣共通感染症の一つを引き起こす高病原性細菌である。我々は以前、感染時に宿主核を標的とし得る2つのエフェクター、NyxAおよびNyxBを同定した。しかし、核標的化に関わる機構、それらの亜核内局在、および核機能への影響については依然として不明である。本研究では、NyxエフェクターがインポートインKPNA3およびKPNB1を介して能動的に核内へ取り込まれることを示す。異所的に発現させたところ、核内のNyx点状構造の相当数がPML核小体に関連していることが認められた。構造化照明顕微鏡観察により、PML核小体の殻およびコアにNyxBが存在することが明らかになった。PML核小体へのNyxの結合は、これら亜核区画によって厳密に制御されている細胞生存過程に影響を与えなかった。むしろ、それは、以前にNyxの細胞標的として同定された脱スמוயולאזであるSentrin特異的プロテアーゼ3（SENP3）とは独立した様式で、宿主の転写を減少させた。さらに、PMLの不在により、B. abortusの細胞内増殖が抑制された。要約すると、本研究では、Brucella Nyxエフェクターの核標的化を定義し、感染時に宿主細胞をサイレンシングさせるこれらのエフェクターの役割を同定するとともに、Brucellaの病原性にPML核小体が関与することを初めて明らかにした。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Public health weekly report",
+        "American heart journal plus : cardiology research and practice",
+        "Medical sciences (Basel, Switzerland)",
+        "Peritoneal dialysis international : journal of the International Society for Peritoneal Dialysis"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "bioRxiv",
+          "query": "details/biorxiv/2026-10-20/2026-11-10",
+          "scope": "candidate"
+        }
+      ],
+      "id": "10.64898/2026.10.08.757494",
+      "doi": "10.64898/2026.10.08.757494",
+      "title": "Scalable methylome-transcriptome profiling resolves clonal organization in human hematopoiesis",
+      "abstract": "Understanding human tissue maintenance and remodeling requires linking clonal ancestry to molecular state, yet scalable joint measurement remains challenging. Here, we introduce Droplet-MT and an integrated computational workflow for joint transcriptome and methylome profiling at ~10,000 cells per library. Methylation epimutations enable mutation-independent clonal reconstruction from high-coverage methylomes, while reference-based label transfer assigns cells to established clones at ~0.2% CpG coverage, reducing sequencing cost. Clone-aggregated somatic variants provide genetic annotation without additional single-cell genotyping. Across ~21,000 paired profiles from healthy blood and longitudinal acute myeloid leukemia, we resolved small and expanded clones with heterogeneous lineage output. In leukemia, the framework distinguished changes in malignant clonal abundance, state remodeling within persistent clones, and recovery of healthy polyclonal hematopoiesis. Malignant monocytes remained transcriptionally and epigenetically distinct from healthy and recovery-associated cells despite treatment-associated remodeling. Droplet-MT enables scalable analysis of human tissues by linking clonal organization with molecular state and retrospective genetic annotation.",
+      "journal": "bioRxiv",
+      "preprint": true,
+      "version": "2",
+      "published_doi": "",
+      "related_dois": [
+        "10.64898/2026.10.08.757494"
+      ],
+      "date": "2026-11-05",
+      "authors": "Shao, J.; Chen, M.; Liu, Y.; Sun, J.; Zhang, G.; Yan, Z.-Y.; Lin, H.; Ren, M.; Pei, S.; Peng, J.; Gong, Y.; Wang, S.-W.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.08.757494v2",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "transcriptome",
+          "workflow"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "annotation",
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 8240,
+      "collected_at": "2027-01-02T06:06:38.993727+00:00",
+      "collected_date": "2027-01-02",
+      "sources": [
+        "bioRxiv"
+      ],
+      "first_seen": "2027-01-02",
+      "translation": {
+        "title": {
+          "hash": "a09ac789d44b503f10f695762be2da27ace31e6b436e32ae12399895812c533c",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-02T06:45:06.056144+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "6029108e34454b84b7fe7d81d87478515070cccf08841070e722a2e477fd7959",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-02T06:45:06.056144+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "スケーラブルなメチローム・トランスクリプトームプロファイリングにより、ヒト造血におけるクローン性の組織化が解明される",
+      "abstract_ja": "ヒト組織の維持およびリモデリングを理解するには、クローン系統を分子状態に関連付ける必要があるが、スケーラブルな統合測定は依然として困難な課題である。本研究では、1ライブラリあたり約10,000細胞を対象とした、トランスクリプトームおよびメチロームの統合プロファイリングのためのDroplet-MTおよび統合計算ワークフローを提案する。メチル化エピミューテーションにより、高カバレッジのメチロームから変異に依存しないクローン再構築が可能となり、参照ベースのラベル転送により、約0.2%のCpGカバレッジで細胞を確立されたクローンに割り当てることができ、シーケンシングコストを削減できる。クローン集約された体細胞変異は、追加のシングルセルジェノタイピングを必要とせずに遺伝的アノテーションを提供する。健常血液および縦断的急性骨髄性白血病から得られた約21,000組のペアプロファイルにおいて、不均一な系統出力を伴う小型および拡張クローンを同定した。白血病においては、本フレームワークにより、悪性クローンの存在量の変化、持続性クローン内での状態リモデリング、および健常な多クローン性造血の回復を区別することができた。悪性単球は、治療に伴うリモデリングにもかかわらず、健常細胞および回復関連細胞とは転写的およびエピジェネティックに区別されたままであった。Droplet-MTは、クローン組織化を分子状態および遡及的な遺伝的アノテーションに関連付けることで、ヒト組織のスケーラブルな解析を可能にする。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Journal of biomedical research",
+        "Se pu = Chinese journal of chromatography",
+        "European journal of clinical microbiology & infectious diseases : official publication of the European Society of Clinical Microbiology",
+        "Journal of pharmacokinetics and pharmacodynamics"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "bioRxiv",
+          "query": "details/biorxiv/2026-10-20/2026-11-10",
+          "scope": "candidate"
+        }
+      ],
+      "id": "10.64898/2026.02.04.703680",
+      "doi": "10.64898/2026.02.04.703680",
+      "title": "Hierarchical organization in sparse gene regulatory networks shapes structural coherence and emergent regulatory coordination",
+      "abstract": "How gene regulatory networks (GRNs) maintain global coordination despite extreme sparsity remains a central question in systems biology. Unsigned metrics quantify connectivity but cannot determine whether regulatory signals align or oppose. We introduce the coherence matrix, a topology-based framework integrating direct and indirect walks to score regulatory consistency for every gene pair in a signed, directed network. Unlike existing signed measures, its score remains bounded and does not grow with network size. Expanding small circuits into large synthetic networks shows that low-coherence circuits suffer fragmentation of coordinated gene teams under edge removal and require dense wiring to scale, incurring a scaling penalty. Six whole-organism GRNs form more teams than randomized networks and confine low-coherence, feedback-rich regulation to a compact, dense middle layer within a sparse, feed-forward hierarchy. Synthetic hierarchical networks confirm that this layered architecture preserves team coordination at low global density, mitigating the scaling penalty. Finally, tested against Escherichia coli expression modules, coherence predicted concordant and discordant co-regulation among directly linked genes more accurately than edge signs alone, while covering over three times as many gene pairs. By linking local regulatory logic to system-wide coordination, the coherence matrix provides a general, quantitative framework for analyzing any signed, directed network.",
+      "journal": "bioRxiv",
+      "preprint": true,
+      "version": "2",
+      "published_doi": "",
+      "related_dois": [
+        "10.64898/2026.02.04.703680"
+      ],
+      "date": "2026-11-07",
+      "authors": "Harlapur, P.; Jagadeesan, R.; Ribeiro, A. S.; Kadelka, C.; Jolly, M. K.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.02.04.703680v2",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "Escherichia",
+          "framework",
+          "gene"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "framework",
+            "gene"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 8258,
+      "collected_at": "2027-01-02T06:06:38.993727+00:00",
+      "collected_date": "2027-01-02",
+      "sources": [
+        "bioRxiv"
+      ],
+      "first_seen": "2027-01-02",
+      "translation": {
+        "title": {
+          "hash": "c5f0de2de16cca23f7ba004ce74f9a6dcc42c61dd28d96aae26503513a702c2d",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-02T06:39:08.802861+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "847c8964ff3f8b66fe064f760872a7042d3bb704d8329c21a2ef910fa8c305dd",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-02T06:39:08.802861+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "疎な遺伝子調節ネットワークにおける階層的構造が、構造的一貫性と創発的な調節協調を形作る。",
+      "abstract_ja": "遺伝子調節ネットワーク（GRN）が極めて疎な状態でありながらいかにして大域的な協調を維持しているのかは、システム生物学における中心的な問いであり続けている。符号なし指標は接続性を定量化できるが、調節シグナルが整合しているか、あるいは相反しているかを判定することはできない。本研究では、直接ウォークと間接ウォークを統合したトポロジーベースのフレームワークであるコヒーレンス行列を提案し、符号付き有向ネットワーク内のあらゆる遺伝子ペアについて調節の一貫性をスコア化する。既存の符号付き指標とは異なり、そのスコアは有界であり、ネットワークサイズに伴って増大することはない。小規模な回路を大規模な合成ネットワークへと拡張すると、低コヒーレンスな回路はエッジ除去時に協調した遺伝子チームの断片化が生じ、スケールアップには高密度な配線が必要となり、スケーリングペナルティが発生することが示される。6つの個体全体GRNは、ランダムなネットワークよりも多くのチームを形成し、低コヒーレンスでフィードバックに富んだ調節を、疎なフィードフォワード階層内のコンパクトで高密度な中間層に限定している。合成階層ネットワークにより、この階層構造が低大域密度においてもチームの協調を維持し、スケーリングペナルティを軽減することが確認された。最後に、大腸菌（Escherichia coli）の発現モジュールを用いて検証したところ、コヒーレンスはエッジ符号のみよりも直接的に連結された遺伝子間の一致および不一致の共調節をより正確に予測し、かつ3倍以上の遺伝子ペアをカバーした。局所的な調節ロジックをシステム全体の協調に結びつけることで、コヒーレンス行列は、あらゆる符号付き有向ネットワークを解析するための汎用的かつ定量的なフレームワークを提供する。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Acta crystallographica. Section D, Structural biology",
+        "Accounts of chemical research",
+        "American journal of botany",
+        "Plant & cell physiology"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "bioRxiv",
+          "query": "details/biorxiv/2026-10-20/2026-11-10",
+          "scope": "candidate"
+        }
+      ],
+      "id": "10.64898/2026.04.30.721698",
+      "doi": "10.64898/2026.04.30.721698",
+      "title": "A unified photosensitizer platform for in situ DNA, RNA, and protein directed proximity labeling",
+      "abstract": "The spatial organization of proteins, RNA, and DNA is essential for cellular function, and disruption of this organization is common in human disease. Here, we describe a unified photocatalytic proximity labeling platform that captures the local neighborhoods of cellular components in fixed samples with high spatiotemporal resolution without genetic engineering. Coupled with standard immunofluorescence and in situ hybridization, our platform faithfully captures the proximal composition of subnuclear compartments, telomeres, and pericentromeres and resolves the functional localization of E3 ligases RNF20/40 at nuclear speckles. Extension to alphavirus-infected cells identifies viral replication and host antiviral response factors, redistribution of RNF20, and near complete loss of NPM1-defined nucleoli. Our platform enables the comprehensive mapping of the DNA-, RNA-, and protein-defined subcellular neighborhood composition in health and disease.",
+      "journal": "bioRxiv",
+      "preprint": true,
+      "version": "2",
+      "published_doi": "",
+      "related_dois": [
+        "10.64898/2026.04.30.721698"
+      ],
+      "date": "2026-11-02",
+      "authors": "Biletch, E. B.; Herlihy, C. P.; Li, L.; Kim, E.; Krebs, M.; Kelly, C. J.; Longhi, N. J.; Weissenfels, O.; Goldberg, H.; Brandt, K.; Grimm, J. B.; Lavis, L. D.; Huttlin, E. L.; Li, M. M. H.; Schweppe, D. K.; Backus, K. M.; Beliveau, B. J.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.04.30.721698v2",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "microbial_evidence",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "viral"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "DNA"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 8212,
+      "collected_at": "2027-01-02T06:06:38.993727+00:00",
+      "collected_date": "2027-01-02",
+      "sources": [
+        "bioRxiv"
+      ],
+      "first_seen": "2027-01-02",
+      "translation": {
+        "title": {
+          "hash": "07ac87c6755f7c19efa1cca6eacae2d157830591c231ef304f41a0eea9c74d45",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-02T06:45:06.056144+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "b594768f4f79575088456ba9d0e72bfa18c821d6c0bd8f08f9dcfe3fe320b901",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-02T06:45:06.056144+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "in situ DNA、RNA、およびタンパク質の指向性近接標識のための統合型光感受性標識プラットフォーム",
+      "abstract_ja": "タンパク質、RNA、およびDNAの空間的構成は細胞機能に不可欠であり、この構成の乱れはヒトの疾患において一般的である。本報では、遺伝子工学を用いることなく、固定試料中の細胞構成要素の局所的な近傍領域を高い時空間分解能で捕捉する、統一的な光触媒近接標識プラットフォームについて述べる。標準的な免疫蛍光法およびin situハイブリダイゼーション法と組み合わせることで、本プラットフォームは亜核区画、テロメア、および近中心体の近接組成を忠実に捕捉し、核斑におけるE3リガーゼRNF20/40の機能的局在を明らかにする。アルファウイルス感染細胞への拡張により、ウイルス複製と宿主の抗ウイルス応答因子、RNF20の再分布、およびNPM1によって定義される核小体のほぼ完全な消失が同定される。本プラットフォームにより、健常状態および疾患状態における、DNA、RNA、およびタンパク質によって定義される細胞内近傍領域の組成の包括的なマッピングが可能となる。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Medical oncology (Northwood, London, England)",
+        "Nicotine & tobacco research : official journal of the Society for Research on Nicotine and Tobacco",
+        "Biochemistry",
+        "The Journal of international medical research"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "Europe PMC journals 12",
+          "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+          "scope": "candidate"
+        }
+      ],
+      "publication_types": [
+        "research-article",
+        "journal article"
+      ],
+      "id": "10.1371/journal.pone.0358957",
+      "title": "A novel force scaling method for ground reaction force estimation from pressure insoles to enable long-term remote monitoring.",
+      "abstract": "BackgroundPressure-sensing insoles offer a portable way to quantify human movement biomechanics beyond the lab, enabling real-world monitoring. A common objective with these insoles is to estimate ground reaction forces (GRFs). However, force estimates from insoles typically exhibit a magnitude bias-underestimating or overestimating GRFs-that can vary across individuals and contexts. Conventional force scaling approaches can correct for this bias, but they rely on ground truth force plate data for calibration. This is often impractical for remote or longitudinal data collection, particularly for individuals with lower-limb injuries or disabilities.ObjectiveThe purpose of this study was to introduce and evaluate a new force scaling method for pressure insoles to enable more accurate estimation of vertical GRFs without laboratory calibration or access to ground truth force plate data, and which could be applied to individuals with lower-limb injuries or disabilities.MethodsThe new method combines epoch-based and physics-based approaches to perform periodic and dynamic force scaling based on a user's body weight, in a way that is well-suited for use in real-world patient monitoring, and which does not require an individual to weight-bear on a single limb. This force scaling method was evaluated across different participants and activities representative of daily living and rehabilitation exercises.ResultsCompared to nominal (unscaled) insole force estimates, the new scaling method reduced GRF errors by an average of 54-72%, achieving average errors on the order of 0.11-0.16 body weights. The new method worked reliably for different individuals, both limbs, and a variety of tasks and exercises.ConclusionsThis method provides a practical, generalizable, and effective approach for improving vertical GRF estimation from pressure insoles during remote, longitudinal monitoring without in-lab calibration or force plates. This could improve GRF assessment outside clinical or laboratory settings and enable clinicians, researchers, and users to more accurately monitor musculoskeletal loading and other biomechanical metrics during rehabilitation, recovery, and physical activities in real-world environments.",
+      "journal": "PLOS ONE",
+      "doi": "10.1371/journal.pone.0358957",
+      "date": "2026-10-26",
+      "authors": "Zelik KE, Rodzak KM, Owen MK, Noehren B.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://europepmc.org/article/MED/42932338",
+      "preprint": false,
+      "review": false,
+      "pmcid": "PMC13704854",
+      "pmid": "42932338",
+      "metadata_source_url": "",
+      "abstract_source": "Europe PMC",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "gene",
+          "method"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "gene",
+            "method"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 8182,
+      "collected_at": "2027-01-02T06:06:38.993727+00:00",
+      "collected_date": "2027-01-02",
+      "sources": [
+        "Europe PMC journals 12"
+      ],
+      "first_seen": "2027-01-02",
+      "related_dois": [
+        "10.1371/journal.pone.0358957"
+      ],
+      "translation": {
+        "title": {
+          "hash": "f1757d8dbd946aa7fbe39088cd183e61ba52c089aa85b10ae1e01feb5345344c",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-02T06:39:08.802861+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "63ac769acb37d6ee7e6b5cee18a01b8cfe77aa883fdff5e02502cd7546815502",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-02T06:39:08.802861+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "長期遠隔モニタリングを可能にする、圧力インソールからの地盤反力推定のための新たな力スケーリング手法",
+      "abstract_ja": "背景圧力センシングインソールは、研究室外でヒトの運動バイオメカニクスを定量化するための携帯可能な手段を提供し、実環境でのモニタリングを可能にする。これらのインソールにおける一般的な目的は、地面反力（GRF）を推定することである。しかし、インソールによる力推定値は通常、GRFを過小評価または過大評価するという大きさのバイアスを示し、これは個人や状況によって異なる場合がある。従来の力スケーリング手法はこのバイアスを補正できるが、校正にはグラウンドトゥルースのフォースプレートデータに依存している。これは、遠隔または縦断的なデータ収集、特に下肢に外傷や障害を有する個人においては実用的でないことが多い。目的本研究の目的は、研究室での校正やグラウンドトゥルースのフォースプレートデータへのアクセスを必要とせず、垂直方向のGRFをより正確に推定でき、かつ下肢に外傷や障害を有する個人にも適用可能な、圧力インソール向けの新しい力スケーリング手法を導入し、評価することであった。方法本新手法は、エポックベースのアプローチと物理ベースのアプローチを組み合わせ、ユーザーの体重に基づいて周期的および動的な力スケーリングを行う。これは実環境での患者モニタリングへの利用に適しており、かつ個人が単一の肢に荷重をかける必要のない手法である。この力スケーリング手法を、日常生活やリハビリテーション運動を代表するさまざまな参加者および活動において評価した。結果名目上の（スケーリングされていない）インソール力推定値と比較して、新しいスケーリング手法はGRF誤差を平均54～72%低減し、平均誤差は体重の0.11～0.16倍の範囲となった。本新手法は、異なる個人、両肢、および多様なタスクや運動において信頼性高く機能した。結論本手法は、研究室での校正やフォースプレートを必要とせず、遠隔での縦断的モニタリングにおける圧力インソールによる垂直方向GRF推定を改善するための、実用的で汎用性が高く効果的なアプローチを提供する。これにより、臨床または研究室以外の環境でのGRF評価が改善され、臨床医、研究者、およびユーザーが、実環境におけるリハビリテーション、回復、および身体活動中の筋骨格系負荷やその他のバイオメカニクス指標をより正確にモニタリングすることが可能になる。",
+      "answer_journal": "PLOS ONE",
+      "question_type": "published",
+      "options": [
+        "Translational andrology and urology",
+        "Addiction (Abingdon, England)",
+        "Journal of medical microbiology",
+        "PLOS ONE"
+      ]
+    },
+    {
+      "discovery": [
+        {
+          "source": "bioRxiv",
+          "query": "details/biorxiv/2026-10-20/2026-11-10",
+          "scope": "candidate"
+        }
+      ],
+      "id": "10.64898/2026.06.04.730171",
+      "doi": "10.64898/2026.06.04.730171",
+      "title": "Molecular diffusion and binding kinetics are sufficient to explain condensate-like nuclear clustering",
+      "abstract": "Many key transcriptional regulators form clusters in cell nuclei that are proposed to promote transcription by concentrating reactants. These clusters exhibit emergent biophysical properties consistent with biomolecular condensates such as high local densities, spherical morphologies, fusion, and rapid molecular exchange kinetics. Whether these properties are specific hallmarks of condensation or can arise from simpler mechanisms is unclear. Here we developed SPARK (Simulation of Protein Accumulation from Reaction Kinetics), a computational framework parameterized by genomic, and molecular diffusion and binding kinetics data, to simulate the spatial distributions of chromatin-binding proteins as they would appear under an optical microscope. These simulations recapitulate key reported features of Brd4, Nanog, Sox2, and Bicoid clusters, without including any higher-order protein-protein interactions or phase separation. We demonstrate that commonly used signatures of condensates instead emerge directly from molecular scale binding and diffusion kinetics. Through systematic variation of nuclear concentrations and enhancer binding-site composition, we show that distinct combinations of molecular kinetics can result in similar spatial distributions of transcription factors. These analyses establish that imaging-based features of protein clusters cannot uniquely define the underlying physical mechanism of their formation. We therefore conclude that condensation is not required to drive transcription factor occupancy and that protein-protein interactions off chromatin are not required to explain cluster formation. Our results instead imply that mechanisms other than clustering are sufficient for target-search acceleration and robust occupancy. SPARK thus provides a quantitative null model for identifying which molecular mechanisms are necessary to explain experimental observations of nuclear protein clustering.",
+      "journal": "bioRxiv",
+      "preprint": true,
+      "version": "2",
+      "published_doi": "",
+      "related_dois": [
+        "10.64898/2026.06.04.730171"
+      ],
+      "date": "2026-11-06",
+      "authors": "Kapoor, M.; Mir, M.",
+      "tags": [
+        "微生物ゲノミクス"
+      ],
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.06.04.730171v2",
+      "topic_filter": {
+        "accepted": true,
+        "reason": "bioinformatics_method_or_resource",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "chromatin",
+          "framework",
+          "genomic",
+          "protein",
+          "simulation"
+        ],
+        "context": {
+          "marine": [],
+          "genomics": [
+            "genom",
+            "genomic",
+            "transcript"
+          ],
+          "evolution": []
+        },
+        "tags": [
+          "微生物ゲノミクス"
+        ]
+      },
+      "collection_order": 8257,
+      "collected_at": "2027-01-02T06:06:38.993727+00:00",
+      "collected_date": "2027-01-02",
+      "sources": [
+        "bioRxiv"
+      ],
+      "first_seen": "2027-01-02",
+      "translation": {
+        "title": {
+          "hash": "680c47dafab87a8812682e14da6d6a87e186ef7f1ebb336bf57a50ce30af3fd6",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-02T06:42:17.036883+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "2869dc5e87027d408a9dd6516a49954dea87ee74edd78a867da0e962d041b492",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-02T06:42:17.036883+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "分子拡散と結合速度論は、凝縮体様の核クラスター形成を説明するのに十分である。",
+      "abstract_ja": "多くの主要な転写調節因子は、反応物を集積させることで転写を促進すると考えられている細胞核内のクラスターを形成する。これらのクラスターは、高い局所密度、球状形態、融合、および迅速な分子交換速度論といった、生体分子凝縮体に合致する創発的な生物物理学的特性を示す。これらの特性が凝縮特有の特徴であるのか、あるいはより単純な機構から生じ得るのかは明らかではない。本研究では、ゲノム、分子拡散、および結合速度論のデータによってパラメータ化された計算フレームワークであるSPARK（Simulation of Protein Accumulation from Reaction Kinetics）を開発し、光学顕微鏡下で観察されるクロマチン結合タンパク質の空間分布をシミュレートした。これらのシミュレーションは、高次タンパク質間相互作用や相分離を考慮することなく、Brd4、Nanog、Sox2、およびBicoidクラスターについて報告されている主要な特徴を再現した。我々は、凝縮体の一般的に用いられるシグネチャーが、むしろ分子スケールの結合および拡散速度論から直接的に生じることを示す。核内濃度およびエンハンサー結合部位の組成を系統的に変化させることで、分子速度論の異なる組み合わせが、転写因子の類似した空間分布をもたらし得ることを示した。これらの解析により、イメージングに基づくタンパク質クラスターの特徴では、その形成の根底にある物理的機構を一意に定義できないことが明らかになった。したがって、転写因子の占有を駆動するのに凝縮は不要であり、クラスター形成を説明するのにクロマチン外でのタンパク質間相互作用も不要であると結論付ける。我々の結果は、むしろクラスター形成以外の機構が、標的探索の加速と頑健な占有にとって十分であることを示唆している。したがって、SPARKは、核内タンパク質クラスター形成の実験的観察結果を説明するためにどのような分子機構が必要かを特定するための定量的なヌルモデルを提供する。",
+      "answer_journal": null,
+      "question_type": "forecast",
+      "options": [
+        "Journal of dental research",
+        "Special care in dentistry : official publication of the American Association of Hospital Dentists, the Academy of Dentistry for the Handicapped, and the American Society for Geriatric Dentistry",
+        "Hepatology forum",
+        "Nefrologia"
       ]
     }
   ],
