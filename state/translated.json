@@ -458067,5 +458067,313 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "淡水微生物叢が連続培養におけるウイルス不活化を規定する",
     "abstract_ja": "淡水環境において、細菌はヒトウイルスの除去および不活化を促進することが知られている。不活化速度は淡水生態系によって異なるが、この過程における群集の多様性と組成の影響については十分に解明されていない。本研究では、希釈至消滅法を用いて、3つの湖と3つの帯水層から64の個別の淡水群集を作製した。ケモスタット培養で淡水群集を確立した後、各群集にコクサッキーウイルスB5とヒトアデノウイルス2の2種類のウイルスを負荷した。両ウイルスともに、地下水由来の群集よりも湖由来の群集においてより迅速に不活化され、また両淡水タイプにおいて、アデノウイルスはコクサッキーウイルスよりも速く不活化された。群集レベルのパラメータ（例：細胞数、富度）は、ウイルス不活化の有意な予測因子ではなかった。代わりに、存在量差解析により、不活化に関連する細菌OTUが同定された。Acidovorax sp.は供給源を問わず関連しており、Brevundimonas sp.、Sphingopyxis sp.、およびHydrogenophaga sp.は供給源特異的な関連を示した。これらの知見を総合すると、ウイルス安定性の生態学的駆動要因に関する新たな知見が得られ、ウイルスの不活化は群集全体の多様性よりも、特定の微生物分類群とその環境的文脈に強く依存している可能性が示唆される。これらの関連性を特定することは、淡水環境におけるウイルス安定性を支配する要因の理解を深めるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2025.05.06.652435",
+    "doi": "10.1101/2025.05.06.652435",
+    "title": "Flagellotropic bacteriophage selects for evolutionary remodeling of cell motility and chemotaxis in Escherichia coli",
+    "abstract": "Bacteria can evolve resistance to bacteriophage attack via mutations that alter phage receptors on the cell surface. Flagellotropic phages bind to motility-enabling flagella, creating a potential evolutionary trade-off, since losing flagellar function can reduce fitness in many environments. Phage-resistance studies typically characterize this trade-off using population-mean phenotypes, but selection can act on, and reshape, the underlying single-cell distribution of a trait in ways that mean values alone do not capture. Here, we exploit the well-developed and experimentally tractable model system of Escherichia coli-phage {chi} (chi) to ask how evolved resistance to a flagellotropic phage reshapes single-cell motility phenotypes, not just their population averages. We experimentally evolved E. coli populations under selection by {chi}, on soft-agar swim plates which favor motility. Whole genome sequencing revealed early emergence of non-motile mutants with disrupted motility genes, followed by motile, {chi}-resistant mutants carrying flagellin mutations. Swim-plate assays and single-cell tracking revealed heterogeneous motility outcomes among resistant lineages: some recovered or exceeded ancestor-level motility while others swam slower than ancestors, demonstrating that trade-offs and trade-ups can both arise from selection by the same phage- an outcome rarely captured in a single phage-resistance study. Single-cell tracking further showed that resistant lineages evolved increased tumble bias and altered swimming speed distributions, revealing shifts in trait heterogeneity invisible to mean-based measures. At the ensemble level, resistant mutants also showed remodeled kinase-response output in the upstream chemotaxis signaling pathway, indicating that resistance reshapes motility behavior both through receptor-level and signaling-level adaptation. Together, these findings demonstrate that evolved phage-resistance reshapes the receptor-linked (motility) phenotype across multiple phenotypic scales: from single-cell behavioral distributions to signaling network output, producing diverse and previously undocumented evolutionary outcomes under combined selection pressures.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "4",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2025.05.06.652435"
+    ],
+    "date": "2026-11-09",
+    "authors": "Antani, J. D.; Theroux, A.; Avgidis, F.; Wood, J. A.; Scharf, B.; Emonet, T.; Turner, P. E.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2025.05.06.652435v4",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "bacteria",
+        "bacteriophage",
+        "phage",
+        "phages"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 8265,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "a61287e9f94c919387d4dab3b29351f86adfa1dca15bad3c33f88fbdab7b8555",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:20:56.297025+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "a4d8d816b734bf9b77ad1004918dd770021fab1e3fc89b5d3523290e2f326a42",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:20:56.297025+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "フラジェロトロピックバクテリオファージによる大腸菌の細胞運動能および走化性の進化的再編成の選択",
+    "abstract_ja": "細菌は、細胞表面のファージ受容体を変化させる変異を介して、バクテリオファージ攻撃に対する耐性を獲得し得る。鞭毛指向性ファージは運動能を付与する鞭毛に結合するため、鞭毛機能の喪失が多くの環境において適応度を低下させ得ることから、潜在的な進化的トレードオフが生じる。ファージ耐性研究では通常、集団平均の表現型を用いてこのトレードオフを特性評価するが、選択圧は、平均値だけでは捉えきれない形で、形質の根底にある単一細胞分布に作用し、それを再形成し得る。本研究では、十分に確立されており実験的に扱いやすいモデル系である大腸菌-ファージ{chi}（chi）を利用し、鞭毛指向性ファージに対する進化的耐性が、単なる集団平均ではなく、単一細胞の運動能表現型をどのように再形成するのかを解明する。我々は、運動能を促進するソフトアガロース遊泳プレートを用い、{chi}による選択下で大腸菌集団を実験的に進化させた。全ゲノムシーケンシングにより、運動能遺伝子が破壊された非運動性変異体の早期出現と、それに続くフラジェリン変異を持つ運動性かつ{chi}耐性の変異体の出現が明らかになった。遊泳プレートアッセイおよび単一細胞トラッキングにより、耐性系統間で運動能の結果に不均一性があることが示された。一部の系統は祖先レベルの運動能を回復または上回ったが、他の系統は祖先よりも遅く遊泳しており、同一のファージによる選択からトレードオフとトレードアップの両方が生じ得ることが示された。これは単一のファージ耐性研究では滅多に捉えられない結果である。単一細胞トラッキングではさらに、耐性系統がタンブルバイアスの増大と遊泳速度分布の変化を進化させたことが示され、平均値に基づく指標では見えない形質の不均一性のシフトが明らかになった。アンサンブルレベルでは、耐性変異体は上流の走化性シグナル伝達経路においてキナーゼ応答出力の再編成も示しており、耐性が受容体レベルとシグナル伝達レベルの両方の適応を通じて運動能挙動を再形成していることが示された。以上の知見を総合すると、進化的ファージ耐性は、単一細胞の行動分布からシグナル伝達ネットワークの出力に至るまで、複数の表現型スケールにわたって受容体関連（運動能）表現型を再形成し、複合的な選択圧の下で、多様かつこれまで報告されていなかった進化的結果をもたらすことが実証された。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.02.23.707394",
+    "doi": "10.64898/2026.02.23.707394",
+    "title": "Natural selection on synonymous genetic variation in the major histocompatibility complex",
+    "abstract": "Protein coding DNA sequences harbor synonymous nucleotide variation that does not change amino acid sequences but influences phenotypes via multiple effects on the pathway from gene to protein. Synonymous variation has recently been shown to coevolve between viruses and their natural hosts, but its potential role in host immune defenses has not been explored. Here, I present evidence of natural selection on synonymous variation in the major histocompatibility complex (MHC), a highly polymorphic multigene locus that plays a crucial role in pathogen recognition by the adaptive immune system of vertebrate species. Using data from a wild population of Great Reed Warblers, I show that codon usage in exon 3 of MHC class I (MHC-I) genes is under strong purifying selection in 57 out of 87 codon sites. Scanning the Great Reed Warbler genome for tRNA genes revealed that, for most amino acids, bias towards preferred codons was associated with abundances of tRNA isotypes, indicating that the purifying selection is likely driven by selection for increased translational efficiency. However, spikes of synonymous variation appeared in 30 of the 87 sites in the MHC-I exon 3, and in those sites, codon usage bias and correlations with tRNA abundances were reduced. About half of these sites fall in CpG contexts, where cytosine deamination elevates the mutation rate; the other half do not, leaving the driver of much of the variation unexplained. The distribution of the spikes of synonymous variation showed no consistent association with structural domains of the MHC-I protein, nor with sites under positive selection for amino acid change, which are considered important for antigen binding properties. Intriguingly, the amount of synonymous variation in genotypes showed a positive correlation with Darwinian fitness, indicating that important evolutionary forces are at play that neutralize purifying selection in the 30 sites. From an ultimate perspective, the release of purifying selection among certain sites in MHC genes may indicate an arms race with pathogens, and I propose that the spikes of synonymous variation reveal a footprint of natural selection to escape inhibitory molecular interactions targeting MHC mRNA. I advance this RNA-level arms race as a novel axis of host-pathogen coevolution and a hypothesis to be tested directly. The fitness association is specific to synonymous variation, independent of amino-acid differences and the number of MHC alleles in genotypes, implicating selection on the synonymous variation itself rather than linked protein-level diversity. These results expose a previously unrecognized layer of selection in a key immune gene family and highlight the potential functional importance of synonymous variation in host-pathogen coevolution with direct implications for understanding susceptibility to infectious diseases.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "4",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.02.23.707394"
+    ],
+    "date": "2026-11-09",
+    "authors": "Roved, J.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.02.23.707394v4",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution",
+          "genom",
+          "genome"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 8266,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "599f9f11da86178dda54cc89b266cdd7078c4b9bc5fbfffe31c81d2147668dde",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:20:56.297025+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "eeb4f7ddb82edbd5e1e1e6d07208eac4a90cf5715b016a637cf7bd412f640d7c",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:20:56.297025+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "主要組織適合性複合体における同義遺伝的変異の自然選択",
+    "abstract_ja": "タンパク質コードDNA配列には、アミノ酸配列を変化させないが、遺伝子からタンパク質に至る経路への複数の影響を介して表現型に影響を及ぼす同義ヌクレオチド変異が存在する。同義変異は、ウイルスとその自然宿主の間で共進化することが近年示されているが、宿主の免疫防御における潜在的な役割については検討されていない。本研究では、脊椎動物種の獲得免疫系による病原体認識において重要な役割を果たす、高度に多型的な多遺伝子座である主要組織適合性複合体（MHC）における同義変異への自然選択の証拠を提示する。オオヨシキリの野生個体群のデータを用い、MHCクラスI（MHC-I）遺伝子のエクソン3におけるコドン使用が、87箇所のコドン部位のうち57箇所で強い浄化選択を受けていることを示す。オオヨシキリのゲノムをスキャンしてtRNA遺伝子を解析した結果、ほとんどのアミノ酸において、好ましいコドンへの偏りがtRNAアイソタイプの存在量と関連していることが判明し、浄化選択が翻訳効率の向上を目的とした選択によって駆動されている可能性が高いことが示された。しかし、MHC-Iエクソン3の87箇所のうち30箇所で同義変異のスパイクが現れており、それらの部位ではコドン使用の偏りとtRNA存在量との相関が低下していた。これらの部位の約半分は、シトシン脱アミノ化によって変異率が上昇するCpGコンテキストに属しており、残りの半分は属していなかったため、変異の大部分の駆動要因は未解明のままである。同義変異のスパイクの分布は、MHC-Iタンパク質の構造ドメインや、抗原結合特性に重要とされるアミノ酸変化への正の選択を受けている部位との間に、一貫した関連性を示さなかった。興味深いことに、遺伝子型における同義変異の量は、ダーウィン的適応度と正の相関を示しており、30箇所において浄化選択を中和する重要な進化的力が働いていることが示唆された。究極的な視点から見れば、MHC遺伝子の特定の部位における浄化選択の解除は、病原体との軍拡競争を示唆している可能性があり、同義変異のスパイクは、MHC mRNAを標的とする抑制的な分子相互作用から逃れるための自然選択の痕跡を明らかにしていると私は提唱する。私はこのRNAレベルの軍拡競争を、宿主と病原体の共進化の新たな軸であり、直接的に検証されるべき仮説として提示する。この適応度の関連性は、アミノ酸の違いや遺伝子型におけるMHCアレル数とは無関係に、同義変異に特異的であり、関連するタンパク質レベルの多様性ではなく、同義変異自体に対する選択が関与していることを示唆している。これらの結果は、主要な免疫遺伝子ファミリーにおけるこれまで認識されていなかった選択の層を明らかにし、宿主と病原体の共進化における同義変異の潜在的な機能的重要性を浮き彫りにするとともに、感染症への感受性の理解に直接的な影響を及ぼすものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.06.29.735415",
+    "doi": "10.64898/2026.06.29.735415",
+    "title": "From junk to deleterious: Natural subtelomeric repeat amplifications impact fitness and cellular phenotypes in yeast",
+    "abstract": "Eukaryotic genomes exhibit astounding levels of complexity. Much of this complexity resides in repetitive DNA thought to evolve neutrally, meaning that its impact on fitness is so small that natural selection cannot act efficiently to favor or purge it. Yet, repetitive DNA greatly facilitates the generation of structural variants (SVs), which fuel evolution with both adaptive and deleterious variation. How SVs involving initially neutral repetitive DNA can bring new evolutionarily meaningful impacts is not well understood. This is in part because finding and interpreting molecular signatures of these transitions using comparative genomics over long evolutionary timescales is challenging. Here, we document one such transition over a microevolutionary timescale using budding yeast population genomics. We characterize multiple massive amplifications of the Y' element, a highly polymorphic and dispensable subtelomeric tandem repeat. We uncover extreme structural diversity in Y' tandem amplifications among near-isogenic strains, and show that these amplifications bring a significant fitness cost. We further link Y' amplifications with transcriptome rewiring, heightened DNA replication stress sensitivity and DNA damage response activation. Together, our results support a model by which massive subtelomeric tandem amplification pushed a repetitive DNA family outside of effective neutrality to become deleterious.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.06.29.735415"
+    ],
+    "date": "2026-11-09",
+    "authors": "Henault, M.; Fogg, V.; Heasley, L. R.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.06.29.735415v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "evolution",
+          "genom",
+          "genome",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": [
+          "evolution",
+          "evolutionary"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 8267,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "307a7b73cb5d2933ef6edd22c23572bf758acfafbe72a3f20d2226ac56fe7ffb",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:20:56.297025+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "008df319e2161f7c6c3927bb1a0982c11539422b87319ef0d6ecdc500c92add2",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:20:56.297025+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ジャンクから有害なものへ：酵母における天然のサブテロメア反復配列増幅が適応度および細胞表現型に及ぼす影響",
+    "abstract_ja": "真核生物のゲノムは、驚異的なレベルの複雑性を示す。この複雑性の多くは、中立的に進化したと考えられる反復DNAに起因しており、その適応度への影響は極めて小さいため、自然選択が効率的にそれを有利にしたり除去したりすることができない。それにもかかわらず、反復DNAは構造変異（SV）の生成を著しく促進し、適応的変異と有害変異の双方を通じて進化を加速させる。当初は中立的であった反復DNAに関わるSVが、いかにして進化的に意義のある新たな影響をもたらし得るのかについては、十分に解明されていない。これは、長い進化時間スケールにわたって比較ゲノミクスを用いてこうした遷移の分子シグネチャーを同定・解釈することが困難であることに一因がある。本研究では、出芽酵母の集団ゲノミクスを用いて、微小進化時間スケールにおけるそのような遷移の一つを報告する。我々は、高度に多型性を持ち、かつ必須ではないサブテロメアタンデムリピートであるY'エレメントの、複数回にわたる大規模な増幅を特性評価する。近同質株間におけるY'タンデム増幅の極めて高い構造的多様性を明らかにし、これらの増幅が著しい適応度の低下をもたらすことを示す。さらに、Y'増幅をトランスクリプトームのリワイアリング、DNA複製ストレス感受性の亢進、およびDNA損傷応答の活性化と関連付ける。以上の結果を総合すると、大規模なサブテロメアタンデム増幅が反復DNAファミリーを実効的な中立性の域外へと押しやり、有害な状態へと変化させたというモデルが支持される。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.01.30.702249",
+    "doi": "10.64898/2026.01.30.702249",
+    "title": "An atlas of human histological diversity",
+    "abstract": "Descriptions of tissues by histopathologists rest on verbal statements limited by quantitative inaccuracies and personal cognitive biases. Here we propose an unsupervised computational framework that transposes to histology the concepts and methods of RNA-seq gene expression analysis, setting histology on an unbiased quantitative ground. Leveraging this framework and the GTEx dataset, we built an atlas surveying the histological diversity of 40 organs from 946 non-diseased individuals and documenting 11,125,747 associations between 2,560 morphemes - the histological analogs of genes in our framework - and 9 layers of patho-clinical and multi-omic molecular data, providing a rich context to interpret histology. In contrast with the ideally healthy normal specimens depicted in histology textbooks, the atlas reveals the influence of age, sex, genetics and sub-clinical pathologies on tissue structures. For example, we report that female eccrine sweat glands are surrounded by more adipocytes than their male counterparts, and that distinct calcification-associated aorta morphemes are driven by either smoking or genetic polymorphisms. Cross-organ analyses also delineate the systemic histological impact of diabetes and other conditions and establish the power of blood gene expression to predict disease-related morphemes. The atlas is released as an interactive web resource aimed at researchers.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.01.30.702249"
+    ],
+    "date": "2026-11-09",
+    "authors": "Mantion, H.; Zhang, Z.; Serra, D.; Lebrun, L.; Tarabichi, M.; Detours, V.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.01.30.702249v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "RNA",
+        "framework",
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "RNA",
+          "framework",
+          "gene",
+          "method"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8270,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "f97c47e2e087bd1807029465b14596a7e422b0830750444f969d6e7fdb785607",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:20:56.297025+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "89264a519ce81f5f472af31257638944494185c542eb54355d631c3a4cb8305f",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:20:56.297025+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヒト組織学的多様性アトラス",
+    "abstract_ja": "組織病理学者による組織の記述は、定量的な不正確さや個人の認知バイアスに制約された言語的な記述に基づいている。本稿では、RNA-seqによる遺伝子発現解析の概念と手法を組織学へと転用し、組織学を偏りのない定量的な基盤の上に構築する、教師なし計算フレームワークを提案する。このフレームワークとGTExデータセットを活用し、非疾患者946名の40臓器にわたる組織学的多様性を調査したアトラスを構築した。本アトラスでは、本フレームワークにおける遺伝子の組織学的対応物である2,560個の形態素と、病理臨床およびマルチオミクス分子データの9層との間の11,125,747件の関連を記録しており、組織学を解釈するための豊かなコンテキストを提供している。組織学の教科書に描かれている理想的な健康状態にある正常標本とは対照的に、本アトラスは年齢、性別、遺伝的要因、および亜臨床的病態が組織構造に及ぼす影響を明らかにしている。例えば、女性のエクリン汗腺は男性のものよりも多くの脂肪細胞に囲まれていることや、石灰化に関連する特有の大動脈形態素が喫煙または遺伝的多型によって駆動されていることを報告する。臓器横断的な解析により、糖尿病やその他の疾患が全身の組織学に及ぼす影響が描き出され、疾患関連の形態素を予測する血中遺伝子発現の有用性が実証された。本アトラスは、研究者を対象としたインタラクティブなウェブリソースとして公開されている。"
   }
 ]
