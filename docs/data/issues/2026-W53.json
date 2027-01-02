@@ -6,51 +6,6 @@
     "addition_tracking_since": "2026-11-08T16:41:37.586944+09:00",
     "addition_history": [
       {
-        "at": "2027-01-01T04:24:58.491326+09:00",
-        "papers": [
-          {
-            "id": "10.64898/2026.12.29.777320",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.29.777437",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.30.777664",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.30.777298",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.19.774085",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.30.776175",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.28.777121",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.30.777468",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.30.777533",
-            "preprint": true
-          },
-          {
-            "id": "10.64898/2026.12.23.776366",
-            "preprint": true
-          }
-        ]
-      },
-      {
         "at": "2027-01-01T10:06:42.325235+09:00",
         "papers": [
           {
@@ -235,40 +190,26 @@
             "preprint": true
           }
         ]
+      },
+      {
+        "at": "2027-01-03T04:50:29.686630+09:00",
+        "papers": [
+          {
+            "id": "10.1093/ismejo/wrag329",
+            "preprint": false
+          }
+        ]
       }
     ],
     "date": "2026-12-28",
     "publication_mode": "daily",
-    "updated_at": "2027-01-02T23:24:22.054345+09:00",
-    "daily_updated_at": "2027-01-02T23:24:22.054345+09:00",
+    "updated_at": "2027-01-03T04:50:29.686630+09:00",
+    "daily_updated_at": "2027-01-03T04:50:29.686630+09:00",
     "week_ends_at": "2027-01-04T00:00:00+09:00",
     "added_ids": [
-      "10.64898/2026.07.07.736726",
-      "10.64898/2026.05.22.727327",
-      "10.64898/2026.09.26.754611",
-      "10.1101/2024.12.10.627792",
-      "10.64898/2026.09.14.751465",
-      "10.64898/2026.01.30.702249",
-      "10.64898/2026.07.05.736662",
-      "10.1101/2025.07.05.662870",
-      "10.64898/2026.06.10.731317",
-      "10.1111/1462-2920.70544",
-      "10.64898/2026.06.29.735415",
-      "10.64898/2026.07.20.739580",
-      "10.64898/2026.05.22.727198",
-      "10.64898/2026.03.23.713157",
-      "10.64898/2026.03.11.711016",
-      "10.1101/2025.04.16.649072",
-      "10.64898/2026.09.10.750580",
-      "10.1101/2025.03.10.642296",
-      "10.64898/2026.02.12.705514",
-      "10.64898/2025.12.01.691641",
-      "10.1101/2025.05.06.652435",
-      "10.64898/2026.06.09.727013",
-      "10.1111/1462-2920.70542",
-      "10.64898/2026.02.23.707394"
+      "10.1093/ismejo/wrag329"
     ],
-    "added_date": "2027-01-02"
+    "added_date": "2027-01-03"
   },
   "papers": [
     {
@@ -15548,6 +15489,84 @@
         "Revista espanola de quimioterapia : publicacion oficial de la Sociedad Espanola de Quimioterapia",
         "Food and chemical toxicology : an international journal published for the British Industrial Biological Research Association",
         "WIREs mechanisms of disease"
+      ]
+    },
+    {
+      "id": "10.1093/ismejo/wrag329",
+      "title": "Enzymes for ring cleavage of trihydroxyphenylacetate in gut and environmental bacteria",
+      "abstract": "AbstractPhloroglucinol (PG) has a trihydroxybenzene structure that enables facile reductive dearomatization and oxygen-independent cleavage, and it serves as a central intermediate in the bacterial degradation of flavones and flavonols. The PG moiety occurs in numerous other plant-derived compounds, yet whether bacteria degrade these substrates through release of free PG remains unknown. In this study, we identified and biochemically characterized a multi-enzyme system capable of degradation of 2,4,6-trihydroxyphenylacetate (THPA) using enzymes from the anaerobic human gut bacterium Flavonifractor plautii and the marine bacterium Marinomonas ushuaiensis. This pathway shares key features with the previously characterized PG degradation pathway, and is initiated by NADPH-dependent reduction of THPA to dihydro-THPA, followed by ring-opening to form 3-hydroxy-5-oxo-octanedioate, and oxidation to succinylacetoacetate (SAA). In the F. plautii enzyme system, SAA is converted to acetoacetate and 3-oxoadipyl-CoA by an acetyl-CoA-dependent beta-keto acid cleavage enzyme. In the M. ushuaiensis enzyme system, SAA is cleaved into acetoacetate and succinate by a metal-dependent hydrolase. THPA is known to arise from abiotic degradation of anthocyanidins, although its predominant natural source remains unknown. Bioinformatic analysis revealed putative THPA degradation genes across gut and environmental bacteria, suggesting that the genetic potential for THPA metabolism may be distributed across diverse bacterial lineages. Together, our findings show that the established enzymatic logic of anaerobic PG degradation can extend to an arylacetate derivative of PG and provide a biochemical framework for future studies of THPA metabolism in native hosts and microbial communities.",
+      "journal": "The ISME Journal",
+      "doi": "10.1093/ismejo/wrag329",
+      "date": "2027-01-02",
+      "authors": "",
+      "tags": [
+        "海洋微生物"
+      ],
+      "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag329/9321860?rss=1",
+      "abstract_source": "rss",
+      "preprint": false,
+      "topic_filter": {
+        "accepted": true,
+        "reason": "unfiltered_journal",
+        "version": "microbial-rules-v3",
+        "matched": [
+          "bacteria",
+          "bacterial",
+          "bacterium",
+          "microbial"
+        ],
+        "context": {
+          "marine": [
+            "marine"
+          ],
+          "genomics": [],
+          "evolution": []
+        },
+        "tags": [
+          "海洋微生物"
+        ]
+      },
+      "discovery": [
+        {
+          "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+          "query": "RSS feed",
+          "scope": "journal"
+        }
+      ],
+      "collection_order": 8288,
+      "collected_at": "2027-01-02T19:26:16.529507+00:00",
+      "collected_date": "2027-01-03",
+      "sources": [
+        "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+      ],
+      "first_seen": "2027-01-02",
+      "related_dois": [
+        "10.1093/ismejo/wrag329"
+      ],
+      "translation": {
+        "title": {
+          "hash": "1fc2280c829c2f3d9df8c25698ccef500e45651577efed6941b0463e1fd05ece",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-02T19:47:59.847409+00:00",
+          "format": "pfml3-ja-v1"
+        },
+        "abstract": {
+          "hash": "c50a683f692ffbc45826bd8c48e39828dd96c727079d966f72262688692e2b71",
+          "model": "plamo-3-translate-2b",
+          "date": "2027-01-02T19:47:59.847409+00:00",
+          "format": "pfml3-ja-v1"
+        }
+      },
+      "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+      "title_ja": "腸内および環境細菌におけるトリヒドロキシフェニル酢酸の環切断酵素",
+      "abstract_ja": "要旨フロログルシノール（PG）はトリヒドロキシベンゼン構造を有しており、これにより容易な還元的脱芳香族化および酸素非依存的な開裂が可能となり、細菌によるフラボンおよびフラボノールの分解における中心的な中間体として機能する。PG部位は他の多くの植物由来化合物にも存在するが、細菌が遊離PGの放出を通じてこれらの基質を分解するかどうかは依然として不明である。本研究では、嫌気性ヒト腸内細菌Flavonifractor plautiiおよび海洋細菌Marinomonas ushuaiensis由来の酵素を用いて、2,4,6-トリヒドロキシフェニル酢酸（THPA）を分解可能な多酵素系を同定し、その生化学的特性を明らかにした。この経路は、既報のPG分解経路と主要な特徴を共有しており、まずNADPH依存的なTHPAからジヒドロ-THPAへの還元が行われ、続いて開環反応により3-ヒドロキシ-5-オキソ-オクタンジオキシ酸が生成され、さらに酸化されてサクシニルアセト酢酸（SAA）となる。F. plautiiの酵素系では、SAAはアセチルCoA依存的なβ-ケト酸開裂酵素によってアセト酢酸および3-オキソアディピルCoAに変換される。M. ushuaiensisの酵素系では、SAAは金属依存性加水分解酵素によってアセト酢酸およびコハク酸へと開裂される。THPAはアントシアニジンの非生物的分解によって生じることが知られているが、その主要な天然供給源は依然として不明である。バイオインフォマティクス解析により、腸内細菌および環境細菌においてTHPA分解候補遺伝子が検出され、THPA代謝の遺伝的ポテンシャルが多様な細菌系統にわたって分布している可能性が示唆された。以上の知見を総合すると、嫌気性PG分解の確立された酵素学的論理がPGのアリールアセテート誘導体にも適用可能であり、天然宿主および微生物群集におけるTHPA代謝の今後の研究に向けた生化学的枠組みを提供し得ることが明らかとなった。",
+      "answer_journal": "The ISME Journal",
+      "question_type": "published",
+      "options": [
+        "Journal of applied physiology (Bethesda, Md. : 1985)",
+        "Physiological genomics",
+        "Pathophysiology : the official journal of the International Society for Pathophysiology",
+        "The ISME Journal"
       ]
     }
   ],
