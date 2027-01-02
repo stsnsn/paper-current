@@ -456903,5 +456903,294 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "SAM-Iリボスイッチの分子調節が大域的な動的シフトを駆動する",
     "abstract_ja": "近年の薬剤耐性の急増により、タンパク質を標的とする抗生物質は主要な病原体に対して効果が低下している。RNAベースの治療法を用いることで治療標的の範囲を拡大することは可能だが、RNAと既知および潜在的な結合体との相互作用に関する分子レベルの理解を深めることが依然として必要である。ほとんどの細菌において硫黄代謝に関与する遺伝子発現の転写終結を制御するSAM-Iリボスイッチは、優れたリガンド標的である。したがって、リガンド複合体の有無によるその挙動を理解することは、創薬に役立つと考えられる。本研究では、SAM-Iリボスイッチと、そのリボスイッチ機能を制御する天然リガンドSAMとの相互作用を検討し、リボスイッチ機能を制御しない類似の低分子化合物SAHとの相互作用、およびバーチャルスクリーニングにより同定した潜在的結合体JS4との相互作用と比較した。シミュレーションにより、SAM-Iリボスイッチと低分子化合物との相互作用について、局所的および遠位的なレベルの両面から理解を深めた。その結果、リガンド（SAM、SAH、JS4）がリボスイッチにどのように異なる形で結合し、潜在的にコンフォメーション変化を誘発し得るかが明らかになった。本知見は、より効果的なRNA標的治療薬の設計に向けて、リボスイッチのRNA-リガンド相互作用の根底にある分子メカニズムに関する貴重な洞察を提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.06.09.727013",
+    "doi": "10.64898/2026.06.09.727013",
+    "title": "BenchRep-T: A Systematic Evaluation of T-Cell Repertoire-Based Disease Diagnostics",
+    "abstract": "Adaptive immune receptor repertoire sequencing data has emerged as a promising potential modality for disease diagnosis, relying on computational methods to analyze T-cell receptor (TCR) sequences from an individual's blood sample. Published methods rely on different cohorts, data preprocessing pipelines, and evaluation metrics, making direct comparison across methods challenging. We present BenchRep-T, a unified benchmark that standardizes multiple publicly available TCR repertoire datasets and evaluates nine computational approaches, spanning statistical enrichment of shared sequences, feature-engineered ensembles, deep learning, and sequence clustering. BenchRep-T evaluates methods on four tasks: disease classification across conditions, performance scaling under restricted sequence-sampling depth, recovery of known antigen-specific driver sequences, and evaluation of sensitivity to demographic confounding. Under controlled evaluation, simple baselines prove competitive, with tree-based models trained on V- and J-gene usage and short sequence motifs approaching the classification performance of more complex methods. Our findings underscore the complexity of modeling TCR repertoire data, and show that no single method dominates across all tasks. BenchRep-T provides a framework for rigorous and reproducible evaluation of TCR repertoire classification methods to accelerate the development of immune repertoire-based diagnostics.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.06.09.727013"
+    ],
+    "date": "2026-11-10",
+    "authors": "Buendia, A.; Im, C.; Kundaje, A.; Boyd, S. D.; Cohen-Lavi, L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.06.09.727013v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "clustering",
+        "sequence"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "benchmark",
+          "clustering",
+          "sequence"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8271,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "94d6757a3d8b1060dd0eb91b7b93b3cfc177480e1a400809fa960a10407981f4",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:08:51.962582+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0d89c369c277b45fd62ade480461959b451899da24a86184f57d48af57f19926",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:08:51.962582+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "BenchRep-T: T細胞レパトアに基づく疾患診断の系統的評価",
+    "abstract_ja": "適応性免疫受容体レパトアのシーケンシングデータは、個人の血液検体からT細胞受容体（TCR）配列を解析する計算手法を用いることで、疾患診断における有望な手法として期待されている。既報の手法は、それぞれ異なるコホート、データ前処理パイプライン、および評価指標に依存しているため、手法間の直接的な比較は困難である。本研究では、公開されている複数のTCRレパトアデータセットを標準化し、共通配列の統計的エンリッチメント、特徴量エンジニアリングによるアンサンブル、深層学習、および配列クラスタリングにわたる9つの計算手法を評価する統一ベンチマーク「BenchRep-T」を提案する。BenchRep-Tでは、疾患条件別の疾患分類、制限された配列サンプリング深度下での性能スケーリング、既知の抗原特異的ドライバー配列の復元、および人口統計学的交絡因子に対する感度評価という4つのタスクで手法を評価する。制御された評価において、単純なベースラインが競争力を示すことが確認され、V遺伝子およびJ遺伝子の利用状況と短い配列モチーフを用いて学習させたツリーベースのモデルは、より複雑な手法の分類性能に迫る結果となった。本研究の知見は、TCRレパトアデータのモデリングの複雑さを浮き彫りにし、あらゆるタスクにおいて単一の手法が優位に立つことはないことを示している。BenchRep-Tは、免疫レパトアに基づく診断法の開発を加速させるため、TCRレパトア分類手法の厳密かつ再現性のある評価のためのフレームワークを提供する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.06.10.731317",
+    "doi": "10.64898/2026.06.10.731317",
+    "title": "Metabolism of bilirubin to urobilinogen by human gut bacteria occurs by a branched, multi-enzyme pathway",
+    "abstract": "Bilirubin, the predominant product of heme catabolism in mammals, enters the intestine via the hepatobiliary system and subsequently is metabolized by the gut microbiome into multiple downstream derivatives, such as urobilinogen and stercobilinogen. Variation in levels of bilirubin and its derivatives are associated with inflammatory and metabolic disorders, but the microbial species and enzymes that metabolize bilirubin have remained largely unknown, which has precluded causal and mechanistic studies. Here, we demonstrate that metabolism of bilirubin to urobilinogen requires multiple distinct reactions carried out by separate enzymes. We find that bilirubin reductase (BilR), an enzyme that was recently discovered and proposed to convert bilirubin to urobilinogen, is specific for reducing the methine bridges of bilinoids, converting bilirubin to the previously uncharacterized intermediate divinylurobilinogen and mesobilirubin to urobilinogen. We identify bilinoid vinyl reductase (BilV), a flavin-dependent oxidoreductase of the Old Yellow Enzyme (OYE) superfamily, as the enzyme responsible for reducing the vinyl groups of bilirubin and divinylurobilinogen. Both BilR and BilV are capable of acting on multiple bilinoids, such that the reductions required to convert bilirubin to urobilinogen can proceed in multiple orders through a branched network of intermediates. BilV is widespread in human gut metagenomes and is broadly distributed across gut bacteria in a manner that overlaps with but does not mirror the distribution of BilR. These findings establish the identities of novel factors in bacterial bilirubin metabolism, delineate the branched architecture of the pathway, and enable defined studies to interrogate how such branched metabolism contributes to human health and disease.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.06.10.731317"
+    ],
+    "date": "2026-11-10",
+    "authors": "Russell, B. J.; Hasenoehrl, E.; Marando, V. M.; Lu, J.; Dang, N. H.; Smith, D. H.; Thompson, K. N.; Chen, J. M.; James, M. J.; Goyal, M.; Walker, S.; Huttenhower, C.; Rakoff-Nahoum, S.; Jost, M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.06.10.731317v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "metagenom",
+        "metagenomes",
+        "microbial",
+        "microbiome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "metagenom",
+          "metagenome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8272,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "0be0e2809d56c000bd4376a9a80a664d6ce1c0d4b6675c44b2f62dcc1b938a3e",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:08:51.962582+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6a71af355ea608716fbd278407c642a27e49d5299be883df261dce85581393c1",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:08:51.962582+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ヒト腸内細菌によるビリルビンからウロビリノーゲンへの代謝は、分岐型の多酵素経路によって行われる。",
+    "abstract_ja": "哺乳類におけるヘム異化の主要産物であるビリルビンは、肝胆道系を介して腸管に入り、その後、腸内細菌叢によってウロビリノーゲンやステルコビリノーゲンなどの複数の下流誘導体へと代謝される。ビリルビンおよびその誘導体の濃度変動は炎症性および代謝性疾患と関連しているが、ビリルビンを代謝する微生物種や酵素はほとんど解明されておらず、それが因果関係や機序に関する研究の妨げとなってきた。本研究では、ビリルビンからウロビリノーゲンへの代謝には、別々の酵素によって行われる複数の異なる反応が必要であることを実証する。我々は、最近発見され、ビリルビンをウロビリノーゲンに変換すると提唱された酵素であるビリルビン還元酵素（BilR）が、ビリノイドのメチン架橋を還元することに特異的であり、ビリルビンをこれまで特性解析されていなかった中間体であるジビニルウロビリノーゲンに、メソビリルビンをウロビリノーゲンに変換することを見出した。我々は、Old Yellow Enzyme（OYE）スーパーファミリーに属するフラビン依存性酸化還元酵素であるビリノイドビニル還元酵素（BilV）を、ビリルビンおよびジビニルウロビリノーゲンのビニル基を還元する責任酵素として同定した。BilRとBilVはともに複数のビリノイドに作用することが可能であり、これによりビリルビンをウロビリノーゲンに変換するために必要な還元反応が、分岐した中間体ネットワークを通じて多段階的に進行することができる。BilVはヒトの腸内メタゲノムに広く存在し、腸内細菌全体に広範に分布しているが、その分布はBilRの分布と重複しつつも、同一ではない。これらの知見は、細菌のビリルビン代謝における新規因子の同定を確立し、経路の分岐構造を明らかにするとともに、このような分岐代謝がヒトの健康や疾患にどのように寄与しているかを解明するための明確な研究を可能にするものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.05.22.727327",
+    "doi": "10.64898/2026.05.22.727327",
+    "title": "Diploidy alters the path of fluconazole adaptation in Candida glabrata",
+    "abstract": "Candida glabrata (syn. Nakaseomyces glabratus) is a major fungal pathogen, typically isolated as a haploid. We isolated a spontaneous diploid variant of the type strain CBS138 and performed experimental evolution under fluconazole. At physiologically relevant concentrations of fluconazole, we found that haploids and diploids both acquired PDR1 mutations, as is commonly observed in C. glabrata; diploids additionally acquired heterozygous ERG11 and ERG25 mutations and were more likely to acquire aneuploidies. Despite an ancestral fitness advantage for haploids, after ~200 generations the highest-fitness clones, as measured in competitive assays with and without fluconazole, were diploid double heterozygotes having nonsynonymous mutations to PDR1 and ERG11 or PDR1 and ERG25. Diploid clones also had higher minimum inhibitory concentrations (MICs) to fluconazole. These results suggest, in this particular context, an evolvability advantage for diploids. In a follow-up experiment in which we rapidly increased the fluconazole concentration to a very high concentration, haploids and diploids adapted via entirely distinct routes: haploids via co-mutation in ERG3 and CgOSH3, a previously unreported path to fluconazole resistance, and diploids via heterozygous mutation in ERG25 coupled with trisomies of chrF, chrG, and chrI in all sampled clones, and chrC in most sampled clones.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "5",
+    "published_doi": "10.1128/msphere.00535-26",
+    "related_dois": [
+      "10.1128/msphere.00535-26",
+      "10.64898/2026.05.22.727327"
+    ],
+    "date": "2026-11-10",
+    "authors": "Galeota-Sprung, B.; Fernandez, A.; Wright, C.; Soto Tejada, R.; Sniegowski, P.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.05.22.727327v5",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Candida",
+        "fungal"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 8273,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "7776fc1b0c752f3c671f16bbac66508bad00356116e8b71bcfef02cf0e4050eb",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:08:51.962582+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "0cc9b7dd50e2c9664ad970261d53c924daf086596a1a8c5669a3b27a8265653d",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:08:51.962582+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "二倍体はCandida glabrataにおけるフルコナゾール適応経路を変化させる",
+    "abstract_ja": "Candida glabrata（シノニム：Nakaseomyces glabratus）は主要な真菌病原体であり、通常は半数体として分離される。我々は、タイプ株CBS138の自然発生的な二倍体変異株を分離し、フルコナゾール下で実験的進化を行った。生理学的に意義のある濃度のフルコナゾールにおいて、C. glabrataで一般的に観察されるのと同様に、半数体と二倍体の双方がPDR1変異を獲得することが認められた。さらに、二倍体はヘテロ接合型のERG11およびERG25変異を獲得し、異数性を獲得しやすい傾向を示した。半数体には祖先的な適応度上の優位性があったものの、約200世代後、フルコナゾールの有無を用いた競合アッセイで測定した最高適応度のクローンは、PDR1およびERG11、あるいはPDR1およびERG25の非同義変異を有する二倍体二重ヘテロ接合体であった。また、二倍体クローンはフルコナゾールに対する最小発育阻止濃度（MIC）もより高かった。これらの結果は、本特定の状況において、二倍体が進化能力上の優位性を持つことを示唆している。フルコナゾール濃度を極めて高い濃度まで急速に上昇させた追跡実験では、半数体と二倍体は全く異なる経路で適応した。半数体は、フルコナゾール耐性へのこれまで報告されていなかった経路であるERG3とCgOSH3の共変異を介して適応し、二倍体は、採取したすべてのクローンにおいてERG25のヘテロ接合型変異にchrF、chrG、chrIのトリソミーが組み合わさり、また、ほとんどのクローンにおいてchrCが組み合わさることで適応した。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2025.07.05.662870",
+    "doi": "10.1101/2025.07.05.662870",
+    "title": "mRNABench: A curated benchmark for mature mRNA property and function prediction",
+    "abstract": "Messenger RNA (mRNA) is central to gene expression, and its half-life, localization, and translation efficiency drive phenotypic diversity in eukaryotic cells. While supervised learning has been used to study the mRNA regulatory code, self-supervised foundation models support a wider range of transfer learning tasks. However, the dearth of standardized benchmarks limits efforts to pinpoint the strengths of various models. Here, we present mRNABench, a benchmarking suite for mature mRNA biology, focused on human transcripts, that evaluates the representational quality of mature mRNA embeddings from self-supervised nucleotide foundation models. We curate 13 datasets and 81 prediction tasks that broadly capture salient properties of mature mRNA, and assess the performance of 29 families of nucleotide foundation models for a total of 750k experiments. Using these experiments, we study parameter scaling, correlations between sequence compressibility and performance, data-splitting strategies, and the effects of self-supervised training objective on mRNA property prediction. mRNABench can be found at: https://github.com/morrislab/mRNABench.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2025.07.05.662870"
+    ],
+    "date": "2026-11-10",
+    "authors": "Shi, R.; Dalal, T.; Fradkin, P.; Koyyalagunta, D.; Chhabria, S.; Jung, A.; Tam, C. L.; Ceyhan, D.; Lin, J.; Laverty, K. U.; Baali, I.; Wang, B.; Morris, Q.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2025.07.05.662870v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "benchmark",
+        "nucleotide"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8275,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "d42910c14a97000923b6c7415703248ccdcbea77e596e4190a8694dfc847b3e0",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:08:51.962582+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "bd53258cdc52f270d437475e6c6d1536ae3435d5a7a8aef4eff9b9dc7ae62314",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:08:51.962582+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "mRNABench: 成熟mRNAの特性および機能予測のためのキュレート済みベンチマーク",
+    "abstract_ja": "メッセンジャーRNA（mRNA）は遺伝子発現の中核を担っており、その半減期、局在、および翻訳効率が真核細胞における表現型の多様性を決定づけている。mRNAの調節コードの研究には教師あり学習が用いられてきたが、自己教師あり基盤モデルはより広範な転移学習タスクに対応している。しかし、標準化されたベンチマークが不足しているため、各種モデルの強みを特定する取り組みが制限されている。本研究では、ヒト転写産物に焦点を当てた成熟mRNA生物学向けのベンチマークスイート「mRNABench」を提案する。本スイートは、自己教師ありヌクレオチド基盤モデルによる成熟mRNA埋め込み表現の品質を評価するものである。我々は、成熟mRNAの顕著な特性を幅広く捉える13のデータセットと81の予測タスクをキュレートし、29系統のヌクレオチド基盤モデルの性能を計75万回の実験を通じて評価した。これらの実験を用いて、パラメータスケーリング、配列圧縮性と性能の相関、データ分割戦略、および自己教師あり学習の目的関数がmRNA特性予測に及ぼす影響について検討した。mRNABenchは、https://github.com/morrislab/mRNABench で入手可能である。"
   }
 ]
