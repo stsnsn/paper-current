@@ -454356,7 +454356,7 @@
   {
     "id": "10.64898/2026.12.30.777554",
     "title": "Detection of influenza A virus subtype H3N2 in a swine herd in Great Britain for the first time in almost three decades",
-    "abstract": "Influenza A viruses circulating in pigs contribute to porcine respiratory disease and present opportunities for interspecies transmission at the human-swine interface. Swine-adapted H3N2 influenza A virus has not been detected in pigs in Great Britain (GB) since 1997, although human seasonal influenza viruses are periodically introduced into swine populations globally through reverse-zoonotic transmission. In 2026, influenza A virus was detected in a breeding-to-weaning pig herd in northern England following reports of respiratory disease. Samples were collected through the UK Government-funded passive surveillance programme for swine influenza. Molecular subtyping and whole-genome sequencing identified the co-circulation of H3N2 and enzootic H1N2 (1B.1.1.1) viruses. Phylogenetic analysis demonstrated that the H3 haemagglutinin and N2 neuraminidase were closely related to human seasonal viruses (HA clade 2b, subclade G.2; NA clade A.2.2.2), which had been reported in humans during 2022. All six internal gene segments were derived from the A(H1N1)pdm09 lineage and clustered with contemporary influenza A viruses circulating in GB pigs. This genomic constellation is consistent with human-to-swine transmission of a seasonal H3N2 virus, followed by reassortment with enzootic swine influenza viruses. The H3N2 virus was genetically distinct from the H3N2 component of the currently licensed UK swine influenza vaccine. The timing and location of the reassortment event, duration of circulation in pigs and extent of onward transmission remain unresolved. The implications of the detection of this H3N2 subtype in GB pigs for the first time in three decades, are discussed in the context of antigenicity, reverse-zoonotic transmission, diversification in swine and One Health.",
+    "abstract": "Influenza A viruses circulating in pigs contribute to porcine respiratory disease and present opportunities for interspecies transmission at the human-swine interface. Swine-adapted H3N2 influenza A virus has not been detected in pigs in Great Britain (GB) since 1997, although globally, human seasonal influenza viruses are periodically introduced into swine populations through reverse-zoonotic transmission. In winter 2025-2026, influenza A virus was detected in a breeding pig herd in northern England following reports of respiratory disease. Samples were collected through the UK Government-funded passive surveillance programme for swine influenza. Molecular subtyping and whole-genome sequencing identified the co-circulation of H3N2 and enzootic H1N2 (1B.1.1.1) viruses. Phylogenetic analysis demonstrated that the H3 haemagglutinin and N2 neuraminidase were closely related to human seasonal viruses (HA clade 2b, subclade G.2; NA clade A.2.2.2), which had been reported in humans during 2022. All six internal gene segments were derived from the A(H1N1)pdm09 lineage and clustered with contemporary influenza A viruses circulating in GB pigs. This genomic constellation is consistent with human-to-swine transmission of a seasonal H3N2 virus, followed by reassortment with enzootic swine influenza viruses. The H3N2 virus was genetically distinct from the H3N2 component of the European-licensed swine influenza vaccine. The timing and location of the reassortment event and duration of circulation in pigs remain undetermined. The implications of the detection of this H3N2 subtype in GB pigs for the first time in almost three decades, are discussed in the context of genetic diversification in swine, antigenicity, reverse-zoonotic transmission and One Health.",
     "journal": "",
     "doi": "10.64898/2026.12.30.777554",
     "date": "2026-12-31",
@@ -454419,15 +454419,15 @@
         "format": "pfml3-ja-v1"
       },
       "abstract": {
-        "hash": "d83daee41e96d10efd554aa1319877a908098f2753ce6b9f722f242a28a523ef",
+        "hash": "dd2e1a5f3125d74ac8c4b99644969008058e7a32bb63f444f716bfbe72fe7d0c",
         "model": "plamo-3-translate-2b",
-        "date": "2026-12-31T11:41:32.207206+00:00",
+        "date": "2027-01-02T19:47:59.847409+00:00",
         "format": "pfml3-ja-v1"
       }
     },
-    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "英国の豚群において約30年ぶりにA型インフルエンザウイルス亜型H3N2を検出",
-    "abstract_ja": "豚の間で流行しているA型インフルエンザウイルスは、豚呼吸器疾患の一因となっており、ヒト・豚間の接点における種間伝播の機会をもたらしている。英国（GB）では、ヒトの季節性インフルエンザウイルスが逆人獣共通感染を通じて世界的に豚集団に周期的に導入されているにもかかわらず、1997年以降、豚適応型H3N2型A型インフルエンザウイルスは検出されていない。2026年、呼吸器疾患の報告を受け、イングランド北部の繁殖期から離乳期の豚群においてA型インフルエンザウイルスが検出された。検体は、英国政府が資金提供する豚インフルエンザの受動的サーベイランスプログラムを通じて採取された。分子サブタイピングおよび全ゲノムシーケンシングにより、H3N2型とエンゾティックH1N2型（1B.1.1.1）ウイルスの共流行が同定された。系統解析の結果、H3ヘマグルチニンおよびN2ノイラミニダーゼは、2022年にヒトで報告されたヒト季節性ウイルス（HAクレード2b、サブクレードG.2；NAクレードA.2.2.2）と近縁であることが示された。6つの内部遺伝子セグメントはすべてA(H1N1)pdm09系統に由来し、GBの豚で流行している同時期のA型インフルエンザウイルスとクラスターを形成していた。このゲノム構成は、季節性H3N2型ウイルスのヒトから豚への伝播と、それに続くエンゾティック豚インフルエンザウイルスとの再組換えと整合している。H3N2型ウイルスは、現在認可されている英国の豚インフルエンザワクチンのH3N2成分とは遺伝的に異なっていた。再組換え事象の時期と場所、豚における流行期間、およびさらなる伝播の程度については、依然として解明されていない。30年ぶりにGBの豚でこのH3N2サブタイプが検出されたことの意義について、抗原性、逆人獣共通感染、豚における多様化、およびワンヘルスの観点から考察する。"
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "abstract_ja": "豚の間で流行しているA型インフルエンザウイルスは、豚呼吸器疾患の一因となっており、ヒト・豚間の接点における種間伝播の機会をもたらしている。英国（GB）では、1997年以降、豚適応型H3N2型A型インフルエンザウイルスは検出されていないが、世界的には、ヒトの季節性インフルエンザウイルスが逆人獣共通感染を通じて周期的に豚集団に導入されている。2025-2026年の冬季、呼吸器疾患の報告を受け、イングランド北部の繁殖豚群においてA型インフルエンザウイルスが検出された。検体は、英国政府が資金提供する豚インフルエンザの受動的サーベイランスプログラムを通じて採取された。分子サブタイピングおよび全ゲノムシーケンシングにより、H3N2型とエンゾティックH1N2型（1B.1.1.1）ウイルスの共流行が同定された。系統解析の結果、H3ヘマグルチニンおよびN2ノイラミニダーゼは、2022年にヒトで報告されたヒト季節性ウイルス（HAクレード2b、サブクレードG.2；NAクレードA.2.2.2）と近縁であることが示された。6つの内部遺伝子セグメントはすべてA(H1N1)pdm09系統に由来し、GBの豚で流行している同時期のA型インフルエンザウイルスとクラスターを形成していた。このゲノム構成は、季節性H3N2型ウイルスのヒトから豚への伝播と、それに続くエンゾティック豚インフルエンザウイルスとの再組換えと整合している。H3N2型ウイルスは、欧州で承認されている豚インフルエンザワクチンのH3N2成分とは遺伝的に異なっていた。再組換え事象の時期と場所、および豚における流行期間については依然として不明である。約30年ぶりにGBの豚でこのH3N2亜型が検出されたことの意義について、豚の遺伝的多様化、抗原性、逆人獣共通感染、およびワンヘルスの観点から考察する。"
   },
   {
     "id": "10.64898/2026.12.29.777136",
@@ -458258,5 +458258,75 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "ヒト組織学的多様性アトラス",
     "abstract_ja": "組織病理学者による組織の記述は、定量的な不正確さや個人の認知バイアスに制約された言語的な記述に基づいている。本稿では、RNA-seqによる遺伝子発現解析の概念と手法を組織学へと転用し、組織学を偏りのない定量的な基盤の上に構築する、教師なし計算フレームワークを提案する。このフレームワークとGTExデータセットを活用し、非疾患者946名の40臓器にわたる組織学的多様性を調査したアトラスを構築した。本アトラスでは、本フレームワークにおける遺伝子の組織学的対応物である2,560個の形態素と、病理臨床およびマルチオミクス分子データの9層との間の11,125,747件の関連を記録しており、組織学を解釈するための豊かなコンテキストを提供している。組織学の教科書に描かれている理想的な健康状態にある正常標本とは対照的に、本アトラスは年齢、性別、遺伝的要因、および亜臨床的病態が組織構造に及ぼす影響を明らかにしている。例えば、女性のエクリン汗腺は男性のものよりも多くの脂肪細胞に囲まれていることや、石灰化に関連する特有の大動脈形態素が喫煙または遺伝的多型によって駆動されていることを報告する。臓器横断的な解析により、糖尿病やその他の疾患が全身の組織学に及ぼす影響が描き出され、疾患関連の形態素を予測する血中遺伝子発現の有用性が実証された。本アトラスは、研究者を対象としたインタラクティブなウェブリソースとして公開されている。"
+  },
+  {
+    "id": "10.1093/ismejo/wrag329",
+    "title": "Enzymes for ring cleavage of trihydroxyphenylacetate in gut and environmental bacteria",
+    "abstract": "AbstractPhloroglucinol (PG) has a trihydroxybenzene structure that enables facile reductive dearomatization and oxygen-independent cleavage, and it serves as a central intermediate in the bacterial degradation of flavones and flavonols. The PG moiety occurs in numerous other plant-derived compounds, yet whether bacteria degrade these substrates through release of free PG remains unknown. In this study, we identified and biochemically characterized a multi-enzyme system capable of degradation of 2,4,6-trihydroxyphenylacetate (THPA) using enzymes from the anaerobic human gut bacterium Flavonifractor plautii and the marine bacterium Marinomonas ushuaiensis. This pathway shares key features with the previously characterized PG degradation pathway, and is initiated by NADPH-dependent reduction of THPA to dihydro-THPA, followed by ring-opening to form 3-hydroxy-5-oxo-octanedioate, and oxidation to succinylacetoacetate (SAA). In the F. plautii enzyme system, SAA is converted to acetoacetate and 3-oxoadipyl-CoA by an acetyl-CoA-dependent beta-keto acid cleavage enzyme. In the M. ushuaiensis enzyme system, SAA is cleaved into acetoacetate and succinate by a metal-dependent hydrolase. THPA is known to arise from abiotic degradation of anthocyanidins, although its predominant natural source remains unknown. Bioinformatic analysis revealed putative THPA degradation genes across gut and environmental bacteria, suggesting that the genetic potential for THPA metabolism may be distributed across diverse bacterial lineages. Together, our findings show that the established enzymatic logic of anaerobic PG degradation can extend to an arylacetate derivative of PG and provide a biochemical framework for future studies of THPA metabolism in native hosts and microbial communities.",
+    "journal": "The ISME Journal",
+    "doi": "10.1093/ismejo/wrag329",
+    "date": "2027-01-02",
+    "authors": "",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://academic.oup.com/ismej/advance-article/doi/10.1093/ismejo/wrag329/9321860?rss=1",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "bacterium",
+        "microbial"
+      ],
+      "context": {
+        "marine": [
+          "marine"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 8288,
+    "collected_at": "2027-01-02T19:26:16.529507+00:00",
+    "collected_date": "2027-01-03",
+    "sources": [
+      "https://academic.oup.com/rss/site_6594/advanceAccess_4179.xml"
+    ],
+    "first_seen": "2027-01-02",
+    "related_dois": [
+      "10.1093/ismejo/wrag329"
+    ],
+    "translation": {
+      "title": {
+        "hash": "1fc2280c829c2f3d9df8c25698ccef500e45651577efed6941b0463e1fd05ece",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T19:47:59.847409+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c50a683f692ffbc45826bd8c48e39828dd96c727079d966f72262688692e2b71",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T19:47:59.847409+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "腸内および環境細菌におけるトリヒドロキシフェニル酢酸の環切断酵素",
+    "abstract_ja": "要旨フロログルシノール（PG）はトリヒドロキシベンゼン構造を有しており、これにより容易な還元的脱芳香族化および酸素非依存的な開裂が可能となり、細菌によるフラボンおよびフラボノールの分解における中心的な中間体として機能する。PG部位は他の多くの植物由来化合物にも存在するが、細菌が遊離PGの放出を通じてこれらの基質を分解するかどうかは依然として不明である。本研究では、嫌気性ヒト腸内細菌Flavonifractor plautiiおよび海洋細菌Marinomonas ushuaiensis由来の酵素を用いて、2,4,6-トリヒドロキシフェニル酢酸（THPA）を分解可能な多酵素系を同定し、その生化学的特性を明らかにした。この経路は、既報のPG分解経路と主要な特徴を共有しており、まずNADPH依存的なTHPAからジヒドロ-THPAへの還元が行われ、続いて開環反応により3-ヒドロキシ-5-オキソ-オクタンジオキシ酸が生成され、さらに酸化されてサクシニルアセト酢酸（SAA）となる。F. plautiiの酵素系では、SAAはアセチルCoA依存的なβ-ケト酸開裂酵素によってアセト酢酸および3-オキソアディピルCoAに変換される。M. ushuaiensisの酵素系では、SAAは金属依存性加水分解酵素によってアセト酢酸およびコハク酸へと開裂される。THPAはアントシアニジンの非生物的分解によって生じることが知られているが、その主要な天然供給源は依然として不明である。バイオインフォマティクス解析により、腸内細菌および環境細菌においてTHPA分解候補遺伝子が検出され、THPA代謝の遺伝的ポテンシャルが多様な細菌系統にわたって分布している可能性が示唆された。以上の知見を総合すると、嫌気性PG分解の確立された酵素学的論理がPGのアリールアセテート誘導体にも適用可能であり、天然宿主および微生物群集におけるTHPA代謝の今後の研究に向けた生化学的枠組みを提供し得ることが明らかとなった。"
   }
 ]

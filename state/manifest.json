@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "saved_at": "2027-01-02T19:46:57.867954+00:00",
+  "saved_at": "2027-01-02T19:49:45.589259+00:00",
   "sha256": {
     "inbox.json": "626faf3afb14614b25ba662ebbe0b3026d4089940a6a8d6f481012cbbbb3b035",
-    "translated.json": "be981f1a889d2852ffbb33d7dca8107d7a6e7196d2e37c43b5457dff0cf5cf05",
+    "translated.json": "a5da637c234d9fabd4ff1c8796b99238253e999698a8e986868329e22552b5fb",
     "translation-retries.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
     "auto-state.json": "ee5e46a5d186b36452561ec653a44e8b98bbc4cb41a7e277673aa362e1e0149e",
     "journal-catalog.json": "71418f242ec744caff4e9bc3762350cacca0dc43c420153243158cff9b148ccc",
-    "cloud-status.json": "049968f4383833ec59424392acd067f5979d7ad0a7dd428626cbcdaa5408f29e"
+    "cloud-status.json": "a6646ebecfad860ffdb3ea1f592a5b02bb72435619d8f53fdb01c8530f52b292"
   },
   "backfill_parts": []
 }
