@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2027-01-02T06:48:50.948671+00:00",
-  "count": 6680,
+  "generated_at": "2027-01-02T14:25:44.554390+00:00",
+  "count": 6704,
   "years": [
     {
       "year": "unknown",
@@ -11,15 +11,15 @@
     },
     {
       "year": "2027",
-      "count": 1,
-      "path": "data/explorer/2027-78a40069881b.json",
-      "bytes": 4095
+      "count": 3,
+      "path": "data/explorer/2027-d4bca1753eb1.json",
+      "bytes": 25425
     },
     {
       "year": "2026",
-      "count": 6678,
-      "path": "data/explorer/2026-df0365a56a06.json",
-      "bytes": 33728738
+      "count": 6700,
+      "path": "data/explorer/2026-86aca0505dd7.json",
+      "bytes": 33829607
     }
   ],
   "journals": [
