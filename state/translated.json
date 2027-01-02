@@ -457192,5 +457192,289 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "mRNABench: 成熟mRNAの特性および機能予測のためのキュレート済みベンチマーク",
     "abstract_ja": "メッセンジャーRNA（mRNA）は遺伝子発現の中核を担っており、その半減期、局在、および翻訳効率が真核細胞における表現型の多様性を決定づけている。mRNAの調節コードの研究には教師あり学習が用いられてきたが、自己教師あり基盤モデルはより広範な転移学習タスクに対応している。しかし、標準化されたベンチマークが不足しているため、各種モデルの強みを特定する取り組みが制限されている。本研究では、ヒト転写産物に焦点を当てた成熟mRNA生物学向けのベンチマークスイート「mRNABench」を提案する。本スイートは、自己教師ありヌクレオチド基盤モデルによる成熟mRNA埋め込み表現の品質を評価するものである。我々は、成熟mRNAの顕著な特性を幅広く捉える13のデータセットと81の予測タスクをキュレートし、29系統のヌクレオチド基盤モデルの性能を計75万回の実験を通じて評価した。これらの実験を用いて、パラメータスケーリング、配列圧縮性と性能の相関、データ分割戦略、および自己教師あり学習の目的関数がmRNA特性予測に及ぼす影響について検討した。mRNABenchは、https://github.com/morrislab/mRNABench で入手可能である。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.09.14.751465",
+    "doi": "10.64898/2026.09.14.751465",
+    "title": "Red-light-catalyzed photolipid switching enables leaflet-selective control of membrane mechanics",
+    "abstract": "Azobenzene photolipids are versatile actuators of membrane mechanics and protein function, yet long-wavelength control and leaflet-selective perturbations remain difficult to impose. Here, we address both limitations. First, we confirm that red-light excitation of a lipidated Nile Blue derivative (NB-lipid) catalyzes rapid cis[->]trans photoisomerization of co-localized azobenzene photolipids in planar bilayers without requiring covalent conjugation. Second, we demonstrate that photocatalysis is predominantly intraleaflet, enabling leaflet-selective actuation by incorporating the membrane-targeted chromophore into only one bilayer leaflet. This enables on-demand and rapid writing of transbilayer mechanical asymmetry, which we infer from via lock-in capacitance signatures. Critically, symmetric and asymmetric leaflet mechanical perturbations can be evoked within the same membrane by illuminating with blue or red light, respectively. For electron-rich azobenzenes, the anticipated singlet-state photoredox pathway is expected to limit triplet-associated photodamage. Repeated, reversible modulation of gramicidin A, a mechanosensitive peptide ion channel susceptible to reactive oxygen species, supports the compatibility of photocatalysis with membrane protein function. Our results establish a novel tool for dissecting the role of dynamic leaflet-specific mechanical changes in membrane remodeling and protein function.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.09.14.751465"
+    ],
+    "date": "2026-11-10",
+    "authors": "Yadav, R.; Pfeffermann, J.; Pohl, P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.14.751465v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "protein",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "protein",
+          "tool"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8276,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "6fb264afce6524b2995fdd612471cc64526772d5c6863ac1c7026e939ee1c74f",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:11:49.561370+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "5d2d3e8caefac9de8e9d2a713588918d7c6e11aa24f24fb1eb475d33ee21533e",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:11:49.561370+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "赤色光触媒によるフォトリピッドスイッチングは、膜力学の葉片選択的制御を可能にする。",
+    "abstract_ja": "アゾベンゼンフォトリピドは、膜力学とタンパク質機能の汎用性の高いアクチュエータであるが、長波長制御とリーフレット選択的摂動の付与は依然として困難である。本研究では、これら両方の限界に対処する。まず、脂質化ナイルブルー誘導体（NB-lipid）の赤色光励起が、共有結合的共役を必要とせずに、平面二重層における共局在アゾベンゼンフォトリピドの迅速なシス[->]トランス光異性化を触媒することを確認した。次に、光触媒作用が主にリーフレット内で起こることを実証し、膜標的型発色団を二重層のリーフレットの一方にのみ組み込むことで、リーフレット選択的なアクチュエーションを可能にした。これにより、トランス二重層の機械的非対称性をオンデマンドかつ迅速に書き込むことが可能となり、これをロックイン静電容量シグネチャから推定した。極めて重要なことに、青色または赤色光でそれぞれ照射することで、同一膜内で対称および非対称のリーフレット機械的摂動を誘発できる。電子豊富なアゾベンゼンの場合、想定される一重項状態の光酸化還元経路が、三重項に関連する光損傷を抑制すると期待される。活性酸素種に感受性のある機械感受性ペプチドイオンチャネルであるグラミシジンAの反復的かつ可逆的な変調は、光触媒作用と膜タンパク質機能との適合性を裏付けるものである。我々の結果は、膜リモデリングとタンパク質機能における動的なリーフレット特異的機械的変化の役割を解明するための新たなツールを確立するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.05.22.727198",
+    "doi": "10.64898/2026.05.22.727198",
+    "title": "Strand inequality in terms of expression-dependent synonymous single-nucleotide polymorphism in the Escherichia coli chromosome",
+    "abstract": "Mutations in genomes are mainly attributed to replication, though transcription, which is a more frequent event than replication, is also known to be mutagenic in an organism. However, a distinct demonstration of specific mutations being replication-dependent and/or expression-dependent in genomes is yet to be established. Here, we studied synonymous single-nucleotide polymorphisms (SNPs) in 2091 individual coding sequences (CDS) in the leading strand (LeS) and the lagging strand (LaS) of the Escherichia coli chromosome by comparing across 157 strains. The frequencies of complementary transitions (ti) and complementary transversions (tv) were compared in each CDS to assess parity violation in the context of strand location and gene expression using codon adaptation index (CAI) as a proxy. The C[->]T and G[->]A tiexhibited the maximum frequency as well as the most prominent strand inequality, as these ti were influenced both by the strand asymmetry and gene expression, especially in the LeS. Surprisingly, the inequality between T[->]C and A[->]G was found to be gene expression dependent. In addition to CAI-based analysis, we performed the above analysis in CDS based on protein expression data and obtained similar results. A[->]T and G[->]Ttv were more frequent than their complementary T[->]A and C[->]A, respectively, in a strand-independent manner. The strand-independent but expression-dependent synonymous SNP inequality in CDS supports the role of transcription-induced mutagenesis contributing to strand inequality in the E. coli chromosome.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.05.22.727198"
+    ],
+    "date": "2026-11-10",
+    "authors": "Deka, N.; Beura, P. K.; Sen, P.; Aziz, R.; Kashyap, A.; Keot, D.; Saikia, P.; Jain, M.; Namsa, N. D.; Deka, R. C.; Feil, E.; Satapathy, S. S.; Ray, S. K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.05.22.727198v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8277,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "3f3f59700893d17e3491ecdeb65c7eed398a365c6ba0093a22f0f598b9084dfb",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:11:49.561370+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "292c92ca49a8bb0cac8664acb8dd520a613b438e7b34646f370e07bb99ee201b",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:11:49.561370+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "大腸菌染色体における発現依存的な同義一塩基多型を用いたストランド不等式",
+    "abstract_ja": "ゲノムにおける変異は主に複製に起因するが、複製よりも頻繁に起こる転写もまた、生物において変異原性を持つことが知られている。しかしながら、ゲノムにおいて特定の変異が複製依存的、あるいは発現依存的であるという明確な実証は、まだなされていない。本研究では、157株を比較することにより、大腸菌（Escherichia coli）染色体のリーディング鎖（LeS）およびラギング鎖（LaS）における2,091個の個別のコーディング配列（CDS）の同義一塩基多型（SNP）について検討した。コドン適応指数（CAI）を指標として用い、鎖の位置および遺伝子発現の文脈におけるパリティ違反を評価するため、各CDSにおいて相補的遷移（ti）および相補的転座（tv）の頻度を比較した。C[->]TおよびG[->]Aは、最大頻度と最も顕著な鎖不等性を示した。これらのtiは、特にLeSにおいて、鎖の非対称性と遺伝子発現の両方の影響を受けたためである。驚くべきことに、T[->]CとA[->]Gの間の不等性は、遺伝子発現に依存していることが判明した。CAIに基づく解析に加え、タンパク質発現データに基づくCDS解析も実施し、同様の結果を得た。A[->]TおよびG[->]Ttvは、鎖に依存しない形で、それぞれ相補的なT[->]AおよびC[->]Aよりも頻度が高かった。CDSにおける鎖に依存しないが発現に依存する同義SNPの不等性は、大腸菌染色体の鎖不等性に寄与する転写誘導性変異原性の役割を支持するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2025.03.10.642296",
+    "doi": "10.1101/2025.03.10.642296",
+    "title": "A chromosome-level, haplotype-resolved genome assembly of the impressed tortoise, Manouria impressa",
+    "abstract": "Background. The impressed tortoise, Manouria impressa (Gunther, 1882), is an Endangered, largely fungivorous tortoise of the montane forests of Southeast Asia and one of the two living species of the basal testudinid genus Manouria. It is one of the least-studied tortoises, and no chromosome-level genome was available for the genus. Findings. From 68.5 Gb of PacBio HiFi reads (28x), 9.8 Gb of Hi-C read pairs and RNA-seq of heart and lung from a single female, we assembled a 2.42 Gb primary assembly with a contig N50 of 86.9 Mb and a scaffold N50 of 138.6 Mb. Hi-C scaffolding followed by quantitative curation -- every scaffold join scored against the within-contig contact-decay expectation -- placed 94.5 % of the sequence in 26 chromosomes, matching the testudinid karyotype (2n = 52); the remaining 335 scaffolds are unplaced. Consensus accuracy is QV 67.9 (Merqury), k-mer completeness 95.1 %, and 99.3 % of vertebrate BUSCO genes are complete. Two phased haplotype assemblies (scaffold N50 87.8 and 91.6 Mb; QV 69.1 and 68.5; 99.2 % combined k-mer completeness) and the 18.1-kb mitochondrial genome were assembled from the same data. Repeats mask 48.6 % of the genome (LINEs 11.5 %, LTR retrotransposons 10.0 %, DNA transposons 7.6 %, SINEs 2.6 %, unclassified families 15.4 %); 24,875 protein-coding genes were predicted from RNA-seq and OrthoDB protein evidence (97.6 % complete vertebrate BUSCOs), 89.0 % of them functionally annotated. Conclusions. This haplotype-resolved reference, with its curation evidence and scripts, provides the first chromosome-level genomic resource for Manouria and a foundation for conservation genomics and for studies of the dietary specialisation of this fungivorous tortoise.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2025.03.10.642296"
+    ],
+    "date": "2026-11-10",
+    "authors": "Wang, J.; Li, Q.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2025.03.10.642296v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "assembly",
+        "fungi",
+        "genome"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "assemblies",
+          "assembly",
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8278,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "ae3303d0531c595ec26ddb4cb8589a238797d0b71a2fcfea2b740ef79b0b7030",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:11:49.561370+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "1db681705354d971318b532756b8000a301dc7332b4e5f50ea1c9dba6c9c4e0c",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:11:49.561370+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ミゾガメ（Manouria impressa）の染色体レベル・ハプロタイプ解析によるゲノムアセンブリ",
+    "abstract_ja": "背景。インドリクガメ（Manouria impressa (Gunther, 1882)）は、東南アジアの山岳森林に生息する絶滅危惧種の主に菌食性のリクガメであり、基盤的なリクガメ科の属であるManouria属に現存する2種のうちの1種である。本種は最も研究が進んでいないリクガメの一種であり、同属の染色体レベルのゲノムは利用可能ではなかった。知見。単一の雌から得られた68.5 GbのPacBio HiFiリード（28x）、9.8 GbのHi-Cリードペア、および心臓と肺のRNA-seqから、コンティグN50が86.9 Mb、スキャフォールドN50が138.6 Mbの2.42 Gbのプライマリアセンブリを構築した。Hi-Cスキャフォールディングに続き、定量的なキュレーション（各スキャフォールド接合部をコンティグ内接触減衰の期待値に照らしてスコアリング）を行った結果、配列の94.5%が26本の染色体に配置され、リクガメ科の核型（2n = 52）と一致した。残りの335個のスキャフォールドは未配置である。コンセンサス精度はQV 67.9 (Merqury)、k-mer完全性は95.1%であり、脊椎動物BUSCO遺伝子の99.3%が完全である。同一データから、2つの段階的ハプロタイプアセンブリ（スキャフォールドN50 87.8および91.6 Mb、QV 69.1および68.5、合算k-mer完全性99.2%）および18.1 kbのミトコンドリアゲノムを構築した。リピートがゲノムの48.6%をマスクしており（LINEs 11.5%、LTRレトロトランスポゾン 10.0%、DNAトランスポゾン 7.6%、SINEs 2.6%、未分類ファミリー 15.4%）、RNA-seqおよびOrthoDBのタンパク質エビデンスから24,875個のタンパク質符号化遺伝子が予測され（完全脊椎動物BUSCOの97.6%）、そのうち89.0%に機能アノテーションが付与された。結論。キュレーションのエビデンスとスクリプトを備えたこのハプロタイプ解析済みリファレンスは、Manouria属にとって初の染色体レベルのゲノムリソースとなり、保全ゲノミクスおよびこの菌食性リクガメの食性特化に関する研究の基盤となるものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.03.11.711016",
+    "doi": "10.64898/2026.03.11.711016",
+    "title": "DNA-MGC+: A versatile codec for reliable and resource-efficient data storage on synthetic DNA",
+    "abstract": "The biochemical processes underlying DNA data storage, including synthesis, amplification, and sequencing, are inherently noisy, leading to insertion, deletion, and substitution errors as well as sequence dropouts that challenge reliable data retrieval. Here we introduce DNA-MGC+, a DNA storage codec designed for reliable and resource-efficient retrieval under diverse operating conditions. We evaluate DNA-MGC+ across various in silico and in vitro settings. In comparison with selected representative codecs, the results show that DNA-MGC+ consistently improves key performance metrics under explicit reliability constraints, including required sequencing depth, read cost, decoding time, storage density, and error-correction capability. In silico experiments show that DNA-MGC+ supports reliable decoding at error rates up to 24% for a 15-KB file, while separate scalability experiments demonstrate reliable decoding of files up to 200 MB at a 5% error rate. In vitro experiments involving a 24-KB file and electrochemical synthesis show that different DNA-MGC+ configurations achieve minimum sequencing depths below 3x and read costs below 3.5 nts/bit under both Illumina and Nanopore sequencing.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.03.11.711016"
+    ],
+    "date": "2026-11-10",
+    "authors": "Khabbaz, R.; Mateos, J.; Antonini, M.; Kas Hanna, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.03.11.711016v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "DNA",
+        "resource"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8279,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "e614511418282f94b4bb582a5529531ff2643daa9b3b9861193864158799a625",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:11:49.561370+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "8fe2d4c8489009efe86d45cf64d251783a71dc5f3ced8c9dc3ff4a3782821473",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:11:49.561370+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "DNA-MGC+: 合成DNAにおける信頼性が高くリソース効率に優れたデータ保存を実現する汎用コーデック",
+    "abstract_ja": "合成、増幅、シーケンシングを含むDNAデータ保存の基盤となる生化学的プロセスには本質的にノイズが伴い、挿入、欠失、置換エラーや配列の脱落が生じるため、信頼性の高いデータ検索が困難となる。本研究では、多様な動作条件下で信頼性が高くリソース効率に優れた検索を実現するために設計されたDNAストレージコーデック「DNA-MGC+」を提案する。我々は、さまざまなin silicoおよびin vitroの設定においてDNA-MGC+を評価した。選定した代表的なコーデックとの比較の結果、DNA-MGC+は、要求されるシーケンシング深度、リードコスト、デコーディング時間、保存密度、および誤り訂正能力といった明示的な信頼性制約の下で、主要な性能指標を一貫して向上させることが示された。in silico実験では、DNA-MGC+が15 KBのファイルに対して最大24%のエラー率で信頼性の高いデコーディングをサポートすることが示され、別途実施したスケーラビリティ実験では、最大200 MBのファイルに対して5%のエラー率で信頼性の高いデコーディングが可能であることが実証された。24 KBのファイルと電気化学的合成を用いたin vitro実験では、IlluminaおよびNanoporeシーケンシングの双方において、異なるDNA-MGC+構成により最小シーケンシング深度が3倍未満、リードコストが3.5 nts/bit未満を達成することが示された。"
   }
 ]
