@@ -698769,5 +698769,119 @@
       "bioRxiv"
     ],
     "first_seen": "2027-01-02"
+  },
+  {
+    "id": "10.1111/1462-2920.70542",
+    "title": "Engineering Microbial and Plant Functions for Ecosystem Resilience: A Synthetic Biology Perspective",
+    "abstract": "Synthetic biology enables engineering of bacterial, fungal and plant functions involved in nutrient cycling, stress adaptation, plant‐microbe interactions, soil processes and contaminant transformation. This review highlights the gap between engineered traits and demonstrated ecosystem outcomes and proposes a cross‐scale framework linking molecular design to ecological processes, measurable resilience endpoints and environmental risk assessment.\n\nABSTRACT\nEcosystem resilience depends on biological communities maintaining essential functions following environmental disturbance, with microorganisms and plants playing central roles in nutrient cycling, stress adaptation, plant establishment and plant‐microbe interactions. Synthetic biology provides increasingly precise tools to engineer these functions through genome editing, metabolic engineering, regulatory‐circuit design, and programmable biological interactions. This review synthesises evidence on the engineering of microbial and plant functions relevant to ecosystem resilience, emphasising the mechanistic links between engineered traits and ecological processes. Across bacterial, fungal and plant systems, engineered functions can influence nutrient acquisition, stress adaptation, microbial persistence, pathogen suppression, symbiotic interactions and contaminant transformation. However, the available evidence remains concentrated at molecular, organismal and controlled‐environment levels, whereas population, community, and ecosystem‐scale validation under field conditions remains limited. We identify a critical scale‐transition gap between engineering biological traits and demonstrating durable ecological benefits. To address this gap, we propose a cross‐scale framework linking engineered genes and biochemical functions to organismal phenotypes, ecological processes, ecosystem functions and quantitative resilience endpoints. This framework highlights the need to integrate mechanistic engineering with ecological validation and risk assessment when evaluating synthetic biology as a complementary approach to ecosystem recovery and resilience.\n\nSynthetic biology enables engineering of bacterial, fungal and plant functions involved in nutrient cycling, stress adaptation, plant-microbe interactions, soil processes and contaminant transformation. This review highlights the gap between engineered traits and demonstrated ecosystem outcomes and proposes a cross-scale framework linking molecular design to ecological processes, measurable resilience endpoints and environmental risk assessment.\n\nABSTRACT\nEcosystem resilience depends on biological communities maintaining essential functions following environmental disturbance, with microorganisms and plants playing central roles in nutrient cycling, stress adaptation, plant establishment and plant-microbe interactions. Synthetic biology provides increasingly precise tools to engineer these functions through genome editing, metabolic engineering, regulatory-circuit design, and programmable biological interactions. This review synthesises evidence on the engineering of microbial and plant functions relevant to ecosystem resilience, emphasising the mechanistic links between engineered traits and ecological processes. Across bacterial, fungal and plant systems, engineered functions can influence nutrient acquisition, stress adaptation, microbial persistence, pathogen suppression, symbiotic interactions and contaminant transformation. However, the available evidence remains concentrated at molecular, organismal and controlled-environment levels, whereas population, community, and ecosystem-scale validation under field conditions remains limited. We identify a critical scale-transition gap between engineering biological traits and demonstrating durable ecological benefits. To address this gap, we propose a cross-scale framework linking engineered genes and biochemical functions to organismal phenotypes, ecological processes, ecosystem functions and quantitative resilience endpoints. This framework highlights the need to integrate mechanistic engineering with ecological validation and risk assessment when evaluating synthetic biology as a complementary approach to ecosystem recovery and resilience.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70542",
+    "date": "2027-01-02",
+    "authors": "Nadeem Ullah, \nHaris Maqbool, \nAzmat Zahra, \nHaala Hassen Marikar, \nAmjid Khan, \nHammad Wali Khan, \nMuhammad Ali, \nZabta Khan Shinwari",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70542?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "framework",
+        "fungal",
+        "gene",
+        "microbe",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 8286,
+    "collected_at": "2027-01-02T13:42:17.832570+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2027-01-02",
+    "related_dois": [
+      "10.1111/1462-2920.70542"
+    ]
+  },
+  {
+    "id": "10.1111/1462-2920.70544",
+    "title": "The Synanthropic Silverfish Lepisma saccharinum Harbours Viable Yeasts With Environmental Persistence and Host‐Interaction Traits",
+    "abstract": "The synanthropic silverfish Lepisma saccharinum harbours a yeast‐dominated fungal community and viable yeasts displaying stress tolerance, biofilm formation, and epithelial‐interacting phenotypes, revealing an underexplored reservoir of functionally and clinically relevant yeasts in the built environment.\n\nABSTRACT\nSynanthropic insects are an overlooked component of the built environment, yet their role as microbial reservoirs remains poorly understood. Here, we characterized the fungal community of a single pooled sample of the silverfish Lepisma saccharinum from one domestic bathroom and assessed yeast phenotypes relevant to environmental persistence and human epithelial cell interactions. ITS1 amplicon sequencing predominantly yielded co‐amplified bacterial 16S‐23S rRNA spacers; among 2867 fungal reads, Candida zeylanoides and Nakaseomyces predominated (33% and 23%, respectively). Culture‐dependent isolation yielded two Nakaseomyces glabratus (formerly Candida glabrata) isolates, LS1 and LS6, and one Candida zeylanoides isolate, LS4. LS1 and LS6 grew at 37°C–42°C, tolerated high salinity, and produced more biofilm than the Saccharomyces cerevisiae reference strain. Imaging flow cytometry demonstrated the association of all three isolates with HaCaT keratinocytes and internalization‐associated signals, while yeast exposure increased IL‐6‐ and IL‐8‐associated fluorescence. Notably, LS4 showed the narrowest stress‐tolerance profile and the lowest internalization‐associated fraction, yet yielded the highest observed IL‐8‐associated fluorescence, suggesting that epithelial responses may not parallel environmental robustness. Recovery from whole‐body homogenates documents association rather than colonization. These findings document the recovery of viable, clinically relevant yeasts from silverfish, although their prevalence, source, and transmission remain to be established.\n\nThe synanthropic silverfish Lepisma saccharinum harbours a yeast-dominated fungal community and viable yeasts displaying stress tolerance, biofilm formation, and epithelial-interacting phenotypes, revealing an underexplored reservoir of functionally and clinically relevant yeasts in the built environment.\n\nABSTRACT\nSynanthropic insects are an overlooked component of the built environment, yet their role as microbial reservoirs remains poorly understood. Here, we characterized the fungal community of a single pooled sample of the silverfish Lepisma saccharinum from one domestic bathroom and assessed yeast phenotypes relevant to environmental persistence and human epithelial cell interactions. ITS1 amplicon sequencing predominantly yielded co-amplified bacterial 16S-23S rRNA spacers; among 2867 fungal reads, Candida zeylanoides and Nakaseomyces predominated (33% and 23%, respectively). Culture-dependent isolation yielded two Nakaseomyces glabratus (formerly Candida glabrata) isolates, LS1 and LS6, and one Candida zeylanoides isolate, LS4. LS1 and LS6 grew at 37°C–42°C, tolerated high salinity, and produced more biofilm than the Saccharomyces cerevisiae reference strain. Imaging flow cytometry demonstrated the association of all three isolates with HaCaT keratinocytes and internalization-associated signals, while yeast exposure increased IL-6- and IL-8-associated fluorescence. Notably, LS4 showed the narrowest stress-tolerance profile and the lowest internalization-associated fraction, yet yielded the highest observed IL-8-associated fluorescence, suggesting that epithelial responses may not parallel environmental robustness. Recovery from whole-body homogenates documents association rather than colonization. These findings document the recovery of viable, clinically relevant yeasts from silverfish, although their prevalence, source, and transmission remain to be established.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70544",
+    "date": "2027-01-02",
+    "authors": "Roksolana Vasylyshyn, \nMaciej Wnuk, \nTomasz Szmatoła, \nDominik Wojdyła, \nMariusz Worek, \nPaulina Stec, \nKatarzyna Solarska‐Ściuk, \nJustyna Ruchala",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70544?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Candida",
+        "Saccharomyces",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbial",
+        "yeast",
+        "yeasts"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 8287,
+    "collected_at": "2027-01-02T13:42:17.832570+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2027-01-02",
+    "related_dois": [
+      "10.1111/1462-2920.70544"
+    ]
   }
 ]
