@@ -456617,5 +456617,291 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "in situ DNA、RNA、およびタンパク質の指向性近接標識のための統合型光感受性標識プラットフォーム",
     "abstract_ja": "タンパク質、RNA、およびDNAの空間的構成は細胞機能に不可欠であり、この構成の乱れはヒトの疾患において一般的である。本報では、遺伝子工学を用いることなく、固定試料中の細胞構成要素の局所的な近傍領域を高い時空間分解能で捕捉する、統一的な光触媒近接標識プラットフォームについて述べる。標準的な免疫蛍光法およびin situハイブリダイゼーション法と組み合わせることで、本プラットフォームは亜核区画、テロメア、および近中心体の近接組成を忠実に捕捉し、核斑におけるE3リガーゼRNF20/40の機能的局在を明らかにする。アルファウイルス感染細胞への拡張により、ウイルス複製と宿主の抗ウイルス応答因子、RNF20の再分布、およびNPM1によって定義される核小体のほぼ完全な消失が同定される。本プラットフォームにより、健常状態および疾患状態における、DNA、RNA、およびタンパク質によって定義される細胞内近傍領域の組成の包括的なマッピングが可能となる。"
+  },
+  {
+    "id": "10.1111/1462-2920.70542",
+    "title": "Engineering Microbial and Plant Functions for Ecosystem Resilience: A Synthetic Biology Perspective",
+    "abstract": "Synthetic biology enables engineering of bacterial, fungal and plant functions involved in nutrient cycling, stress adaptation, plant‐microbe interactions, soil processes and contaminant transformation. This review highlights the gap between engineered traits and demonstrated ecosystem outcomes and proposes a cross‐scale framework linking molecular design to ecological processes, measurable resilience endpoints and environmental risk assessment.\n\nABSTRACT\nEcosystem resilience depends on biological communities maintaining essential functions following environmental disturbance, with microorganisms and plants playing central roles in nutrient cycling, stress adaptation, plant establishment and plant‐microbe interactions. Synthetic biology provides increasingly precise tools to engineer these functions through genome editing, metabolic engineering, regulatory‐circuit design, and programmable biological interactions. This review synthesises evidence on the engineering of microbial and plant functions relevant to ecosystem resilience, emphasising the mechanistic links between engineered traits and ecological processes. Across bacterial, fungal and plant systems, engineered functions can influence nutrient acquisition, stress adaptation, microbial persistence, pathogen suppression, symbiotic interactions and contaminant transformation. However, the available evidence remains concentrated at molecular, organismal and controlled‐environment levels, whereas population, community, and ecosystem‐scale validation under field conditions remains limited. We identify a critical scale‐transition gap between engineering biological traits and demonstrating durable ecological benefits. To address this gap, we propose a cross‐scale framework linking engineered genes and biochemical functions to organismal phenotypes, ecological processes, ecosystem functions and quantitative resilience endpoints. This framework highlights the need to integrate mechanistic engineering with ecological validation and risk assessment when evaluating synthetic biology as a complementary approach to ecosystem recovery and resilience.\n\nSynthetic biology enables engineering of bacterial, fungal and plant functions involved in nutrient cycling, stress adaptation, plant-microbe interactions, soil processes and contaminant transformation. This review highlights the gap between engineered traits and demonstrated ecosystem outcomes and proposes a cross-scale framework linking molecular design to ecological processes, measurable resilience endpoints and environmental risk assessment.\n\nABSTRACT\nEcosystem resilience depends on biological communities maintaining essential functions following environmental disturbance, with microorganisms and plants playing central roles in nutrient cycling, stress adaptation, plant establishment and plant-microbe interactions. Synthetic biology provides increasingly precise tools to engineer these functions through genome editing, metabolic engineering, regulatory-circuit design, and programmable biological interactions. This review synthesises evidence on the engineering of microbial and plant functions relevant to ecosystem resilience, emphasising the mechanistic links between engineered traits and ecological processes. Across bacterial, fungal and plant systems, engineered functions can influence nutrient acquisition, stress adaptation, microbial persistence, pathogen suppression, symbiotic interactions and contaminant transformation. However, the available evidence remains concentrated at molecular, organismal and controlled-environment levels, whereas population, community, and ecosystem-scale validation under field conditions remains limited. We identify a critical scale-transition gap between engineering biological traits and demonstrating durable ecological benefits. To address this gap, we propose a cross-scale framework linking engineered genes and biochemical functions to organismal phenotypes, ecological processes, ecosystem functions and quantitative resilience endpoints. This framework highlights the need to integrate mechanistic engineering with ecological validation and risk assessment when evaluating synthetic biology as a complementary approach to ecosystem recovery and resilience.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70542",
+    "date": "2027-01-02",
+    "authors": "Nadeem Ullah, \nHaris Maqbool, \nAzmat Zahra, \nHaala Hassen Marikar, \nAmjid Khan, \nHammad Wali Khan, \nMuhammad Ali, \nZabta Khan Shinwari",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70542?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "framework",
+        "fungal",
+        "gene",
+        "microbe",
+        "microbial",
+        "microorganism",
+        "microorganisms"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 8286,
+    "collected_at": "2027-01-02T13:42:17.832570+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2027-01-02",
+    "related_dois": [
+      "10.1111/1462-2920.70542"
+    ],
+    "translation": {
+      "title": {
+        "hash": "345624c7e3e63b95127704a279e681912d5501ec1cb6502da9f5ec9db5f6aa2b",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:04:14.455281+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d4ef1adf86386005940f439205d74df421bb30938ebd2e23639b9ce6fc67cbb5",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:04:14.455281+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "生態系のレジリエンスに向けた微生物・植物機能の工学的設計：合成生物学的視点から",
+    "abstract_ja": "合成生物学は、栄養循環、ストレス適応、植物－微生物間相互作用、土壌プロセス、および汚染物質の変換に関与する細菌、真菌、および植物の機能の工学的設計を可能にする。本総説では、工学的に設計された形質と実証された生態系の成果との間に存在するギャップを浮き彫りにし、分子設計を生態学的プロセス、測定可能なレジリエンス指標、および環境リスク評価に結びつけるクロススケール・フレームワークを提案する。\n\n要旨\n生態系のレジリエンスは、環境攪乱後においても生物群集が不可欠な機能を維持できるかどうかにかかっており、微生物と植物は栄養循環、ストレス適応、植物の定着、および植物－微生物間相互作用において中心的な役割を果たしている。合成生物学は、ゲノム編集、代謝工学、調節回路設計、およびプログラム可能な生物学的相互作用を通じて、これらの機能を工学的に設計するためのますます精密なツールを提供している。本総説では、生態系のレジリエンスに関連する微生物および植物機能の工学的設計に関するエビデンスを統合し、工学的に設計された形質と生態学的プロセスとの間の機構的な関連性を強調する。細菌、真菌、および植物の各系において、工学的に設計された機能は、栄養獲得、ストレス適応、微生物の生存、病原体抑制、共生相互作用、および汚染物質の変換に影響を及ぼし得る。しかし、利用可能なエビデンスは依然として分子、個体、および制御環境レベルに集中しており、野外条件下における個体群、群集、および生態系スケールでの検証は限定的である。我々は、生物学的形質の工学的設計と、持続的な生態学的便益の実証との間に、重大なスケール遷移のギャップがあることを明らかにする。このギャップに対処するため、我々は工学的に設計された遺伝子および生化学的機能を、個体の表現型、生態学的プロセス、生態系機能、および定量的なレジリエンス指標に結びつけるクロススケール・フレームワークを提案する。このフレームワークは、生態系の回復とレジリエンスに対する補完的なアプローチとして合成生物学を評価する際、機構的な工学設計を生態学的検証およびリスク評価と統合する必要性を強調するものである。\n\n合成生物学は、栄養循環、ストレス適応、植物－微生物間相互作用、土壌プロセス、および汚染物質の変換に関与する細菌、真菌、および植物の機能の工学的設計を可能にする。本総説では、工学的に設計された形質と実証された生態系の成果との間に存在するギャップを浮き彫りにし、分子設計を生態学的プロセス、測定可能なレジリエンス指標、および環境リスク評価に結びつけるクロススケール・フレームワークを提案する。\n\n要旨\n生態系のレジリエンスは、環境攪乱後においても生物群集が不可欠な機能を維持できるかどうかにかかっており、微生物と植物は栄養循環、ストレス適応、植物の定着、および植物－微生物間相互作用において中心的な役割を果たしている。合成生物学は、ゲノム編集、代謝工学、調節回路設計、およびプログラム可能な生物学的相互作用を通じて、これらの機能を工学的に設計するためのますます精密なツールを提供している。本総説では、生態系のレジリエンスに関連する微生物および植物機能の工学的設計に関するエビデンスを統合し、工学的に設計された形質と生態学的プロセスとの間の機構的な関連性を強調する。細菌、真菌、および植物の各系において、工学的に設計された機能は、栄養獲得、ストレス適応、微生物の生存、病原体抑制、共生相互作用、および汚染物質の変換に影響を及ぼし得る。しかし、利用可能なエビデンスは依然として分子、個体、および制御環境レベルに集中しており、野外条件下における個体群、群集、および生態系スケールでの検証は限定的である。我々は、生物学的形質の工学的設計と、持続的な生態学的便益の実証との間に、重大なスケール遷移のギャップがあることを明らかにする。このギャップに対処するため、我々は工学的に設計された遺伝子および生化学的機能を、個体の表現型、生態学的プロセス、生態系機能、および定量的なレジリエンス指標に結びつけるクロススケール・フレームワークを提案する。このフレームワークは、生態系の回復とレジリエンスに対する補完的なアプローチとして合成生物学を評価する際、機構的な工学設計を生態学的検証およびリスク評価と統合する必要性を強調するものである。"
+  },
+  {
+    "id": "10.1111/1462-2920.70544",
+    "title": "The Synanthropic Silverfish Lepisma saccharinum Harbours Viable Yeasts With Environmental Persistence and Host‐Interaction Traits",
+    "abstract": "The synanthropic silverfish Lepisma saccharinum harbours a yeast‐dominated fungal community and viable yeasts displaying stress tolerance, biofilm formation, and epithelial‐interacting phenotypes, revealing an underexplored reservoir of functionally and clinically relevant yeasts in the built environment.\n\nABSTRACT\nSynanthropic insects are an overlooked component of the built environment, yet their role as microbial reservoirs remains poorly understood. Here, we characterized the fungal community of a single pooled sample of the silverfish Lepisma saccharinum from one domestic bathroom and assessed yeast phenotypes relevant to environmental persistence and human epithelial cell interactions. ITS1 amplicon sequencing predominantly yielded co‐amplified bacterial 16S‐23S rRNA spacers; among 2867 fungal reads, Candida zeylanoides and Nakaseomyces predominated (33% and 23%, respectively). Culture‐dependent isolation yielded two Nakaseomyces glabratus (formerly Candida glabrata) isolates, LS1 and LS6, and one Candida zeylanoides isolate, LS4. LS1 and LS6 grew at 37°C–42°C, tolerated high salinity, and produced more biofilm than the Saccharomyces cerevisiae reference strain. Imaging flow cytometry demonstrated the association of all three isolates with HaCaT keratinocytes and internalization‐associated signals, while yeast exposure increased IL‐6‐ and IL‐8‐associated fluorescence. Notably, LS4 showed the narrowest stress‐tolerance profile and the lowest internalization‐associated fraction, yet yielded the highest observed IL‐8‐associated fluorescence, suggesting that epithelial responses may not parallel environmental robustness. Recovery from whole‐body homogenates documents association rather than colonization. These findings document the recovery of viable, clinically relevant yeasts from silverfish, although their prevalence, source, and transmission remain to be established.\n\nThe synanthropic silverfish Lepisma saccharinum harbours a yeast-dominated fungal community and viable yeasts displaying stress tolerance, biofilm formation, and epithelial-interacting phenotypes, revealing an underexplored reservoir of functionally and clinically relevant yeasts in the built environment.\n\nABSTRACT\nSynanthropic insects are an overlooked component of the built environment, yet their role as microbial reservoirs remains poorly understood. Here, we characterized the fungal community of a single pooled sample of the silverfish Lepisma saccharinum from one domestic bathroom and assessed yeast phenotypes relevant to environmental persistence and human epithelial cell interactions. ITS1 amplicon sequencing predominantly yielded co-amplified bacterial 16S-23S rRNA spacers; among 2867 fungal reads, Candida zeylanoides and Nakaseomyces predominated (33% and 23%, respectively). Culture-dependent isolation yielded two Nakaseomyces glabratus (formerly Candida glabrata) isolates, LS1 and LS6, and one Candida zeylanoides isolate, LS4. LS1 and LS6 grew at 37°C–42°C, tolerated high salinity, and produced more biofilm than the Saccharomyces cerevisiae reference strain. Imaging flow cytometry demonstrated the association of all three isolates with HaCaT keratinocytes and internalization-associated signals, while yeast exposure increased IL-6- and IL-8-associated fluorescence. Notably, LS4 showed the narrowest stress-tolerance profile and the lowest internalization-associated fraction, yet yielded the highest observed IL-8-associated fluorescence, suggesting that epithelial responses may not parallel environmental robustness. Recovery from whole-body homogenates documents association rather than colonization. These findings document the recovery of viable, clinically relevant yeasts from silverfish, although their prevalence, source, and transmission remain to be established.",
+    "journal": "Environmental Microbiology",
+    "doi": "10.1111/1462-2920.70544",
+    "date": "2027-01-02",
+    "authors": "Roksolana Vasylyshyn, \nMaciej Wnuk, \nTomasz Szmatoła, \nDominik Wojdyła, \nMariusz Worek, \nPaulina Stec, \nKatarzyna Solarska‐Ściuk, \nJustyna Ruchala",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://enviromicro-journals.onlinelibrary.wiley.com/doi/10.1111/1462-2920.70544?af=R",
+    "abstract_source": "rss",
+    "preprint": false,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "unfiltered_journal",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Candida",
+        "Saccharomyces",
+        "bacteria",
+        "bacterial",
+        "fungal",
+        "microbial",
+        "yeast",
+        "yeasts"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://onlinelibrary.wiley.com/feed/14622920/most-recent",
+        "query": "RSS feed",
+        "scope": "journal"
+      }
+    ],
+    "collection_order": 8287,
+    "collected_at": "2027-01-02T13:42:17.832570+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "https://onlinelibrary.wiley.com/feed/14622920/most-recent"
+    ],
+    "first_seen": "2027-01-02",
+    "related_dois": [
+      "10.1111/1462-2920.70544"
+    ],
+    "translation": {
+      "title": {
+        "hash": "eeaa47d6b2e541b1ed7c24e775b9921d5b3941133a9a7a284d446e0e188746a6",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:04:14.455281+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "33af37c3a3e8c418f910c9ddf8b74498327ec2d595938652c5a287f835b6428a",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:04:14.455281+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "共生性銀魚 Lepisma saccharinum は、環境持続性と宿主相互作用形質を有する生存可能な酵母を宿している。",
+    "abstract_ja": "人共生性シルバーフィッシュ Lepisma saccharinum は、酵母が優占する真菌群集と、ストレス耐性、バイオフィルム形成、および上皮相互作用型表現型を示す生存可能な酵母を宿しており、構築環境における機能的・臨床的に意義のある酵母の、これまで十分に探索されてこなかったリザーバーを明らかにしている。\n\n要旨\n人共生性昆虫は構築環境において見過ごされてきた構成要素であるが、微生物リザーバーとしての役割は依然として十分に解明されていない。本研究では、家庭用浴室から採取したシルバーフィッシュ Lepisma saccharinum の単一プールサンプルの真菌群集を特性評価し、環境中での持続性とヒト上皮細胞との相互作用に関連する酵母表現型を評価した。ITS1アンプリコンシーケンシングでは、主に細菌由来の16S-23S rRNAスペーサーが共増幅された。2,867件の真菌リードのうち、Candida zeylanoides と Nakaseomyces が優勢であった（それぞれ33%および23%）。培養依存的分離により、Nakaseomyces glabratus（旧名 Candida glabrata）の分離株LS1およびLS6と、Candida zeylanoides の分離株LS4の2株が得られた。LS1およびLS6は37°C～42°Cで増殖し、高塩分環境に耐え、Saccharomyces cerevisiae 参照株よりも多くのバイオフィルムを産生した。イメージングフローサイトメトリーにより、これら3株すべてがHaCaT角化細胞および内部移行関連シグナルと関連していることが示され、酵母への曝露によりIL-6およびIL-8関連蛍光が増加した。特筆すべきは、LS4が最も狭いストレス耐性プロファイルと最も低い内部移行関連分画を示したにもかかわらず、観察されたIL-8関連蛍光が最大であったことであり、これは上皮応答が環境ロバスト性と必ずしも一致しない可能性を示唆している。全身ホモジネートからの回収結果は、定着ではなく関連性を裏付けるものである。これらの知見は、シルバーフィッシュから生存可能で臨床的に意義のある酵母が回収されたことを示すものであるが、その存在頻度、由来、および伝播経路については依然として解明されていない。\n\n人共生性シルバーフィッシュ Lepisma saccharinum は、酵母が優占する真菌群集と、ストレス耐性、バイオフィルム形成、および上皮相互作用型表現型を示す生存可能な酵母を宿しており、構築環境における機能的・臨床的に意義のある酵母の、これまで十分に探索されてこなかったリザーバーを明らかにしている。\n\n要旨\n人共生性昆虫は構築環境において見過ごされてきた構成要素であるが、微生物リザーバーとしての役割は依然として十分に解明されていない。本研究では、家庭用浴室から採取したシルバーフィッシュ Lepisma saccharinum の単一プールサンプルの真菌群集を特性評価し、環境中での持続性とヒト上皮細胞との相互作用に関連する酵母表現型を評価した。ITS1アンプリコンシーケンシングでは、主に細菌由来の16S-23S rRNAスペーサーが共増幅された。2,867件の真菌リードのうち、Candida zeylanoides と Nakaseomyces が優勢であった（それぞれ33%および23%）。培養依存的分離により、Nakaseomyces glabratus（旧名 Candida glabrata）の分離株LS1およびLS6と、Candida zeylanoides の分離株LS4の2株が得られた。LS1およびLS6は37°C～42°Cで増殖し、高塩分環境に耐え、Saccharomyces cerevisiae 参照株よりも多くのバイオフィルムを産生した。イメージングフローサイトメトリーにより、これら3株すべてがHaCaT角化細胞および内部移行関連シグナルと関連していることが示され、酵母への曝露によりIL-6およびIL-8関連蛍光が増加した。特筆すべきは、LS4が最も狭いストレス耐性プロファイルと最も低い内部移行関連分画を示したにもかかわらず、観察されたIL-8関連蛍光が最大であったことであり、これは上皮応答が環境ロバスト性と必ずしも一致しない可能性を示唆している。全身ホモジネートからの回収結果は、定着ではなく関連性を裏付けるものである。これらの知見は、シルバーフィッシュから生存可能で臨床的に意義のある酵母が回収されたことを示すものであるが、その存在頻度、由来、および伝播経路については依然として解明されていない。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.07.20.739580",
+    "doi": "10.64898/2026.07.20.739580",
+    "title": "Interconnected reservoirs of multidrug-resistant bacteria and plasmids within hospital plumbing infrastructure",
+    "abstract": "Hospital sinks and wastewater streams are hotspots for contamination and colonization with multidrug-resistant Gram-negative bacteria (MDR-GNB). While hospital water systems may facilitate MDR-GNB transmission during outbreaks, longitudinal population dynamics of environmental MDR-GNB and their long-term relationship with patient isolates remain unclear. Here we aimed to characterize the diversity and abundance of MDR-GNB within the hospital built environment and evaluate their relationship with clinical isolates. We performed nanopore sequencing on MDR-GNB cultured from sink drains (n=523) and wastewater (n=146) at a New York City hospital between March-August 2023. We assessed spatial and longitudinal genomic strain and plasmid dynamics and quantified relatedness to historical clinical isolates from the same hospital (n=602). Sink drains (54-73%) and wastewater (100%) demonstrated widespread, longitudinal colonization with MDR-GNB, driven primarily by carbapenem-resistant GNB including opportunistic organisms and Enterobacterales encoding blaKPC. While bacterial colonization differed across environmental niches, we identified both MDR-GNB strains and resistance plasmids that were shared between clinical and environmental sources, as well a distinct interplay between clinical and wastewater versus sink drain samples. This study supports the role of hospital plumbing as an important reservoir for clinically relevant MDR-GNB, but highlights differences across environmental sources, which may impact surveillance approaches.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.07.20.739580"
+    ],
+    "date": "2026-11-10",
+    "authors": "Annavajhala, M. K.; Hokunson, T. W.; Terzoglou, K.; Uhlemann, A.-C.; Gomez-Simmonds, A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.07.20.739580v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8268,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "5634f2f943e058aed64bb17b613d3e4638019e314615c770ddf5b03349e17616",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:04:14.455281+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "6f82c5db7d7bcdf9bf70f1c71b27c22a6aa86eb36b48f4882aa936b13755a153",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:04:14.455281+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "病院の配管インフラ内における多剤耐性細菌およびプラスミドの相互連関したリザーバー",
+    "abstract_ja": "病院のシンクおよび排水流は、多剤耐性グラム陰性菌（MDR-GNB）の汚染および定着のホットスポットとなっている。アウトブレイク発生時には、病院の給水システムがMDR-GNBの伝播を促進する可能性があるが、環境中のMDR-GNBの縦断的な集団動態と、患者分離株との長期的な関連性は依然として不明である。本研究では、病院の構築環境内におけるMDR-GNBの多様性と存在量を特性評価し、臨床分離株との関連性を評価することを目的とした。2023年3月から8月にかけてニューヨーク市の病院において、シンク排水（n=523）および排水（n=146）から培養したMDR-GNBに対してナノポアシーケンシングを実施した。空間的および縦断的なゲノム菌株およびプラスミドの動態を評価し、同病院の過去の臨床分離株（n=602）との関連性を定量化した。シンク排水（54～73%）および排水（100%）では、主に日和見菌やblaKPCをコードするEnterobacteralesを含むカルバペネム耐性GNBに起因する、広範かつ縦断的なMDR-GNBの定着が認められた。細菌の定着状況は環境ニッチによって異なっていたが、臨床由来と環境由来の双方に共通するMDR-GNB菌株および耐性プラスミドが同定されたほか、臨床検体と排水検体、およびシンク排水検体との間に明確な相互作用が認められた。本研究は、病院の配管が臨床的に意義のあるMDR-GNBの重要なリザーバーとして果たす役割を支持する一方で、環境由来間の差異を浮き彫りにしており、これがサーベイランス手法に影響を及ぼす可能性がある。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.03.23.713157",
+    "doi": "10.64898/2026.03.23.713157",
+    "title": "Molecular Modulation of the SAM-I Riboswitch Drives Global Dynamical Shifts",
+    "abstract": "A surge in antimicrobial resistance in recent years has made protein-targeting antibiotics less effective against key pathogens. It is possible to expand the range of therapeutic targets by using RNA-based therapies, but it remains necessary to improve the molecular-level understanding of interactions between RNA and known and potential binders. The SAM-I riboswitch, which controls the transcriptional termination of gene expression involved in sulfur metabolism in most bacteria, is an excellent ligand target. Thus, understanding its behavior with and without ligand complexes would be helpful for drug design. Here, we studied the interactions between the SAM-I riboswitch and its natural ligand, SAM, which controls riboswitch function, and compared those to its interactions with the similar small molecule SAH, which does not control riboswitch function, and to its interactions with a potential binder JS4, identified via virtual screening. From our simulations, we deepen understanding of small molecule interactions with the SAM-I riboswitch on both a local and a distal level. The results reveal how differently ligands (SAM, SAH and JS4) can bind to and potentially induce conformational changes in the riboswitch. Our findings offer valuable insight into the molecular mechanisms underlying riboswitch RNA-ligand interactions for the design of more effective RNA-targeting therapeutics.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.03.23.713157"
+    ],
+    "date": "2026-11-10",
+    "authors": "Nair, V.; Niknam Hamidabad, M.; Erol, D.; Mansbach, R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.03.23.713157v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8269,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "46cc13bcfe2f2a9898f19a1cbb75c21a1e83ed12eb65491730e81c4d9219b6f8",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:04:14.455281+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "d0495fe97b17429cfd2feb40a9cee5be3a933f3c87651774a8b38e4d4c0d87d5",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:04:14.455281+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "SAM-Iリボスイッチの分子調節が大域的な動的シフトを駆動する",
+    "abstract_ja": "近年の薬剤耐性の急増により、タンパク質を標的とする抗生物質は主要な病原体に対して効果が低下している。RNAベースの治療法を用いることで治療標的の範囲を拡大することは可能だが、RNAと既知および潜在的な結合体との相互作用に関する分子レベルの理解を深めることが依然として必要である。ほとんどの細菌において硫黄代謝に関与する遺伝子発現の転写終結を制御するSAM-Iリボスイッチは、優れたリガンド標的である。したがって、リガンド複合体の有無によるその挙動を理解することは、創薬に役立つと考えられる。本研究では、SAM-Iリボスイッチと、そのリボスイッチ機能を制御する天然リガンドSAMとの相互作用を検討し、リボスイッチ機能を制御しない類似の低分子化合物SAHとの相互作用、およびバーチャルスクリーニングにより同定した潜在的結合体JS4との相互作用と比較した。シミュレーションにより、SAM-Iリボスイッチと低分子化合物との相互作用について、局所的および遠位的なレベルの両面から理解を深めた。その結果、リガンド（SAM、SAH、JS4）がリボスイッチにどのように異なる形で結合し、潜在的にコンフォメーション変化を誘発し得るかが明らかになった。本知見は、より効果的なRNA標的治療薬の設計に向けて、リボスイッチのRNA-リガンド相互作用の根底にある分子メカニズムに関する貴重な洞察を提供するものである。"
   }
 ]
