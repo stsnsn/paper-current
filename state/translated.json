@@ -456117,5 +456117,295 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "最適輸送に基づくマルチオミクス統合フレームワークによるT細胞系急性リンパ性白血病の分子特性解析",
     "abstract_ja": "T細胞系急性リンパ性白血病（T-ALL）は、複数の分子層にわたる複雑な不均一性を特徴とする悪性度の高い小児がんである。疾患メカニズムの解明、リスク層別化、および標的治療戦略の策定には、正確なサブタイピングが不可欠である。しかし、現在の診断手法は多大な労力と時間を要する上、既存の計算手法は単一モダリティデータや単純な統合戦略に依存しているという制約がある。不均一なマルチオミクスデータの効果的な統合は、依然として計算上の大きな課題である。本研究では、T-ALLの分子特性解析に向けてトランスクリプトームデータとゲノムデータを共同でモデル化する、新規のマルチモーダル深層学習フレームワーク「OTTER（Optimal Transport-based Transcriptomics and gEnomics Representation）」を提案する。OTTERは、各オミクスモダリティをモダリティ固有のエンコーダで符号化し、得られた潜在表現をGromov-Wasserstein最適輸送（GW-OT）を用いてアライメントする。この手法は、共通の特徴空間を必要とせず、各モダリティの内部的な幾何学的構造を保持する。17種類のT-ALLサブタイプにわたる1,300例以上の患者を含むChildren's Oncology Group（COG）のAALL0434コホートを用いたベンチマークテストの結果、OTTERはT-ALLの分子特性解析において最先端の手法を有意に上回る性能を示した。さらに、OTTERはT-ALLにおいて、解釈可能でサブタイプを定義するオミクス固有の特徴を同定することができた。加えて、複数の外部独立臨床コホートで評価を行うことで、OTTERの汎化性能を実証した。要約すると、OTTERは、マルチオミクス駆動型のT-ALL分子特性解析およびより広範ながんへの応用に向けた、原理に基づいた生物学的に解釈可能かつ計算効率の高いフレームワークを提供するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.09.21.753234",
+    "doi": "10.64898/2026.09.21.753234",
+    "title": "Recording proteome dynamics in the late-stage embryo at hour-timescale, spatial, and single-cell resolution with MEMBRYO",
+    "abstract": "Cell fate during development is directed by new gene expression states that replace prior ones. When and where a protein is first translated, and how long it will remain in the cell, dictate the timing and extent of a gene's phenotypic effect. Accessing protein synthesis and turnover information in the rapidly developing embryo remains a major challenge. Here we present MEMBRYO: a method for continuous stable isotope labeling (SILAC) of newly synthesized proteins throughout the live embryo at the hour-timescales of developmental phenotypes. We extend embryo culture into the late stages of organogenesis, thereby accessing the proteome of neurogenesis in the forebrain ex utero. Variations in protein synthesis and turnover activity lead to expression patterns that diverge from the corresponding transcripts, impacting molecular pathways and key milestones of cortical neuron differentiation. The high labeling depth enabled both spatial and single-cell SILAC proteomics analysis of cortical cells, revealing distinct layers of post-transcriptional gene expression regulation in progenitors and neurons. By continuous metabolic labeling in the live embryo, MEMBRYO tracks the past, present, and future of the developmental proteome.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.09.21.753234"
+    ],
+    "date": "2026-11-06",
+    "authors": "Couce-Iglesias, M.; Oliani, E.; Kerridge, R.; Mutschler, F.; Valdes, D. S.; Welter, A. S.; Lukaszewska-McGreal, B.; Meierhofer, D.; Imami, K.; Fornasiero, E. F.; Coscia, F.; Selbach, M.; Kraushar, M. L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.21.753234v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "method",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8249,
+    "collected_at": "2027-01-02T06:06:38.993727+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "7d55317414fea76888645c94e69ea1725d95f482385e740dfa464aaabcdbc761",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T06:42:17.036883+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "9d8f1ba01d21df2af172d9f558365d6cd2eb03decc6f73c3db8f5bba42b9dd0a",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T06:42:17.036883+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "MEMBRYOを用いた後期胚におけるプロテオーム動態の時間スケール、空間スケール、および単一細胞解像度での記録",
+    "abstract_ja": "発生過程における細胞運命は、先行する状態に取って代わる新たな遺伝子発現状態によって決定される。タンパク質がいつどこで最初に翻訳され、どの程度の期間細胞内に留まるかが、遺伝子の表現型への影響のタイミングと程度を左右する。急速に発達する胚においてタンパク質の合成およびターンオーバー情報にアクセスすることは、依然として大きな課題である。本研究では、発生表現型の時間スケールに沿って、生きた胚全体で新たに合成されたタンパク質を連続的かつ安定的に同位体標識（SILAC）する手法「MEMBRYO」を提案する。我々は胚培養を器官形成の後期段階まで拡張し、これにより前脳における神経発生のプロテオームにin vitroでアクセスした。タンパク質の合成およびターンオーバー活性の変動は、対応する転写産物とは異なる発現パターンをもたらし、分子経路や皮質ニューロン分化の重要な節目に影響を及ぼす。高い標識深度により、皮質細胞の空間的および単一細胞レベルのSILACプロテオミクス解析が可能となり、前駆細胞およびニューロンにおける転写後遺伝子発現調節の明確な階層構造が明らかになった。生きた胚における連続的な代謝標識により、MEMBRYOは発生プロテオームの過去、現在、そして未来を追跡する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.05.06.723362",
+    "doi": "10.64898/2026.05.06.723362",
+    "title": "A fine-tuned genomic language model captures nucleotide-level information overlooked by missense variant impact predictors",
+    "abstract": "Established missense variant impact predictors primarily capture protein-level consequences, yet missense-annotated variants can also act through nucleotide sequence context. We developed GLM-Missense by systematically optimizing the fine-tuning of a genomic language model for missense variant impact prediction. GLM-Missense contributed the most complementary information to seven established predictors on held-out ClinVar variants and independent RAD51D saturation genome editing data. The complementary signal partly reflects splicing disruption, including disrupted exonic splicing regulatory elements largely missed by SpliceAI, and possibly codon-level effects on mRNA stability. These findings suggest fine-tuned genomic language models capture nucleotide-level information overlooked by current missense variant impact predictors.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.05.06.723362"
+    ],
+    "date": "2026-11-06",
+    "authors": "Su, Y.; Lin, Y.-J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.05.06.723362v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genomic",
+        "nucleotide",
+        "prediction",
+        "predictor"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8250,
+    "collected_at": "2027-01-02T06:06:38.993727+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "d7bad126544989fa32d7f01372bf43a115bdc463ea6c82652bc3dda8e46a89de",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T06:42:17.036883+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "e8ffe26b2f994542e9a9e0f38e06891675daee8ccbae4e392dd8b383c01fae4e",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T06:42:17.036883+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ファインチューニングを施したゲノム言語モデルは、ミスセンス変異影響予測器で見落とされていたヌクレオチドレベルの情報を捉える。",
+    "abstract_ja": "既存のミスセンス変異影響予測モデルは主にタンパク質レベルの影響を捉えているが、ミスセンスアノテーション済み変異はヌクレオチド配列のコンテキストを介しても作用し得る。我々は、ミスセンス変異影響予測のためのゲノム言語モデルのファインチューニングを系統的に最適化することで、GLM-Missenseを開発した。GLM-Missenseは、ホールドアウトされたClinVar変異および独立したRAD51D飽和ゲノム編集データにおいて、既存の7つの予測モデルに対して最も補完的な情報を提供した。この補完的なシグナルは、SpliceAIが概ね見落としているエクソンスプライシング調節エレメントの破綻を含むスプライシングの破綻や、おそらくはmRNA安定性に対するコドンレベルの影響を部分的に反映している。これらの知見は、ファインチューニングされたゲノム言語モデルが、現行のミスセンス変異影響予測モデルで見落とされているヌクレオチドレベルの情報を捉えていることを示唆している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.07.29.741631",
+    "doi": "10.64898/2026.07.29.741631",
+    "title": "MAXWELL: Calibrating the probabilistic outputs of protein language models to the mutation-induced stability change landscape",
+    "abstract": "Designing mutations that enhance protein stability is a central goal in protein engineering. However, experimentally screening large numbers of candidate mutations is costly and time-consuming, creating a strong need for computational methods that can identify potentially stabilizing mutations. Among these approaches, protein language models are particularly promising because they learn context-dependent amino acid preferences from large-scale sequence and structure datasets. Nevertheless, most existing stability prediction methods use these models primarily as feature extractors and do not fully exploit the amino acid probability distributions they encode. Here, we introduce MAXWELL (Matrix-wise Landscape Learning), a novel post-training method that calibrates the probabilistic outputs learned by protein language models during pretraining to generate mutational landscapes that quantify the effects of individual amino acid substitutions on protein stability. When applied to ProteinMPNN, MAXWELL yields a state-of-the-art predictor of the effects of protein mutations on stability, outperforming ThermoMPNN and other representative methods on a curated benchmark of experimentally measured stability changes. We next applied MAXWELL to the design of ten single-point mutations in the DhaA dehalogenase, seven of which (70%) increased thermal stability. Among them, G171W showed the largest improvement, with a measured {Delta}T of 4.91 . These experimental results establish MAXWELL as a novel post-training strategy for protein language models and a practical framework for designing stabilizing mutations.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.07.29.741631"
+    ],
+    "date": "2026-11-06",
+    "authors": "Li, M.; Cheng, X.; Hong, M.; Jiang, F.; Hong, L.; Yu, Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.07.29.741631v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "amino acid",
+        "gene",
+        "method",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "amino acid",
+          "gene",
+          "method",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8253,
+    "collected_at": "2027-01-02T06:06:38.993727+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "689205f6e1c11c5bc46c2b98eeb13d7abcb509496400711ea345c0603fddbb7c",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T06:42:17.036883+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "f8de6ba25775fc7c63401a809de06f19a8395cfdaa4fc666a05672083751d2c3",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T06:42:17.036883+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "MAXWELL: タンパク質言語モデルの確率的出力を変異誘発性の安定性変化ランドスケープに較正する",
+    "abstract_ja": "タンパク質の安定性を高める変異の設計は、タンパク質工学における中心的な目標である。しかし、多数の候補変異を実験的にスクリーニングすることはコストと時間を要するため、安定化をもたらす可能性のある変異を同定できる計算手法が強く求められている。こうした手法の中でも、タンパク質言語モデルは、大規模な配列・構造データセットから文脈依存的なアミノ酸選好性を学習するため、特に有望である。それにもかかわらず、既存の安定性予測手法の多くは、これらのモデルを主に特徴量抽出器として利用しており、モデルが符号化するアミノ酸の確率分布を十分に活用できていない。本研究では、タンパク質言語モデルが事前学習中に学習した確率的出力を較正し、個々のアミノ酸置換がタンパク質安定性に及ぼす影響を定量化する変異ランドスケープを生成する、新規の事後学習手法MAXWELL（Matrix-wise Landscape Learning）を提案する。ProteinMPNNに適用したところ、MAXWELLはタンパク質変異が安定性に及ぼす影響の最先端の予測器となり、実験的に測定された安定性変化のキュレート済みベンチマークにおいて、ThermoMPNNやその他の代表的な手法を上回る性能を示した。次に、DhaA脱ハロゲン化酵素における10箇所の単一点変異の設計にMAXWELLを適用したところ、そのうち7箇所（70%）で熱安定性が向上した。中でもG171Wが最大の改善を示し、測定された{Delta}Tは4.91であった。これらの実験結果は、MAXWELLがタンパク質言語モデルのための新たな事後学習戦略であり、安定化変異を設計するための実用的なフレームワークであることを実証するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.06.04.730171",
+    "doi": "10.64898/2026.06.04.730171",
+    "title": "Molecular diffusion and binding kinetics are sufficient to explain condensate-like nuclear clustering",
+    "abstract": "Many key transcriptional regulators form clusters in cell nuclei that are proposed to promote transcription by concentrating reactants. These clusters exhibit emergent biophysical properties consistent with biomolecular condensates such as high local densities, spherical morphologies, fusion, and rapid molecular exchange kinetics. Whether these properties are specific hallmarks of condensation or can arise from simpler mechanisms is unclear. Here we developed SPARK (Simulation of Protein Accumulation from Reaction Kinetics), a computational framework parameterized by genomic, and molecular diffusion and binding kinetics data, to simulate the spatial distributions of chromatin-binding proteins as they would appear under an optical microscope. These simulations recapitulate key reported features of Brd4, Nanog, Sox2, and Bicoid clusters, without including any higher-order protein-protein interactions or phase separation. We demonstrate that commonly used signatures of condensates instead emerge directly from molecular scale binding and diffusion kinetics. Through systematic variation of nuclear concentrations and enhancer binding-site composition, we show that distinct combinations of molecular kinetics can result in similar spatial distributions of transcription factors. These analyses establish that imaging-based features of protein clusters cannot uniquely define the underlying physical mechanism of their formation. We therefore conclude that condensation is not required to drive transcription factor occupancy and that protein-protein interactions off chromatin are not required to explain cluster formation. Our results instead imply that mechanisms other than clustering are sufficient for target-search acceleration and robust occupancy. SPARK thus provides a quantitative null model for identifying which molecular mechanisms are necessary to explain experimental observations of nuclear protein clustering.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.06.04.730171"
+    ],
+    "date": "2026-11-06",
+    "authors": "Kapoor, M.; Mir, M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.06.04.730171v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "chromatin",
+        "framework",
+        "genomic",
+        "protein",
+        "simulation"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8257,
+    "collected_at": "2027-01-02T06:06:38.993727+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "680c47dafab87a8812682e14da6d6a87e186ef7f1ebb336bf57a50ce30af3fd6",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T06:42:17.036883+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2869dc5e87027d408a9dd6516a49954dea87ee74edd78a867da0e962d041b492",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T06:42:17.036883+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "分子拡散と結合速度論は、凝縮体様の核クラスター形成を説明するのに十分である。",
+    "abstract_ja": "多くの主要な転写調節因子は、反応物を集積させることで転写を促進すると考えられている細胞核内のクラスターを形成する。これらのクラスターは、高い局所密度、球状形態、融合、および迅速な分子交換速度論といった、生体分子凝縮体に合致する創発的な生物物理学的特性を示す。これらの特性が凝縮特有の特徴であるのか、あるいはより単純な機構から生じ得るのかは明らかではない。本研究では、ゲノム、分子拡散、および結合速度論のデータによってパラメータ化された計算フレームワークであるSPARK（Simulation of Protein Accumulation from Reaction Kinetics）を開発し、光学顕微鏡下で観察されるクロマチン結合タンパク質の空間分布をシミュレートした。これらのシミュレーションは、高次タンパク質間相互作用や相分離を考慮することなく、Brd4、Nanog、Sox2、およびBicoidクラスターについて報告されている主要な特徴を再現した。我々は、凝縮体の一般的に用いられるシグネチャーが、むしろ分子スケールの結合および拡散速度論から直接的に生じることを示す。核内濃度およびエンハンサー結合部位の組成を系統的に変化させることで、分子速度論の異なる組み合わせが、転写因子の類似した空間分布をもたらし得ることを示した。これらの解析により、イメージングに基づくタンパク質クラスターの特徴では、その形成の根底にある物理的機構を一意に定義できないことが明らかになった。したがって、転写因子の占有を駆動するのに凝縮は不要であり、クラスター形成を説明するのにクロマチン外でのタンパク質間相互作用も不要であると結論付ける。我々の結果は、むしろクラスター形成以外の機構が、標的探索の加速と頑健な占有にとって十分であることを示唆している。したがって、SPARKは、核内タンパク質クラスター形成の実験的観察結果を説明するためにどのような分子機構が必要かを特定するための定量的なヌルモデルを提供する。"
   }
 ]
