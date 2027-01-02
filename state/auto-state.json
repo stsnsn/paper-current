@@ -174,7 +174,7 @@
   "backfill_request_status": {
     "id": "collection-recovery-2026-11-10",
     "phase": "in_progress",
-    "additional": 39,
+    "additional": 14,
     "coverage": {
       "Europe PMC watchlist": {
         "ok": true,
@@ -282,19 +282,21 @@
         "publication_start": "2026-10-20"
       },
       "Europe PMC journals 12": {
-        "ok": false,
-        "retrieved": 665,
-        "accepted": 89,
+        "ok": true,
+        "retrieved": 1170,
+        "accepted": 117,
         "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
         "publication_start": "2026-10-20"
       },
       "bioRxiv": {
-        "ok": false
+        "ok": false,
+        "retrieved": 4650,
+        "query": "details/biorxiv/2026-10-20/2026-11-10"
       }
     },
     "collection_exit_code": -9,
     "budget_exhausted": true,
-    "updated_at": "2027-01-01T23:45:38.093582+00:00"
+    "updated_at": "2027-01-02T06:17:09.921924+00:00"
   },
   "last_publication_slot": "2027-01-02T03:12:00+09:00"
 }

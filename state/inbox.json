@@ -696713,5 +696713,775 @@
     "related_dois": [
       "10.1126/sciadv.aeo9603"
     ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "expression-of-concern",
+      "journal article",
+      "expression of concern"
+    ],
+    "id": "10.1371/journal.pone.0361525",
+    "title": "Expression of Concern: Research on coupling coordination between construction industry innovation and region economic development in China.",
+    "abstract": "",
+    "journal": "PLOS ONE",
+    "doi": "10.1371/journal.pone.0361525",
+    "date": "2026-10-28",
+    "authors": "PLOS One Editors.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42949883",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13716166",
+    "pmid": "42949883",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13716166/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8181,
+    "collected_at": "2027-01-02T06:06:38.993727+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-02",
+    "related_dois": [
+      "10.1371/journal.pone.0361525"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1371/journal.pone.0358957",
+    "title": "A novel force scaling method for ground reaction force estimation from pressure insoles to enable long-term remote monitoring.",
+    "abstract": "BackgroundPressure-sensing insoles offer a portable way to quantify human movement biomechanics beyond the lab, enabling real-world monitoring. A common objective with these insoles is to estimate ground reaction forces (GRFs). However, force estimates from insoles typically exhibit a magnitude bias-underestimating or overestimating GRFs-that can vary across individuals and contexts. Conventional force scaling approaches can correct for this bias, but they rely on ground truth force plate data for calibration. This is often impractical for remote or longitudinal data collection, particularly for individuals with lower-limb injuries or disabilities.ObjectiveThe purpose of this study was to introduce and evaluate a new force scaling method for pressure insoles to enable more accurate estimation of vertical GRFs without laboratory calibration or access to ground truth force plate data, and which could be applied to individuals with lower-limb injuries or disabilities.MethodsThe new method combines epoch-based and physics-based approaches to perform periodic and dynamic force scaling based on a user's body weight, in a way that is well-suited for use in real-world patient monitoring, and which does not require an individual to weight-bear on a single limb. This force scaling method was evaluated across different participants and activities representative of daily living and rehabilitation exercises.ResultsCompared to nominal (unscaled) insole force estimates, the new scaling method reduced GRF errors by an average of 54-72%, achieving average errors on the order of 0.11-0.16 body weights. The new method worked reliably for different individuals, both limbs, and a variety of tasks and exercises.ConclusionsThis method provides a practical, generalizable, and effective approach for improving vertical GRF estimation from pressure insoles during remote, longitudinal monitoring without in-lab calibration or force plates. This could improve GRF assessment outside clinical or laboratory settings and enable clinicians, researchers, and users to more accurately monitor musculoskeletal loading and other biomechanical metrics during rehabilitation, recovery, and physical activities in real-world environments.",
+    "journal": "PLOS ONE",
+    "doi": "10.1371/journal.pone.0358957",
+    "date": "2026-10-26",
+    "authors": "Zelik KE, Rodzak KM, Owen MK, Noehren B.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42932338",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13704854",
+    "pmid": "42932338",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "method"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8182,
+    "collected_at": "2027-01-02T06:06:38.993727+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-02",
+    "related_dois": [
+      "10.1371/journal.pone.0358957"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "expression-of-concern",
+      "journal article",
+      "expression of concern"
+    ],
+    "id": "10.1371/journal.pone.0361249",
+    "title": "Expression of Concern: Spatial and temporal differences and convergence analysis of multidimensional relative poverty in ethnic areas.",
+    "abstract": "",
+    "journal": "PLOS ONE",
+    "doi": "10.1371/journal.pone.0361249",
+    "date": "2026-10-26",
+    "authors": "PLOS One Editors.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42932253",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13704802",
+    "pmid": "42932253",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13704802/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8183,
+    "collected_at": "2027-01-02T06:06:38.993727+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-02",
+    "related_dois": [
+      "10.1371/journal.pone.0361249"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "expression-of-concern",
+      "journal article",
+      "expression of concern"
+    ],
+    "id": "10.1371/journal.pone.0360886",
+    "title": "Expression of Concern: In quest of China sports lottery development path to common prosperity in 2035.",
+    "abstract": "",
+    "journal": "PLOS ONE",
+    "doi": "10.1371/journal.pone.0360886",
+    "date": "2026-10-22",
+    "authors": "PLOS One Editors.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42911903",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13690192",
+    "pmid": "42911903",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13690192/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8184,
+    "collected_at": "2027-01-02T06:06:38.993727+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-02",
+    "related_dois": [
+      "10.1371/journal.pone.0360886"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "expression-of-concern",
+      "journal article",
+      "expression of concern"
+    ],
+    "id": "10.1371/journal.pone.0360880",
+    "title": "Expression of Concern: The allometric growth relationship between electricity consumption and economics in China.",
+    "abstract": "",
+    "journal": "PLOS ONE",
+    "doi": "10.1371/journal.pone.0360880",
+    "date": "2026-10-22",
+    "authors": "PLOS One Editors.",
+    "tags": [
+      "微生物学"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42911908",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13690233",
+    "pmid": "42911908",
+    "metadata_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13690233/fullTextXML",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": false,
+      "reason": "metadata_pending",
+      "version": "microbial-rules-v3",
+      "matched": [],
+      "context": {
+        "marine": [],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "微生物学"
+      ]
+    },
+    "collection_order": 8185,
+    "collected_at": "2027-01-02T06:06:38.993727+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-02",
+    "related_dois": [
+      "10.1371/journal.pone.0360880"
+    ]
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.04.30.721698",
+    "doi": "10.64898/2026.04.30.721698",
+    "title": "A unified photosensitizer platform for in situ DNA, RNA, and protein directed proximity labeling",
+    "abstract": "The spatial organization of proteins, RNA, and DNA is essential for cellular function, and disruption of this organization is common in human disease. Here, we describe a unified photocatalytic proximity labeling platform that captures the local neighborhoods of cellular components in fixed samples with high spatiotemporal resolution without genetic engineering. Coupled with standard immunofluorescence and in situ hybridization, our platform faithfully captures the proximal composition of subnuclear compartments, telomeres, and pericentromeres and resolves the functional localization of E3 ligases RNF20/40 at nuclear speckles. Extension to alphavirus-infected cells identifies viral replication and host antiviral response factors, redistribution of RNF20, and near complete loss of NPM1-defined nucleoli. Our platform enables the comprehensive mapping of the DNA-, RNA-, and protein-defined subcellular neighborhood composition in health and disease.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.04.30.721698"
+    ],
+    "date": "2026-11-02",
+    "authors": "Biletch, E. B.; Herlihy, C. P.; Li, L.; Kim, E.; Krebs, M.; Kelly, C. J.; Longhi, N. J.; Weissenfels, O.; Goldberg, H.; Brandt, K.; Grimm, J. B.; Lavis, L. D.; Huttlin, E. L.; Li, M. M. H.; Schweppe, D. K.; Backus, K. M.; Beliveau, B. J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.04.30.721698v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "viral"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8212,
+    "collected_at": "2027-01-02T06:06:38.993727+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.10.08.757494",
+    "doi": "10.64898/2026.10.08.757494",
+    "title": "Scalable methylome-transcriptome profiling resolves clonal organization in human hematopoiesis",
+    "abstract": "Understanding human tissue maintenance and remodeling requires linking clonal ancestry to molecular state, yet scalable joint measurement remains challenging. Here, we introduce Droplet-MT and an integrated computational workflow for joint transcriptome and methylome profiling at ~10,000 cells per library. Methylation epimutations enable mutation-independent clonal reconstruction from high-coverage methylomes, while reference-based label transfer assigns cells to established clones at ~0.2% CpG coverage, reducing sequencing cost. Clone-aggregated somatic variants provide genetic annotation without additional single-cell genotyping. Across ~21,000 paired profiles from healthy blood and longitudinal acute myeloid leukemia, we resolved small and expanded clones with heterogeneous lineage output. In leukemia, the framework distinguished changes in malignant clonal abundance, state remodeling within persistent clones, and recovery of healthy polyclonal hematopoiesis. Malignant monocytes remained transcriptionally and epigenetically distinct from healthy and recovery-associated cells despite treatment-associated remodeling. Droplet-MT enables scalable analysis of human tissues by linking clonal organization with molecular state and retrospective genetic annotation.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.10.08.757494"
+    ],
+    "date": "2026-11-05",
+    "authors": "Shao, J.; Chen, M.; Liu, Y.; Sun, J.; Zhang, G.; Yan, Z.-Y.; Lin, H.; Ren, M.; Pei, S.; Peng, J.; Gong, Y.; Wang, S.-W.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.10.08.757494v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "transcriptome",
+        "workflow"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "annotation",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8240,
+    "collected_at": "2027-01-02T06:06:38.993727+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2024.12.03.626696",
+    "doi": "10.1101/2024.12.03.626696",
+    "title": "mRNArchitect: sequence design of mRNA medicines",
+    "abstract": "Sequence design is a critical first step in the development of mRNA medicines. The primary sequence can be optimised to improve translation, stability and immunogenicity. Here, we present mRNArchitect, a software toolkit for the design and optimisation of primary mRNA sequences according to codon usage, secondary structure and manufacturability. mRNArchitect supports multiple optimisation strategies tailored for short or long expression profiles, and different clinical applications, including vaccines, cell and gene therapies. mRNArchitect is complemented by a catalogue of validated RNA elements, including UTRs, microRNA binding sites, and regulatory elements, that provide programmable, cell-type-specific control of mRNA expression. We experimentally validate mRNArchitect designs, demonstrating improvements in expression, stability, and immunogenicity, across multiple cell types and tissues compared to current design methods. mRNArchitect is provided as an experimentally validated, software package for the design and optimisation of mRNA medicines, available at: https://basefacility.org.au/software/.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "5",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2024.12.03.626696"
+    ],
+    "date": "2026-11-05",
+    "authors": "Gunter, H. M.; Balicki, A.; Budzinska, M. A.; Waterhouse, J.; Leonard, T. E.; Peng, Y.; Kulkarni, A.; Zardbani, M.; Sidharta, M. P.; Morrison, J.; Dietmair, B.; Ghodasara, A.; Lakshman Das, S.; Cheetham, S. W.; Chaudhary, N.; Mercer, T. R.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2024.12.03.626696v5",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "sequence",
+        "software",
+        "tool"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "sequence",
+          "software",
+          "tool"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8241,
+    "collected_at": "2027-01-02T06:06:38.993727+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.09.21.753234",
+    "doi": "10.64898/2026.09.21.753234",
+    "title": "Recording proteome dynamics in the late-stage embryo at hour-timescale, spatial, and single-cell resolution with MEMBRYO",
+    "abstract": "Cell fate during development is directed by new gene expression states that replace prior ones. When and where a protein is first translated, and how long it will remain in the cell, dictate the timing and extent of a gene's phenotypic effect. Accessing protein synthesis and turnover information in the rapidly developing embryo remains a major challenge. Here we present MEMBRYO: a method for continuous stable isotope labeling (SILAC) of newly synthesized proteins throughout the live embryo at the hour-timescales of developmental phenotypes. We extend embryo culture into the late stages of organogenesis, thereby accessing the proteome of neurogenesis in the forebrain ex utero. Variations in protein synthesis and turnover activity lead to expression patterns that diverge from the corresponding transcripts, impacting molecular pathways and key milestones of cortical neuron differentiation. The high labeling depth enabled both spatial and single-cell SILAC proteomics analysis of cortical cells, revealing distinct layers of post-transcriptional gene expression regulation in progenitors and neurons. By continuous metabolic labeling in the live embryo, MEMBRYO tracks the past, present, and future of the developmental proteome.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.09.21.753234"
+    ],
+    "date": "2026-11-06",
+    "authors": "Couce-Iglesias, M.; Oliani, E.; Kerridge, R.; Mutschler, F.; Valdes, D. S.; Welter, A. S.; Lukaszewska-McGreal, B.; Meierhofer, D.; Imami, K.; Fornasiero, E. F.; Coscia, F.; Selbach, M.; Kraushar, M. L.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.21.753234v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "method",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8249,
+    "collected_at": "2027-01-02T06:06:38.993727+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.05.06.723362",
+    "doi": "10.64898/2026.05.06.723362",
+    "title": "A fine-tuned genomic language model captures nucleotide-level information overlooked by missense variant impact predictors",
+    "abstract": "Established missense variant impact predictors primarily capture protein-level consequences, yet missense-annotated variants can also act through nucleotide sequence context. We developed GLM-Missense by systematically optimizing the fine-tuning of a genomic language model for missense variant impact prediction. GLM-Missense contributed the most complementary information to seven established predictors on held-out ClinVar variants and independent RAD51D saturation genome editing data. The complementary signal partly reflects splicing disruption, including disrupted exonic splicing regulatory elements largely missed by SpliceAI, and possibly codon-level effects on mRNA stability. These findings suggest fine-tuned genomic language models capture nucleotide-level information overlooked by current missense variant impact predictors.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "3",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.05.06.723362"
+    ],
+    "date": "2026-11-06",
+    "authors": "Su, Y.; Lin, Y.-J.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.05.06.723362v3",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "genomic",
+        "nucleotide",
+        "prediction",
+        "predictor"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8250,
+    "collected_at": "2027-01-02T06:06:38.993727+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.07.29.741631",
+    "doi": "10.64898/2026.07.29.741631",
+    "title": "MAXWELL: Calibrating the probabilistic outputs of protein language models to the mutation-induced stability change landscape",
+    "abstract": "Designing mutations that enhance protein stability is a central goal in protein engineering. However, experimentally screening large numbers of candidate mutations is costly and time-consuming, creating a strong need for computational methods that can identify potentially stabilizing mutations. Among these approaches, protein language models are particularly promising because they learn context-dependent amino acid preferences from large-scale sequence and structure datasets. Nevertheless, most existing stability prediction methods use these models primarily as feature extractors and do not fully exploit the amino acid probability distributions they encode. Here, we introduce MAXWELL (Matrix-wise Landscape Learning), a novel post-training method that calibrates the probabilistic outputs learned by protein language models during pretraining to generate mutational landscapes that quantify the effects of individual amino acid substitutions on protein stability. When applied to ProteinMPNN, MAXWELL yields a state-of-the-art predictor of the effects of protein mutations on stability, outperforming ThermoMPNN and other representative methods on a curated benchmark of experimentally measured stability changes. We next applied MAXWELL to the design of ten single-point mutations in the DhaA dehalogenase, seven of which (70%) increased thermal stability. Among them, G171W showed the largest improvement, with a measured {Delta}T of 4.91 . These experimental results establish MAXWELL as a novel post-training strategy for protein language models and a practical framework for designing stabilizing mutations.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.07.29.741631"
+    ],
+    "date": "2026-11-06",
+    "authors": "Li, M.; Cheng, X.; Hong, M.; Jiang, F.; Hong, L.; Yu, Y.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.07.29.741631v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "amino acid",
+        "gene",
+        "method",
+        "protein"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "amino acid",
+          "gene",
+          "method",
+          "protein"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8253,
+    "collected_at": "2027-01-02T06:06:38.993727+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.06.04.730171",
+    "doi": "10.64898/2026.06.04.730171",
+    "title": "Molecular diffusion and binding kinetics are sufficient to explain condensate-like nuclear clustering",
+    "abstract": "Many key transcriptional regulators form clusters in cell nuclei that are proposed to promote transcription by concentrating reactants. These clusters exhibit emergent biophysical properties consistent with biomolecular condensates such as high local densities, spherical morphologies, fusion, and rapid molecular exchange kinetics. Whether these properties are specific hallmarks of condensation or can arise from simpler mechanisms is unclear. Here we developed SPARK (Simulation of Protein Accumulation from Reaction Kinetics), a computational framework parameterized by genomic, and molecular diffusion and binding kinetics data, to simulate the spatial distributions of chromatin-binding proteins as they would appear under an optical microscope. These simulations recapitulate key reported features of Brd4, Nanog, Sox2, and Bicoid clusters, without including any higher-order protein-protein interactions or phase separation. We demonstrate that commonly used signatures of condensates instead emerge directly from molecular scale binding and diffusion kinetics. Through systematic variation of nuclear concentrations and enhancer binding-site composition, we show that distinct combinations of molecular kinetics can result in similar spatial distributions of transcription factors. These analyses establish that imaging-based features of protein clusters cannot uniquely define the underlying physical mechanism of their formation. We therefore conclude that condensation is not required to drive transcription factor occupancy and that protein-protein interactions off chromatin are not required to explain cluster formation. Our results instead imply that mechanisms other than clustering are sufficient for target-search acceleration and robust occupancy. SPARK thus provides a quantitative null model for identifying which molecular mechanisms are necessary to explain experimental observations of nuclear protein clustering.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.06.04.730171"
+    ],
+    "date": "2026-11-06",
+    "authors": "Kapoor, M.; Mir, M.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.06.04.730171v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "chromatin",
+        "framework",
+        "genomic",
+        "protein",
+        "simulation"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8257,
+    "collected_at": "2027-01-02T06:06:38.993727+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.02.04.703680",
+    "doi": "10.64898/2026.02.04.703680",
+    "title": "Hierarchical organization in sparse gene regulatory networks shapes structural coherence and emergent regulatory coordination",
+    "abstract": "How gene regulatory networks (GRNs) maintain global coordination despite extreme sparsity remains a central question in systems biology. Unsigned metrics quantify connectivity but cannot determine whether regulatory signals align or oppose. We introduce the coherence matrix, a topology-based framework integrating direct and indirect walks to score regulatory consistency for every gene pair in a signed, directed network. Unlike existing signed measures, its score remains bounded and does not grow with network size. Expanding small circuits into large synthetic networks shows that low-coherence circuits suffer fragmentation of coordinated gene teams under edge removal and require dense wiring to scale, incurring a scaling penalty. Six whole-organism GRNs form more teams than randomized networks and confine low-coherence, feedback-rich regulation to a compact, dense middle layer within a sparse, feed-forward hierarchy. Synthetic hierarchical networks confirm that this layered architecture preserves team coordination at low global density, mitigating the scaling penalty. Finally, tested against Escherichia coli expression modules, coherence predicted concordant and discordant co-regulation among directly linked genes more accurately than edge signs alone, while covering over three times as many gene pairs. By linking local regulatory logic to system-wide coordination, the coherence matrix provides a general, quantitative framework for analyzing any signed, directed network.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.02.04.703680"
+    ],
+    "date": "2026-11-07",
+    "authors": "Harlapur, P.; Jagadeesan, R.; Ribeiro, A. S.; Kadelka, C.; Jolly, M. K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.02.04.703680v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8258,
+    "collected_at": "2027-01-02T06:06:38.993727+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.05.22.727257",
+    "doi": "10.64898/2026.05.22.727257",
+    "title": "Molecular Characterization of T-Lineage Acute Lymphoblastic Leukemia by an Optimal-Transport Based Multi-Omics Integration Framework",
+    "abstract": "T-lineage acute lymphoblastic leukemia (T-ALL) is an aggressive pediatric malignancy characterized by complex heterogeneity across multiple molecular layers. Accurate subtyping is essential for understanding disease mechanisms, risk stratification, and guiding targeted therapeutic strategies. However, current diagnostic approaches are labor-intensive and time-consuming, and existing computational methods are limited by reliance on single-modality data or simple integration strategies. Effective integration of heterogeneous multi-omics data remains a major computational challenge. We present OTTER (Optimal Transport-based Transcriptomics and gEnomics Representation), a novel multi-modal deep learning framework that jointly models transcriptomic and genomic data for T-ALL molecular characterization. OTTER encodes each omics modality through a modality-specific encoder and aligns the resulting latent representations using Gromov-Wasserstein optimal transport (GW-OT), which preserves the internal geometric structure of each modality without requiring a shared feature space. Benchmarking tests on the Children's Oncology Group (COG) AALL0434 cohort with >1,300 patients across 17 T-ALL subtypes suggested that OTTER significantly outperformed state-of-the-art approaches for T-ALL molecular characterization. In addition, OTTER could identify interpretable subtype-defining and omics-specific features for T-ALL. Furthermore, we have demonstrated the generalizability of OTTER by evaluating on multiple external independent clinical cohorts. In summary, OTTER provides a principled, biologically interpretable, and computationally effective framework for multi-omics driven T-ALL molecular characterization and broader cancer applications.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.05.22.727257"
+    ],
+    "date": "2026-11-07",
+    "authors": "Li, L.; Wang, J.; Wan, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.05.22.727257v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "genomic",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8262,
+    "collected_at": "2027-01-02T06:06:38.993727+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02"
   }
 ]
