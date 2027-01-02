@@ -697483,5 +697483,55 @@
       "bioRxiv"
     ],
     "first_seen": "2027-01-02"
+  },
+  {
+    "id": "10.64898/2026.12.22.776029",
+    "title": "Brucella Nyx effectors target PML nuclear bodies, compromising host transcription during infection",
+    "abstract": "Brucella spp. are highly pathogenic bacteria that cause one of the most predominant zoonoses worldwide. We previously identified two effectors, NyxA and NyxB, that can target the host nucleus during infection. However, the mechanisms involved in nuclear targeting, their subnuclear location, and impact on nuclear functions remain unknown. Here we show that the Nyx effectors are actively imported into the nucleus via importins KPNA3 and KPNB1. When ectopically expressed, a significant proportion of nuclear Nyx puncta were found associated with PML nuclear bodies. Structured illumination microscopy revealed the presence of NyxB in the shell and core of PML nuclear bodies. Nyx association with PML nuclear bodies did not impact cell survival, a process tightly regulated by these subnuclear compartments. Instead, it resulted in a reduction of host transcription in a manner independent of the Sentrin-specific protease 3 (SENP3), a deSUMOylase previously identified as the Nyx cellular target. Furthermore, the absence of PML resulted in reduced intracellular multiplication of B. abortus. In summary, in this study we defined the nuclear targeting of the Brucella Nyx effectors, identified a role of these effectors in silencing host cells during infection and implicated for the first time PML nuclear bodies in Brucella pathogenesis.",
+    "journal": "",
+    "doi": "10.64898/2026.12.22.776029",
+    "date": "2027-01-01",
+    "authors": "Cancade-Veyre, L., Blanco, A., Hargadon, A. C., Salcedo, S. P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776029v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 8263,
+    "collected_at": "2027-01-02T06:17:22.481180+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2027-01-02",
+    "related_dois": [
+      "10.64898/2026.12.22.776029"
+    ]
   }
 ]
