@@ -455830,5 +455830,292 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "酵母のチェックポイントキナーゼMec1pは、Nrd1p-Nab3p-Sen1pを介した転写終結および減弱を促進する。",
     "abstract_ja": "RNAポリメラーゼII（RNAPII）の転写サイクルは、開始、伸長、終結の3段階で構成される。RNA 3'末端プロセシングと密接に関連する終結は、RNAPIIをDNAから解離させ、新生RNA転写産物を遊離させる。新たな転写サイクルに再参入可能なRNAPIIプールを維持するためには、効率的な終結が必要である。S. cerevisiaeにおけるほとんどのmRNAおよび非コードRNAのRNAPII転写終結は、それぞれポリアデニル化依存的経路およびNrd1p-Nab3p-Sen1p（NNS）依存的経路を介して起こる。先行研究では、外因性の遺伝毒性ストレスがない条件下において、チェックポイントキナーゼMec1pが、終結因子Pcf11pおよびトルペードエキソヌクレアーゼRat1pの遺伝子3'末端への動員を促進することで、ポリアデニル化依存的経路による転写終結を促進することが示されている。本報では、Mec1pが効率的なNNS介在性終結にも必要であることを報告する。Mec1pの不活性化は、snoRNAの転写リードスルーを引き起こし、NNS介在性転写終結の効率を低下させ、NNS複合体が機能不全となった細胞において増殖障害を増強させる。また、Mec1pはNNS介在性の転写減弱を促進する。しかし、Mec1pは、最大のRNAPIIサブユニットRpb1pのカルボキシ末端ドメインのSer5におけるリン酸化や、遺伝子5'末端へのNrd1pの動員には必要ではない。以上のデータは、NNS介在性転写終結におけるチェックポイントキナーゼMec1pの新たな役割を明らかにするものであり、S期において、Mec1pがおそらく転写・複製の競合を制限するために、mRNAおよび非コードRNAの双方の効率的な転写終結を制御していることを示唆している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 12",
+        "query": "(JOURNAL:\"PLOS ONE\" OR JOURNAL:\"PeerJ\" OR JOURNAL:\"Nature Methods\" OR JOURNAL:\"Nature Biotechnology\" OR JOURNAL:\"Biogeosciences\" OR JOURNAL:\"Nature Computational Science\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article"
+    ],
+    "id": "10.1371/journal.pone.0358957",
+    "title": "A novel force scaling method for ground reaction force estimation from pressure insoles to enable long-term remote monitoring.",
+    "abstract": "BackgroundPressure-sensing insoles offer a portable way to quantify human movement biomechanics beyond the lab, enabling real-world monitoring. A common objective with these insoles is to estimate ground reaction forces (GRFs). However, force estimates from insoles typically exhibit a magnitude bias-underestimating or overestimating GRFs-that can vary across individuals and contexts. Conventional force scaling approaches can correct for this bias, but they rely on ground truth force plate data for calibration. This is often impractical for remote or longitudinal data collection, particularly for individuals with lower-limb injuries or disabilities.ObjectiveThe purpose of this study was to introduce and evaluate a new force scaling method for pressure insoles to enable more accurate estimation of vertical GRFs without laboratory calibration or access to ground truth force plate data, and which could be applied to individuals with lower-limb injuries or disabilities.MethodsThe new method combines epoch-based and physics-based approaches to perform periodic and dynamic force scaling based on a user's body weight, in a way that is well-suited for use in real-world patient monitoring, and which does not require an individual to weight-bear on a single limb. This force scaling method was evaluated across different participants and activities representative of daily living and rehabilitation exercises.ResultsCompared to nominal (unscaled) insole force estimates, the new scaling method reduced GRF errors by an average of 54-72%, achieving average errors on the order of 0.11-0.16 body weights. The new method worked reliably for different individuals, both limbs, and a variety of tasks and exercises.ConclusionsThis method provides a practical, generalizable, and effective approach for improving vertical GRF estimation from pressure insoles during remote, longitudinal monitoring without in-lab calibration or force plates. This could improve GRF assessment outside clinical or laboratory settings and enable clinicians, researchers, and users to more accurately monitor musculoskeletal loading and other biomechanical metrics during rehabilitation, recovery, and physical activities in real-world environments.",
+    "journal": "PLOS ONE",
+    "doi": "10.1371/journal.pone.0358957",
+    "date": "2026-10-26",
+    "authors": "Zelik KE, Rodzak KM, Owen MK, Noehren B.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/42932338",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13704854",
+    "pmid": "42932338",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "method"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "gene",
+          "method"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8182,
+    "collected_at": "2027-01-02T06:06:38.993727+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 12"
+    ],
+    "first_seen": "2027-01-02",
+    "related_dois": [
+      "10.1371/journal.pone.0358957"
+    ],
+    "translation": {
+      "title": {
+        "hash": "f1757d8dbd946aa7fbe39088cd183e61ba52c089aa85b10ae1e01feb5345344c",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T06:39:08.802861+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "63ac769acb37d6ee7e6b5cee18a01b8cfe77aa883fdff5e02502cd7546815502",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T06:39:08.802861+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "長期遠隔モニタリングを可能にする、圧力インソールからの地盤反力推定のための新たな力スケーリング手法",
+    "abstract_ja": "背景圧力センシングインソールは、研究室外でヒトの運動バイオメカニクスを定量化するための携帯可能な手段を提供し、実環境でのモニタリングを可能にする。これらのインソールにおける一般的な目的は、地面反力（GRF）を推定することである。しかし、インソールによる力推定値は通常、GRFを過小評価または過大評価するという大きさのバイアスを示し、これは個人や状況によって異なる場合がある。従来の力スケーリング手法はこのバイアスを補正できるが、校正にはグラウンドトゥルースのフォースプレートデータに依存している。これは、遠隔または縦断的なデータ収集、特に下肢に外傷や障害を有する個人においては実用的でないことが多い。目的本研究の目的は、研究室での校正やグラウンドトゥルースのフォースプレートデータへのアクセスを必要とせず、垂直方向のGRFをより正確に推定でき、かつ下肢に外傷や障害を有する個人にも適用可能な、圧力インソール向けの新しい力スケーリング手法を導入し、評価することであった。方法本新手法は、エポックベースのアプローチと物理ベースのアプローチを組み合わせ、ユーザーの体重に基づいて周期的および動的な力スケーリングを行う。これは実環境での患者モニタリングへの利用に適しており、かつ個人が単一の肢に荷重をかける必要のない手法である。この力スケーリング手法を、日常生活やリハビリテーション運動を代表するさまざまな参加者および活動において評価した。結果名目上の（スケーリングされていない）インソール力推定値と比較して、新しいスケーリング手法はGRF誤差を平均54～72%低減し、平均誤差は体重の0.11～0.16倍の範囲となった。本新手法は、異なる個人、両肢、および多様なタスクや運動において信頼性高く機能した。結論本手法は、研究室での校正やフォースプレートを必要とせず、遠隔での縦断的モニタリングにおける圧力インソールによる垂直方向GRF推定を改善するための、実用的で汎用性が高く効果的なアプローチを提供する。これにより、臨床または研究室以外の環境でのGRF評価が改善され、臨床医、研究者、およびユーザーが、実環境におけるリハビリテーション、回復、および身体活動中の筋骨格系負荷やその他のバイオメカニクス指標をより正確にモニタリングすることが可能になる。"
+  },
+  {
+    "id": "10.64898/2026.12.22.776029",
+    "title": "Brucella Nyx effectors target PML nuclear bodies, compromising host transcription during infection",
+    "abstract": "Brucella spp. are highly pathogenic bacteria that cause one of the most predominant zoonoses worldwide. We previously identified two effectors, NyxA and NyxB, that can target the host nucleus during infection. However, the mechanisms involved in nuclear targeting, their subnuclear location, and impact on nuclear functions remain unknown. Here we show that the Nyx effectors are actively imported into the nucleus via importins KPNA3 and KPNB1. When ectopically expressed, a significant proportion of nuclear Nyx puncta were found associated with PML nuclear bodies. Structured illumination microscopy revealed the presence of NyxB in the shell and core of PML nuclear bodies. Nyx association with PML nuclear bodies did not impact cell survival, a process tightly regulated by these subnuclear compartments. Instead, it resulted in a reduction of host transcription in a manner independent of the Sentrin-specific protease 3 (SENP3), a deSUMOylase previously identified as the Nyx cellular target. Furthermore, the absence of PML resulted in reduced intracellular multiplication of B. abortus. In summary, in this study we defined the nuclear targeting of the Brucella Nyx effectors, identified a role of these effectors in silencing host cells during infection and implicated for the first time PML nuclear bodies in Brucella pathogenesis.",
+    "journal": "",
+    "doi": "10.64898/2026.12.22.776029",
+    "date": "2027-01-01",
+    "authors": "Cancade-Veyre, L., Blanco, A., Hargadon, A. C., Salcedo, S. P.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776029v1?rss=1",
+    "abstract_source": "rss",
+    "preprint": true,
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "discovery": [
+      {
+        "source": "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology",
+        "query": "RSS feed",
+        "scope": "candidate"
+      }
+    ],
+    "collection_order": 8263,
+    "collected_at": "2027-01-02T06:17:22.481180+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "https://connect.biorxiv.org/biorxiv_xml.php?subject=microbiology"
+    ],
+    "first_seen": "2027-01-02",
+    "related_dois": [
+      "10.64898/2026.12.22.776029"
+    ],
+    "translation": {
+      "title": {
+        "hash": "d95ec018d66f1e07718a50cd3834a3b5cf146a961019ddf3c074b8c10e855d8b",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T06:39:08.802861+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2bc932c6bf8633baf66b021df928994d82152b6c09e175e6dee2f91f146b72bf",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T06:39:08.802861+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ブルセラ・ニックスエフェクターはPML核体を標的とし、感染時に宿主の転写を阻害する。",
+    "abstract_ja": "Brucella属菌は、世界的に最も主要な人獣共通感染症の一つを引き起こす高病原性細菌である。我々は以前、感染時に宿主核を標的とし得る2つのエフェクター、NyxAおよびNyxBを同定した。しかし、核標的化に関わる機構、それらの亜核内局在、および核機能への影響については依然として不明である。本研究では、NyxエフェクターがインポートインKPNA3およびKPNB1を介して能動的に核内へ取り込まれることを示す。異所的に発現させたところ、核内のNyx点状構造の相当数がPML核小体に関連していることが認められた。構造化照明顕微鏡観察により、PML核小体の殻およびコアにNyxBが存在することが明らかになった。PML核小体へのNyxの結合は、これら亜核区画によって厳密に制御されている細胞生存過程に影響を与えなかった。むしろ、それは、以前にNyxの細胞標的として同定された脱スמוயולאזであるSentrin特異的プロテアーゼ3（SENP3）とは独立した様式で、宿主の転写を減少させた。さらに、PMLの不在により、B. abortusの細胞内増殖が抑制された。要約すると、本研究では、Brucella Nyxエフェクターの核標的化を定義し、感染時に宿主細胞をサイレンシングさせるこれらのエフェクターの役割を同定するとともに、Brucellaの病原性にPML核小体が関与することを初めて明らかにした。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.02.04.703680",
+    "doi": "10.64898/2026.02.04.703680",
+    "title": "Hierarchical organization in sparse gene regulatory networks shapes structural coherence and emergent regulatory coordination",
+    "abstract": "How gene regulatory networks (GRNs) maintain global coordination despite extreme sparsity remains a central question in systems biology. Unsigned metrics quantify connectivity but cannot determine whether regulatory signals align or oppose. We introduce the coherence matrix, a topology-based framework integrating direct and indirect walks to score regulatory consistency for every gene pair in a signed, directed network. Unlike existing signed measures, its score remains bounded and does not grow with network size. Expanding small circuits into large synthetic networks shows that low-coherence circuits suffer fragmentation of coordinated gene teams under edge removal and require dense wiring to scale, incurring a scaling penalty. Six whole-organism GRNs form more teams than randomized networks and confine low-coherence, feedback-rich regulation to a compact, dense middle layer within a sparse, feed-forward hierarchy. Synthetic hierarchical networks confirm that this layered architecture preserves team coordination at low global density, mitigating the scaling penalty. Finally, tested against Escherichia coli expression modules, coherence predicted concordant and discordant co-regulation among directly linked genes more accurately than edge signs alone, while covering over three times as many gene pairs. By linking local regulatory logic to system-wide coordination, the coherence matrix provides a general, quantitative framework for analyzing any signed, directed network.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.02.04.703680"
+    ],
+    "date": "2026-11-07",
+    "authors": "Harlapur, P.; Jagadeesan, R.; Ribeiro, A. S.; Kadelka, C.; Jolly, M. K.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.02.04.703680v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Escherichia",
+        "framework",
+        "gene"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "framework",
+          "gene"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8258,
+    "collected_at": "2027-01-02T06:06:38.993727+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "c5f0de2de16cca23f7ba004ce74f9a6dcc42c61dd28d96aae26503513a702c2d",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T06:39:08.802861+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "847c8964ff3f8b66fe064f760872a7042d3bb704d8329c21a2ef910fa8c305dd",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T06:39:08.802861+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "疎な遺伝子調節ネットワークにおける階層的構造が、構造的一貫性と創発的な調節協調を形作る。",
+    "abstract_ja": "遺伝子調節ネットワーク（GRN）が極めて疎な状態でありながらいかにして大域的な協調を維持しているのかは、システム生物学における中心的な問いであり続けている。符号なし指標は接続性を定量化できるが、調節シグナルが整合しているか、あるいは相反しているかを判定することはできない。本研究では、直接ウォークと間接ウォークを統合したトポロジーベースのフレームワークであるコヒーレンス行列を提案し、符号付き有向ネットワーク内のあらゆる遺伝子ペアについて調節の一貫性をスコア化する。既存の符号付き指標とは異なり、そのスコアは有界であり、ネットワークサイズに伴って増大することはない。小規模な回路を大規模な合成ネットワークへと拡張すると、低コヒーレンスな回路はエッジ除去時に協調した遺伝子チームの断片化が生じ、スケールアップには高密度な配線が必要となり、スケーリングペナルティが発生することが示される。6つの個体全体GRNは、ランダムなネットワークよりも多くのチームを形成し、低コヒーレンスでフィードバックに富んだ調節を、疎なフィードフォワード階層内のコンパクトで高密度な中間層に限定している。合成階層ネットワークにより、この階層構造が低大域密度においてもチームの協調を維持し、スケーリングペナルティを軽減することが確認された。最後に、大腸菌（Escherichia coli）の発現モジュールを用いて検証したところ、コヒーレンスはエッジ符号のみよりも直接的に連結された遺伝子間の一致および不一致の共調節をより正確に予測し、かつ3倍以上の遺伝子ペアをカバーした。局所的な調節ロジックをシステム全体の協調に結びつけることで、コヒーレンス行列は、あらゆる符号付き有向ネットワークを解析するための汎用的かつ定量的なフレームワークを提供する。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.05.22.727257",
+    "doi": "10.64898/2026.05.22.727257",
+    "title": "Molecular Characterization of T-Lineage Acute Lymphoblastic Leukemia by an Optimal-Transport Based Multi-Omics Integration Framework",
+    "abstract": "T-lineage acute lymphoblastic leukemia (T-ALL) is an aggressive pediatric malignancy characterized by complex heterogeneity across multiple molecular layers. Accurate subtyping is essential for understanding disease mechanisms, risk stratification, and guiding targeted therapeutic strategies. However, current diagnostic approaches are labor-intensive and time-consuming, and existing computational methods are limited by reliance on single-modality data or simple integration strategies. Effective integration of heterogeneous multi-omics data remains a major computational challenge. We present OTTER (Optimal Transport-based Transcriptomics and gEnomics Representation), a novel multi-modal deep learning framework that jointly models transcriptomic and genomic data for T-ALL molecular characterization. OTTER encodes each omics modality through a modality-specific encoder and aligns the resulting latent representations using Gromov-Wasserstein optimal transport (GW-OT), which preserves the internal geometric structure of each modality without requiring a shared feature space. Benchmarking tests on the Children's Oncology Group (COG) AALL0434 cohort with >1,300 patients across 17 T-ALL subtypes suggested that OTTER significantly outperformed state-of-the-art approaches for T-ALL molecular characterization. In addition, OTTER could identify interpretable subtype-defining and omics-specific features for T-ALL. Furthermore, we have demonstrated the generalizability of OTTER by evaluating on multiple external independent clinical cohorts. In summary, OTTER provides a principled, biologically interpretable, and computationally effective framework for multi-omics driven T-ALL molecular characterization and broader cancer applications.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.05.22.727257"
+    ],
+    "date": "2026-11-07",
+    "authors": "Li, L.; Wang, J.; Wan, S.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.05.22.727257v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "framework",
+        "genomic",
+        "transcriptomic"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genomic",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8262,
+    "collected_at": "2027-01-02T06:06:38.993727+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "73e9b1386aeba545039eee5c5be41f7ebad31db8007bf889e9ac4970bb7ec266",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T06:39:08.802861+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "c43ce1244e7b90d4aaf75ecacc76d809ea765780fd7132b3240be399c5103382",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T06:39:08.802861+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "最適輸送に基づくマルチオミクス統合フレームワークによるT細胞系急性リンパ性白血病の分子特性解析",
+    "abstract_ja": "T細胞系急性リンパ性白血病（T-ALL）は、複数の分子層にわたる複雑な不均一性を特徴とする悪性度の高い小児がんである。疾患メカニズムの解明、リスク層別化、および標的治療戦略の策定には、正確なサブタイピングが不可欠である。しかし、現在の診断手法は多大な労力と時間を要する上、既存の計算手法は単一モダリティデータや単純な統合戦略に依存しているという制約がある。不均一なマルチオミクスデータの効果的な統合は、依然として計算上の大きな課題である。本研究では、T-ALLの分子特性解析に向けてトランスクリプトームデータとゲノムデータを共同でモデル化する、新規のマルチモーダル深層学習フレームワーク「OTTER（Optimal Transport-based Transcriptomics and gEnomics Representation）」を提案する。OTTERは、各オミクスモダリティをモダリティ固有のエンコーダで符号化し、得られた潜在表現をGromov-Wasserstein最適輸送（GW-OT）を用いてアライメントする。この手法は、共通の特徴空間を必要とせず、各モダリティの内部的な幾何学的構造を保持する。17種類のT-ALLサブタイプにわたる1,300例以上の患者を含むChildren's Oncology Group（COG）のAALL0434コホートを用いたベンチマークテストの結果、OTTERはT-ALLの分子特性解析において最先端の手法を有意に上回る性能を示した。さらに、OTTERはT-ALLにおいて、解釈可能でサブタイプを定義するオミクス固有の特徴を同定することができた。加えて、複数の外部独立臨床コホートで評価を行うことで、OTTERの汎化性能を実証した。要約すると、OTTERは、マルチオミクス駆動型のT-ALL分子特性解析およびより広範ながんへの応用に向けた、原理に基づいた生物学的に解釈可能かつ計算効率の高いフレームワークを提供するものである。"
   }
 ]
