@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T19:47:24.438320+00:00",
-  "phase": "translating",
+  "updated_at": "2027-01-02T19:50:29.686630+00:00",
+  "phase": "built",
   "last_batch": {
     "translated": 2,
     "cached": 0,
@@ -9,5 +9,6 @@
     "skipped": 0,
     "requests": 3
   },
-  "pending": 0
+  "pending": 0,
+  "publication": "built"
 }
