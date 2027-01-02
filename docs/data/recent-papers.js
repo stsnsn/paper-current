@@ -13538,5 +13538,82 @@ window.PAPER_RECENT_DATA = [
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "微生物のエキソ酵素が酸素化地球への移行を促進した",
     "abstract_ja": "ゲノム解析およびモデリング解析により、酸素濃度の上昇が微生物のエキソ酵素の増殖を促し、それが栄養素の再生と一次生産性の向上に寄与することで、惑星の酸素化を促進したことが示唆されている。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "Europe PMC journals 11",
+        "query": "(JOURNAL:\"Cell Reports\" OR JOURNAL:\"Cell Reports Methods\" OR JOURNAL:\"Communications Biology\" OR JOURNAL:\"Communications Earth & Environment\" OR JOURNAL:\"Scientific Reports\" OR JOURNAL:\"eLife\" OR JOURNAL:\"PNAS Nexus\" OR JOURNAL:\"BMC Biology\") AND FIRST_PDATE:[2026-10-20 TO 2026-11-10]",
+        "scope": "candidate"
+      }
+    ],
+    "publication_types": [
+      "research-article",
+      "journal article",
+      "research support, n.i.h., extramural"
+    ],
+    "id": "10.1038/s41598-026-76314-1",
+    "title": "The yeast checkpoint kinase Mec1p promotes Nrd1p-Nab3p-Sen1p-mediated transcription termination and attenuation.",
+    "abstract": "Transcription cycle of RNA polymerase II (RNAPII) features three stages: initiation, elongation, and termination. Termination, closely linked with RNA 3' end processing, dissociates RNAPII from DNA and releases the nascent RNA transcript. Efficient termination is required for maintaining a pool of RNAPII that is available for re-entry into new transcription cycle. RNAPII transcription termination of most mRNAs and non-coding RNAs in S. cerevisiae occurs via polyadenylation-dependent and Nrd1p-Nab3p-Sen1p (NNS)-dependent pathways, respectively. Previous results showed that checkpoint kinase Mec1p in the absence of exogenous genotoxic stress promotes transcription termination by the polyadenylation-dependent pathway by facilitating recruitment of termination factor Pcf11p and torpedo exonuclease Rat1p to 3' ends of genes. We report here that Mec1p is required also for efficient NNS-mediated termination. Mec1p inactivation causes transcription read-through of snoRNAs, downregulates the efficiency of NNS-mediated transcription termination, and enhances growth defect in cells with compromised NNS complex. Mec1p also promotes the NNS-mediated transcription attenuation. However, Mec1p is not required for phosphorylation of the carboxy-terminal domain of the largest RNAPII subunit Rpb1p at Ser5 and for recruitment of Nrd1p to 5' ends of genes. Together, our data reveal a new role for checkpoint kinase Mec1p in NNS-mediated transcription termination and suggest that during S phase, Mec1p enforces efficient transcription termination of both mRNAs and non-coding RNAs, perhaps to limit transcription-replication conflicts.",
+    "journal": "Scientific Reports",
+    "doi": "10.1038/s41598-026-76314-1",
+    "date": "2026-10-23",
+    "authors": "Mehta R, Sadia FZ, Reddy SU, Vancurova I, Vancura A.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://europepmc.org/article/MED/43252725",
+    "preprint": false,
+    "review": false,
+    "pmcid": "PMC13893597",
+    "pmid": "43252725",
+    "metadata_source_url": "",
+    "abstract_source": "Europe PMC",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "yeast"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "DNA",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8133,
+    "collected_at": "2027-01-01T23:35:07.730140+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "Europe PMC journals 11"
+    ],
+    "first_seen": "2027-01-01",
+    "related_dois": [
+      "10.1038/s41598-026-76314-1"
+    ],
+    "translation": {
+      "title": {
+        "hash": "33e5089005776131ab94b9fd54c047775b700b9e6b058086307fcba28e349181",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T00:07:49.090062+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "efad2afa3229b346da396b40188f51917c0557ec7894676b2920717e73d2e3b4",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T00:07:49.090062+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "酵母のチェックポイントキナーゼMec1pは、Nrd1p-Nab3p-Sen1pを介した転写終結および減弱を促進する。",
+    "abstract_ja": "RNAポリメラーゼII（RNAPII）の転写サイクルは、開始、伸長、終結の3段階で構成される。RNA 3'末端プロセシングと密接に関連する終結は、RNAPIIをDNAから解離させ、新生RNA転写産物を遊離させる。新たな転写サイクルに再参入可能なRNAPIIプールを維持するためには、効率的な終結が必要である。S. cerevisiaeにおけるほとんどのmRNAおよび非コードRNAのRNAPII転写終結は、それぞれポリアデニル化依存的経路およびNrd1p-Nab3p-Sen1p（NNS）依存的経路を介して起こる。先行研究では、外因性の遺伝毒性ストレスがない条件下において、チェックポイントキナーゼMec1pが、終結因子Pcf11pおよびトルペードエキソヌクレアーゼRat1pの遺伝子3'末端への動員を促進することで、ポリアデニル化依存的経路による転写終結を促進することが示されている。本報では、Mec1pが効率的なNNS介在性終結にも必要であることを報告する。Mec1pの不活性化は、snoRNAの転写リードスルーを引き起こし、NNS介在性転写終結の効率を低下させ、NNS複合体が機能不全となった細胞において増殖障害を増強させる。また、Mec1pはNNS介在性の転写減弱を促進する。しかし、Mec1pは、最大のRNAPIIサブユニットRpb1pのカルボキシ末端ドメインのSer5におけるリン酸化や、遺伝子5'末端へのNrd1pの動員には必要ではない。以上のデータは、NNS介在性転写終結におけるチェックポイントキナーゼMec1pの新たな役割を明らかにするものであり、S期において、Mec1pがおそらく転写・複製の競合を制限するために、mRNAおよび非コードRNAの双方の効率的な転写終結を制御していることを示唆している。"
   }
 ];
