@@ -457766,5 +457766,306 @@
     "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
     "title_ja": "疾患予測モデルにおける抗体構造情報の活用により、バルクレパトアデータ中の抗原特異的B細胞受容体配列が明らかになる",
     "abstract_ja": "収束抗体とは、同一の抗原に応答して複数の個体で誘導された、極めて類似した抗体のことである。収束抗体は、共通の免疫学的応答に関する知見を提供し、診断バイオマーカーとして大きな可能性を秘めている。通常、これらは免疫グロブリン重鎖（IgH）の第3相補性決定領域（CDR3）のアミノ酸配列を考慮した手法を用いて同定されてきた。本研究では、この収束抗体の定義を拡張し、3つのIgH CDR領域（CDR1-3）の構造情報および抗体アイソタイプを用いる。我々は、HIV感染と食物アレルゲン感作という2つの異なる疾患コホートのバルクIgHシーケンシングデータから、疾患状態を予測する能力を用いて、これら両方の収束の定義の性能を測定した。その結果、予測された構造情報を用いることで、食物感作状態の予測において従来の手法を上回る性能を示し、HIV感染状態の予測においても同等の性能を示すことが明らかになった。さらに、構造情報と抗体アイソタイプを用いることで、モデルの解釈がより容易になり、より深い免疫学的知見が得られる。HIV予測精度を向上させる構造的に収束した抗体群は、適切なアイソタイプを発現する既知のHIV結合抗体に由来する。したがって、構造情報を組み込むことで、バルクIgHシーケンシングデータから抗原特異的な抗体群を同定することが可能となる。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.09.10.750580",
+    "doi": "10.64898/2026.09.10.750580",
+    "title": "Genome-wide interrogation of genetic requirements for root colonization by CRISPRi-seq in Bacillus subtilis",
+    "abstract": "Bacillus subtilis is a known plant growth promoting rhizobacterium. Yet, the genetic basis for effective B. subtilis root colonization remains unclear. Here, we applied genome-wide CRISPR interference sequencing (CRISPRi-seq) to systematically identify bacterial genes required for early Arabidopsis thaliana root colonization by the undomesticated B. subtilis strain NCIB3610. Complementary bacterial RNA-seq experiments in the same conditions further revealed a distinct transcriptional state of root-associated cells. Together, we identified 249 B. subtilis genes impacting root colonization. We reveal a critical, biofilm-independent, role of cell envelope remodeling during early root association, specifically wall teichoic acid synthesis and D-alanylation. Moreover, we observed a metabolic shift toward TCA-cycle-driven aerobic growth and utilization of fructose, induction of secondary metabolite biosynthesis, as well as active repression of sporulation, competence and prophage programs. Our work establishes CRISPRi-seq as a powerful tool for dissecting bacterial-plant interactions relevant to sustainable agriculture.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.09.10.750580"
+    ],
+    "date": "2026-11-10",
+    "authors": "Minhas, V.; Abidi, W.; Camara-Almiron, J.; Tsai, H.-H. M.; Tendon, V. D.; Synefiaridou, D.; Veening, J.-W.; Geldner, N.",
+    "tags": [
+      "微生物ゲノミクス"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.10.750580v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "Bacillus",
+        "bacteria",
+        "bacterial"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "genom",
+          "genome",
+          "transcript"
+        ],
+        "evolution": []
+      },
+      "tags": [
+        "微生物ゲノミクス"
+      ]
+    },
+    "collection_order": 8284,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "0a54e79c0398bc2fb4976f7946399990143ef00e008982bfda8525f1e3f6a91c",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:18:00.457124+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "4f32f8e65f6802bf8e8f0e54c32ba3e08ff75622aea30943efc1479943a9d9dd",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:18:00.457124+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Bacillus subtilisにおけるCRISPRi-seqを用いた根定着の遺伝的要件のゲノムワイドな解析",
+    "abstract_ja": "Bacillus subtilisは、植物の成長を促進することが知られている根粒菌である。しかし、B. subtilisの効果的な根定着の遺伝的基盤は依然として不明である。本研究では、ゲノムワイドCRISPR干渉シーケンシング（CRISPRi-seq）を適用し、未馴化のB. subtilis株NCIB3610によるシロイヌナズナの初期根定着に必要な細菌遺伝子を系統的に同定した。同一条件下で実施した相補的な細菌RNA-seq実験により、根関連細胞の特異的な転写状態がさらに明らかになった。これらを総合して、根定着に影響を与えるB. subtilisの遺伝子を249個同定した。我々は、初期の根結合過程における細胞包膜リモデリング、特に壁テイコ酸の合成とD-アラニル化が、バイオフィルムに依存しない重要な役割を果たすことを明らかにした。さらに、TCA回路駆動型の好気的増殖とフルクトース利用への代謝シフト、二次代謝産物生合成の誘導、ならびに胞子形成、接合能、およびプロファージプログラムの能動的な抑制を観察した。本研究は、持続可能な農業に関連する細菌と植物の相互作用を解析するための強力なツールとして、CRISPRi-seqを確立するものである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.07.07.736726",
+    "doi": "10.64898/2026.07.07.736726",
+    "title": "One Health genomic epidemiology reveals cryptic transmission and surveillance gaps in a decade-long urban rabies epidemic in Arequipa, Peru",
+    "abstract": "Persistent local foci remain a major barrier to eliminating dog-mediated rabies, yet the processes sustaining transmission at micro-scales, particularly within complex urban systems, remain poorly understood. We apply an integrated One Health genomic epidemiology framework to reconstruct a decade-long rabies virus (RABV) epidemic in Arequipa, Peru. Combining 133 newly generated whole genomes with existing data, we assembled the most comprehensive canine RABV dataset in Latin America and used whole-genome-informed phylogenetic, phylodynamic and landscape analyses to trace the epidemic from its first detection in 2015. Transmission was dominated by a single lineage, estimated to have been introduced around 2012, which circulated for approximately three years before detection. We estimate that only 1-2% of infections are routinely detected, revealing extensive cryptic transmission and highlighting the limitations of case-based metrics for verifying disease freedom. Although additional regional and transboundary introductions were identified, only one resulted in sustained transmission. Within Arequipa city, transmission was highly structured, concentrated in densely populated and socioeconomically deprived areas, and shaped by urban connectivity. Roads and dry water channels facilitated spread, while rivers acted as partial barriers. Our findings demonstrate that rabies persistence reflects interacting processes across spatial scales, from regional introductions to highly structured urban transmission. They highlight the importance of genomic-informed, spatially targeted surveillance and control strategies to identify and address persistent transmission foci and accelerate progress towards elimination.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.07.07.736726"
+    ],
+    "date": "2026-11-10",
+    "authors": "Brunker, K.; Davila-Barclay, A.; Diaz, E. W.; Kasaragod, S.; Durrant, R.; Hampson, K.; Zegarra, E.; Monroy, Y.; Castillo-Neyra, R. C.-N.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化",
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.07.07.736726v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "virus"
+      ],
+      "context": {
+        "marine": [
+          "river"
+        ],
+        "genomics": [
+          "genom",
+          "genome",
+          "genomic",
+          "phylogen",
+          "phylogenetic"
+        ],
+        "evolution": [
+          "phylogenetic"
+        ]
+      },
+      "tags": [
+        "海洋微生物",
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 8285,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "f5821eaaa8a6920e55df58e99c421a79cb8f365e9c50e6d1364ed67ccf050d12",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:18:00.457124+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "39695256b7b86c6b11abbccd9b77911eb9e06b9b08e8fe491ebad266b9246424",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:18:00.457124+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "ワンヘルス・ゲノム疫学が明らかにした、ペルー・アレキパにおける10年間にわたる都市部狂犬病流行の潜在的な伝播とサーベイランスの空白",
+    "abstract_ja": "持続的な局所的感染源は、犬媒介性狂犬病の根絶における主要な障壁であり続けているが、微小スケール、特に複雑な都市システム内における伝播を維持するプロセスについては、依然として十分に解明されていない。本研究では、統合的なワンヘルス（One Health）ゲノム疫学フレームワークを適用し、ペルーのアレキパにおける10年間にわたる狂犬病ウイルス（RABV）の流行を再構築した。新たに生成した133件の全ゲノム配列と既存データを組み合わせることで、ラテンアメリカで最も包括的なイヌRABVデータセットを構築し、全ゲノム情報に基づく系統解析、系統動態解析、およびランドスケープ解析を用いて、2015年の初検出時からの流行の軌跡を追跡した。伝播は単一の系統によって支配されており、2012年頃に導入されたと推定され、検出されるまで約3年間にわたって循環していた。感染例のうち日常的に検出されるのはわずか1〜2%であると推定され、広範な潜伏伝播の存在が明らかになるとともに、疾患フリー状態を検証するための症例ベースの指標の限界が浮き彫りとなった。さらなる地域内および越境的な導入が確認されたものの、持続的な伝播に至ったのはそのうち1例のみであった。アレキパ市内では、伝播は極めて構造化されており、人口密度が高く社会経済的に困窮した地域に集中し、都市の連結性によって形作られていた。道路や乾燥した水路が拡散を促進した一方、河川は部分的な障壁として機能していた。本研究の知見は、狂犬病の持続性が、地域的な導入から高度に構造化された都市内伝播に至るまで、空間スケールを横断する相互作用的なプロセスを反映していることを示している。また、持続的な感染源を特定・対処し、根絶に向けた進展を加速させるために、ゲノム情報に基づいた空間的に標的を絞ったサーベイランスおよび制御戦略が重要であることを強調している。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.1101/2025.04.16.649072",
+    "doi": "10.1101/2025.04.16.649072",
+    "title": "Precon_all: A species-agnostic automated pipeline for non-human cortical surface reconstruction",
+    "abstract": "Cortical surface reconstruction has transformed the study of brain morphology and cortical geometry in human neuroimaging. Here we present precon_all, an open-source structural imaging pipeline that generalizes reconstruction of the neocortical surface to multiple species. Adopting a modular framework that mirrors FreeSurfer's recon-all in humans, precon_all produces surfaces for non-human species compatible with FreeSurfer and Connectome Workbench. Precon_all reduces the dependencies of surface reconstruction to an image with T1-like contrast and five user-defined masks. This removes the dependence on species-specific atlases and tissue priors, and in turn extends surface reconstruction to species where these resources do not yet exist. The pipeline supports a wide range of imaging conditions, including in-vivo and post-mortem data, and has thus far been used to reconstruct the cortical geometry of primates, carnivores, and ungulates across multiple sites, spanning both highly gyrified and lissencephalic brains. Precon_all can be automated for high-throughput processing, and its template construction module can build surface-based common spaces to enable group-level analysis of cortical morphometry in new species. In short, precon_all is a flexible, modular pipeline that enables the comparative neuroimaging community to study brain evolution through cortical geometry in an ever-growing number of species.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "2",
+    "published_doi": "",
+    "related_dois": [
+      "10.1101/2025.04.16.649072"
+    ],
+    "date": "2026-11-09",
+    "authors": "Benn, R. A.; Xu, T.; Mars, R. B.; Boch, M.; Roumazeilles, L.; Heuer, K.; Toro, R.; Margulies, D. S.; Manzano-Patron, J. P.; Montesinos, P.; Galan-Arriola, C.; Lopez-Martin, G.; Sanchez-Gonzalez, J.; Duff, E. P.; Ibanez, B.",
+    "tags": [
+      "微生物ゲノミクス",
+      "微生物進化"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.1101/2025.04.16.649072v2",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "bioinformatics_method_or_resource",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "gene",
+        "pipeline"
+      ],
+      "context": {
+        "marine": [],
+        "genomics": [
+          "evolution"
+        ],
+        "evolution": [
+          "evolution"
+        ]
+      },
+      "tags": [
+        "微生物ゲノミクス",
+        "微生物進化"
+      ]
+    },
+    "collection_order": 8263,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "a791368dddaa9d440e541ee099d787b08813f1183e8e325735dde614d050c001",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:18:00.457124+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "ffb7dd066780aa8b1bbfb79f8b9ca12e13aca152348bc43b7ba332a215ae3c50",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:18:00.457124+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "Precon_all: 非ヒト皮質表面再構成のための種に依存しない自動パイプライン",
+    "abstract_ja": "皮質表面再構成は、ヒトの神経画像解析における脳形態および皮質幾何学の研究に変革をもたらした。本稿では、新皮質表面の再構成を複数の種に一般化するオープンソースの構造イメージングパイプラインであるprecon_allを提案する。ヒトにおけるFreeSurferのrecon-allを踏襲したモジュール式フレームワークを採用することで、precon_allはFreeSurferおよびConnectome Workbenchと互換性のある、非ヒト種の表面を生成する。precon_allは、表面再構成の依存関係を、T1様のコントラストを持つ画像と5つのユーザー定義マスクへと簡略化する。これにより、種固有のアトラスや組織事前分布への依存が解消され、ひいては、これらのリソースがまだ存在しない種へと表面再構成の適用範囲が拡大する。本パイプラインは、生体内および死後データを含む幅広いイメージング条件をサポートしており、これまでに、高度に脳回を持つ脳と扁平脳の両方にわたる複数の部位において、霊長類、食肉目、および有蹄類の皮質幾何学の再構成に用いられてきた。precon_allはハイスループット処理向けに自動化が可能であり、そのテンプレート構築モジュールは表面ベースの共通空間を構築することで、新種における皮質形態計測のグループレベル解析を可能にする。要するに、precon_allは、比較神経画像解析コミュニティが、増え続ける種において皮質幾何学を通じて脳の進化を研究することを可能にする、柔軟でモジュール式のパイプラインである。"
+  },
+  {
+    "discovery": [
+      {
+        "source": "bioRxiv",
+        "query": "details/biorxiv/2026-10-20/2026-11-10",
+        "scope": "candidate"
+      }
+    ],
+    "id": "10.64898/2026.09.26.754611",
+    "doi": "10.64898/2026.09.26.754611",
+    "title": "Freshwater Microbiomes Shape Viral Inactivation in Continuous Cultures",
+    "abstract": "In freshwater environments, bacteria are known to enhance the removal and inactivation of human viruses. Rates of inactivation differ across freshwater ecosystems, though the influence of community diversity and composition on this process remain poorly understood. Here, we used dilution-to-extinction to generate 64 distinct freshwater communities from three lakes and three aquifers. After establishing freshwater communities in chemostat cultures, each community was challenged with two viruses, coxsackievirus B5 and human adenovirus 2. Both viruses were inactivated more rapidly in lake-derived than in groundwater-derived communities, and adenovirus was inactivated faster than coxsackievirus in both freshwater types. Community-level parameters (e.g., cell numbers, richness) were not significant predictors of viral inactivation. Instead, differential abundance analyses identified bacterial OTUs associated with inactivation: Acidovorax sp. were associated across sources and Brevundimonas sp., Sphingopyxis sp., and Hydrogenophaga sp. showed source-specific associations. Together, these findings provide new insights into the ecological drivers of viral stability and suggest that viral inactivation may depend more strongly on specific microbial taxa and their environmental context than on overall community diversity. Identifying these associations improves our understanding of the factors governing viral stability in freshwater environments.",
+    "journal": "bioRxiv",
+    "preprint": true,
+    "version": "4",
+    "published_doi": "",
+    "related_dois": [
+      "10.64898/2026.09.26.754611"
+    ],
+    "date": "2026-11-09",
+    "authors": "Morales, L. D.; Heffron, J.; Cook, R. M.; Wynn, H. K.; Borchardt, M. A.; Peter, H.; Kohn, T.",
+    "tags": [
+      "海洋微生物"
+    ],
+    "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.26.754611v4",
+    "topic_filter": {
+      "accepted": true,
+      "reason": "microbial_evidence",
+      "version": "microbial-rules-v3",
+      "matched": [
+        "bacteria",
+        "bacterial",
+        "microbial",
+        "microbiome",
+        "microbiomes",
+        "viral",
+        "virus",
+        "viruses"
+      ],
+      "context": {
+        "marine": [
+          "freshwater",
+          "lake"
+        ],
+        "genomics": [],
+        "evolution": []
+      },
+      "tags": [
+        "海洋微生物"
+      ]
+    },
+    "collection_order": 8264,
+    "collected_at": "2027-01-02T13:40:00.663635+00:00",
+    "collected_date": "2027-01-02",
+    "sources": [
+      "bioRxiv"
+    ],
+    "first_seen": "2027-01-02",
+    "translation": {
+      "title": {
+        "hash": "f3de9fd6680811800312e4ab880514ce25460eb3f7b33bd79ee4402ac93080e6",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:18:00.457124+00:00",
+        "format": "pfml3-ja-v1"
+      },
+      "abstract": {
+        "hash": "2dc81d79c111bd21a497a976bfbad9b8be92d7fde756ca9c9be900230b8b6f61",
+        "model": "plamo-3-translate-2b",
+        "date": "2027-01-02T14:18:00.457124+00:00",
+        "format": "pfml3-ja-v1"
+      }
+    },
+    "translation_label": "PLaMo 3 Translate / plamo-3-translate-2b",
+    "title_ja": "淡水微生物叢が連続培養におけるウイルス不活化を規定する",
+    "abstract_ja": "淡水環境において、細菌はヒトウイルスの除去および不活化を促進することが知られている。不活化速度は淡水生態系によって異なるが、この過程における群集の多様性と組成の影響については十分に解明されていない。本研究では、希釈至消滅法を用いて、3つの湖と3つの帯水層から64の個別の淡水群集を作製した。ケモスタット培養で淡水群集を確立した後、各群集にコクサッキーウイルスB5とヒトアデノウイルス2の2種類のウイルスを負荷した。両ウイルスともに、地下水由来の群集よりも湖由来の群集においてより迅速に不活化され、また両淡水タイプにおいて、アデノウイルスはコクサッキーウイルスよりも速く不活化された。群集レベルのパラメータ（例：細胞数、富度）は、ウイルス不活化の有意な予測因子ではなかった。代わりに、存在量差解析により、不活化に関連する細菌OTUが同定された。Acidovorax sp.は供給源を問わず関連しており、Brevundimonas sp.、Sphingopyxis sp.、およびHydrogenophaga sp.は供給源特異的な関連を示した。これらの知見を総合すると、ウイルス安定性の生態学的駆動要因に関する新たな知見が得られ、ウイルスの不活化は群集全体の多様性よりも、特定の微生物分類群とその環境的文脈に強く依存している可能性が示唆される。これらの関連性を特定することは、淡水環境におけるウイルス安定性を支配する要因の理解を深めるものである。"
   }
 ]
